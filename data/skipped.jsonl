@@ -2703,3 +2703,101 @@
 {"url": "https://www.ft.com/content/f9c4da80-cc2c-4b0b-b083-b7acd0337790?syn-25a6b1a6=1", "reason": "시장 큰 사건 아님", "at": "2026-11-28T23:13+09:00"}
 {"url": "https://www.ft.com/content/71b43a99-b58e-492a-8227-9ea49bec9a5d?syn-25a6b1a6=1", "reason": "시장 큰 사건 아님", "at": "2026-11-28T23:13+09:00"}
 {"url": "https://www.bloomberg.com/news/articles/2026-11-27/trump-s-ai-gambit-fuels-wild-thanksgiving-week-on-wall-street", "reason": "이미 다룬 사건", "at": "2026-11-28T23:13+09:00"}
+{"url": "https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/", "reason": "카드·긴 글로 씀 (2026-11-29-0112-tao-big-math-toxic-waste, 2026-11-29-0112-tao-hard-fork-big-math-summary)", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://www.youtube.com/watch?v=V9eVuERzQIk", "reason": "카드로 씀 (2026-11-29-0112-tao-big-math-toxic-waste), 수학 정리 글 갱신", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://www.youtube.com/watch?v=MOJp0_LJhUM", "reason": "긴 글로 씀 (2026-11-29-0112-tao-hard-fork-big-math-summary)", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://www.youtube.com/watch?v=eTVORamZ6a8", "reason": "타오가 코딩·문헌 검색은 AI에 넘기고 수학 연구엔 거의 안 쓴다는 1분 발췌, 11월 25일 영상이고 새 사실 적음", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://www.youtube.com/watch?v=cu168hK0WMI", "reason": "대만 개인 채널(조회 1)의 해설 영상, 알트먼·벤지오 안보리 발언 원출처·날짜 확인 불가", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://thezvi.substack.com/p/openai-somewhat-embeds-good-evaluators", "reason": "카드·긴 글로 씀 (2026-11-29-0112-openai-embedded-assessors, 2026-11-29-0112-zvi-openai-embedded-evaluators-summary)", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://www.youtube.com/watch?v=W3SW67r-qgk", "reason": "CNBC 해설 영상, 데이터센터 건설 인력난은 텍사스 트리뷴 4월 보도 등과 같은 내용으로 새 수치 없음", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://www.techmeme.com/261128/p6#a261128p6", "reason": "Q.ANT CEO 인터뷰, 와이어드 원문 확인 불가하고 헤드라인만으론 새 사실(90nm 공정 가능성) 사소", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://x.com/shaurizard/status/2126134343475335179", "reason": "링크·사진뿐인 트윗, 무슨 내용인지 원문 확인 불가", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://www.youtube.com/watch?v=ebSB1IVgI40", "reason": "힌턴·술레이먼 옛 발언(2025년 등)을 짜깁기한 개인 채널 영상, 새 발언 아님", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://news.hada.io/topic?id=38005&utm_source=geeknews&utm_medium=rss&utm_campaign=news", "reason": "카드로 씀 (2026-11-29-0112-claude-code-sabotage-kernelbench)", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://podcasts.apple.com/us/podcast/claude-approves-its-own-code-amazon-allows-metas-ai-agent/id1669990482", "reason": "소규모 팟캐스트, 설명만 있고 발언 확인 불가", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://news.hada.io/topic?id=38008&utm_source=geeknews&utm_medium=rss&utm_campaign=news", "reason": "오디블 다운로드 정책 변경, AI와 무관", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://news.hada.io/topic?id=38007&utm_source=geeknews&utm_medium=rss&utm_campaign=news", "reason": "ASan·ASLR 디버깅 사례 글, AI와 무관", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://news.hada.io/topic?id=38006&utm_source=geeknews&utm_medium=rss&utm_campaign=news", "reason": "KOCW 서비스 종료, AI와 무관", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://x.com/egeerdil2/status/2126482372644524387", "reason": "이미 다룸 (2026-11-28-0312-kokotajlo-erdil-debate-summary), 에르딜의 덧붙임 트윗에 새 사실 없음", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://x.com/egeerdil2/status/2126483268749144111", "reason": "이미 다룸 (2026-11-28-0312-kokotajlo-erdil-debate-summary), 같은 대담 후속 트윗", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://podcasts.apple.com/us/podcast/nvidia-ai-volatility-agilent-and-retail-earnings/id147247199", "reason": "크레이머 시황 방송, 87시간 전이고 종목 시황 위주", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://podcasts.apple.com/us/podcast/warp-bets-on-the-software-factory-interview/id341623264", "reason": "9월 17일 녹음분이고 전사본 미공개, 쇼 노트로는 발언 확인 불가", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://podcasts.apple.com/us/podcast/president-trump-nvidias-board-i-convinced-them-11-24-26/id1480890290", "reason": "이미 다룸 (젠슨 황 복귀 정리 글), 94시간 전 방송", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://podcasts.apple.com/us/podcast/20-ways-ai-can-make-you-rich-in-2027/id1456199456", "reason": "부동산 팟캐스트의 AI 돈벌기 목록, 홍보성", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://podcasts.apple.com/us/podcast/apple-black-friday-siri-ai-usage-limits-more-on-homeview/id641836403", "reason": "애플 팬 팟캐스트 잡담, 시리 사용 한도 원출처 아님", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://podcasts.apple.com/us/podcast/jensen-huang-returns-iphone-duo-camera-review-my-new/id1894113824", "reason": "젠슨 황 복귀 이미 다룸, 리뷰어 잡담", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://podcasts.apple.com/us/podcast/rbs-269-are-index-funds-too-risky-now-that-theyre-packed/id1511171305", "reason": "개인 재테크 상담 방송, 이름난 고수 원문 아님", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://podcasts.apple.com/us/podcast/a-most-violent-year-with-eric-balchunas-and-james-seyffart/id1456467014", "reason": "ETF 업계 연말 잡담, 설명만으로 새 사실 확인 불가", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://huggingface.co/ai-sage/GigaAM-v4", "reason": "러시아어 음성인식 모델 업데이트, 41시간 전이고 새 방식 아님", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://podcasts.apple.com/us/podcast/ai-will-accelerate-ai-r-d-within-18-months-nathan-labenz/id1891088763", "reason": "42시간 전 팟캐스트, 래번즈는 핵심 인물 아니고 전사본 없어 발언 확인 불가", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://podcasts.apple.com/us/podcast/why-ai-adoption-stalls-and-the-disclosure-penalty/id1707077660", "reason": "소규모 AI 토크쇼, 출처 있는 새 조사 아님", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://podcasts.apple.com/us/podcast/the-ai-financial-party-is-over-when-deficits-are/id462415188", "reason": "금 투자 권유성 방송, 이름난 고수 원문 아님", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://podcasts.apple.com/us/podcast/can-we-trust-this-market-rally/id341813080", "reason": "50시간 전 시황 방송, 새 사실 없음", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://podcasts.apple.com/us/podcast/rollup-bitcoin-hits-new-lows-ai-bubble-deflating-can/id1499409058", "reason": "크립토 주간 정리, AI 거품론은 이미 여러 번 다룸", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://podcasts.apple.com/us/podcast/marc-levinson-on-how-ups-created-modern-logistics/id1056200096", "reason": "UPS 물류사 역사 대담, AI·시장 소식 아님", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://podcasts.apple.com/us/podcast/addressing-siri-ai-with-jeff-gamet-mosk-11-26-2026/id120867842", "reason": "맥 팬 팟캐스트 잡담", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://podcasts.apple.com/us/podcast/20vc-jensen-huangs-%241trn-return-what-happens-now-anthropic/id958230465", "reason": "20VC 진행자 시황 토론, 젠슨 황 복귀·앤트로픽 상장 이미 다룸", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://podcasts.apple.com/us/podcast/will-ai-put-economists-out-of-work-with-jason-furman/id1746352576", "reason": "59시간 전, 전사본 없어 퍼먼 발언 확인 불가", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://podcasts.apple.com/us/podcast/windows-weekly-1011-is-there-a-worse-color-than-red/id79018355", "reason": "윈도 팬 주간 방송 잡담", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://podcasts.apple.com/us/podcast/b-%E7%AB%99%E8%A1%A8%E7%A4%BA%E5%B9%B3%E5%8F%B0%E4%B8%8D%E5%8F%97%E7%9F%AD%E5%89%A7%E5%BD%B1%E5%93%8D-%E5%9B%BD%E4%BA%A7%E5%A5%B3%E8%A3%85%E8%BF%9B%E9%A9%BB%E9%AB%98%E7%AB%AF%E5%95%86%E5%9C%88/id1573189055", "reason": "중국 비리비리·여성복 단신, AI와 무관", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://podcasts.apple.com/us/podcast/stocks-rebound-as-ai-fed-and-housing-risks-test-markets/id1612281974", "reason": "65시간 전 일일 시황", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://podcasts.apple.com/us/podcast/from-ai-training-to-3-811-hours-saved-john-munsell/id1701165010", "reason": "AI 교육 업체 사례 홍보성", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://podcasts.apple.com/us/podcast/air-pocket-for-ai-demand-in-2027-funda-ais-kenneth/id1769093906", "reason": "68시간 전, 전사본 없어 케네스 테이 근거 확인 불가", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://podcasts.apple.com/us/podcast/inside-microsofts-ai-strategy-github-copilot-and-azure/id1742267001", "reason": "MS AI 전략 해설, 새 발표 없음", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://podcasts.apple.com/us/podcast/market-sell-off-ai-trade-retest-and-fed-mistake-debate/id1524487980", "reason": "70시간 전 시황 토론, 이미 다룬 매도세", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://podcasts.apple.com/us/podcast/macrovoices-560-daniel-lacalle-the-european-er-ah/id1079172742", "reason": "유럽 경제 대담, 71시간 전이고 전사본 없음", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://podcasts.apple.com/us/podcast/the-secret-world-behind-ai-jesus-videos/id1870822992", "reason": "AI 예수 영상 문화 이야기, 72시간 전이고 사소", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://podcasts.apple.com/us/podcast/what-the-hugging-face-incident-reveals-about-ai-agent/id1170991978", "reason": "허깅페이스 사건 해설 대담, 72시간 전이고 새 사실 없음", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://podcasts.apple.com/us/podcast/americans-are-hopeful-about-the-economy-again-have/id1480059697", "reason": "생활 경제 뉴스 쇼, 새 1차 자료 아님", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://podcasts.apple.com/us/podcast/innovation-summit-2026-fedexs-raj-subramaniam-on-innovating/id152022135", "reason": "페덱스 CEO 행사 대담, AI 관련 발언 확인 불가", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://podcasts.apple.com/us/podcast/ai-agent-collisions-as-dreams-of-1990s-cybersecurity/id91472687", "reason": "보안 업계 토크, 새 사건 없음", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://podcasts.apple.com/us/podcast/how-to-steal-a-truckload-of-bourbon-and-not-get-caught/id290783428", "reason": "화물 절도 이야기, AI·시장과 무관", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://podcasts.apple.com/us/podcast/506-raft-rust-and-release-day/id1173690032", "reason": "파이썬 뉴스 방송, AI 소식 아님", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://podcasts.apple.com/us/podcast/ai-trade-turmoil-nvidia-fallout-and-holiday-retail-outlook/id1612281974", "reason": "88시간 전 일일 시황", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://podcasts.apple.com/us/podcast/jensens-back-amd-has-a-china-problem-too-anthropic/id1456467014", "reason": "젠슨 황 복귀·앤트로픽 상장 이미 다룸, 89시간 전 토론", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://podcasts.apple.com/us/podcast/is-the-booma-huang-a-bad-day-for-capitalism/id1691284824", "reason": "젠슨 황 복귀 논평, 이미 다룬 사건이고 FT 유료 팟캐스트 내용 확인 불가", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://podcasts.apple.com/us/podcast/what-will-determine-the-durability-of-the/id948913991", "reason": "골드만 AI 투자 사이클 토론, 93시간 전이고 전사본 없음", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://podcasts.apple.com/us/podcast/robinhood-ceo-how-to-build-wealth-in-the-ai-era/id1819090545", "reason": "로빈후드 CEO 재테크 대담, 자사 홍보 성격", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://www.aitimes.com/news/articleView.html?idxno=217898", "reason": "이미 다룸 (2026-11-28-1912-anthropic-rebounds-above-ipo)", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://podcasts.apple.com/us/podcast/robot-hands-the-inner-life-of-mechanical-watches/id1447409683", "reason": "하드웨어 취미 팟캐스트, 사소", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://podcasts.apple.com/us/podcast/why-the-canton-network-changes-everything-for/id1458945676", "reason": "크립토 홍보성 대담", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://podcasts.apple.com/us/podcast/10-000-customers-vs-1-million-views/id928159684", "reason": "마케팅 동기부여 방송, AI 무관", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://podcasts.apple.com/us/podcast/black-friday-markets-rally-as-ai-retail-and-fed-risks/id1543643203", "reason": "블랙프라이데이 일일 시황", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://podcasts.apple.com/us/podcast/%24vvv-community-call-november/id1499409058", "reason": "토큰 커뮤니티 콜, 홍보성", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://podcasts.apple.com/us/podcast/the-hidden-threats-to-our-power-ports-and-energy/id1848156557", "reason": "기반시설 위협 대담, 출연자 권위·근거 확인 불가", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://podcasts.apple.com/us/podcast/23-minutes-of-people-wrecking-their-financial-future/id1751296535", "reason": "개인 재무 상담 방송", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://podcasts.apple.com/us/podcast/being-happy-for-other-peoples-success/id1675310669", "reason": "돈의 심리 에세이 낭독, 시장 소식 아님", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://x.com/_philschmid/status/2126701934010630545", "reason": "구글 직원의 자사 모델(Gemini 4 Neon) 개인 블로그 사용기, 홍보성", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://x.com/burkov/status/2126530174187356572", "reason": "부르코프의 'LLM 위협론은 거짓말' 의견, 근거 제시 없음(르쿤 리트윗)", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://www.marketwatch.com/story/we-are-living-in-perilous-times-if-nvidias-jensen-huang-dictates-your-401-k-balance-e0942d1e?mod=mw_rss_topstories", "reason": "젠슨 황 복귀 칼럼, 이미 다룬 사건에 새 사실 없음", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://www.bloomberg.com/news/articles/2026-11-28/nigeria-central-bank-plans-2027-launch-of-repo-and-swap-markets", "reason": "나이지리아 중앙은행 시장 개설 계획, 시장 큰 사건 아님", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://www.marketwatch.com/story/whats-the-most-tax-efficient-way-to-donate-to-charity-3f5864bb?mod=mw_rss_topstories", "reason": "기부 절세 상담 기사", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://www.bloomberg.com/news/videos/2026-11-28/travel-demand-holds-despite-higher-prices-video", "reason": "여행 수요 방송 영상, 큰 사건 아님", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://www.ft.com/content/3318a827-bf20-4826-947d-9327381c3c10?syn-25a6b1a6=1", "reason": "트럼프 엔비디아 개입 논평, 젠슨 황 복귀 정리에서 이미 다룸", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://www.marketwatch.com/story/these-stocks-soared-the-most-during-a-wild-week-highlighted-by-huangs-return-to-nvidia-578b3f9a?mod=mw_rss_topstories", "reason": "주간 급등주 목록, 장중 등락 단신", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://www.eia.gov/todayinenergy/detail.php?id=68525", "reason": "세계 발전량 25년 새 2배 통계, AI 연결 없는 장기 추세 자료", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://www.ft.com/content/0f537b6e-7426-43a1-b82c-4e444335507b?syn-25a6b1a6=1", "reason": "EIA 발전량 묶음의 FT 기사, 같은 이유로 건너뜀", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://www.ft.com/content/450920b9-82b8-4a66-960b-5740aa7f94ae?syn-25a6b1a6=1", "reason": "베일리 암호 우려, AI 연구소 암호 해독 소문 정리(2026-11-27-1313-ai-lab-crypto-rumor-roundup) 흐름, 47시간 전이고 유료라 새 사실 확인 불가", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://www.eia.gov/todayinenergy/detail.php?id=68284", "reason": "허리케인 생산 중단 단신, 시장 큰 사건 아님", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://www.wsj.com/finance/stocks/us-stock-market-wealth-0caf5bac?mod=rss_markets_main", "reason": "가계 주식 비중 해설, 유료이고 새 통계 원출처 확인 불가", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://www.wsj.com/finance/banking/citigroups-35-billion-bookkeeping-snafu-sparks-shake-up-in-upper-ranks-71d8afe9?mod=rss_markets_main", "reason": "씨티 장부 오류 후속 인사, 런던 임원 교체 수준이라 큰 사건 아님", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://www.ft.com/content/98b72508-3d41-4f03-9a9a-bfb345e3a902?syn-25a6b1a6=1", "reason": "일본 신사 구리 절도 화제 기사, 사소", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://www.wsj.com/finance/banking/jpmorgan-plans-a-private-club-for-well-heeled-clients-in-a-1930s-branch-c609a03c?mod=rss_markets_main", "reason": "JP모건 고객 클럽, 사소", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://www.marketwatch.com/story/im-in-my-70s-and-buying-a-new-bmw-x1-should-i-put-my-only-son-on-the-title-25731040?mod=mw_rss_topstories", "reason": "개인 상담 기사", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories", "reason": "상속 상담 기사", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://www.bloomberg.com/news/videos/2026-11-27/masters-in-business-with-holly-macdonald-video", "reason": "자산관리 대담 영상, 투자 판단 근거 확인 불가", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://www.wsj.com/finance/investing/short-term-jgb-yields-rise-on-elevated-tokyo-inflation-data-713a900b?mod=rss_markets_main", "reason": "국채 금리 일일 등락", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://www.wsj.com/finance/commodities-futures/oil-mixed-as-markets-track-mideast-developments-u-s-inventories-6daf3fb1?mod=rss_markets_main", "reason": "유가 일일 등락, OPEC+ 결정 전", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-fall-as-front-month-shifts-to-january-3b1ef621?mod=rss_markets_main", "reason": "천연가스 일일 등락", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://www.wsj.com/finance/commodities-futures/precious-metals-rally-as-ai-trade-revives-risk-appetite-86477a98?mod=rss_markets_main", "reason": "귀금속 일일 등락", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://www.ft.com/content/b80e6259-dca8-4da3-962d-402106a3cd81?syn-25a6b1a6=1", "reason": "미 기술주 일일 반등", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://www.marketwatch.com/story/coming-next-year-medicare-advantage-plans-without-drug-coverage-for-almost-640-000-people-and-fewer-choices-for-the-rest-25242d69?mod=mw_rss_topstories", "reason": "메디케어 보험 상품 변화, 투자·AI와 거리 멂", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://www.ft.com/content/4114d053-de5e-46a5-8b46-758726abdcb7?syn-25a6b1a6=1", "reason": "FT 사설 '패닉 말고 보안 업그레이드', 유료이고 암호 소문 정리 글에 새 사실 더하지 않음", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://www.ft.com/content/1a29e62d-b18d-4bad-937d-34f3eae0587a?syn-25a6b1a6=1", "reason": "FT 'AI가 암호를 깰까' 해설, 유료이고 개념 해설이라 경제 섹션 규칙상 쓰지 않음", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://www.wsj.com/finance/investing/energy-utilities-roundup-market-talk-6ec085c9?mod=rss_markets_main", "reason": "업종 단신 모음", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://www.wsj.com/opinion/how-to-narrow-americas-racial-wealth-gap-b42134c8?mod=rss_markets_main", "reason": "인종 간 자산 격차 오피니언, 시장 소식 아님", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://www.bloomberg.com/news/videos/2026-11-27/bloomberg-surveillance-11-27-2026-video", "reason": "블랙프라이데이 시황 방송", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://www.bloomberg.com/news/videos/2026-11-27/hong-kong-is-selling-the-city-it-used-to-be-video", "reason": "홍콩 부동산 영상 피처, 큰 사건 아님", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://www.wsj.com/world/china/inside-chinas-4-billion-secondhand-luxury-boom-cfa3dc5c?mod=rss_markets_main", "reason": "중국 중고 명품 시장 피처, 사소", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://www.marketwatch.com/story/12-days-of-sardines-and-croc-charms-are-advent-calendars-getting-out-of-control-81f24548?mod=mw_rss_topstories", "reason": "어드벤트 캘린더 생활 기사", "at": "2026-11-29T01:20+09:00"}
+{"url": "https://www.bloomberg.com/news/articles/2026-11-27/colombia-peso-stumbles-as-mounting-risks-test-carry-fueled-rally", "reason": "콜롬비아 페소 등락, 큰 사건 아님", "at": "2026-11-29T01:20+09:00"}
