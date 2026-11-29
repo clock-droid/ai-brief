@@ -1,0 +1,113 @@
+---
+import CompareBars from './CompareBars.astro';
+import { groupedIndicators, marketDate, marketValue, refNote, type MarketDoc } from '../lib/markets';
+
+interface Props {
+  doc: MarketDoc;
+  heading?: 'h2' | 'h3'; // 묶음 제목의 단계. 화면에서는 h2, 글 안에서는 h3
+}
+
+// 지표마다 '지금'(본문색)을 평균·과거 국면(회색)과 같은 막대 위에 놓는다. 숫자만 늘어놓은 화면은 흔해서,
+// 지금이 2008년·2020년·2022년의 어디쯤인지 견주게 하는 것이 이 화면의 일이다 (사용자 선택 2026-11-29).
+const { doc, heading = 'h2' } = Astro.props;
+const Group = heading;
+const Item = heading === 'h2' ? 'h3' : 'h4';
+const groups = groupedIndicators(doc);
+---
+
+<div class="board">
+  {
+    groups.map((g) => (
+      <section class="group" aria-label={g.label}>
+        <Group class="group-title">{g.label}</Group>
+        <div class="items">
+        {g.items.map((i) => (
+          <div class="indicator">
+            <div class="head">
+              <Item class="name">{i.label}</Item>
+              <p class="meta">
+                {marketDate(i.asof)} 기준 ·{' '}
+                <a href={i.source.url} target="_blank" rel="noopener">{i.source.name}</a>
+              </p>
+              {i.extra && (
+                <p class="meta">
+                  {i.extra.level_label} {i.extra.level.toLocaleString('ko-KR')} · 고점{' '}
+                  {i.extra.high.toLocaleString('ko-KR')} ({marketDate(i.extra.high_date)})
+                </p>
+              )}
+            </div>
+            <CompareBars
+              caption={`${i.label}: 지금과 과거`}
+              subgrid
+              rows={[
+                { name: '지금', value: i.value, text: marketValue(i.value, i), me: true },
+                ...i.refs.map((r) => ({ name: r.label, value: r.value, text: marketValue(r.value, i), note: refNote(r) })),
+              ]}
+            />
+          </div>
+        ))}
+        </div>
+      </section>
+    ))
+  }
+</div>
+
+<style>
+  /* 지표 전체가 한 격자(이름 · 막대 · 값)를 나눠 쓴다: 가장 긴 이름에 맞춰 모든 막대가 같은 x에서 시작한다 */
+  .board,
+  .group,
+  .items,
+  .indicator {
+    display: grid;
+    grid-template-columns: subgrid;
+    grid-column: 1 / -1;
+  }
+
+  .board {
+    grid-template-columns: max-content 1fr max-content;
+    column-gap: var(--s-3);
+    row-gap: var(--s-7);
+  }
+
+  /* 묶음 제목은 첫 지표에 더 가깝게(24), 지표 사이는 48, 묶음 사이는 72 */
+  .group {
+    row-gap: var(--s-5);
+  }
+
+  .items {
+    row-gap: var(--s-6);
+  }
+
+  .group-title {
+    grid-column: 1 / -1;
+    margin: 0;
+    font-size: var(--fs-title);
+    font-weight: 700;
+    line-height: var(--lh-title);
+  }
+
+  .indicator {
+    row-gap: var(--s-3);
+  }
+
+  .head {
+    grid-column: 1 / -1;
+    display: flex;
+    flex-direction: column;
+    gap: var(--s-1);
+  }
+
+  .name {
+    margin: 0;
+    font-size: var(--fs-body);
+    font-weight: 500;
+    line-height: var(--lh-title);
+  }
+
+  .meta {
+    margin: 0;
+    font-size: var(--fs-meta);
+    color: var(--muted);
+    line-height: var(--lh-title);
+  }
+</style>

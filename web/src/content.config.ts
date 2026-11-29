@@ -55,11 +55,13 @@ const posts = defineCollection({
     date: z.coerce.date(),
     category: z.enum(CATEGORY_KEYS),
     updated: z.coerce.date().optional(), // 연재 정리 글을 갱신한 시각 (WRITING.md 6-4)
-    format: z.enum(['해설', '원문 요약', '정리', '갈리는 시각', '포트폴리오']), // 뒤 둘은 경제 섹션 (WRITING.md 6-5·6-6)
+    format: z.enum(['해설', '원문 요약', '정리', '갈리는 시각', '포트폴리오', '주간 지수']), // 뒤 셋은 경제 섹션 (WRITING.md 6-5·6-6·6-7)
     summary: z.array(z.string()).length(3), // 3줄 요약
     sources: z.array(source).min(1),
     figure: figure.optional(),
     financials: financials.optional(),
+    // 주간 지수 글(6-7)이 가리키는 지표 고정본의 날짜. collector/markets.py --snapshot이 만든 src/data/markets/snapshots/<날짜>.json
+    markets: z.coerce.date().optional(), // YAML이 2026-11-29를 날짜로 읽는다
   }),
 });
 

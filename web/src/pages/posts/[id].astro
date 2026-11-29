@@ -6,8 +6,10 @@ import BookmarkButton from '../../components/BookmarkButton.astro';
 import Feedback from '../../components/Feedback.astro';
 import FinancialChart from '../../components/FinancialChart.astro';
 import Figure from '../../components/Figure.astro';
+import MarketBoard from '../../components/MarketBoard.astro';
 import YouTube from '../../components/YouTube.astro';
 import { dayLabel, firstVideoId, href, timeLabel } from '../../lib/format';
+import { marketSnapshot } from '../../lib/markets';
 
 export async function getStaticPaths() {
   const posts = await getCollection('posts');
@@ -15,9 +17,10 @@ export async function getStaticPaths() {
 }
 
 const { post } = Astro.props as { post: CollectionEntry<'posts'> };
-const { title, date, updated, category, format, summary, sources, figure, financials } = post.data;
+const { title, date, updated, category, format, summary, sources, figure, financials, markets } = post.data;
 const { Content } = await render(post);
 const videoId = firstVideoId(sources);
+const marketDoc = markets ? marketSnapshot(markets.toISOString().slice(0, 10), `posts/${post.id}`) : undefined;
 ---
 
 <Base title={title} description={summary[0]} section={sectionOf(category)} current="posts">
@@ -39,6 +42,7 @@ const videoId = firstVideoId(sources);
     </section>
 
     {financials && <FinancialChart financials={financials} where={`posts/${post.id}`} />}
+    {marketDoc && <MarketBoard doc={marketDoc} heading="h3" />}
     {figure && <Figure figure={figure} />}
     {videoId && <YouTube id={videoId} title={title} />}
 

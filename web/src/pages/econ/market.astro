@@ -1,0 +1,38 @@
+---
+import Base from '../../layouts/Base.astro';
+import MarketBoard from '../../components/MarketBoard.astro';
+import { latestMarkets } from '../../lib/markets';
+import { dateTimeLabel } from '../../lib/format';
+
+const doc = latestMarkets();
+---
+
+<Base title="지수 지표" description="미국 지수의 밸류에이션·금리·위험 심리를 과거 국면과 견줘 봅니다." section="econ" current="market">
+  <header class="head">
+    <h1>지수 지표</h1>
+    <p class="meta">{dateTimeLabel(new Date(doc.generated_at))} 받음</p>
+  </header>
+  <MarketBoard doc={doc} />
+</Base>
+
+<style>
+  .head {
+    display: flex;
+    flex-direction: column;
+    gap: var(--s-2);
+    margin-bottom: var(--s-6);
+  }
+
+  h1 {
+    margin: 0;
+    font-size: var(--fs-display);
+    font-weight: 700;
+    line-height: var(--lh-title);
+  }
+
+  .meta {
+    margin: 0;
+    font-size: var(--fs-small);
+    color: var(--muted);
+  }
+</style>

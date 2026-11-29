@@ -1,0 +1,139 @@
+---
+// 나란히 견주는 가로 막대: 이름 · 막대 · 값. 주인공 줄(me)은 본문색, 견주는 줄은 회색 (DESIGN.md 숫자 그림 — 비교).
+// 실적 그림의 '같은 분기, 다른 회사'(FinPeerBars)와 지수 지표의 '지금 vs 과거 국면'(MarketIndicator)이 함께 쓴다.
+// 몇 줄뿐이라 값은 줄마다 오른쪽 칸에 글자로 적고, 막대는 0을 기준으로 양쪽으로 뻗는다.
+export interface CompareRow {
+  name: string;
+  value: number;
+  text: string; // 화면에 적을 값 (단위 포함)
+  me?: boolean;
+  note?: string; // 이름 뒤 작은 글자 (분기 끝 달, 국면의 달 등)
+}
+
+interface Props {
+  rows: CompareRow[];
+  caption: string; // 화면 읽기용 표 제목
+  sub?: string; // 막대 위 작은 제목
+  // 바깥 격자의 세 칸(이름·막대·값)을 이어받는다. 여러 묶음을 세로로 쌓을 때 막대가 모두 같은 x에서 시작하게 (MarketBoard)
+  subgrid?: boolean;
+}
+
+const { rows, caption, sub, subgrid = false } = Astro.props;
+const values = rows.map((r) => r.value);
+const max = Math.max(0, ...values);
+const min = Math.min(0, ...values);
+const span = max - min || 1;
+const zero = (-min / span) * 100;
+---
+
+<div class:list={['compare', { subgrid }]}>
+  {sub && <p class="sub">{sub}</p>}
+  <div class="rows" aria-hidden="true">
+    {
+      rows.map((r) => {
+        const w = (Math.abs(r.value) / span) * 100;
+        const left = r.value >= 0 ? zero : zero - w;
+        return (
+          <>
+            <span class:list={['who', { me: r.me }]}>
+              {r.name}
+              {r.note && <span class="note"> {r.note}</span>}
+            </span>
+            <span class="track" title={`${r.name} ${r.text}`}>
+              <span class:list={['bar', { me: r.me, neg: r.value < 0 }]} style={`left: ${left}%; width: ${w}%`} />
+            </span>
+            <span class:list={['val', { me: r.me }]}>{r.text}</span>
+          </>
+        );
+      })
+    }
+  </div>
+  <table class="sr-only">
+    <caption>{caption}</caption>
+    <tbody>
+      {
+        rows.map((r) => (
+          <tr>
+            <th scope="row">{r.name}{r.note ? ` (${r.note})` : ''}</th>
+            <td>{r.text}</td>
+          </tr>
+        ))
+      }
+    </tbody>
+  </table>
+</div>
+
+<style>
+  .compare {
+    display: flex;
+    flex-direction: column;
+    gap: var(--s-2);
+  }
+
+  .compare.subgrid,
+  .compare.subgrid .rows {
+    display: grid;
+    grid-column: 1 / -1;
+    grid-template-columns: subgrid;
+  }
+
+  .compare.subgrid .sub {
+    grid-column: 1 / -1;
+  }
+
+  .sub {
+    margin: 0;
+    font-size: var(--fs-small);
+    color: var(--muted);
+  }
+
+  .rows {
+    display: grid;
+    grid-template-columns: max-content 1fr max-content;
+    align-items: center;
+    column-gap: var(--s-3);
+    row-gap: var(--s-2);
+    font-size: var(--fs-small);
+    line-height: var(--lh-title);
+  }
+
+  .who,
+  .val {
+    color: var(--muted);
+  }
+
+  .who.me,
+  .val.me {
+    color: var(--text);
+    font-weight: 500;
+  }
+
+  .note {
+    font-size: var(--fs-meta);
+  }
+
+  .val {
+    text-align: right;
+  }
+
+  .track {
+    position: relative;
+    height: 16px;
+  }
+
+  .bar {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    border-radius: 0 4px 4px 0;
+    background: var(--chart-past);
+  }
+
+  .bar.neg {
+    border-radius: 4px 0 0 4px;
+  }
+
+  .bar.me {
+    background: var(--text);
+  }
+</style>

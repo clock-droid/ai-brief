@@ -11,3 +11,4 @@ AI와 미래 산업 소식을 빠르게 모으고, 읽기 편한 카드와 긴 �
 - 디자인 값: `web/DESIGN.md`
 - 로컬 실행: `npm --prefix web run dev` 후 http://localhost:4321/ai-brief/
 - 수집기 수동 실행: `python3 collector/collect.py --dry-run`
+- 지수 지표(`/econ/market/`) 갱신: `python3 collector/markets.py` (FRED·FactSet·실러 자료 → `web/src/data/markets/`)
