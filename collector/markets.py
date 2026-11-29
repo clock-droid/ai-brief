@@ -6,6 +6,8 @@
 
     python3 collector/markets.py              # 받아서 web/src/data/markets/latest.json 갱신
     python3 collector/markets.py --snapshot   # 위 + 오늘(KST) 날짜로 고정본 저장 (주간 글이 가리킴)
+                                              #   이번 주 금요일(미국) 지수 종가가 들어온 뒤에만 저장한다
+    python3 collector/markets.py --snapshot --allow-stale   # 금요일 휴장 등으로 금요일 종가가 끝내 없을 때
 
 - 출처
   · FRED(세인트루이스 연준) fredgraph.csv: 키 불필요. FRED는 낯선 User-Agent를 붙이면 응답 없이 끊겨서(2026-11-29 시험)
@@ -15,6 +17,9 @@
   · 실러 교수 자료(shillerdata.com의 ie_data.xls): 1871년부터의 월별 CAPE. 파일 주소는 매번 바뀌니 홈페이지에서 찾는다.
 - 저장소에는 화면에 보이는 값(지금 값·기준선·날짜)만 올리고 원자료 시계열은 올리지 않는다.
 - 한 출처가 실패하면 그 지표는 직전 값을 그대로 두고 failures에 적는다. 화면은 지표마다 기준일을 보여 주니 오래된 값이 드러난다.
+  하나도 받지 못하면 파일을 건드리지 않는다 (받은 시각만 새로 찍혀 옛 숫자가 새것처럼 보이지 않게).
+- FRED의 S&P 500은 최근 10년만 남는 이동 창이라 2020년 국면은 2028년 2월에 창 밖으로 나간다.
+  이미 계산해 둔 과거 국면 값은 창 밖으로 나가도 직전 파일에서 그대로 이어받는다 (merge_previous).
 - 필요한 패키지: xlrd(실러 엑셀), pypdf(FactSet PDF, 없으면 pdftotext 명령). 없으면 그 지표만 실패한다.
 """
 from __future__ import annotations
@@ -42,11 +47,12 @@ KST = dt.timezone(dt.timedelta(hours=9))
 BROWSER_UA = "Mozilla/5.0"  # FactSet·실러 사이트는 기본 파이썬 UA를 막는다. FRED는 반대로 기본 UA만 받는다.
 
 # 과거 국면: (이름, 시작, 끝). 값은 지표마다 이 기간의 최고(max)나 최저(min)를 원자료에서 계산한다.
+# 이름에 달을 넣지 않는다: 최고·최저가 나온 달은 지표마다 달라서 화면이 계산된 날짜로 따로 적는다.
 EPISODES: dict[str, tuple[str, str, str]] = {
-    "dotcom_peak": ("2000년 닷컴 정점", "1999-10-01", "2000-06-30"),
-    "dotcom_bust": ("2000~02년 닷컴 붕괴", "2000-03-01", "2002-12-31"),
+    "dotcom_peak": ("닷컴 버블 정점", "1999-10-01", "2000-06-30"),
+    "dotcom_bust": ("닷컴 붕괴", "2000-03-01", "2002-12-31"),
     "gfc": ("2008년 금융위기", "2008-09-01", "2009-06-30"),
-    "covid": ("2020년 3월 코로나 폭락", "2020-02-15", "2020-04-30"),
+    "covid": ("코로나 폭락", "2020-02-15", "2020-04-30"),
     "bear22": ("2022년 약세장", "2022-01-01", "2022-12-31"),
     "inversion": ("2022~24년 장단기 역전", "2022-07-01", "2024-09-30"),
     "peak23": ("2023년 금리 정점", "2023-07-01", "2023-12-31"),
@@ -213,7 +219,7 @@ def episode_drawdown(raw: Series, key: str, lookback_years: int = 2) -> dict | N
             worst = (d, v / hi - 1)
     if worst is None:
         return None
-    return {"label": name, "value": worst[1] * 100, "date": worst[0].isoformat(), "extreme": "min"}
+    return {"label": name, "value": worst[1] * 100, "date": worst[0].isoformat(), "episode": key, "extreme": "min"}
 
 
 def _window(s: Series, start: dt.date, end: dt.date) -> Series:
@@ -256,7 +262,8 @@ def reference(s: Series, ref: tuple, monthly: bool = False) -> dict | None:
     if not win:
         return None
     d, v = (max if how == "max" else min)(win, key=lambda x: x[1])
-    return {"label": name, "value": v, "date": d.strftime("%Y-%m") if monthly else d.isoformat(), "extreme": how}
+    return {"label": name, "value": v, "date": d.strftime("%Y-%m") if monthly else d.isoformat(), "episode": key,
+            "extreme": how}
 
 
 def _rounded(entry: dict, digits: int) -> dict:
@@ -325,26 +332,55 @@ def collect(today: dt.date) -> tuple[list[dict], list[dict]]:
     return got, failures
 
 
+def _keep_closed_episodes(new: dict, old: dict) -> dict:
+    """원자료 창(FRED S&P 500 10년)이 밀려 이번에 계산하지 못한 과거 국면 값은 직전 파일의 값을 이어받는다.
+    끝난 국면의 최저·최고는 다시 바뀌지 않는다. 평균·n년 전처럼 늘 다시 계산하는 값은 이어받지 않는다."""
+    have = {r.get("episode") for r in new["refs"]}
+    kept = [r for r in old["refs"] if r.get("episode") in EPISODES and r["episode"] not in have]
+    if not kept:
+        return new
+    kept = [{**r, "label": EPISODES[r["episode"]][0]} for r in kept]  # 이름은 지금 EPISODES 것으로
+    order = [r.get("episode") or r["label"] for r in old["refs"]]
+    rank = lambda r: order.index(r.get("episode") or r["label"]) if (r.get("episode") or r["label"]) in order else len(order)
+    return {**new, "refs": sorted(new["refs"] + kept, key=rank)}
+
+
 def merge_previous(got: list[dict], failures: list[dict]) -> list[dict]:
     prev = json.loads(LATEST.read_text()) if LATEST.exists() else {"indicators": []}
     by_key = {i["key"]: i for i in prev["indicators"]}
-    by_key.update({i["key"]: i for i in got})
+    by_key.update({i["key"]: _keep_closed_episodes(i, by_key[i["key"]]) if i["key"] in by_key else i for i in got})
     for f in failures:
         if f["key"] in by_key:
             f["kept_previous_asof"] = by_key[f["key"]]["asof"]
     return [by_key[k] for k in ORDER if k in by_key]
 
 
+def last_us_friday(now: dt.datetime) -> dt.date:
+    """미국 동부 날짜로 가장 최근 금요일 (그날이 금요일이면 그날). 서머타임 차이 1시간은 무시해도 된다: 판정은 날짜 단위."""
+    us = now.astimezone(dt.timezone(dt.timedelta(hours=-5))).date()
+    return us - dt.timedelta(days=(us.weekday() - 4) % 7)
+
+
+def week_closed(indicators: list[dict], now: dt.datetime) -> tuple[bool, str, dt.date]:
+    """주간 글은 그 주 마지막 종가가 들어온 뒤에 쓴다. 토요일 0시(KST)는 미국 금요일 장중이라 금요일이 빠진다.
+    FRED는 지수마다 갱신이 늦는 날이 달라(2026-11-29: 나스닥 100은 금요일, S&P 500은 수요일까지) 두 지수 중 더 최근 기준일을 본다."""
+    friday = last_us_friday(now)
+    dates = [i["asof"] for i in indicators if i["key"] in ("sp500_drawdown", "ndx_drawdown")]
+    latest = max(dates) if dates else ""
+    return latest >= friday.isoformat(), latest, friday
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--snapshot", action="store_true", help="오늘(KST) 날짜 고정본도 저장 (주간 지수 글용)")
+    ap.add_argument("--allow-stale", action="store_true", help="금요일 종가가 없어도 고정본 저장 (금요일 휴장 등)")
     args = ap.parse_args()
 
     now = dt.datetime.now(KST)
     got, failures = collect(now.date())
+    if not got:
+        sys.exit("! 받은 지표가 하나도 없음 → 파일을 그대로 둔다: " + json.dumps(failures, ensure_ascii=False))
     indicators = merge_previous(got, failures)
-    if not indicators:
-        sys.exit("받은 지표가 하나도 없음: " + json.dumps(failures, ensure_ascii=False))
     doc = {
         "generated_at": now.isoformat(timespec="minutes"),
         "groups": GROUPS,
@@ -360,6 +396,10 @@ def main() -> None:
         kept = f" → 직전 값 유지({f['kept_previous_asof']})" if "kept_previous_asof" in f else ""
         print(f"! {f['key']} 실패: {f['error']}{kept}")
     if args.snapshot:
+        closed, latest, friday = week_closed(indicators, now)
+        if not closed and not args.allow_stale:
+            print(f"! 고정본 보류: 지수 기준일 {latest or '없음'} < 이번 주 금요일 {friday}. 금요일 종가가 들어온 뒤 다시 실행")
+            sys.exit(2)
         SNAP_DIR.mkdir(parents=True, exist_ok=True)
         snap = SNAP_DIR / f"{now.date().isoformat()}.json"
         snap.write_text(json.dumps(doc, ensure_ascii=False, indent=1) + "\n")

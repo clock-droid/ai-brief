@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T12:35+09:00",
+ "generated_at": "2026-11-29T12:40+09:00",
  "groups": {
   "valuation": "밸류에이션",
   "index": "지수",
@@ -43,21 +43,24 @@
      "value": 17.8
     },
     {
-     "label": "2000년 닷컴 정점",
+     "label": "닷컴 버블 정점",
      "value": 44.2,
      "date": "1999-12",
+     "episode": "dotcom_peak",
      "extreme": "max"
     },
     {
      "label": "2008년 금융위기",
      "value": 13.3,
      "date": "2009-03",
+     "episode": "gfc",
      "extreme": "min"
     },
     {
      "label": "2022년 약세장",
      "value": 27.1,
      "date": "2022-10",
+     "episode": "bear22",
      "extreme": "min"
     }
    ],
@@ -76,15 +79,17 @@
    "asof": "2026-11-25",
    "refs": [
     {
-     "label": "2020년 3월 코로나 폭락",
+     "label": "코로나 폭락",
      "value": -33.9,
      "date": "2020-03-23",
+     "episode": "covid",
      "extreme": "min"
     },
     {
      "label": "2022년 약세장",
      "value": -25.4,
      "date": "2022-10-12",
+     "episode": "bear22",
      "extreme": "min"
     }
    ],
@@ -110,27 +115,31 @@
    "asof": "2026-11-27",
    "refs": [
     {
-     "label": "2000~02년 닷컴 붕괴",
+     "label": "닷컴 붕괴",
      "value": -82.9,
      "date": "2002-10-07",
+     "episode": "dotcom_bust",
      "extreme": "min"
     },
     {
      "label": "2008년 금융위기",
      "value": -53.7,
      "date": "2008-11-20",
+     "episode": "gfc",
      "extreme": "min"
     },
     {
-     "label": "2020년 3월 코로나 폭락",
+     "label": "코로나 폭락",
      "value": -28.0,
      "date": "2020-03-20",
+     "episode": "covid",
      "extreme": "min"
     },
     {
      "label": "2022년 약세장",
      "value": -35.6,
      "date": "2022-12-28",
+     "episode": "bear22",
      "extreme": "min"
     }
    ],
@@ -163,18 +172,21 @@
      "label": "2008년 금융위기",
      "value": 80.9,
      "date": "2008-11-20",
+     "episode": "gfc",
      "extreme": "max"
     },
     {
-     "label": "2020년 3월 코로나 폭락",
+     "label": "코로나 폭락",
      "value": 82.7,
      "date": "2020-03-16",
+     "episode": "covid",
      "extreme": "max"
     },
     {
      "label": "2022년 약세장",
      "value": 36.5,
      "date": "2022-03-07",
+     "episode": "bear22",
      "extreme": "max"
     }
    ],
@@ -200,18 +212,21 @@
      "label": "2008년 금융위기",
      "value": 6.16,
      "date": "2008-12-04",
+     "episode": "gfc",
      "extreme": "max"
     },
     {
-     "label": "2020년 3월 코로나 폭락",
+     "label": "코로나 폭락",
      "value": 4.31,
      "date": "2020-03-23",
+     "episode": "covid",
      "extreme": "max"
     },
     {
      "label": "2022년 약세장",
      "value": 2.42,
      "date": "2022-07-01",
+     "episode": "bear22",
      "extreme": "max"
     }
    ],
@@ -239,15 +254,17 @@
      "value": 2.95
     },
     {
-     "label": "2020년 3월 코로나 폭락",
+     "label": "코로나 폭락",
      "value": 0.54,
      "date": "2020-03-09",
+     "episode": "covid",
      "extreme": "min"
     },
     {
      "label": "2023년 금리 정점",
      "value": 4.98,
      "date": "2023-10-19",
+     "episode": "peak23",
      "extreme": "max"
     }
    ],
@@ -275,15 +292,17 @@
      "value": 0.82
     },
     {
-     "label": "2020년 3월 코로나 폭락",
+     "label": "코로나 폭락",
      "value": -0.57,
      "date": "2020-03-06",
+     "episode": "covid",
      "extreme": "min"
     },
     {
      "label": "2023년 금리 정점",
      "value": 2.52,
      "date": "2023-10-25",
+     "episode": "peak23",
      "extreme": "max"
     }
    ],
@@ -314,6 +333,7 @@
      "label": "2022~24년 장단기 역전",
      "value": -1.08,
      "date": "2023-07-03",
+     "episode": "inversion",
      "extreme": "min"
     }
    ],
@@ -337,15 +357,17 @@
      "date": "2025-11-26"
     },
     {
-     "label": "2020년 3월 코로나 폭락",
+     "label": "코로나 폭락",
      "value": 0.04,
      "date": "2020-04-23",
+     "episode": "covid",
      "extreme": "min"
     },
     {
      "label": "2023년 금리 정점",
      "value": 5.33,
      "date": "2023-07-27",
+     "episode": "peak23",
      "extreme": "max"
     }
    ],
