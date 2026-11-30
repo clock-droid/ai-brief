@@ -10,8 +10,8 @@ data/inbox의 후보 중 발표 48시간 이내이고 아직 글로 쓰지 않�
 - 특갤 화제: X 링크가 특갤 글에 올라왔으면 2, 그 글의 추천 10/20/40 이상이면 +1/+2/+3, 조회 3000 이상 +1
 - HF 논문 추천 수: 20 이상 +1, 50 이상 +2
 - 같은 사건을 다룬 출처 수: 출처 하나 늘 때마다 +1 (최대 +3)
-- 이미 다룬 사건은 감점하지 않고 "정리 글 갱신 후보"로 표시한다
-- 범위가 넓은 매체(sources.json broad)의 글이 AI·기술과 무관하면: -4
+- 이미 쓴 사건(collector/coverage.py)은 상위 60자리에 넣지 않고 아래 '이미 쓴 사건의 새 출처' 칸에 따로 모은다
+- AI 순위: 범위가 넓은 매체(sources.json broad)의 글이 AI·기술과 무관하면 순위표에서 뺀다 (머리줄에 뺀 수를 적는다)
 - 핵심 인물(연구소 경영진·수석 과학자·튜링/필즈상 수상자 등)의 발언 +2
 - 혁신성: 새 모델·논문·벤치마크·증명·발견·로봇 시연·오픈소스 공개 +2 / 인수·투자 유치·주가·소송·인사·정치 공방 -1
 - 급상승 지표: GitHub 오늘 별 500/1000 이상 +1/+2, 허깅페이스 급상승 점수 100/300 이상 +1/+2
@@ -28,7 +28,7 @@ data/inbox의 후보 중 발표 48시간 이내이고 아직 글로 쓰지 않�
 경제 점수는 economy_score() 설명 참고 (AI의 혁신·AI 관문 점수를 쓰지 않는다).
 
 사용: python3 collector/rank.py [--top 60] [--econ-top 30]
-이미 검토하고 건너뛴 후보(data/skipped.jsonl)는 빠진다.
+이미 검토하고 건너뛴 후보(data/skipped.jsonl)와 이미 글의 출처로 실린 후보는 빠진다.
 """
 from __future__ import annotations
 
@@ -39,6 +39,7 @@ import json
 import re
 from pathlib import Path
 
+import coverage
 import fame
 import preferences
 import paywall_queue as pq
@@ -138,22 +139,6 @@ def skipped_urls() -> set[str]:
     return {json.loads(l)["url"].rstrip("/") for l in path.read_text(encoding="utf-8").splitlines() if l.strip()}
 
 
-def written_token_sets() -> list[set[str]]:
-    """이미 실린 글마다 고유명사 위주 토큰 묶음. URL이 달라도 같은 사건이면 '이미 다룸'으로 잡기 위해 쓴다."""
-    sets = []
-    for p in glob.glob(str(CONTENT / "*" / "*.md")):
-        text = re.sub(r"https?://\S+", " ", Path(p).read_text(encoding="utf-8"))
-        sets.append({w.lower() for w in re.findall(r"[A-Za-z][A-Za-z0-9.\-]{2,}|[0-9]+[A-Za-z][A-Za-z0-9.\-]*", text)} - STOP)
-    return sets
-
-
-def covered(tk: set[str], written_sets: list[set[str]]) -> bool:
-    latin = {t for t in tk if re.match(r"[a-z0-9]", t)}
-    if len(latin) < 3:
-        return False
-    return any(len(latin & w) >= 3 and len(latin & w) / len(latin) >= 0.3 for w in written_sets)
-
-
 def age_hours(r: dict) -> float:
     t = r.get("published") or r["collected"]
     return (now() - dt.datetime.fromisoformat(t)).total_seconds() / 3600
@@ -196,10 +181,14 @@ def is_talk(r: dict) -> bool:
     return bool(r.get("video") or r.get("podcast"))
 
 
+def off_topic(r: dict, broad: set) -> bool:
+    """범위가 넓은 매체(팟캐스트 차트·종합지·학술지)의 글 중 AI·기술과 무관한 것. AI 순위에서 뺀다.
+    2026-11-30 실측: 수집함의 이런 후보 549개 중 글로 쓴 것 0개. 주말엔 이들이 60자리의 절반을 채우기도 했다."""
+    return r["source"] in broad and not AI_TECH.search(r["title"] + " " + r.get("summary", "")[:300])
+
+
 def item_score(r: dict, tiers: dict, broad: set, dc_signals: dict) -> tuple[int, list[str]]:
     why = []
-    if r["source"] in broad and not AI_TECH.search(r["title"] + " " + r.get("summary", "")[:300]):
-        return -4, ["AI·기술 무관"]
     score = fresh_points(r) + tier_points(r, tiers)
     if r["source"] in broad and AI_TECH.search(r["title"]):
         score += 1  # 넓은 매체에서 AI·기술이 설명에 스친 게 아니라 제목(주제)인 글
@@ -333,7 +322,6 @@ def main() -> int:
     dc_path = DATA / "dc_signals.json"
     dc_signals = json.loads(dc_path.read_text()) if dc_path.exists() else {}
     written = written_urls()
-    written_sets = written_token_sets()
     transcripts = ROOT.parent / "ai-brief-transcripts"  # Mac이 받아 둔 자막 (글쓰기 작업이 함께 clone)
     t_index = tq.load_index(transcripts)
     p_index = pq.load_index(transcripts)
@@ -351,11 +339,14 @@ def main() -> int:
     # 같은 URL 중복 제거
     fresh = list({r["url"].rstrip("/"): r for r in fresh}.values())
     skipped = skipped_urls()
-    fresh = [r for r in fresh if r["url"].rstrip("/") not in skipped]
+    fresh = [r for r in fresh if r["url"].rstrip("/") not in skipped and r["url"].rstrip("/") not in written]
+    covers = coverage.Coverage(now(), STOP, prefs_model.embedder, preferences.inbox_records())
     econ_sources = {x["id"] for x in srcs if x.get("category") in ECON_CATEGORIES}
     kinds = {x["id"]: "wire" if x.get("wire") else "institution" if x.get("institution") else "original" for x in srcs}
     aged = {x["id"] for x in srcs if x.get("max_age_days")}
     ai_rows = [r for r in fresh if r["source"] not in econ_sources]
+    n_off = sum(off_topic(r, broad) for r in ai_rows)
+    ai_rows = [r for r in ai_rows if not off_topic(r, broad)]
     econ_rows = [r for r in fresh if r["source"] in econ_sources]
 
     def rank(rows: list[dict], score, explore: bool = True) -> list[dict]:
@@ -367,10 +358,11 @@ def main() -> int:
             (best_score, why), lead = scored[0]
             sources = {r["source"] for r in g}
             bonus = min(3, len(sources) - 1)
-            done = any(r["url"].rstrip("/") in written for r in g) or covered(set().union(*(tokens(r) for r in g)), written_sets)
-            # 이미 다룬 사건도 버리지 않는다: 후속 전개는 정리 글 갱신 후보 (WRITING.md 6-4)
+            toks = [tokens(r) for r in g]
+            # 이미 쓴 사건도 버리지 않는다: 새 사실이면 카드·정리 글 갱신 후보 (WRITING.md 1절 3, 6-4)
+            post = covers.by_words(set().union(*toks)) or covers.by_meaning([preferences.candidate_text(r) for r in g], toks)
             ranked.append({"base": best_score + bonus, "lead": lead, "members": [r for _, r in scored], "why": why,
-                           "n_sources": len(sources), "done": done})
+                           "n_sources": len(sources), "done": bool(post), "post": post})
         prefs = prefs_model.score_groups([x["members"] for x in ranked])
         for x, p in zip(ranked, prefs):
             x["score"] = x["base"] + p.points
@@ -386,11 +378,41 @@ def main() -> int:
             x["talk"] = True
         return ranked
 
+    def item_lines(label: str, x: dict, paywall: bool) -> list[str]:
+        lead = x["lead"]
+        flags = []
+        if x["n_sources"] > 1:
+            flags.append(f"출처 {x['n_sources']}곳")
+        if x["done"]:
+            flags.append(f"이미 쓴 글 후보: {x['post']} — 같은 사건인지 확인하고, 새 사실이면 카드·정리 글 갱신(6-4)")
+        if x.get("explore"):
+            flags.append("탐색 후보")
+        if x.get("talk"):
+            flags.append("인터뷰·강연 몫")
+        flags += x["why"]
+        lead_text = " ".join([lead["title"], lead.get("summary", "")[:300], (lead.get("tweet") or {}).get("author") or "",
+                              (lead.get("signal") or {}).get("title", "")])
+        if KEY_PEOPLE.search(lead_text):
+            flags.insert(0, "핵심 인물 발언 — 의견이어도 싣는다")
+        out = [f"{label}. **{x['score']}점** · {age_hours(lead):.0f}시간 전 · {lead['source_name']} — {display_title(lead)[:110]}"]
+        if flags:
+            out.append(f"   - {' · '.join(flags)}")
+        for m in x["members"]:
+            out.append(f"   - {m['source']}: {m['url']}")
+            if m.get("video"):
+                out.append("     " + transcript_note(m, transcripts, t_index, tiers))
+            elif paywall and pq.site(m["url"]):
+                out.append("     " + paywall_note(m, transcripts, p_index))
+        return out
+
     def render(ranked: list[dict], top: int, paywall: bool = True) -> list[str]:
-        """paywall: 유료 기사 본문 상태 줄을 붙일지. Mac은 AI 기사만 받으므로 경제 순위에는 붙이지 않는다 (mac_paywall.py)."""
+        """paywall: 유료 기사 본문 상태 줄을 붙일지. Mac은 AI 기사만 받으므로 경제 순위에는 붙이지 않는다 (mac_paywall.py).
+        이미 쓴 사건은 순위 자리를 차지하지 않게 맨 아래 따로 모은다 (collector/coverage.py)."""
         out = []
+        new = [x for x in ranked if not x["done"]]
+        followups = [x for x in ranked if x["done"]]
         # 탐색 후보는 관심 감점으로 상위 밖에 밀려났어도 보인다
-        shown = [(i, x) for i, x in enumerate(ranked, 1) if i <= top or x.get("explore") or x.get("talk")]
+        shown = [(i, x) for i, x in enumerate(new, 1) if i <= top or x.get("explore") or x.get("talk")]
         explore = [(i, x) for i, x in shown if x.get("explore")]
         if explore:
             out += ["탐색 후보 (취향과 무관하게 화제성이 높은 것. WRITING.md 1절 3): "
@@ -400,39 +422,22 @@ def main() -> int:
             out += ["인터뷰·강연 몫 (영상·팟캐스트끼리 겨룬 상위. 순위가 낮아도 검토한다): "
                     + ", ".join(f"{i}위" for i, _ in talk), ""]
         for i, x in shown:
-            lead = x["lead"]
-            flags = []
-            if x["n_sources"] > 1:
-                flags.append(f"출처 {x['n_sources']}곳")
-            if x["done"]:
-                flags.append("이미 다룬 사건 — 새 사실이 있으면 정리 글 갱신(6-4)")
-            if x.get("explore"):
-                flags.append("탐색 후보")
-            if x.get("talk"):
-                flags.append("인터뷰·강연 몫")
-            flags += x["why"]
-            lead_text = " ".join([lead["title"], lead.get("summary", "")[:300], (lead.get("tweet") or {}).get("author") or "",
-                                  (lead.get("signal") or {}).get("title", "")])
-            if KEY_PEOPLE.search(lead_text):
-                flags.insert(0, "핵심 인물 발언 — 의견이어도 싣는다")
-            out.append(f"{i}. **{x['score']}점** · {age_hours(lead):.0f}시간 전 · {lead['source_name']} — {display_title(lead)[:110]}")
-            if flags:
-                out.append(f"   - {' · '.join(flags)}")
-            for m in x["members"]:
-                out.append(f"   - {m['source']}: {m['url']}")
-                if m.get("video"):
-                    out.append("     " + transcript_note(m, transcripts, t_index, tiers))
-                elif paywall and pq.site(m["url"]):
-                    out.append("     " + paywall_note(m, transcripts, p_index))
+            out += item_lines(str(i), x, paywall)
+        if followups:
+            out += ["", f"### 이미 쓴 사건의 새 출처 ({len(followups)}개, 위 {top}자리와 별도 — 끝까지 검토. WRITING.md 1절 3)", ""]
+            for j, x in enumerate(followups, 1):
+                out += item_lines(f"후속 {j}", x, paywall)
         return out
 
     ai_ranked = rank(ai_rows, lambda r: item_score(r, tiers, broad, dc_signals))
     econ_ranked = rank(econ_rows, lambda r: economy_score(r, kinds, aged), explore=False)
 
     lines = [f"# 후보 순위표 ({now().astimezone(dt.timezone(dt.timedelta(hours=9))).strftime('%m월 %d일 %H:%M')} KST)",
-             "", f"AI: 발표 {WINDOW_H}시간 이내 후보 {len(ai_rows)}개 → 사건 {len(ai_ranked)}개로 묶음. 상위 {args.top}개.",
+             "", f"AI: 발표 {WINDOW_H}시간 이내 후보 {len(ai_rows)}개(AI·기술 무관 {n_off}개 제외) → 사건 {len(ai_ranked)}개로 묶음. "
+                 f"새 사건 상위 {args.top}개, 이미 쓴 사건 {sum(x['done'] for x in ai_ranked)}개는 따로.",
              f"경제: 출처별 신선도 한도 안의 후보 {len(econ_rows)}개 → 사건 {len(econ_ranked)}개. 상위 {args.econ_top}개 (맨 아래 '경제 순위').",
-             "점수 구성은 collector/rank.py 맨 위 설명 참고. 위에서부터 검토한다.", prefs_model.status() + ".", ""]
+             "점수 구성은 collector/rank.py 맨 위 설명 참고. 위에서부터 검토한다.", prefs_model.status() + ".",
+             "이미 쓴 사건 찾기: " + ("낱말·의미" if covers.meaning_on else "낱말만 (의미 비교 꺼짐 — 내용 유사도 줄 참고)") + ".", ""]
     from gpt_primary_sources.review import section
     lines += section(args.primary_dir or transcripts, candidates, written | skipped, now())
     lines += ["## 기존 사건 순위", ""]
