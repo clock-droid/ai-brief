@@ -8,7 +8,7 @@ GitHub Pages 배포가 30~45초 걸리므로 그때 푸시하면 정각 무렵 �
 
 - 발행 시각은 지금 다음에 오는 3의 배수 정각이다. 그 정각이 45분보다 멀면 예약 실행이 아니라 손으로 돌린 실행이므로
   지금 시각(분 단위)을 발행 시각으로 쓰고 기다리지 않는다.
-- --wait은 한 번에 최대 9분만 기다린다(도구의 명령 시간 제한 10분). "남음"이 나오면 같은 명령을 다시 실행한다.
+- --wait은 한 번에 최대 100초만 기다린다(클라우드 Bash 명령의 기본 시간 제한 2분). "남음"이 나오면 같은 명령을 다시 실행한다.
   이미 지났으면 바로 "푸시"를 내고 끝난다.
 """
 import sys
@@ -19,7 +19,7 @@ KST = timezone(timedelta(hours=9))
 INTERVAL_HOURS = 3
 SCHEDULED_WITHIN = timedelta(minutes=45)  # 예약 작업은 정각 35분 전에 시작한다
 PUSH_BEFORE = timedelta(minutes=1)        # Pages 배포 시간만큼 먼저 푸시한다
-MAX_WAIT = timedelta(minutes=9)
+MAX_WAIT = timedelta(seconds=100)
 
 
 def publish_time(now: datetime) -> datetime:
