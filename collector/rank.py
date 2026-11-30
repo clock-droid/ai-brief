@@ -437,7 +437,8 @@ def main() -> int:
                  f"새 사건 상위 {args.top}개, 이미 쓴 사건 {sum(x['done'] for x in ai_ranked)}개는 따로.",
              f"경제: 출처별 신선도 한도 안의 후보 {len(econ_rows)}개 → 사건 {len(econ_ranked)}개. 상위 {args.econ_top}개 (맨 아래 '경제 순위').",
              "점수 구성은 collector/rank.py 맨 위 설명 참고. 위에서부터 검토한다.", prefs_model.status() + ".",
-             "이미 쓴 사건 찾기: " + ("낱말·의미" if covers.meaning_on else "낱말만 (의미 비교 꺼짐 — 내용 유사도 줄 참고)") + ".", ""]
+             "이미 쓴 사건 찾기: " + ("낱말·의미" if covers.meaning_on else "낱말만 (의미 비교 꺼짐 — 내용 유사도 줄 참고)")
+             + ("" if covers.rare_on else " · 흔한 낱말 거르기 꺼짐(wordfreq 설치 실패)") + ".", ""]
     from gpt_primary_sources.review import section
     lines += section(args.primary_dir or transcripts, candidates, written | skipped, now())
     lines += ["## 기존 사건 순위", ""]
