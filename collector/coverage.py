@@ -42,7 +42,22 @@ try:
     from wordfreq import zipf_frequency
 except ImportError:  # 설치 실패: 예전처럼 모든 낱말을 센다 (Coverage.rare_on으로 알린다)
     zipf_frequency = None
-LATIN = r"[A-Za-z][A-Za-z0-9.\-]{2,}|[0-9]+[A-Za-z][A-Za-z0-9.\-]*"
+WORD = r"[A-Za-z][A-Za-z0-9.\-]{2,}|[0-9]+[A-Za-z][A-Za-z0-9.\-]*|[가-힣]{3,}"
+
+
+def words(text: str, stop: set[str]) -> set[str]:
+    """글의 낱말 집합. 순위표의 사건 묶기(rank.tokens)와 이미 쓴 사건 찾기가 모두 이 함수로 낱말을 만든다.
+    양쪽이 다르게 쪼개면 같은 낱말도 맞지 않는다 (예: 문장 끝 'Nvidia.'와 'nvidia')."""
+    out = set()
+    for w in re.findall(WORD, re.sub(r"https?://\S+", " ", text)):
+        w = w.lower().strip(".-")
+        if len(w) >= 3 and w not in stop:
+            out.add(w)
+    return out
+
+
+def is_latin(token: str) -> bool:
+    return bool(re.match(r"[a-z0-9]", token))
 
 
 class Coverage:
@@ -58,10 +73,8 @@ class Coverage:
             texts = preferences.post_texts(pid, originals)
             if not texts:
                 continue
-            body = re.sub(r"https?://\S+", " ", p.read_text(encoding="utf-8"))
-            latin = {w.lower() for w in re.findall(LATIN, body)} - stop
-            words = {w.lower().strip(".-") for w in re.findall(LATIN + r"|[가-힣]{2,}", body)} - stop
-            self.posts.append({"id": p.stem, "texts": texts, "latin": latin, "words": words})
+            ws = words(p.read_text(encoding="utf-8"), stop)
+            self.posts.append({"id": p.stem, "texts": texts, "latin": {w for w in ws if is_latin(w)}, "words": ws})
         self.embedder = embedder
         self._matrix = None
         self._spans: list[tuple[int, int]] = []
@@ -82,7 +95,7 @@ class Coverage:
         return zipf_frequency is not None
 
     def by_words(self, tokens: set[str]) -> str | None:
-        latin = {t for t in tokens if re.match(r"[a-z0-9]", t)}
+        latin = {t for t in tokens if is_latin(t)}
         if zipf_frequency is not None:
             latin = {t for t in latin if zipf_frequency(t, "en") < RARE_ZIPF}
         if len(latin) < 3:

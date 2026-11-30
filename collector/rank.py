@@ -159,13 +159,7 @@ def tokens(r: dict) -> set[str]:
     # 트윗은 작성자 이름도 넣는다 — 같은 발언을 다룬 기사("Alexandr Wang says …")와 묶이도록
     text = " ".join([r["title"], (r.get("signal") or {}).get("title", ""), (r.get("context") or {}).get("title", ""),
                      tw.get("text", "")[:200], tw.get("author") or ""])
-    text = re.sub(r"https?://\S+", " ", text)
-    toks = set()
-    for w in re.findall(r"[A-Za-z][A-Za-z0-9.\-]{2,}|[0-9]+[A-Za-z][A-Za-z0-9.\-]*|[가-힣]{3,}", text):
-        w = w.lower().strip(".-")
-        if w not in STOP and len(w) >= 3:
-            toks.add(w)
-    return toks
+    return coverage.words(text, STOP)
 
 
 def fresh_points(r: dict) -> int:
