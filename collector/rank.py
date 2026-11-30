@@ -11,7 +11,7 @@ data/inbox의 후보 중 발표 48시간 이내이고 아직 글로 쓰지 않�
 - HF 논문 추천 수: 20 이상 +1, 50 이상 +2
 - 같은 사건을 다룬 출처 수: 출처 하나 늘 때마다 +1 (최대 +3)
 - 이미 쓴 사건(collector/coverage.py)은 상위 60자리에 넣지 않고 아래 '이미 쓴 사건의 새 출처' 칸에 따로 모은다
-- AI 순위: 범위가 넓은 매체(sources.json broad)의 글이 AI·기술과 무관하면 순위표에서 뺀다 (머리줄에 뺀 수를 적는다)
+- AI 순위: 범위가 넓은 매체(sources.json broad)의 글과 기사에 붙은 반응 트윗이 AI·기술과 무관하면 순위표에서 뺀다 (머리줄에 뺀 수를 적는다)
 - 핵심 인물(연구소 경영진·수석 과학자·튜링/필즈상 수상자 등)의 발언 +2
 - 혁신성: 새 모델·논문·벤치마크·증명·발견·로봇 시연·오픈소스 공개 +2 / 인수·투자 유치·주가·소송·인사·정치 공방 -1
 - 급상승 지표: GitHub 오늘 별 500/1000 이상 +1/+2, 허깅페이스 급상승 점수 100/300 이상 +1/+2
@@ -176,9 +176,18 @@ def is_talk(r: dict) -> bool:
 
 
 def off_topic(r: dict, broad: set) -> bool:
-    """범위가 넓은 매체(팟캐스트 차트·종합지·학술지)의 글 중 AI·기술과 무관한 것. AI 순위에서 뺀다.
-    2026-11-30 실측: 수집함의 이런 후보 549개 중 글로 쓴 것 0개. 주말엔 이들이 60자리의 절반을 채우기도 했다."""
-    return r["source"] in broad and not AI_TECH.search(r["title"] + " " + r.get("summary", "")[:300])
+    """AI 순위에서 빼는 AI·기술 무관 후보.
+    1. 범위가 넓은 매체(팟캐스트 차트·종합지·학술지)의 글 중 AI·기술 낱말이 없는 것.
+       2026-11-30 실측: 수집함의 이런 후보 549개 중 글로 쓴 것 0개. 주말엔 이들이 60자리의 절반을 채우기도 했다.
+    2. 기사에 붙은 반응 트윗(Techmeme X 토론의 context) 중 기사 제목과 트윗 모두 AI·기술 낱말이 없는 것.
+       2026-11-30 실측: 'AI 무관'으로 건너뛴 반응 트윗 30개 중 28개(Substack·GTA VI·WhatsApp 반응 등)를 거른다.
+       실제 글에 쓴 반응 트윗 39개 중 5개(화웨이 유죄·델 실적 등)도 걸리지만, 그 사건은 기사 자체가 순위에 남는다.
+       기사 없이 들어온 트윗(특갤 등)에는 쓰지 않는다: 같은 관문이면 실제 쓴 트윗의 36%(GLM-5.4·리만 가설 등)가 빠진다."""
+    if r["source"] in broad:
+        return not AI_TECH.search(r["title"] + " " + r.get("summary", "")[:300])
+    if (ctx := r.get("context")) and r.get("tweet"):
+        return not AI_TECH.search(ctx.get("title", "") + " " + (r["tweet"].get("text") or r["title"]))
+    return False
 
 
 def item_score(r: dict, tiers: dict, broad: set, dc_signals: dict) -> tuple[int, list[str]]:
