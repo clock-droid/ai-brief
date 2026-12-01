@@ -8,7 +8,6 @@ data/inbox의 후보 중 발표 48시간 이내이고 아직 글로 쓰지 않�
 - 출처 등급(sources.json tier): 1차 원천 3, 전문 매체 2, 국내 2차·대량 집계 0. X 원문은 2
 - Techmeme이 트윗 자체를 기사로 올렸으면(발표 트윗) +2
 - 특갤 화제: X 링크가 특갤 글에 올라왔으면 2, 그 글의 추천 10/20/40 이상이면 +1/+2/+3, 조회 3000 이상 +1
-- HF 논문 추천 수: 20 이상 +1, 50 이상 +2
 - 같은 사건을 다룬 출처 수: 출처 하나 늘 때마다 +1 (최대 +3)
 - 이미 쓴 사건(collector/coverage.py)은 상위 60자리에 넣지 않고 아래 '이미 쓴 사건의 새 출처' 칸에 따로 모은다
 - AI 순위: 범위가 넓은 매체(sources.json broad)의 글과 기사에 붙은 반응 트윗이 AI·기술과 무관하면 순위표에서 뺀다 (머리줄에 뺀 수를 적는다)
@@ -237,9 +236,6 @@ def item_score(r: dict, tiers: dict, broad: set, dc_signals: dict) -> tuple[int,
     if (ctx := r.get("context")) and ctx.get("headline_tweet"):
         score += 2
         why.append("Techmeme 헤드라인 트윗")
-    if (up := r.get("upvotes")) is not None:
-        score += 2 if up >= 50 else 1 if up >= 20 else 0
-        why.append(f"HF 추천{up}")
     return score, why
 
 

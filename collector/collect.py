@@ -187,24 +187,6 @@ def collect_rss(src: dict) -> list[dict]:
     return items
 
 
-# ---------- Hugging Face Daily Papers ----------
-
-def collect_hf_papers(src: dict) -> list[dict]:
-    items = []
-    for p in json.loads(fetch(src["url"])):
-        paper = p.get("paper", {})
-        pid = paper.get("id")
-        if not pid:
-            continue
-        url = f"https://huggingface.co/papers/{pid}"
-        published = parse_date(p.get("publishedAt") or paper.get("publishedAt"))
-        summary = clean_text(paper.get("summary"))
-        item = make_item(src, clean_text(paper.get("title"), 300), url, published, summary)
-        item["upvotes"] = paper.get("upvotes")
-        items.append(item)
-    return items
-
-
 # ---------- 새 기술 출처 (허깅페이스 급상승 모델, GitHub 급상승 저장소, RSS 없는 공식 뉴스 페이지) ----------
 
 AI_REPO = re.compile(r"\b(ai|llm|gpt|claude|gemini|agent|agentic|model|transformer|diffusion|rag|inference|robot|neural|mcp)\b|인공지능|大模型|模型", re.I)
@@ -622,7 +604,7 @@ def make_item(src: dict, title: str, url: str, published: dt.datetime | None, su
     }
 
 
-COLLECTORS = {"rss": collect_rss, "hf_papers": collect_hf_papers, "hf_models": collect_hf_models,
+COLLECTORS = {"rss": collect_rss, "hf_models": collect_hf_models,
               "gh_trending": collect_gh_trending, "page_links": collect_page_links,
               "page_list": collect_page_list, "sec_13f": collect_sec_13f,
               "youtube_search": collect_youtube_search, "podcast_chart": collect_podcast_chart}
