@@ -5026,3 +5026,61 @@
 {"url": "https://www.bloomberg.com/news/articles/2026-12-01/bloom-surges-on-deal-to-supply-power-systems-for-spacex-project", "reason": "이미 다룸 (2026-12-01-1500-spacex-bloom-fuel-cells-starbase) — 같은 공급 계약에 대한 주가 반응만, 새 조건 없음", "at": "2026-12-02T02:55:00+09:00"}
 {"url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/", "reason": "바이오 설계 — 이 실행 마지막에 시도, 안전 필터로 끊기면 다시 시도하지 않음", "at": "2026-12-02T03:00:00+09:00"}
 {"url": "https://www.techmeme.com/261201/p32#a261201p32", "reason": "바이오 설계 — 이 실행 마지막에 시도, 안전 필터로 끊기면 다시 시도하지 않음", "at": "2026-12-02T03:00:00+09:00"}
+{"url": "https://www.wsj.com/tech/ai/amazons-new-ai-recipe-open-weight-models-and-chips-made-to-run-them-26cef69f?mod=rss_Technology", "reason": "이미 다룸 (2026-12-02-0600-amazon-ergo-open-weights) — 같은 에르고·트레이니엄 발표의 WSJ 해설", "at": "2026-12-02T06:00:00+09:00"}
+{"url": "https://www.techmeme.com/261201/p39#a261201p39", "reason": "이미 다룸 (2026-12-02-0600-amazon-ergo-open-weights)", "at": "2026-12-02T06:00:00+09:00"}
+{"url": "https://x.com/rayno/status/2127829173679071432", "reason": "이미 다룸 (2026-12-02-0600-amazon-ergo-open-weights) — 제3자 반응 트윗", "at": "2026-12-02T06:00:00+09:00"}
+{"url": "https://x.com/kimmonismus/status/2127830217989197963", "reason": "이미 다룸 (2026-12-02-0600-amazon-ergo-open-weights) — 벤치 수치는 아마존 원문으로 확인", "at": "2026-12-02T06:00:00+09:00"}
+{"url": "https://www.techmeme.com/261201/p38#a261201p38", "reason": "이미 다룸 (2026-12-02-0600-amazon-trainium3sr-sram)", "at": "2026-12-02T06:00:00+09:00"}
+{"url": "https://www.techmeme.com/261201/p43#a261201p43", "reason": "이미 다룸 (2026-12-02-0600-amazon-trainium3sr-sram) — AWS GPU 200만 개 계획을 카드에 넣음", "at": "2026-12-02T06:00:00+09:00"}
+{"url": "https://x.com/googledeepmind/status/2127810443485851867", "reason": "이미 다룸 (2026-12-02-0300-deepmind-cellgemma-open)", "at": "2026-12-02T06:00:00+09:00"}
+{"url": "https://x.com/kimmonismus/status/2127812172277502434", "reason": "이미 다룸 (2026-12-02-0600-embo-cortex-35b)", "at": "2026-12-02T06:00:00+09:00"}
+{"url": "https://www.techmeme.com/261201/p37#a261201p37", "reason": "이미 다룸 (2026-12-02-0600-aisi-zero-energy-astra)", "at": "2026-12-02T06:00:00+09:00"}
+{"url": "https://x.com/ncsc/status/2127795736775385091", "reason": "이미 다룸 (2026-12-02-0600-aisi-zero-energy-astra)", "at": "2026-12-02T06:00:00+09:00"}
+{"url": "https://www.techmeme.com/261201/p40#a261201p40", "reason": "이미 다룸 (2026-12-02-0600-openai-45b-cash-burn) — 새 수치로 카드 작성", "at": "2026-12-02T06:00:00+09:00"}
+{"url": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/", "reason": "이미 다룸 (2026-12-02-0600-eon-250m-7b)", "at": "2026-12-02T06:00:00+09:00"}
+{"url": "https://quantumcomputingreport.com/atom-computing-deploys-autonomous-ai-agent-built-on-nvidia-ising-achieving-15x-gate-fidelity-gain/", "reason": "이미 다룸 (2026-12-02-0600-atom-computing-ai-calibration-agent)", "at": "2026-12-02T06:00:00+09:00"}
+{"url": "https://quantumcomputingreport.com/nvidia-demonstrates-groq-3-lpx-quantum-error-correction-decoding-and-expands-ecosystem-partnerships-at-gtc-d-c/", "reason": "이미 다룸 (2026-12-02-0600-atom-computing-ai-calibration-agent) — 그록 3 LPX 해독 수치를 한 문단으로", "at": "2026-12-02T06:00:00+09:00"}
+{"url": "https://www.techmeme.com/261201/p45#a261201p45", "reason": "이미 다룸 (2026-12-02-0600-rubio-nvidia-diversion-probe)", "at": "2026-12-02T06:00:00+09:00"}
+{"url": "https://www.techmeme.com/261201/p41#a261201p41", "reason": "이미 다룸 (2026-11-24-1111-jensen-huang-ouster-return 68번)", "at": "2026-12-02T06:00:00+09:00"}
+{"url": "https://x.com/martijnrasser/status/2127786794477314443", "reason": "이미 다룸 (2026-11-24-1111-jensen-huang-ouster-return 63번) — 로이터 133억 달러 문서 반응", "at": "2026-12-02T06:00:00+09:00"}
+{"url": "https://x.com/mike_pence/status/2127773349635866662", "reason": "이미 다룸 (2026-12-02-0000-huang-prepared-remarks-house) — 준비 진술 반응", "at": "2026-12-02T06:00:00+09:00"}
+{"url": "https://x.com/cjwarnke/status/2127740882627797143", "reason": "이미 다룸 (2026-12-01-2100-nyt-nvidia-megaspeed-800m) — NYT 조사 반응", "at": "2026-12-02T06:00:00+09:00"}
+{"url": "https://quantumcomputingreport.com/alice-bob-achieves-sub-microsecond-continuous-stream-gpu-decoding-for-cat-qubits-over-nvidia-nvqlink/", "reason": "사소함 — GTC 양자 협력 사례 중 하나, 아톰 컴퓨팅 카드에 대표 사례로 묶음", "at": "2026-12-02T06:00:00+09:00"}
+{"url": "https://quantumcomputingreport.com/infleqtion-to-install-first-neutral-atom-quantum-computer-at-nvidia-accelerated-quantum-research-center/", "reason": "사소함 — 장비 설치 발표, AI·산업 연결이 약함", "at": "2026-12-02T06:00:00+09:00"}
+{"url": "https://quantumcomputingreport.com/kvantify-launches-qrunch-2-with-adaptive-sqdrift-bayesian-qpe-and-multi-gpu-simulation-for-drug-discovery/", "reason": "사소함 — 소형 업체 소프트웨어 출시", "at": "2026-12-02T06:00:00+09:00"}
+{"url": "https://quantumcomputingreport.com/kvantify-cuts-active-orbitals-by-nearly-80-for-biomolecular-dispersion-simulations-on-quantinuum-h2/", "reason": "사소함 — 소형 업체 시뮬레이션 기록", "at": "2026-12-02T06:00:00+09:00"}
+{"url": "https://quantumcomputingreport.com/kvantify-breaks-13-cnot-barrier-for-double-qubit-excitation-gates-using-ai-assisted-symbolic-optimization/", "reason": "사소함 — 회로 최적화 단신, frontier 기준(공식 기록·투자) 미달", "at": "2026-12-02T06:00:00+09:00"}
+{"url": "https://quantumcomputingreport.com/qunasys-simulates-319-million-gate-qubitization-qpe-circuit-within-chemical-accuracy-on-1024-hopper-gpus/", "reason": "사소함 — 고전 시뮬레이션 단신", "at": "2026-12-02T06:00:00+09:00"}
+{"url": "https://payloadspace.com/fcc-oks-spacex-data-center-plan/", "reason": "이미 다룸 (2026-11-26-0311-spacex-starmind-fcc) — 같은 FCC 승인 해설", "at": "2026-12-02T06:00:00+09:00"}
+{"url": "https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses/", "reason": "이미 다룸 (2026-12-01-0000-google-search-personal-knowledge-agent)", "at": "2026-12-02T06:00:00+09:00"}
+{"url": "https://the-decoder.com/uk-ai-security-institute-warns-ai-driven-model-development-is-outpacing-safeguards/", "reason": "이미 다룸 (2026-12-01-0300-aisi-letter-pm-rsi-summary) — 같은 서한 재보도", "at": "2026-12-02T06:00:00+09:00"}
+{"url": "https://www.techmeme.com/261201/p42#a261201p42", "reason": "이미 다룸 (2026-11-27-1313-ai-lab-crypto-rumor-roundup) — 발표 경위 해설, 새 결과 없음", "at": "2026-12-02T06:00:00+09:00"}
+{"url": "https://news.hada.io/topic?id=38199&utm_source=geeknews&utm_medium=rss&utm_campaign=news", "reason": "이미 다룸 (2026-11-27-1313-ai-lab-crypto-rumor-roundup) — 양자내성암호 의견글", "at": "2026-12-02T06:00:00+09:00"}
+{"url": "https://news.hada.io/topic?id=38200&utm_source=geeknews&utm_medium=rss&utm_campaign=news", "reason": "이미 다룸 (2026-11-27-1313-ai-lab-crypto-rumor-roundup) — 격자 암호 논란 의견글", "at": "2026-12-02T06:00:00+09:00"}
+{"url": "https://www.techmeme.com/261201/p36#a261201p36", "reason": "홍보성에 가까운 제품 리뷰 — 뮤즈 참 출시 정보는 아래 Verge 항목과 같음, 이번엔 다른 소식 우선", "at": "2026-12-02T06:00:00+09:00"}
+{"url": "https://www.techmeme.com/261201/p35#a261201p35", "reason": "사소함 — 299달러 가격·주문 방식 공개, 기기 기능에 대한 새 사실 적음", "at": "2026-12-02T06:00:00+09:00"}
+{"url": "https://www.techmeme.com/261201/p34#a261201p34", "reason": "사소함 — 차량 인포테인먼트 제휴", "at": "2026-12-02T06:00:00+09:00"}
+{"url": "https://x.com/aelluswamy/status/2127840308893532219", "reason": "이미 다룸 (2026-11-30-0312-musk-groktimus-diablo-stream)", "at": "2026-12-02T06:00:00+09:00"}
+{"url": "https://x.com/SpaceXSI/status/2127833651140583860", "reason": "이미 다룸 (2026-11-30-0312-musk-groktimus-diablo-stream) — 시연 영상", "at": "2026-12-02T06:00:00+09:00"}
+{"url": "https://x.com/paul_rony/status/2127783225162699190", "reason": "사소함 — 맥락 없는 화면 영상", "at": "2026-12-02T06:00:00+09:00"}
+{"url": "https://x.com/eliza_huang/status/2127546130745721072", "reason": "사소함 — 다국어 이름 나열 트윗", "at": "2026-12-02T06:00:00+09:00"}
+{"url": "https://www.techmeme.com/261201/p44#a261201p44", "reason": "사소함 — 시리즈 B 단신, 이번 실행은 이온 투자로 대표", "at": "2026-12-02T06:00:00+09:00"}
+{"url": "https://www.wsj.com/opinion/ai-can-broaden-our-minds-f870c031?mod=rss_Technology", "reason": "의견뿐 — WSJ 칼럼, 필자 근거 확인 불가(본문 대기)", "at": "2026-12-02T06:00:00+09:00"}
+{"url": "https://www.wsj.com/arts-culture/books/what-should-my-children-do-review-real-education-in-the-age-of-ai-86a5dc4d?mod=rss_Technology", "reason": "의견뿐 — 서평", "at": "2026-12-02T06:00:00+09:00"}
+{"url": "https://www.wsj.com/opinion/the-key-question-of-the-nvidia-scandal-f1d88af5?mod=rss_Technology", "reason": "의견뿐 — WSJ 사설, 새 사실 없음", "at": "2026-12-02T06:00:00+09:00"}
+{"url": "https://www.therobotreport.com/top-10-robotics-stories-of-november-2026/", "reason": "새 사실 없음 — 월간 모음", "at": "2026-12-02T06:00:00+09:00"}
+{"url": "https://news.hada.io/topic?id=38204&utm_source=geeknews&utm_medium=rss&utm_campaign=news", "reason": "AI 무관", "at": "2026-12-02T06:00:00+09:00"}
+{"url": "https://news.hada.io/topic?id=38203&utm_source=geeknews&utm_medium=rss&utm_campaign=news", "reason": "AI 무관 — 프로그래밍 언어 의견", "at": "2026-12-02T06:00:00+09:00"}
+{"url": "https://news.hada.io/topic?id=38202&utm_source=geeknews&utm_medium=rss&utm_campaign=news", "reason": "AI 무관 — 부고", "at": "2026-12-02T06:00:00+09:00"}
+{"url": "https://news.hada.io/topic?id=38198&utm_source=geeknews&utm_medium=rss&utm_campaign=news", "reason": "AI 무관 — 자기계발 글", "at": "2026-12-02T06:00:00+09:00"}
+{"url": "https://news.hada.io/topic?id=38158&utm_source=geeknews&utm_medium=rss&utm_campaign=news", "reason": "홍보성 — 개인 프로젝트 소개", "at": "2026-12-02T06:00:00+09:00"}
+{"url": "https://podcasts.apple.com/us/podcast/volatility-week-max-market-pain-nears-end/id1550347186", "reason": "AI 무관 — 암호화폐 시황", "at": "2026-12-02T06:00:00+09:00"}
+{"url": "https://podcasts.apple.com/us/podcast/anthropic-ai-stock-price-soars-ai-skeptics-are-proven-wrong/id1895967811", "reason": "의견뿐 — 핵심 인물 아닌 진행자의 주가 논평", "at": "2026-12-02T06:00:00+09:00"}
+{"url": "https://podcasts.apple.com/us/podcast/30-of-all-bitcoin-is-vulnerable-to-quantum-attacks/id1611073208", "reason": "새 사실 없음 — 암호화폐 팟캐스트, 수치 출처 불명", "at": "2026-12-02T06:00:00+09:00"}
+{"url": "https://www.youtube.com/watch?v=7uE8ElAMn5Y", "reason": "AI 무관 — 트럼프 암호화폐 사업", "at": "2026-12-02T06:00:00+09:00"}
+{"url": "https://dronelife.com/2026/12/01/faa-bvlos-rule-december-7-deadline/", "reason": "사소함 — 규칙 마감일 예고, AI 연결 약함", "at": "2026-12-02T06:00:00+09:00"}
+{"url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/", "reason": "홍보성 — 제품 블로그", "at": "2026-12-02T06:00:00+09:00"}
+{"url": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/", "reason": "이미 다룸 (2026-12-01-0300-github-pvr-reports-8x)", "at": "2026-12-02T06:00:00+09:00"}
+{"url": "https://x.com/anitaanandmp/status/2127593927578714204", "reason": "AI 무관 — 캐나다 정부 사이버 공격 대응", "at": "2026-12-02T06:00:00+09:00"}
+{"url": "https://www.marketwatch.com/story/job-openings-hit-2-year-high-is-hiring-also-on-the-upswing-bd25232d?mod=mw_rss_topstories", "reason": "이미 다룸 (2026-12-02-0300-jolts-october-openings)", "at": "2026-12-02T06:00:00+09:00"}
+{"url": "https://www.marketwatch.com/story/cerebrass-stock-soars-toward-best-day-ever-following-nvidia-partnership-96e0d121?mod=mw_rss_topstories", "reason": "이미 다룸 (2026-12-02-0300-nvidia-cerebras-inference) — 주가 반응만", "at": "2026-12-02T06:00:00+09:00"}
