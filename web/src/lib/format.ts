@@ -12,12 +12,17 @@ export const timeLabel = (d: Date) => timeFmt.format(d);
 
 const shortDayFmt = new Intl.DateTimeFormat('ko-KR', { timeZone: TZ, month: 'long', day: 'numeric' });
 
+const numDayFmt = new Intl.DateTimeFormat('en-US', { timeZone: TZ, month: 'numeric', day: 'numeric' });
+
+/** "11.22" — 좁은 시각 칸에 날짜를 함께 적을 때 */
+export const shortDayLabel = (d: Date) => numDayFmt.format(d).replace('/', '.');
+
 /** "11월 22일 18:05" */
 export const dateTimeLabel = (d: Date) => `${shortDayFmt.format(d)} ${timeFmt.format(d)}`;
 
 /** X 게시물 id(snowflake)에 들어 있는 게시 시각 */
 export function tweetTime(url: string): Date | undefined {
-  const id = url.match(/\/status\/(\d{15,20})/)?.[1];
+  const id = url.match(/^https?:\/\/(?:www\.)?(?:x|twitter)\.com\/\w+\/status\/(\d{15,20})/)?.[1];
   if (!id) return undefined;
   return new Date(Number((BigInt(id) >> 22n) + 1288834974657n));
 }
@@ -34,12 +39,18 @@ export const firstVideoId = (sources: { url: string }[]) =>
 /** X 공식 oEmbed는 첨부한 사진·영상을 본문 끝의 pic.twitter.com 링크로 표시한다 */
 export const tweetHasMedia = (text: string) => /pic\.twitter\.com\//.test(text);
 
-/** 카드 출처 중 가장 이른 원문 시각. 트윗은 id에서 시각을 읽는다. */
-export function earliestSourceTime(sources: { published?: Date }[], tweetUrl?: string): Date | undefined {
-  const times = sources.map((s) => s.published).filter((d): d is Date => d instanceof Date);
-  const t = tweetUrl ? tweetTime(tweetUrl) : undefined;
-  if (t) times.push(t);
-  return times.length ? new Date(Math.min(...times.map((d) => d.getTime()))) : undefined;
+/**
+ * 소식이 처음 나온 시각(원문 시각). 출처 목록을 위에서부터 보며 시각이 있는 첫 출처를 쓴다.
+ * 글쓰기 규칙상 첫 출처가 소식의 주 출처이고, 뒤쪽은 같은 사건 보도·반론·배경 자료다.
+ * 가장 이른 시각을 고르면 몇 달·몇 년 전 배경 자료가 원문 시각으로 잡힌다 (2026-12-02 실측: 카드 519개 중 77개).
+ * X 출처는 주소에서 시각을 읽고, 출처 어디에도 시각이 없으면 인용한 트윗의 시각을 쓴다.
+ */
+export function newsTime(sources: { url: string; published?: Date }[], tweetUrl?: string): Date | undefined {
+  for (const s of sources) {
+    const t = s.published ?? tweetTime(s.url);
+    if (t) return t;
+  }
+  return tweetUrl ? tweetTime(tweetUrl) : undefined;
 }
 
 /** KST 기준 날짜 키 "2026-11-23" — 날짜 묶음용 */

@@ -1,7 +1,7 @@
 ---
 import { render, type CollectionEntry } from 'astro:content';
 import { CATEGORIES } from '../categories';
-import { dateTimeLabel, earliestSourceTime, firstVideoId, href, tweetHasMedia } from '../lib/format';
+import { dateTimeLabel, dayKey, firstVideoId, href, newsTime, tweetHasMedia } from '../lib/format';
 import BookmarkButton from './BookmarkButton.astro';
 import Disclosure from './Disclosure.astro';
 import Feedback from './Feedback.astro';
@@ -16,12 +16,14 @@ interface Props {
 const { card } = Astro.props;
 const { title, date, category, sources, tweet, post, figure, financials } = card.data;
 const { Content } = await render(card);
-const sourceTime = earliestSourceTime(sources, tweet?.url);
+const sourceTime = newsTime(sources, tweet?.url);
+// 줄의 시각은 소식이 나온 시각이다 (2026-12-02 사용자 결정). 목록은 올린 날로 묶이므로, 원문이 다른 날이면 날짜도 적는다
+const shown = sourceTime ?? date;
 const videoId = firstVideoId(sources);
 const embedTweet = tweet ? tweetHasMedia(tweet.text) : false;
 ---
 
-<Disclosure id={card.id} signal={`cards/${card.id}`} time={date} title={title}>
+<Disclosure id={card.id} signal={`cards/${card.id}`} time={shown} dated={dayKey(shown) !== dayKey(date)} title={title}>
   <p class="meta">
     {
       sourceTime && (
