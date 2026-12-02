@@ -299,7 +299,7 @@ def transcript_note(r: dict, transcripts: Path, index: dict, tiers: dict) -> str
 
 
 def paywall_note(r: dict, handoff: Path, index: dict) -> str:
-    """유료 기사(WSJ) 후보 아래에 붙는 본문 상태 한 줄. Techmeme 후보면 원문 주소로 본다. 글쓰기 작업이 상태마다 할 일은 WRITING.md 1절 5."""
+    """구독으로 받는 유료 기사(WSJ·NYT) 후보 아래에 붙는 본문 상태 한 줄. Techmeme 후보면 원문 주소로 본다. 글쓰기 작업이 상태마다 할 일은 WRITING.md 1절 5."""
     name = pq.site(r["url"])
     st = pq.status(r, index, handoff, now())
     if st == "have":

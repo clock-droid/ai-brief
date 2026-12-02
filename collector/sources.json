@@ -57,6 +57,7 @@
     { "id": "bok", "institution": true, "tier": 1, "name": "한국은행", "type": "rss", "url": "https://www.bok.or.kr/portal/bbs/B0000501/news.rss?menuNo=201264", "category": "rates" },
     { "id": "noahpinion", "tier": 2, "name": "Noahpinion", "type": "rss", "url": "https://www.noahpinion.blog/feed", "category": "rates" },
     { "id": "wsj-tech", "tier": 2, "broad": true, "name": "WSJ 테크", "type": "rss", "url": "https://feeds.content.dowjones.io/public/rss/RSSWSJD", "category": "tech" },
+    { "id": "nyt-tech", "tier": 2, "broad": true, "name": "NYT 테크", "type": "rss", "url": "https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml", "category": "tech" },
     { "id": "money-stuff", "tier": 2, "name": "Money Stuff", "type": "rss", "url": "https://www.bloomberg.com/opinion/authors/ARbTQlRLRjE/matthew-s-levine.rss", "category": "markets" },
     { "id": "stratechery", "tier": 2, "name": "Stratechery", "type": "rss", "url": "https://stratechery.com/feed/", "category": "tech" },
     { "id": "aitimes", "tier": 3, "timezone": "KST", "name": "AI타임스", "type": "rss", "url": "https://www.aitimes.com/rss/allArticle.xml", "category": "models" },

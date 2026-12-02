@@ -1,4 +1,4 @@
-"""(Mac에서 실행) 순위표에 오를 만한 유료 기사(WSJ)의 본문을 받아 비공개 저장소에 넣는다.
+"""(Mac에서 실행) 순위표에 오를 만한 유료 기사(WSJ·NYT)의 본문을 받아 비공개 저장소에 넣는다.
 
 WSJ는 브라우저가 아닌 프로그램 요청을 로그인과 관계없이 막는다. 그래서 사용자가 구독 계정으로
 로그인해 둔 Aside 브라우저로 기사를 열어 읽는다 (aside repl, collector/paywall.js).
@@ -6,7 +6,7 @@ WSJ는 브라우저가 아닌 프로그램 요청을 로그인과 관계없이 �
 사용: python mac_paywall.py <ai-brief 저장소 경로> <비공개 전달 저장소 경로>
 대상: inbox 후보 중 paywall_queue.SITES 도메인의 기사(Techmeme 후보는 그 원문)로, 발표 48시간 이내, 아직 안 쓰고 안 건너뛰었고,
       AI·기술 관련인 것 (rank.item_score가 'AI·기술 무관' 감점을 주지 않은 것). 점수 높은 순.
-속도: 구독 계정을 사람이 읽는 속도로만 쓴다. 한 회차에 MAX_PER_RUN건, 기사 사이 PAUSE초.
+속도: 구독 계정을 사람이 읽는 속도로만 쓴다. 한 회차에 사이트마다 MAX_PER_RUN건, 기사 사이 PAUSE초.
       로그인이 풀린 게 보이면 그 회차를 멈추고 실행 기록에 알린다 (Aside에서 다시 로그인해야 한다).
 본문은 확인용이다. 사이트에는 요약과 1~2문장 인용만 싣는다 (WRITING.md 7절).
 """
@@ -31,9 +31,9 @@ class LoggedOut(Exception):
     pass
 
 
-def read_article(url: str) -> dict:
+def read_article(url: str, how: dict) -> dict:
     executable = shutil.which("aside") or str(Path.home() / ".local/bin/aside")
-    script = "const input = " + json.dumps({"url": url}) + ";\n" + (HERE / "paywall.js").read_text()
+    script = "const input = " + json.dumps({"url": url, **how}) + ";\n" + (HERE / "paywall.js").read_text()
     proc = subprocess.run([executable, "repl", script], capture_output=True, text=True, timeout=125)
     rows = [line[7:] for line in proc.stdout.splitlines() if line.startswith("RESULT ")]
     if proc.returncode or not rows:
@@ -70,7 +70,7 @@ def main() -> int:
     for f in glob.glob(str(repo / "data" / "inbox" / "*.jsonl")):
         for line in open(f, encoding="utf-8"):
             r = json.loads(line)
-            if story := tm.story(r, stories):  # Techmeme이 인용한 WSJ 기사도 받는다. 순위표는 원문 주소로 상태를 본다
+            if story := tm.story(r, stories):  # Techmeme이 인용한 WSJ·NYT 기사도 받는다. 순위표는 원문 주소로 상태를 본다
                 if r["url"].rstrip("/") in done:
                     continue
                 r = {**r, "url": story["original"]}
@@ -85,17 +85,24 @@ def main() -> int:
                 cands.append((score, r))
     cands.sort(key=lambda x: -x[0])
 
-    got, tried, logged_out = 0, 0, False
-    for _, r in cands[:MAX_PER_RUN]:
+    # 사이트마다 회차당 MAX_PER_RUN건: 하루 8회차 × 3 = 24건으로 경희대 공정이용 기준(같은 출판사 하루 30건 이하) 안이다
+    per_site: dict[str, int] = {}
+    got, tried, logged_out = 0, 0, set()
+    for _, r in cands:
+        how = pq.reader(r["url"])
+        name = how["name"]
+        if name in logged_out or per_site.get(name, 0) >= MAX_PER_RUN:
+            continue
+        per_site[name] = per_site.get(name, 0) + 1
         if tried:
             time.sleep(PAUSE)
         tried += 1
         k = pq.key(r["url"])
         try:
-            result = read_article(k)
+            result = read_article(k, {x: v for x, v in how.items() if x != "name"})
         except LoggedOut:
-            logged_out = True
-            break
+            logged_out.add(name)
+            continue
         except (RuntimeError, OSError, subprocess.SubprocessError, ValueError) as exc:
             prev = index.get(k, {})
             index[k] = {"title": r["title"], "fetched": now.isoformat(), "error": str(exc)[:200],
@@ -112,7 +119,7 @@ def main() -> int:
             (folder / pq.filename(k)).unlink(missing_ok=True)
             del index[k]
     (folder / "index.json").write_text(json.dumps(index, ensure_ascii=False, indent=1, sort_keys=True))
-    note = " · 로그인 풀림: Aside 브라우저에서 WSJ에 다시 로그인해야 함" if logged_out else ""
+    note = f" · 로그인 풀림: Aside 브라우저에서 {'·'.join(sorted(logged_out))}에 다시 로그인해야 함" if logged_out else ""
     print(f"유료 기사 받을 차례 {len(cands)}건 중 {tried}건 시도, 본문 {got}건 받음{note}")
     return 0
 
