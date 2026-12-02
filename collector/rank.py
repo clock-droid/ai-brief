@@ -324,7 +324,9 @@ def techmeme_notes(story: dict, record: dict, paywall: bool, handoff: Path, inde
             lines.append(paywall_note({**record, "url": url}, handoff, index))
         free = [x for x in story.get("more", []) if not pq.paywalled(x["url"])][:FREE_LINKS]
         lines.append("무료 보도: " + " · ".join(f"{x['name']} {x['url']}" for x in free) if free
-                     else "무료 보도 없음 — WebSearch로 같은 사건의 접근 가능한 보도를 찾는다")
+                     else "무료 보도 없음")
+        if not pq.site(url):  # 구독 본문을 못 받는 유료 단독은 한국 언론이 자세히 옮긴 경우가 많다
+            lines.append('한국 언론: python3 collector/naver_news.py "<한국어 검색어>" — 무료 보도에 핵심이 없을 때')
     return lines
 
 
