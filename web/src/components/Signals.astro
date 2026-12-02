@@ -1,6 +1,6 @@
 ---
 // 읽은 기록: 토큰이 있는 브라우저(주인)에서만 동작한다 (lib/signals.ts).
-// - 펼침(open): 목록에서 글을 펼침
+// - 펼침(open): 목록에서 글을 펼침, 또는 긴 글 목록에서 제목을 눌러 새 탭으로 엶
 // - 읽은 시간(dwell): 펼친 글이 화면에 보이는 동안의 초. 긴 글 페이지는 페이지가 보이는 동안의 초 + 어디까지 내려 읽었는지(depth)
 // - 원문 클릭(click): 출처·트윗·"긴 글로 읽기" 링크
 // - 보고 지나침(seen): 제목이 1초 넘게 화면에 있었는데 펼치지 않음. 하루에 글마다 한 번만
@@ -54,8 +54,8 @@
 
     rows.forEach((el) => {
       rowObserver.observe(el);
-      const summary = el.querySelector('summary');
-      if (summary) titleObserver.observe(summary);
+      const line = el.querySelector('.line');
+      if (line) titleObserver.observe(line);
       el.querySelector('details')?.addEventListener('toggle', (e) => {
         if ((e.target as HTMLDetailsElement).open) {
           opened.add(idOf(el));
@@ -68,6 +68,12 @@
       const a = (e.target as HTMLElement).closest('a');
       const host = a?.closest<HTMLElement>('article[data-signal]');
       if (!a || !host || a.classList.contains('category')) return;
+      if (a.hasAttribute('data-row-open')) {
+        // 긴 글 목록의 제목: 새 탭이 열리며 이 탭이 가려지기 전에(settle) 연 글로 적어 둔다
+        opened.add(idOf(host));
+        record({ t: 'open', id: idOf(host) });
+        return;
+      }
       if (a.target === '_blank' || a.pathname.includes('/posts/')) record({ t: 'click', id: idOf(host), url: a.href });
     });
 

@@ -1,16 +1,14 @@
 ---
 import type { CollectionEntry } from 'astro:content';
-import BookmarkButton from './BookmarkButton.astro';
 import Disclosure from './Disclosure.astro';
-import Feedback from './Feedback.astro';
-import { CATEGORIES } from '../categories';
 import { groupByDay, href } from '../lib/format';
 
 interface Props {
   posts: CollectionEntry<'posts'>[];
 }
 
-// 긴 글 목록. 갱신된 정리 글은 갱신 시각으로 줄을 세운다 (연재가 위로 올라오도록)
+// 긴 글 목록. 갱신된 정리 글은 갱신 시각으로 줄을 세운다 (연재가 위로 올라오도록).
+// 제목을 누르면 펼치지 않고 새 탭에서 전문을 처음부터 연다
 const rows = Astro.props.posts
   .map((p) => ({ post: p, data: { date: p.data.updated ?? p.data.date } }))
   .sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
@@ -27,18 +25,7 @@ const days = groupByDay(rows);
           <h1 class="day" id={`d-${day.key}`}>{day.label}</h1>
           <div class="rows">
             {day.items.map(({ post: p, data }) => (
-              <Disclosure id={p.id} signal={`posts/${p.id}`} time={data.date} title={p.data.title}>
-                <p class="meta">
-                  {p.data.updated && <>갱신 · </>}
-                  {p.data.format} · <a class="category" href={href(`/c/${p.data.category}/`)}>{CATEGORIES[p.data.category]}</a>
-                </p>
-                <ol class="summary" aria-label="3줄 요약">
-                  {p.data.summary.map((line) => <li>{line}</li>)}
-                </ol>
-                <p class="more"><a href={href(`/posts/${p.id}/`)}>전문 읽기</a></p>
-                <BookmarkButton id={`posts/${p.id}`} title={p.data.title} />
-                <Feedback id={`posts/${p.id}`} />
-              </Disclosure>
+              <Disclosure id={p.id} signal={`posts/${p.id}`} time={data.date} title={p.data.title} href={href(`/posts/${p.id}/`)} />
             ))}
           </div>
         </section>
@@ -69,21 +56,5 @@ const days = groupByDay(rows);
 
   .rows > :global(.row ~ .row) {
     border-top: 1px solid var(--line);
-  }
-
-  .category {
-    color: var(--muted);
-  }
-
-  .summary {
-    margin: 0;
-    padding-left: var(--s-5);
-    display: flex;
-    flex-direction: column;
-    gap: var(--s-2);
-  }
-
-  .more {
-    font-size: var(--fs-small);
   }
 </style>

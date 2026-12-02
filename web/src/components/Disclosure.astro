@@ -8,16 +8,21 @@ interface Props {
   signal?: string;
   time: Date;
   title: string;
+  /** 있으면 펼치지 않고 이 주소를 새 탭으로 연다 (긴 글 목록: 누르면 바로 전문을 처음부터, 2026-12-02 사용자 결정) */
+  href?: string;
 }
 
 // 목록의 한 줄: 시각과 제목만 보이고, 제목을 누르면 그 자리 아래로 내용(slot)이 열린다.
-// 여러 개를 함께 열어 둘 수 있다. 속보 카드(Card.astro)와 긴 글 목록이 같이 쓴다.
-const { id, signal, time, title } = Astro.props;
+// 여러 개를 함께 열어 둘 수 있다. 속보 카드(Card.astro)가 쓰고, 긴 글 목록은 href를 줘서 새 탭 링크로 쓴다.
+const { id, signal, time, title, href } = Astro.props;
+const Wrap = href ? Fragment : 'details';
+const Line = href ? 'a' : 'summary';
+const link = href ? { href, target: '_blank', rel: 'noopener', 'data-row-open': '' } : {};
 ---
 
 <article class="row" id={id} data-signal={signal}>
-  <details>
-    <summary>
+  <Wrap>
+    <Line class="line" {...link}>
       <time datetime={time.toISOString()}>{timeLabel(time)}</time>
       <h2>{title}</h2>
       {
@@ -37,11 +42,15 @@ const { id, signal, time, title } = Astro.props;
           </span>
         )
       }
-    </summary>
-    <div class="content">
-      <slot />
-    </div>
-  </details>
+    </Line>
+    {
+      !href && (
+        <div class="content">
+          <slot />
+        </div>
+      )
+    }
+  </Wrap>
 </article>
 
 <script>
@@ -81,12 +90,13 @@ const { id, signal, time, title } = Astro.props;
 </script>
 
 <style>
-  summary {
+  .line {
     display: grid;
     grid-template-columns: var(--time-col) 1fr auto;
     column-gap: var(--s-3);
     align-items: baseline;
     padding: var(--s-3) 0;
+    color: inherit;
     cursor: pointer;
     list-style: none;
   }
@@ -96,7 +106,7 @@ const { id, signal, time, title } = Astro.props;
     display: none;
   }
 
-  summary time {
+  .line time {
     font-size: var(--fs-meta);
     color: var(--muted);
   }
@@ -131,12 +141,17 @@ const { id, signal, time, title } = Astro.props;
     display: none;
   }
 
-  summary:hover h2 {
+  /* 링크 줄(긴 글 목록)도 시각까지 밑줄이 번지지 않게 제목에만 긋는다 */
+  .line:hover {
+    text-decoration: none;
+  }
+
+  .line:hover h2 {
     text-decoration: underline;
     text-underline-offset: 3px;
   }
 
-  summary:focus-visible {
+  .line:focus-visible {
     outline: 2px solid var(--accent);
     outline-offset: 2px;
   }
