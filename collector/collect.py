@@ -26,6 +26,7 @@ from pathlib import Path
 
 import fame
 import sec13f
+import techmeme
 
 ROOT = Path(__file__).resolve().parent.parent
 SOURCES = ROOT / "collector" / "sources.json"
@@ -33,6 +34,7 @@ DATA = ROOT / "data"
 INBOX = DATA / "inbox"
 SEEN = DATA / "seen.json"
 DC_SIGNALS = DATA / "dc_signals.json"  # 특갤 X 링크 글의 최신 추천·조회 수 (rank.py가 화제성 점수에 씀)
+TECHMEME_STORIES = DATA / "techmeme_stories.json"  # Techmeme 기사별 원문 주소와 다른 매체 보도 (collector/techmeme.py)
 
 KST = dt.timezone(dt.timedelta(hours=9))
 USER_AGENT = "ai-brief-collector/0.1"  # URL을 덧붙이면 Techmeme이 휴대폰용 간이 페이지(기사별 X 토론 없음)를 준다
@@ -555,16 +557,14 @@ def collect_techmeme_x(src: dict, seen: dict) -> list[dict]:
     """Techmeme 첫 화면의 기사마다 붙은 X 글(헤드라인 자체가 트윗인 경우 포함)을 가져온다.
     기사 제목을 context로 남겨, 순위표가 같은 기사의 다른 출처와 묶을 수 있게 한다."""
     page = fetch(src["url"])
-    blocks = [(m.start(), m.group(1)) for m in re.finditer(r'CLASS="itc2" ID="(\d{6}p\d+)"', page)]
+    if not DRY_RUN:  # 원문 주소·다른 매체 보도는 순위표가 Techmeme 피드 후보 아래에 붙인다
+        techmeme.save(TECHMEME_STORIES, techmeme.merge(techmeme.load(TECHMEME_STORIES), page, now_utc()))
     items = []
     budget = TM_TWEETS_PER_RUN
-    for i, (start, sid) in enumerate(blocks):
-        block = page[start: blocks[i + 1][0] if i + 1 < len(blocks) else len(page)]
-        head = re.search(r'<STRONG CLASS="L\d+"><A[^>]*HREF="([^"]+)"[^>]*>([\s\S]*?)</A>', block)
-        if not head:
-            continue
-        headline, head_url = clean_text(head.group(2), 300), head.group(1)
-        story_url = f"https://www.techmeme.com/{sid[:6]}/p{sid.split('p')[1]}#a{sid}"
+    for b in techmeme.blocks(page):
+        block, sid = b["html"], b["sid"]
+        headline, head_url = clean_text(b["headline"], 300), b["url"]
+        story_url = techmeme.permalink(sid)
         tweets = []
         if m := X_STATUS.search(head_url):
             tweets.append((m.group(1), m.group(2), True))  # 기사 자체가 트윗 (발표 트윗)

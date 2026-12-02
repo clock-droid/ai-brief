@@ -19,14 +19,30 @@ from urllib.parse import urlsplit
 
 # 구독으로 본문을 읽을 수 있는 사이트 (도메인 → 표시 이름)
 SITES = {"wsj.com": "WSJ"}
+# 구독 없이는 본문을 못 읽는 매체 (도메인 → 표시 이름). 순위표가 원문·다른 매체 보도에 유료 여부를 표시한다 (rank.py)
+PAYWALLED = {"wsj.com": "WSJ", "bloomberg.com": "블룸버그", "bloomberglaw.com": "블룸버그 로", "ft.com": "FT", "theinformation.com": "디인포메이션",
+             "nytimes.com": "NYT", "washingtonpost.com": "워싱턴포스트", "wired.com": "와이어드",
+             "economist.com": "이코노미스트", "barrons.com": "배런스", "nikkei.com": "닛케이",
+             "theatlantic.com": "디애틀랜틱", "newyorker.com": "뉴요커", "businessinsider.com": "비즈니스인사이더",
+             "puck.news": "퍽", "stratechery.com": "스트래테커리"}
 WINDOW = dt.timedelta(hours=48)  # rank.WINDOW_H와 같다
 MAX_ATTEMPTS = 3
 DIR = "paywall"
 
 
-def site(url: str) -> str | None:
+def _match(url: str, table: dict) -> str | None:
     host = urlsplit(url).hostname or ""
-    return next((name for domain, name in SITES.items() if host == domain or host.endswith("." + domain)), None)
+    return next((name for domain, name in table.items() if host == domain or host.endswith("." + domain)), None)
+
+
+def site(url: str) -> str | None:
+    """구독으로 본문을 받을 수 있는 사이트 이름."""
+    return _match(url, SITES)
+
+
+def paywalled(url: str) -> str | None:
+    """유료 매체면 그 이름."""
+    return _match(url, PAYWALLED)
 
 
 def key(url: str) -> str:

@@ -42,6 +42,7 @@ import coverage
 import fame
 import preferences
 import paywall_queue as pq
+import techmeme as tm
 import transcript_queue as tq
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -298,7 +299,7 @@ def transcript_note(r: dict, transcripts: Path, index: dict, tiers: dict) -> str
 
 
 def paywall_note(r: dict, handoff: Path, index: dict) -> str:
-    """유료 기사(WSJ) 후보 아래에 붙는 본문 상태 한 줄. 글쓰기 작업이 상태마다 할 일은 WRITING.md 1절 5."""
+    """유료 기사(WSJ) 후보 아래에 붙는 본문 상태 한 줄. Techmeme 후보면 원문 주소로 본다. 글쓰기 작업이 상태마다 할 일은 WRITING.md 1절 5."""
     name = pq.site(r["url"])
     st = pq.status(r, index, handoff, now())
     if st == "have":
@@ -306,6 +307,25 @@ def paywall_note(r: dict, handoff: Path, index: dict) -> str:
     if st == "wait":
         return f"{name} 본문 대기 — Mac이 받을 수 있다. 원문 확인 2단계(같은 사건 보도)로 쓰거나 다음 실행으로 넘긴다"
     return f"{name} 본문 못 받음 — 원문 확인 2단계(같은 사건 보도)로 확인한다"
+
+
+FREE_LINKS = 4  # 후보 하나에 보여 줄 무료 보도 수
+
+
+def techmeme_notes(story: dict, record: dict, paywall: bool, handoff: Path, index: dict) -> list[str]:
+    """Techmeme 피드 후보 아래에 붙는 원문·무료 보도 줄. 글쓰기 작업은 이 순서로 확인한다 (WRITING.md 1절 5)."""
+    url, outlet = story["original"], story.get("outlet") or "원 매체"
+    paid = pq.paywalled(url)
+    if not paid:
+        lines = [f"원문(무료, {outlet}): {url} — 헤드라인 대신 이 글을 열어 확인한다"]
+    else:
+        lines = [f"원문({paid}, 유료): {url}"]
+        if paywall and pq.site(url):
+            lines.append(paywall_note({**record, "url": url}, handoff, index))
+        free = [x for x in story.get("more", []) if not pq.paywalled(x["url"])][:FREE_LINKS]
+        lines.append("무료 보도: " + " · ".join(f"{x['name']} {x['url']}" for x in free) if free
+                     else "무료 보도 없음 — WebSearch로 같은 사건의 접근 가능한 보도를 찾는다")
+    return lines
 
 
 def main() -> int:
@@ -324,6 +344,7 @@ def main() -> int:
     transcripts = ROOT.parent / "ai-brief-transcripts"  # Mac이 받아 둔 자막 (글쓰기 작업이 함께 clone)
     t_index = tq.load_index(transcripts)
     p_index = pq.load_index(transcripts)
+    tm_stories = tm.load(DATA / "techmeme_stories.json")
     prefs_model = preferences.Preferences(now())
 
     candidates = load_candidates()
@@ -400,6 +421,8 @@ def main() -> int:
             out.append(f"   - {m['source']}: {m['url']}")
             if m.get("video"):
                 out.append("     " + transcript_note(m, transcripts, t_index, tiers))
+            elif story := tm.story(m, tm_stories):
+                out += ["     " + line for line in techmeme_notes(story, m, paywall, transcripts, p_index)]
             elif paywall and pq.site(m["url"]):
                 out.append("     " + paywall_note(m, transcripts, p_index))
         return out

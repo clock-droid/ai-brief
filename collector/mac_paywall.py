@@ -4,7 +4,7 @@ WSJ는 브라우저가 아닌 프로그램 요청을 로그인과 관계없이 �
 로그인해 둔 Aside 브라우저로 기사를 열어 읽는다 (aside repl, collector/paywall.js).
 
 사용: python mac_paywall.py <ai-brief 저장소 경로> <비공개 전달 저장소 경로>
-대상: inbox 후보 중 paywall_queue.SITES 도메인의 기사로, 발표 48시간 이내, 아직 안 쓰고 안 건너뛰었고,
+대상: inbox 후보 중 paywall_queue.SITES 도메인의 기사(Techmeme 후보는 그 원문)로, 발표 48시간 이내, 아직 안 쓰고 안 건너뛰었고,
       AI·기술 관련인 것 (rank.item_score가 'AI·기술 무관' 감점을 주지 않은 것). 점수 높은 순.
 속도: 구독 계정을 사람이 읽는 속도로만 쓴다. 한 회차에 MAX_PER_RUN건, 기사 사이 PAUSE초.
       로그인이 풀린 게 보이면 그 회차를 멈추고 실행 기록에 알린다 (Aside에서 다시 로그인해야 한다).
@@ -51,6 +51,7 @@ def main() -> int:
     sys.path.insert(0, str(repo / "collector"))
     import rank
     import paywall_queue as pq
+    import techmeme as tm
     rank.DATA, rank.CONTENT = repo / "data", repo / "web" / "src" / "content"
 
     now = dt.datetime.now(dt.timezone.utc)
@@ -63,11 +64,16 @@ def main() -> int:
     folder = out / pq.DIR
     folder.mkdir(exist_ok=True)
     index = pq.load_index(out)
+    stories = tm.load(repo / "data" / "techmeme_stories.json")
 
     cands, seen = [], set()
     for f in glob.glob(str(repo / "data" / "inbox" / "*.jsonl")):
         for line in open(f, encoding="utf-8"):
             r = json.loads(line)
+            if story := tm.story(r, stories):  # Techmeme이 인용한 WSJ 기사도 받는다. 순위표는 원문 주소로 상태를 본다
+                if r["url"].rstrip("/") in done:
+                    continue
+                r = {**r, "url": story["original"]}
             k = pq.key(r["url"])
             if not pq.site(r["url"]) or r["source"] in econ or k in seen or r["url"].rstrip("/") in done or not r.get("published"):
                 continue
