@@ -2614,7 +2614,7 @@
 ],
 "original": "https://www.nytimes.com/2026/12/01/technology/openai-foundation-largest-charity.html?unlocked_article_code=1.U1E.iTa7.aKVtgREELMc6&smid=url-share",
 "outlet": "New York Times",
-"updated": "2026-12-02T20:27:55.336021+00:00"
+"updated": "2026-12-02T23:27:32.244551+00:00"
 },
 "261201p60": {
 "first_seen": "2026-12-02T05:27:42.094147+00:00",
@@ -2810,11 +2810,15 @@
 {
 "name": "Daily Kos",
 "url": "https://www.dailykos.com/stories/2026/12/2/800136603/congress/maga-republicans-openly-defy-trump-over-nvidia-scandal/"
+},
+{
+"name": "One America News Network",
+"url": "https://www.oann.com/newsroom/gop-lawmakers-jensen-huangs-testimony-showed-willful-blindness-and-professed-obliviousness-to-natl-security-risks/"
 }
 ],
 "original": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html",
 "outlet": "CNBC",
-"updated": "2026-12-02T20:27:55.336021+00:00"
+"updated": "2026-12-02T23:27:32.244551+00:00"
 },
 "261201p62": {
 "first_seen": "2026-12-02T05:27:42.094147+00:00",
@@ -3118,11 +3122,39 @@
 {
 "name": "The Indian Express",
 "url": "https://indianexpress.com/article/world/nvidia-ceo-jensen-huang-admits-ai-chips-reached-china-left-devices-unattended-alleged-chinese-spy-alice-huang-10988818/"
+},
+{
+"name": "Wired",
+"url": "https://www.wired.com/story/congress-isnt-going-to-be-done-with-jensen-huang-and-nvidia-anytime-soon/"
+},
+{
+"name": "Bloomberg Law",
+"url": "https://news.bloomberglaw.com/tech-and-telecom-law/nvidias-revenue-disclosures-probed-by-key-senate-democrats"
+},
+{
+"name": "CBS News",
+"url": "https://www.cbsnews.com/news/jensen-huang-house-testimony-china-megaspeed-chips/"
+},
+{
+"name": "Irish Examiner",
+"url": "https://www.irishexaminer.com/world/arid-41945637.html"
+},
+{
+"name": "The North West Star",
+"url": "https://www.northweststar.com.au/story/9402384/nvidia-boss-and-companys-lawyers-grilled-over-ai-chips/"
+},
+{
+"name": "Ace of Spades HQ",
+"url": "https://acecomments.mu.nu/?post=422408"
+},
+{
+"name": "Unite.AI",
+"url": "https://www.unite.ai/lutnick-agrees-to-closed-door-senate-panel-interview-on-nvidia-exports/"
 }
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-02/jensen-huang-admits-nvidia-ai-chips-were-diverted-to-china",
 "outlet": "Bloomberg",
-"updated": "2026-12-02T20:27:55.336021+00:00"
+"updated": "2026-12-02T23:27:32.244551+00:00"
 },
 "261201p64": {
 "first_seen": "2026-12-02T05:27:42.094147+00:00",
@@ -3302,11 +3334,23 @@
 {
 "name": "Peoples Gazette Nigeria",
 "url": "https://gazettengr.com/u-s-lawmakers-doubt-nvidia-ceo-huangs-testimony-over-national-security/"
+},
+{
+"name": "Bloomberg",
+"url": "https://www.bloomberg.com/news/articles/2026-12-02/wait-continues-for-jensen-huang-s-11-hour-interview-transcript"
+},
+{
+"name": "ABC",
+"url": "https://www.abc.net.au/news/2026-12-03/nvidia-jensen-huang-china-risk-testimony-house-china-affair/107454714"
+},
+{
+"name": "KEYE",
+"url": "https://cbsaustin.com/news/nation-world/lawmaker-says-jensen-huang-showed-willful-blindness-regarding-national-security-chinese-spy-florida-brian-mast-rrt"
 }
 ],
 "original": "https://www.washingtonsun.com/congress/house-lawmakers-unsatisfied-jensen-huangs-interview",
 "outlet": "The Washington Sun",
-"updated": "2026-12-02T20:27:55.336021+00:00"
+"updated": "2026-12-02T23:27:32.244551+00:00"
 },
 "261201p9": {
 "first_seen": "2026-12-02T02:27:59.336809+00:00",
@@ -3410,18 +3454,22 @@
 {
 "name": "Implicator.ai",
 "url": "https://www.implicator.ai/tencent-alibaba-bytedance-nvidia-budgets-china/"
+},
+{
+"name": "New York Post",
+"url": "https://nypost.com/2026/12/02/business/chinas-tech-giants-look-to-ditch-nvidia-chips-in-wake-of-us-restrictions-report/"
 }
 ],
 "original": "https://www.reuters.com/business/retail-consumer/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-2026-12-02/",
 "outlet": "Reuters",
-"updated": "2026-12-02T20:27:55.336021+00:00"
+"updated": "2026-12-02T23:27:32.244551+00:00"
 },
 "261202p10": {
 "first_seen": "2026-12-02T14:27:54.436654+00:00",
 "more": [],
 "original": "https://www.nytimes.com/2026/12/02/business/silicon-valley-spying-ai-nvidia.html?unlocked_article_code=1.U1E.Hdag.nCmzIl0xX3y6&smid=url-share",
 "outlet": "New York Times",
-"updated": "2026-12-02T20:27:55.336021+00:00"
+"updated": "2026-12-02T23:27:32.244551+00:00"
 },
 "261202p11": {
 "first_seen": "2026-12-02T14:27:54.436654+00:00",
@@ -3441,11 +3489,15 @@
 {
 "name": "Fox Business",
 "url": "https://www.foxbusiness.com/media/us-could-face-severe-consequences-chinas-relentless-push-chip-dominance-wilbur-ross-warns"
+},
+{
+"name": "The Atlantic",
+"url": "https://www.theatlantic.com/technology/2026/12/china-us-ai-divorce/689623/"
 }
 ],
 "original": "https://www.nytimes.com/2026/12/01/opinion/international-world/china-ai-jensen-huang-nvidia.html?unlocked_article_code=1.U1E.ogAt.NU6-2Cr29ccY&smid=url-share",
 "outlet": "New York Times",
-"updated": "2026-12-02T20:27:55.336021+00:00"
+"updated": "2026-12-02T23:27:32.244551+00:00"
 },
 "261202p12": {
 "first_seen": "2026-12-02T14:27:54.436654+00:00",
@@ -3485,11 +3537,23 @@
 {
 "name": "Bloomberg Government",
 "url": "https://news.bgov.com/bloomberg-government-news/nvidias-top-lawyer-heads-into-lawmakers-grilling-on-compliance"
+},
+{
+"name": "Forbes Middle East",
+"url": "https://www.forbesmiddleeast.com/featured/politics-security/jensen-huangs-testimony-puts-nvidia-top-lawyer-under-congressional-scrutiny"
+},
+{
+"name": "ABC News",
+"url": "https://abcnews.com/US/nvidia-general-counsel-faces-questions-lawmakers-export-controls/story?id=138592889"
+},
+{
+"name": "NZ Herald",
+"url": "https://www.nzherald.co.nz/world/nvidias-top-lawyer-faces-us-congress-as-ceo-jensen-huang-deflects-scrutiny/HK4CERIOINA5RAIKD4NB2PJP64/"
 }
 ],
 "original": "https://www.ft.com/content/3b61c0c4-b3b6-4826-bbbb-1874c034e900",
 "outlet": "Financial Times",
-"updated": "2026-12-02T20:27:55.336021+00:00"
+"updated": "2026-12-02T23:27:32.244551+00:00"
 },
 "261202p13": {
 "first_seen": "2026-12-02T14:27:54.436654+00:00",
@@ -3505,7 +3569,7 @@
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-01/us-construction-spending-on-data-centers-eclipses-100-billion",
 "outlet": "Bloomberg",
-"updated": "2026-12-02T20:27:55.336021+00:00"
+"updated": "2026-12-02T23:27:32.244551+00:00"
 },
 "261202p14": {
 "first_seen": "2026-12-02T14:27:54.436654+00:00",
@@ -3709,11 +3773,31 @@
 {
 "name": "The Sun",
 "url": "https://www.thesun.co.uk/tech/41221805/spotify-wrapped-missing/"
+},
+{
+"name": "TechCrunch",
+"url": "https://techcrunch.com/2026/12/02/someone-made-a-website-to-help-you-find-your-spotify-wrapped-audio-twin/"
+},
+{
+"name": "Neowin",
+"url": "https://www.neowin.net/news/spotify-wrapped-2026-is-here-and-it-might-remind-you-that-youre-single/"
+},
+{
+"name": "SammyGuru",
+"url": "https://sammyguru.com/spotify-wrapped-2026/"
+},
+{
+"name": "StyleCaster",
+"url": "https://stylecaster.com/entertainment/music/1234975229/find-spotify-audio-twin/"
+},
+{
+"name": "Forbes",
+"url": "https://www.forbes.com/sites/monicamercuri/2026/12/02/spotify-wrapped-2026-users-want-to-find-their-audio-twins-and-theyre-getting-creative/"
 }
 ],
 "original": "https://techcrunch.com/2026/12/02/spotify-wrapped-2026-introduces-audio-twins-artist-trading-cards-and-a-time-machine/",
 "outlet": "TechCrunch",
-"updated": "2026-12-02T20:27:55.336021+00:00"
+"updated": "2026-12-02T23:27:32.244551+00:00"
 },
 "261202p15": {
 "first_seen": "2026-12-02T14:27:54.436654+00:00",
@@ -3757,7 +3841,7 @@
 ],
 "original": "https://www.nytimes.com/2026/12/02/business/uber-self-driving-taxi-las-vegas-hyundai.html",
 "outlet": "New York Times",
-"updated": "2026-12-02T20:27:55.336021+00:00"
+"updated": "2026-12-02T23:27:32.244551+00:00"
 },
 "261202p16": {
 "first_seen": "2026-12-02T14:27:54.436654+00:00",
@@ -3805,11 +3889,27 @@
 {
 "name": "RADAR",
 "url": "https://radaronline.com/p/joe-rogan-doesnt-want-politics-on-his-podcast-or-run-for-president/"
+},
+{
+"name": "Los Angeles Times",
+"url": "https://www.latimes.com/entertainment-arts/story/2026-12-02/joe-rogan-does-not-want-politicians-on-his-podcast-anymore"
+},
+{
+"name": "New Republic",
+"url": "https://newrepublic.com/post/218535/joe-rogan-fit-losing-rank-top-podcast-politics"
+},
+{
+"name": "Daily Mail",
+"url": "https://www.dailymail.com/tvshowbiz/article-16339899/alex-cooper-call-daddy-charts-2026.html"
+},
+{
+"name": "Washington Examiner",
+"url": "https://www.washingtonexaminer.com/news/entertainment/4820549/joe-rogan-political-guests-podcast-baggage/"
 }
 ],
 "original": "https://variety.com/2026/digital/news/spotify-wrapped-2026-podcasts-joe-rogan-1236962222/",
 "outlet": "Variety",
-"updated": "2026-12-02T20:27:55.336021+00:00"
+"updated": "2026-12-02T23:27:32.244551+00:00"
 },
 "261202p17": {
 "first_seen": "2026-12-02T14:27:54.436654+00:00",
@@ -3845,7 +3945,7 @@
 ],
 "original": "https://www.forbes.com/sites/giacomotognini/2026/12/02/exclusive-nvidia-backed-ai-cloud-groq-names-google-veteran-as-ceo/",
 "outlet": "Forbes",
-"updated": "2026-12-02T20:27:55.336021+00:00"
+"updated": "2026-12-02T23:27:32.244551+00:00"
 },
 "261202p18": {
 "first_seen": "2026-12-02T14:27:54.436654+00:00",
@@ -3873,7 +3973,7 @@
 ],
 "original": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
 "outlet": "TechCrunch",
-"updated": "2026-12-02T20:27:55.336021+00:00"
+"updated": "2026-12-02T23:27:32.244551+00:00"
 },
 "261202p19": {
 "first_seen": "2026-12-02T14:27:54.436654+00:00",
@@ -3917,11 +4017,39 @@
 {
 "name": "Yahoo Finance",
 "url": "https://finance.yahoo.com/technology/article/sen-bernie-sanders-declares-ai-a-national-emergency-191928806.html"
+},
+{
+"name": "Gizmodo",
+"url": "https://gizmodo.com/bernie-sanders-has-had-enough-of-this-damn-ai-apocalypse-2000848284"
+},
+{
+"name": "Fortune",
+"url": "https://fortune.com/2026/12/02/bernie-sanders-declared-ai-a-national-emergency-preview-of-what-democrats-plan-for-2027/"
+},
+{
+"name": "TechCrunch",
+"url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/"
+},
+{
+"name": "Legal Insurrection",
+"url": "https://legalinsurrection.com/2026/12/bernie-sanders-uses-ai-extinction-fears-to-push-for-government-regulation/"
+},
+{
+"name": "Al Jazeera",
+"url": "https://www.aljazeera.com/economy/2026/12/2/bernie-sanders-calls-ai-a-national-emergency-urges-bold-action"
+},
+{
+"name": "The Hill",
+"url": "https://thehill.com/homenews/senate/6254757-sanders-big-tech-oligarchs-ai-regulation/"
+},
+{
+"name": "Fox News",
+"url": "https://www.foxnews.com/politics/bernie-sanders-calls-ai-national-emergency-warns-grim-outcomes"
 }
 ],
 "original": "https://www.axios.com/2026/12/02/bernie-sanders-ai-national-emergency",
 "outlet": "Axios",
-"updated": "2026-12-02T20:27:55.336021+00:00"
+"updated": "2026-12-02T23:27:32.244551+00:00"
 },
 "261202p2": {
 "first_seen": "2026-12-02T08:28:09.023959+00:00",
@@ -3973,11 +4101,15 @@
 {
 "name": "Reuters",
 "url": "https://www.theglobeandmail.com/business/article-nvidia-general-counsel-tim-teter-to-face-questions-from-us-lawmakers/"
+},
+{
+"name": "Gizmodo",
+"url": "https://gizmodo.com/nvidias-china-scandal-may-have-found-its-fall-guy-2000848277"
 }
 ],
 "original": "https://www.cbsnews.com/news/nvidia-tim-teter-china-chip-sales-lobbying/",
 "outlet": "CBS News",
-"updated": "2026-12-02T20:27:55.336021+00:00"
+"updated": "2026-12-02T23:27:32.244551+00:00"
 },
 "261202p20": {
 "first_seen": "2026-12-02T14:27:54.436654+00:00",
@@ -4005,11 +4137,15 @@
 {
 "name": "Barron's Online",
 "url": "https://www.barrons.com/articles/intel-stock-elon-musk-terafab-production-report-7c3574a7"
+},
+{
+"name": "Electrek",
+"url": "https://electrek.co/2026/12/02/tesla-spacex-terafab-merger-delay-asml-intel/"
 }
 ],
 "original": "https://www.theinformation.com/articles/elon-musks-terafab-blurs-line-spacex-tesla-merger-looms",
 "outlet": "The Information",
-"updated": "2026-12-02T20:27:55.336021+00:00"
+"updated": "2026-12-02T23:27:32.244551+00:00"
 },
 "261202p21": {
 "first_seen": "2026-12-02T14:27:54.436654+00:00",
@@ -4025,11 +4161,15 @@
 {
 "name": "Rangeview",
 "url": "https://www.globenewswire.com/news-release/2026/12/02/3413922/0/en/rangeview-raises-43-million-series-a-led-by-sequoia-capital-to-expand-u-s-manufacturing-capacity.html"
+},
+{
+"name": "Los Angeles Business Journal",
+"url": "https://www.bizjournals.com/losangeles/news/2026/12/02/rangeview-raises-45m-aerospace-casting.html?page=all"
 }
 ],
 "original": "https://fortune.com/2026/12/02/rangeview-cameron-schiller-thinks-america-manufacturing-broken-startup-raised-43-million/",
 "outlet": "Fortune",
-"updated": "2026-12-02T20:27:55.336021+00:00"
+"updated": "2026-12-02T23:27:32.244551+00:00"
 },
 "261202p22": {
 "first_seen": "2026-12-02T17:28:29.207532+00:00",
@@ -4153,11 +4293,23 @@
 {
 "name": "Windows Report",
 "url": "https://windowsreport.com/openai-brings-its-always-on-chatgpt-dots-to-plus-subscribers-worldwide/"
+},
+{
+"name": "Inc",
+"url": "https://www.inc.com/aaron-mok/openais-personal-assistant-is-getting-a-killer-new-email-feature-heres-how-to-start-setting-it-up-today/91444977"
+},
+{
+"name": "PYMNTS.com",
+"url": "https://www.pymnts.com/news/artificial-intelligence/2026/openai-wants-to-connect-dots-ai-agent-to-new-users/"
+},
+{
+"name": "MakeUseOf",
+"url": "https://www.makeuseof.com/chatgpt-plus-dots-temporary-usage-limits/"
 }
 ],
 "original": "https://www.thedeepview.com/articles/dots-opens-up-with-app-redesign-and-new-users",
 "outlet": "The Deep View",
-"updated": "2026-12-02T20:27:55.336021+00:00"
+"updated": "2026-12-02T23:27:32.244551+00:00"
 },
 "261202p23": {
 "first_seen": "2026-12-02T17:28:29.207532+00:00",
@@ -4177,7 +4329,7 @@
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-02/vistra-diamondback-plan-2-3-billion-data-center-in-west-texas",
 "outlet": "Bloomberg",
-"updated": "2026-12-02T20:27:55.336021+00:00"
+"updated": "2026-12-02T23:27:32.244551+00:00"
 },
 "261202p24": {
 "first_seen": "2026-12-02T17:28:29.207532+00:00",
@@ -4201,11 +4353,19 @@
 {
 "name": "Reuters",
 "url": "https://www.reuters.com/technology/ex-google-chief-scientist-jeff-deans-ai-startup-discovery-loop-raises-12-billion-2026-12-02/"
+},
+{
+"name": "TechCrunch",
+"url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/"
+},
+{
+"name": "PYMNTS.com",
+"url": "https://www.pymnts.com/news/investment-tracker/2026/google-ai-vet-jeff-deans-discovery-loop-raises-1-2-billion/"
 }
 ],
 "original": "https://www.ft.com/content/58cb20e7-359f-4bc3-a30f-eeb271a57235",
 "outlet": "Financial Times",
-"updated": "2026-12-02T20:27:55.336021+00:00"
+"updated": "2026-12-02T23:27:32.244551+00:00"
 },
 "261202p25": {
 "first_seen": "2026-12-02T17:28:29.207532+00:00",
@@ -4313,11 +4473,31 @@
 {
 "name": "Yahoo Finance",
 "url": "https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huangs-brief-appearance-was-the-biggest-news-from-gtc-dc-175328560.html"
+},
+{
+"name": "Blockchain.News",
+"url": "https://blockchain.news/news/jensen-huang-ai-safety-gtc-2026"
+},
+{
+"name": "The Washington Sun",
+"url": "https://www.washingtonsun.com/legal/doj-subpoena-nvidia-jensen-huang-china-chip-smuggling-probe-todd-blanche"
+},
+{
+"name": "Seoul Economic Daily",
+"url": "https://en.sedaily.com/world/2026/12/03/jensen-huang-makes-surprise-gtc-appearance-stresses"
+},
+{
+"name": "Axios",
+"url": "https://www.axios.com/2026/12/02/jensen-huang-nvidia-warren-buffett"
+},
+{
+"name": "Newsweek",
+"url": "https://www.newsweek.com/nvidia-jensen-huang-transcript-testimony-affair-12786743"
 }
 ],
 "original": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-gtc.html",
 "outlet": "CNBC",
-"updated": "2026-12-02T20:27:55.336021+00:00"
+"updated": "2026-12-02T23:27:32.244551+00:00"
 },
 "261202p26": {
 "first_seen": "2026-12-02T17:28:29.207532+00:00",
@@ -4389,11 +4569,27 @@
 {
 "name": "Seeking Alpha",
 "url": "https://seekingalpha.com/news/4678730-aws-brings-anthropics-claude-agents-to-bedrock-in-public-preview"
+},
+{
+"name": "Amazon Web Services",
+"url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/"
+},
+{
+"name": "Forbes",
+"url": "https://www.forbes.com/sites/karlfreund/2026/12/02/amazon-trainium-chips-grow-up-big-time/"
+},
+{
+"name": "The Information",
+"url": "https://www.theinformation.com/briefings/aws-helps-openai-anthropic-models-run-private-data-centers"
+},
+{
+"name": "SiliconANGLE",
+"url": "https://siliconangle.com/2026/12/02/databases-and-on-prem-models-aws-builds-out-ai-strategy-with-data-management-context-and-anthropic/"
 }
 ],
 "original": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
 "outlet": "TechCrunch",
-"updated": "2026-12-02T20:27:55.336021+00:00"
+"updated": "2026-12-02T23:27:32.244551+00:00"
 },
 "261202p27": {
 "first_seen": "2026-12-02T17:28:29.207532+00:00",
@@ -4425,7 +4621,7 @@
 ],
 "original": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked?view_token=eyJhbGciOiJIUzI1NiJ9.eyJpZCI6IldlaWhzdjZUS1IiLCJwIjoiL3RlY2gvMTA0ODY5OS9pbnN0YWdyYW0tdW5sYWJlbGVkLWFpLWNvbnRlbnQtcmVjb21tZW5kYXRpb25zLWJsb2NrZWQiLCJleHAiOjE3OTY2NTk5OTEsImlhdCI6MTc5NjIyNzk5Mn0.KAWsPmwD9EM4_rzM52PANdZ47IsPn2E6ylLh-pd_s9g&utm_medium=gift-link",
 "outlet": "The Verge",
-"updated": "2026-12-02T20:27:55.336021+00:00"
+"updated": "2026-12-02T23:27:32.244551+00:00"
 },
 "261202p28": {
 "first_seen": "2026-12-02T17:28:29.207532+00:00",
@@ -4437,7 +4633,7 @@
 ],
 "original": "https://www.theinformation.com/articles/nvidias-desktop-chips-become-chinas-fallback-ai-training",
 "outlet": "The Information",
-"updated": "2026-12-02T20:27:55.336021+00:00"
+"updated": "2026-12-02T23:27:32.244551+00:00"
 },
 "261202p29": {
 "first_seen": "2026-12-02T17:28:29.207532+00:00",
@@ -4545,18 +4741,26 @@
 {
 "name": "The Independent",
 "url": "https://www.independent.co.uk/news/world/americas/us-politics/howard-lutnick-doj-subpoena-nvidia-china-b3095229.html"
+},
+{
+"name": "Crowdfund Insider",
+"url": "https://www.crowdfundinsider.com/2026/12/326913-secretary-of-commerce-howard-lutnick-reverses-decision-to-appear-before-senate-banking-committee-in-public-hearing-regarding-megaspeed-nvidia-relationship/"
+},
+{
+"name": "Unite.AI",
+"url": "https://www.unite.ai/warren-and-wyden-question-nvidias-singapore-revenue-disclosure/"
 }
 ],
 "original": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html",
 "outlet": "CNBC",
-"updated": "2026-12-02T20:27:55.336021+00:00"
+"updated": "2026-12-02T23:27:32.244551+00:00"
 },
 "261202p3": {
 "first_seen": "2026-12-02T08:28:09.023959+00:00",
 "more": [],
 "original": "https://asia.nikkei.com/business/technology/tech-asia/nvidia-s-ai-supply-chain-stretched-to-limit-by-latest-us-export-controls",
 "outlet": "Nikkei Asia",
-"updated": "2026-12-02T20:27:55.336021+00:00"
+"updated": "2026-12-02T23:27:32.244551+00:00"
 },
 "261202p30": {
 "first_seen": "2026-12-02T17:28:29.207532+00:00",
@@ -4600,11 +4804,31 @@
 {
 "name": "RuntimeWire",
 "url": "https://runtimewire.com/article/google-s-gemini-4-live-cuts-voice-latency-to-0-39-seconds-and-heads-for-its"
+},
+{
+"name": "Thurrott",
+"url": "https://www.thurrott.com/a-i/344437/google-releases-gemini-4-live-and-gemini-4-live-translate"
+},
+{
+"name": "XDA Developers",
+"url": "https://www.xda-developers.com/google-says-new-gemini-4-live-responds-to-voice-queries-over-3x-faster/"
+},
+{
+"name": "MobileSyrup",
+"url": "https://mobilesyrup.com/2026/12/02/google-introduces-gemini-4-live-and-faster-translation/"
+},
+{
+"name": "iPhone in Canada",
+"url": "https://www.iphoneincanada.ca/2026/12/02/google-translate-gemini-4-live-iphone/"
+},
+{
+"name": "iClarified",
+"url": "https://www.iclarified.com/104052/google-launches-gemini-4-live-with-faster-voice-responses-and-live-translation"
 }
 ],
 "original": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
 "outlet": "Google",
-"updated": "2026-12-02T20:27:55.336021+00:00"
+"updated": "2026-12-02T23:27:32.244551+00:00"
 },
 "261202p31": {
 "first_seen": "2026-12-02T20:27:55.336021+00:00",
@@ -4652,11 +4876,71 @@
 {
 "name": "The American Bazaar",
 "url": "https://americanbazaaronline.com/2026/12/02/amazon-announces-fresh-layoffs-as-company-hosts-major-event-493582/"
+},
+{
+"name": "Seattle Business Journal",
+"url": "https://www.bizjournals.com/seattle/news/2026/12/02/amazon-lays-off-hundreds-in-stores-human-resources.html?page=all"
+},
+{
+"name": "Wall Street Journal",
+"url": "https://www.wsj.com/tech/flock-safety-lays-off-28-of-its-staff-ac28611e"
+},
+{
+"name": "PCMag",
+"url": "https://www.pcmag.com/news/amid-surveillance-controversies-flock-safety-cuts-staff-by-28-percent"
+},
+{
+"name": "The Record",
+"url": "https://therecord.media/flock-safety-cameras-layoffs"
+},
+{
+"name": "Financial Times",
+"url": "https://www.ft.com/content/553962fe-db72-4c99-b730-83230d4e1d98"
+},
+{
+"name": "Atlanta Journal-Constitution",
+"url": "https://www.ajc.com/business/2026/12/flock-safety-layoffs/"
+},
+{
+"name": "Washington Post",
+"url": "https://www.washingtonpost.com/technology/2026/12/02/flock-safety-lay-off-28-percent-staff-after-most-challenging-year/?pwapi_token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWFzb24iOiJnaWZ0IiwibmJmIjoxNzk2MTg3NjAwLCJpc3MiOiJzdWJzY3JpcHRpb25zIiwiZXhwIjoxNzk3NTY5OTk5LCJpYXQiOjE3OTYxODc2MDAsImp0aSI6IjFkNTdlM2RlLTQyNzUtNDVhMy1hMjA3LWY1MGJkZDk1MzZkMyIsInVybCI6Imh0dHBzOi8vd3d3Lndhc2hpbmd0b25wb3N0LmNvbS90ZWNobm9sb2d5LzIwMjYvMTIvMDIvZmxvY2stc2FmZXR5LWxheS1vZmYtMjgtcGVyY2VudC1zdGFmZi1hZnRlci1tb3N0LWNoYWxsZW5naW5nLXllYXIvIn0.mlPyTvKU3OSY7qY53KNVT9IWX8A6t_51D4cl_oChNqM&itid=gfta"
+},
+{
+"name": "RedState",
+"url": "https://redstate.com/terichristoph/2026/12/02/flock-announces-huge-layoffs-n2210050"
+},
+{
+"name": "Washington Examiner",
+"url": "https://www.washingtonexaminer.com/news/business/4820747/flock-guts-staff-slower-growth/"
+},
+{
+"name": "Mashable",
+"url": "https://mashable.com/tech/flock-lays-off-hundreds-of-employees"
+},
+{
+"name": "ZeroHedge News",
+"url": "https://www.zerohedge.com/political/most-challenging-weve-faced-surveillance-giant-flock-lays-28-staff-cities-revolt"
+},
+{
+"name": "Newser",
+"url": "https://www.newser.com/story/400983/flock-cuts-28-of-staff-amid-misuse-controversies.html"
+},
+{
+"name": "The Hill",
+"url": "https://thehill.com/business/6254992-flock-safety-lays-off-staff/"
+},
+{
+"name": "WTOL-TV",
+"url": "https://www.wtol.com/article/news/nation-world/flock-layoffs-privacy-concerns/507-bebf8e2c-b36e-4190-a4a6-ad36c52dbf71"
+},
+{
+"name": "Atlanta Business Journal",
+"url": "https://www.bizjournals.com/atlanta/news/2026/12/02/flock-class-action-nationwide-negligence-lawsuit.html?page=all"
 }
 ],
 "original": "https://www.axios.com/2026/12/02/flock-safety-layoffs",
 "outlet": "Axios",
-"updated": "2026-12-02T20:27:55.336021+00:00"
+"updated": "2026-12-02T23:27:32.244551+00:00"
 },
 "261202p32": {
 "first_seen": "2026-12-02T20:27:55.336021+00:00",
@@ -4720,11 +5004,27 @@
 {
 "name": "The Hollywood Reporter",
 "url": "https://www.hollywoodreporter.com/business/digital/twitch-ceo-dan-clancy-out-livestream-platform-1236767561/"
+},
+{
+"name": "Tubefilter",
+"url": "https://www.tubefilter.com/2026/12/02/dan-clancy-leaving-twitch-ceo/"
+},
+{
+"name": "Mashable",
+"url": "https://mashable.com/tech/dan-clancy-steps-down-as-twitch-ceo-after-four-years"
+},
+{
+"name": "Inven Global",
+"url": "https://www.invenglobal.com/articles/29418/dan-clancy-to-step-down-as-twitch-ceo-after-nearly-four-years"
+},
+{
+"name": "CNBC",
+"url": "https://www.cnbc.com/2026/12/02/amazons-twitch-ceo-to-step-down-from-livestreamer.html"
 }
 ],
 "original": "https://kotaku.com/dan-clancy-steps-down-as-twitch-ceo-2001002686",
 "outlet": "Kotaku",
-"updated": "2026-12-02T20:27:55.336021+00:00"
+"updated": "2026-12-02T23:27:32.244551+00:00"
 },
 "261202p33": {
 "first_seen": "2026-12-02T20:27:55.336021+00:00",
@@ -4756,11 +5056,35 @@
 {
 "name": "Bitcoin Magazine",
 "url": "https://bitcoinmagazine.com/news/white-house-nsa-ai-cryptography-not-threat"
+},
+{
+"name": "The Information",
+"url": "https://www.theinformation.com/briefings/nsa-advises-immediate-switch-post-quantum-cryptography-ai-findings"
+},
+{
+"name": "Decrypt",
+"url": "https://decrypt.co/384450/nsa-urges-post-quantum-cryptography-ai-discoveries"
+},
+{
+"name": "Washington Post",
+"url": "https://www.washingtonpost.com/opinions/2026/12/02/ai-cryptographic-breakthroughs-prompt-nsa-quantum-warning/"
+},
+{
+"name": "Channel NewsAsia",
+"url": "https://www.channelnewsasia.com/business/nsa-says-recent-discoveries-ai-firms-pose-significant-threat-encryption-6599881"
+},
+{
+"name": "Cointelegraph",
+"url": "https://cointelegraph.com/news/nsa-shift-quantum-resistant-security-ai-breakthroughs"
+},
+{
+"name": "CNBC",
+"url": "https://www.cnbc.com/2026/12/02/nsa-post-quantum-cryptography-ai-risk.html"
 }
 ],
 "original": "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance",
 "outlet": "The Record",
-"updated": "2026-12-02T20:27:55.336021+00:00"
+"updated": "2026-12-02T23:27:32.244551+00:00"
 },
 "261202p34": {
 "first_seen": "2026-12-02T20:27:55.336021+00:00",
@@ -4792,11 +5116,35 @@
 {
 "name": "Security Boulevard",
 "url": "https://securityboulevard.com/2026/12/before-q-day-the-cybersecurity-leaders-turning-quantum-risk-into-preparation/"
+},
+{
+"name": "Filippo Valsorda",
+"url": "https://words.filippo.io/nsa-advisory/"
+},
+{
+"name": "National Cyber Security Centre",
+"url": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography"
+},
+{
+"name": "Gizmodo",
+"url": "https://gizmodo.com/nsa-urges-immediate-encryption-upgrades-following-discoveries-by-ai-companies-2000848325"
+},
+{
+"name": "CyberScoop",
+"url": "https://cyberscoop.com/nsa-post-quantum-cryptography-advisory/"
+},
+{
+"name": "Breaking Defense",
+"url": "https://breakingdefense.com/2026/12/nsa-urges-immediate-shift-to-post-quantum-encryption-for-national-security-systems/"
+},
+{
+"name": "Digital Trends",
+"url": "https://www.digitaltrends.com/computing/nsa-calls-for-quantum-resistant-encryption/"
 }
 ],
 "original": "https://www.nextgov.com/cybersecurity/2026/12/nsa-urges-faster-shift-quantum-resistant-encryption-national-security-systems/417516/",
 "outlet": "Nextgov/FCW",
-"updated": "2026-12-02T20:27:55.336021+00:00"
+"updated": "2026-12-02T23:27:32.244551+00:00"
 },
 "261202p35": {
 "first_seen": "2026-12-02T20:27:55.336021+00:00",
@@ -4804,11 +5152,235 @@
 {
 "name": "RuntimeWire",
 "url": "https://runtimewire.com/article/meta-nears-deal-for-375-mw-of-google-tpus-from-blackstone-backed-crux-ai"
+},
+{
+"name": "DigitalToday",
+"url": "https://www.digitaltoday.co.kr/en/view/134169/meta-nears-large-scale-adoption-of-google-ai-tpu-chips"
 }
 ],
-"original": "https://www.bloomberg.com/news/articles/2026-12-02/meta-nears-deal-to-lease-ai-chips-from-google-blackstone-venture",
+"original": "https://www.bloomberg.com/news/articles/2026-12-02/meta-nears-deal-to-lease-ai-chips-from-google-blackstone-venture?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjIzODg0NywiZXhwIjoxNzk2ODQzNjQ3LCJhcnRpY2xlSWQiOiJUUEY5T01LSzNOWTgwMCIsImJjb25uZWN0SWQiOiJEQ0FGMjNFM0YyMkE0Qzk5OTM0RUMyRDEwNkM0ODc0NyJ9.3AhxERVYqP0-QEuZUykWJ5j8SFooDcVzIPKk6kljsUs",
 "outlet": "Bloomberg",
-"updated": "2026-12-02T20:27:55.336021+00:00"
+"updated": "2026-12-02T23:27:32.244551+00:00"
+},
+"261202p36": {
+"first_seen": "2026-12-02T23:27:32.244551+00:00",
+"more": [
+{
+"name": "TechCrunch",
+"url": "https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/"
+},
+{
+"name": "The Verge",
+"url": "https://www.theverge.com/tech/1049165/iphone-duo-hinge-issues-repairs"
+},
+{
+"name": "Reuters",
+"url": "https://www.reuters.com/business/retail-consumer/apple-retail-stores-face-iphone-duo-parts-shortages-bloomberg-news-reports-2026-12-02/"
+},
+{
+"name": "MacRumors",
+"url": "https://www.macrumors.com/2026/12/02/iphone-duo-repair-parts-shortage/"
+},
+{
+"name": "9to5Mac",
+"url": "https://9to5mac.com/2026/12/02/iphone-duo-repairs-shortages-cracked-screens/"
+},
+{
+"name": "AppleInsider",
+"url": "https://appleinsider.com/articles/26/12/02/iphone-duo-display-shortages-are-expected-likely-not-related-to-display-cracking"
+},
+{
+"name": "PhoneArena",
+"url": "https://www.phonearena.com/news/apple-is-swapping-cracked-iphone-duos-again-as-repair-parts-run-short_id185320"
+},
+{
+"name": "ZDNET",
+"url": "https://www.zdnet.com/tech/iphone-duo-outsell-samsung-galaxy/"
+},
+{
+"name": "iThinkDifferent",
+"url": "https://www.ithinkdiff.com/iphone-duo-screen-shortage-apple-stores/"
+},
+{
+"name": "iPhone in Canada",
+"url": "https://www.iphoneincanada.ca/2026/12/02/iphone-duo-screen-repair-parts-shortage/"
+},
+{
+"name": "TWiT.tv",
+"url": "https://twit.tv/posts/tech/iphone-duos-screen-cracking-issue-real-concern"
+},
+{
+"name": "TechRepublic",
+"url": "https://www.techrepublic.com/article/news-is-iphone-duo-worth-1999/"
+}
+],
+"original": "https://www.bloomberg.com/news/articles/2026-12-02/apple-faces-shortages-of-iphone-duo-screens-and-other-repair-parts-amid-cracks?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjI0MzI2MiwiZXhwIjoxNzk2ODQ4MDYyLCJhcnRpY2xlSWQiOiJUUEZJWEFLSzNOWUQwMCIsImJjb25uZWN0SWQiOiJDNEVEQ0FFMUZBMDU0MEJFQTI0QTlGMjExQzFFOTA4MCJ9.LsrXF_VbLEI92TfGIIxjU9tp5jMI1HZsL3t1cQ_QAs0",
+"outlet": "Bloomberg",
+"updated": "2026-12-02T23:27:32.244551+00:00"
+},
+"261202p37": {
+"first_seen": "2026-12-02T23:27:32.244551+00:00",
+"more": [
+{
+"name": "Google",
+"url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/columbia-county-georgia/"
+},
+{
+"name": "Bloomberg",
+"url": "https://www.bloomberg.com/news/articles/2026-12-02/google-plans-17-billion-investment-in-new-georgia-data-center"
+}
+],
+"original": "https://www.reuters.com/technology/google-invest-17-billion-new-data-center-campus-georgia-2026-12-02/",
+"outlet": "Reuters",
+"updated": "2026-12-02T23:27:32.244551+00:00"
+},
+"261202p38": {
+"first_seen": "2026-12-02T23:27:32.244551+00:00",
+"more": [
+{
+"name": "Ars Technica",
+"url": "https://arstechnica.com/tech-policy/2026/12/court-forces-kalshi-to-stop-offering-underage-sports-gambling-in-new-york/"
+},
+{
+"name": "The Hill",
+"url": "https://thehill.com/policy/technology/6255067-california-sues-kalshi-gambling/"
+},
+{
+"name": "ESPN",
+"url": "https://www.espn.com/sports-betting/story/_/id/50665779/california-sues-kalshi-illegal-sports-gambling-platform"
+},
+{
+"name": "The Block",
+"url": "https://www.theblock.co/news/regulation/2026-12-02-california-ag-sues-kalshi-accusing-prediction-market-putting-casino-inside-consumers-pockets-449540"
+},
+{
+"name": "Engadget",
+"url": "https://www.engadget.com/2334163/new-york-wins-court-order-blocking-kalshi-for-users-under-21/"
+},
+{
+"name": "CoinDesk",
+"url": "https://www.coindesk.com/policy/2026/12/02/california-calls-out-kalshi-as-illegal-gambling-operation-in-latest-state-lawsuit"
+},
+{
+"name": "State of California",
+"url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-files-lawsuit-against-kalshi-operating-illegal-sports"
+},
+{
+"name": "Bloomberg",
+"url": "https://www.bloomberg.com/news/articles/2026-12-02/california-sues-kalshi-over-sports-gambling-state-ag-bonta-says"
+},
+{
+"name": "The Guardian",
+"url": "https://www.theguardian.com/us-news/2026/dec/02/california-sues-kalshi-gambling"
+},
+{
+"name": "RuntimeWire",
+"url": "https://runtimewire.com/article/california-sues-kalshi-sports-contracts-illegal-gambling"
+},
+{
+"name": "Politico",
+"url": "https://www.politico.com/newsletters/california-playbook-pm/2026/12/02/bonta-kalshi-sports-betting-01189730"
+},
+{
+"name": "The Athletic",
+"url": "https://www.nytimes.com/athletic/7831701/2026/12/02/california-kalshi-lawsuit-sports-betting-prediction-markets/"
+},
+{
+"name": "Inc",
+"url": "https://www.inc.com/moses-jeanfrancois/states-keep-suing-kalshi-sports-betting-california-wants-shut-down/91446029"
+},
+{
+"name": "CBS News",
+"url": "https://www.cbsnews.com/sacramento/news/california-sues-kalshi-illegal-sports-betting/"
+},
+{
+"name": "KTLA",
+"url": "https://ktla.com/news/california/california-sues-popular-betting-app-alleging-illegal-sports-gambling-operation-report/"
+},
+{
+"name": "Front Office Sports",
+"url": "https://frontofficesports.com/article/california-sues-kalshi-for-running-an-illegal-sportsbook/"
+},
+{
+"name": "Yahoo Finance",
+"url": "https://finance.yahoo.com/markets/options/articles/california-sues-kalshi-running-illegal-205012681.html"
+},
+{
+"name": "Governor Kathy Hochul",
+"url": "https://www.governor.ny.gov/news/governor-hochul-and-attorney-general-james-secure-court-order-banning-kalshi-offering-sports"
+},
+{
+"name": "New York Post",
+"url": "https://nypost.com/2026/12/02/business/kalshi-slapped-with-temporary-ban-on-under-21-sports-betting-in-new-york-state/"
+},
+{
+"name": "NBC Los Angeles",
+"url": "https://www.nbclosangeles.com/news/local/california-lawsuit-kalshi/3977591/"
+},
+{
+"name": "New York Post",
+"url": "https://nypost.com/2026/12/02/sports/california-ag-rob-bonta-announces-hes-suing-kalshi/"
+},
+{
+"name": "Barron's Online",
+"url": "https://www.barrons.com/articles/kalshi-sports-prediction-markets-new-york-931ec791"
+},
+{
+"name": "Courthouse News Service",
+"url": "https://courthousenews.com/california-goes-all-in-with-sports-betting-lawsuit-against-kalshi/"
+},
+{
+"name": "AM New York",
+"url": "https://www.amny.com/news/new-yorkers-under-21-barred-kalshi/"
+},
+{
+"name": "Politico",
+"url": "https://www.politico.com/news/2026/12/02/california-ag-bonta-sues-kalshi-01188769"
+},
+{
+"name": "New York Times",
+"url": "https://www.nytimes.com/2026/12/02/business/kalshi-sports-betting-new-york.html"
+},
+{
+"name": "Los Angeles Times",
+"url": "https://www.latimes.com/business/story/2026-12-02/california-sues-kalshi-alleging-it-operates-illegal-sports-gambling-platform"
+},
+{
+"name": "Bloomberg Law",
+"url": "https://news.bloomberglaw.com/tech-and-telecom-law/california-sues-kalshi-over-sports-gambling-state-ag-bonta-says"
+}
+],
+"original": "https://www.reuters.com/legal/government/california-sues-kalshi-over-alleged-sports-gambling-2026-12-02/",
+"outlet": "Reuters",
+"updated": "2026-12-02T23:27:32.244551+00:00"
+},
+"261202p39": {
+"first_seen": "2026-12-02T23:27:32.244551+00:00",
+"more": [
+{
+"name": "CNBC",
+"url": "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html"
+},
+{
+"name": "Reuters",
+"url": "https://www.reuters.com/business/salesforce-shares-slide-weaker-than-expected-revenue-forecast-2026-12-02/"
+},
+{
+"name": "Seeking Alpha",
+"url": "https://seekingalpha.com/news/4678764-salesforce-sinks-as-q4-guidance-falls-short-of-estimates"
+},
+{
+"name": "Salesforce",
+"url": "https://investor.salesforce.com/news/news-details/2026/Salesforce-Delivers-Record-Third-Quarter-Fiscal-2027-Results/default.aspx"
+},
+{
+"name": "Yahoo Finance",
+"url": "https://finance.yahoo.com/markets/article/salesforce-stock-falls-sharply-after-q4-revenue-profit-guidance-miss-estimates-211629593.html"
+}
+],
+"original": "https://www.bloomberg.com/news/articles/2026-12-02/salesforce-gives-outlook-that-misses-estimates-fueling-malaise",
+"outlet": "Bloomberg",
+"updated": "2026-12-02T23:27:32.244551+00:00"
 },
 "261202p4": {
 "first_seen": "2026-12-02T08:28:09.023959+00:00",
@@ -4824,7 +5396,67 @@
 ],
 "original": "https://www.fastcompany.com/91632385/waymo-headaches-new-documents-glitches-san-francisco-austin-phoenix-onion-city-alphabet",
 "outlet": "Fast Company",
-"updated": "2026-12-02T20:27:55.336021+00:00"
+"updated": "2026-12-02T23:27:32.244551+00:00"
+},
+"261202p40": {
+"first_seen": "2026-12-02T23:27:32.244551+00:00",
+"more": [
+{
+"name": "Seeking Alpha",
+"url": "https://seekingalpha.com/news/4678925-databricks-in-talks-for-funding-round-at-232b-valuation---bloomberg"
+},
+{
+"name": "RuntimeWire",
+"url": "https://runtimewire.com/article/databricks-talks-232-billion-valuation-tpg"
+}
+],
+"original": "https://www.bloomberg.com/news/articles/2026-12-02/databricks-in-talks-for-232-billion-value-with-new-funding",
+"outlet": "Bloomberg",
+"updated": "2026-12-02T23:27:32.244551+00:00"
+},
+"261202p41": {
+"first_seen": "2026-12-02T23:27:32.244551+00:00",
+"more": [
+{
+"name": "Barron's Online",
+"url": "https://www.barrons.com/articles/snowflake-earnings-stock-price-69f87eef"
+},
+{
+"name": "Investor's Business Daily",
+"url": "https://www.investors.com/news/technology/snowflake-stock-earnings-snow-q32026/"
+},
+{
+"name": "Bloomberg",
+"url": "https://www.bloomberg.com/news/articles/2026-12-02/snowflake-gains-on-outlook-for-sales-greater-ai-product-use"
+},
+{
+"name": "CNBC",
+"url": "https://www.cnbc.com/2026/12/02/snowflake-snow-q3-earnings-report-2027.html"
+},
+{
+"name": "Seeking Alpha",
+"url": "https://seekingalpha.com/news/4678779-snowflake-surges-as-q3-revenue-jumps-43"
+},
+{
+"name": "Wall Street Journal",
+"url": "https://www.wsj.com/business/earnings/snowflake-raises-full-year-view-as-ai-demand-boosts-revenue-0c6474bc"
+},
+{
+"name": "Dow Jones Newswires",
+"url": "https://www.morningstar.com/news/marketwatch/20261202172/snowflakes-stock-pops-as-blowout-sales-forecast-outweighs-earnings-miss"
+},
+{
+"name": "Snowflake",
+"url": "https://investors.snowflake.com/news/news-details/2026/Snowflake-Reports-Financial-Results-for-the-Third-Quarter-of-Fiscal-2027/default.aspx"
+},
+{
+"name": "Yahoo Finance",
+"url": "https://finance.yahoo.com/markets/article/snowflake-stock-soars-on-solid-q3-revenue-expanded-microsoft-deal-220011428.html"
+}
+],
+"original": "https://www.reuters.com/technology/snowflake-expands-microsoft-azure-deal-names-new-cfo-2026-12-02/",
+"outlet": "Reuters",
+"updated": "2026-12-02T23:27:32.244551+00:00"
 },
 "261202p5": {
 "first_seen": "2026-12-02T11:28:17.362645+00:00",
@@ -4848,11 +5480,19 @@
 {
 "name": "RuntimeWire",
 "url": "https://runtimewire.com/article/agents-barely-bought-anything-over-black-friday"
+},
+{
+"name": "The Aisle",
+"url": "https://www.readtheaisle.com/p/how-muse-and-instinct-helped-kill-an-ai-grocery-startup-without-even-trying"
+},
+{
+"name": "Gazetteer SF",
+"url": "https://sf.gazetteer.co/thanks-to-ai-assistants-the-internet-is-starting-to-look-like-complete-anarchy"
 }
 ],
 "original": "https://www.nytimes.com/2026/12/01/technology/ai-agents-black-friday.html?unlocked_article_code=1.UlE.lCxz.NOVlqnlA8gr5&smid=url-share",
 "outlet": "New York Times",
-"updated": "2026-12-02T20:27:55.336021+00:00"
+"updated": "2026-12-02T23:27:32.244551+00:00"
 },
 "261202p6": {
 "first_seen": "2026-12-02T11:28:17.362645+00:00",
@@ -5020,11 +5660,43 @@
 {
 "name": "The Moderate Voice",
 "url": "https://themoderatevoice.com/the-nvidia-debacle/"
+},
+{
+"name": "The Hill",
+"url": "https://thehill.com/policy/technology/6255293-nvida-ceo-house-testimony/"
+},
+{
+"name": "SiliconANGLE",
+"url": "https://siliconangle.com/2026/12/02/jensen-huang-acknowledges-some-nvidia-chips-were-diverted-to-china/"
+},
+{
+"name": "Barron's Online",
+"url": "https://www.barrons.com/articles/nvidia-jensen-huang-senate-hearing-ceo-testimony-7448034f"
+},
+{
+"name": "Associated Press",
+"url": "https://www.pbs.org/newshour/politics/watch-live-nvidias-jensen-huang-expected-to-testify-in-senate-hearing-after-alleged-spy-affair"
+},
+{
+"name": "SFist",
+"url": "https://sfist.com/2026/12/02/nvidia-subpoenaed-by-doj-as-part-of-china-investigation/"
+},
+{
+"name": "Seoul Economic Daily",
+"url": "https://en.sedaily.com/world/2026/12/03/nvidia-falls-3-percent-on-jensen-huang-hearing-dow-rises"
+},
+{
+"name": "Reuters",
+"url": "https://www.aljazeera.com/economy/2026/12/2/nvidia-ceo-back-on-us-capitol-hill-as-companys-top-lawyer-is-questioned"
+},
+{
+"name": "Blaze Media",
+"url": "https://www.theblaze.com/tech/nvidia-closed-door-hearing"
 }
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-01/nvidia-s-jensen-huang-arrives-on-capitol-hill-for-questioning",
 "outlet": "Bloomberg",
-"updated": "2026-12-02T20:27:55.336021+00:00"
+"updated": "2026-12-02T23:27:32.244551+00:00"
 },
 "261202p7": {
 "first_seen": "2026-12-02T11:28:17.362645+00:00",
@@ -5084,14 +5756,14 @@
 ],
 "original": "https://www.reuters.com/business/retail-consumer/apple-wins-appeal-against-502-million-lump-sum-uk-patent-dispute-with-optis-2026-12-02/",
 "outlet": "Reuters",
-"updated": "2026-12-02T20:27:55.336021+00:00"
+"updated": "2026-12-02T23:27:32.244551+00:00"
 },
 "261202p8": {
 "first_seen": "2026-12-02T11:28:17.362645+00:00",
 "more": [],
 "original": "https://www.theinformation.com/articles/drone-startup-chaos-industries-talks-8-25-billion-valuation",
 "outlet": "The Information",
-"updated": "2026-12-02T20:27:55.336021+00:00"
+"updated": "2026-12-02T23:27:32.244551+00:00"
 },
 "261202p9": {
 "first_seen": "2026-12-02T14:27:54.436654+00:00",
@@ -5111,6 +5783,6 @@
 ],
 "original": "https://www.bbc.com/news/articles/c6wy0pe2g1jdo",
 "outlet": "BBC",
-"updated": "2026-12-02T20:27:55.336021+00:00"
+"updated": "2026-12-02T23:27:32.244551+00:00"
 }
 }

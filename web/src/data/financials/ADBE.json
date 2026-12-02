@@ -1,0 +1,1393 @@
+{
+ "ticker": "ADBE",
+ "cik": 796343,
+ "name": "ADOBE INC.",
+ "fiscal_year_end_month": 11,
+ "fetched": "2026-12-02T23:32:58+00:00",
+ "filings_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000796343&type=10-&dateb=&owner=include&count=40",
+ "latest_report": {
+  "form": "10-Q",
+  "filed": "2026-09-22",
+  "period": "2026-08-28"
+ },
+ "earnings_release_pending": null,
+ "metrics": {
+  "revenue": {
+   "label": "매출",
+   "unit": "USD",
+   "concepts": [
+    "Revenues"
+   ],
+   "quarters": [
+    {
+     "start": "2023-09-02",
+     "end": "2023-12-01",
+     "value": 5048000000,
+     "form": "10-K",
+     "filed": "2026-01-15",
+     "accn": "0000796343-26-000003",
+     "derived": true,
+     "concept": "Revenues",
+     "fy": 2023,
+     "fq": 4
+    },
+    {
+     "start": "2023-12-02",
+     "end": "2024-03-01",
+     "value": 5182000000,
+     "form": "10-Q",
+     "filed": "2025-03-26",
+     "accn": "0000796343-25-000059",
+     "derived": false,
+     "concept": "Revenues",
+     "fy": 2024,
+     "fq": 1
+    },
+    {
+     "start": "2024-03-02",
+     "end": "2024-05-31",
+     "value": 5309000000,
+     "form": "10-Q",
+     "filed": "2025-06-25",
+     "accn": "0000796343-25-000073",
+     "derived": false,
+     "concept": "Revenues",
+     "fy": 2024,
+     "fq": 2
+    },
+    {
+     "start": "2024-06-01",
+     "end": "2024-08-30",
+     "value": 5408000000,
+     "form": "10-Q",
+     "filed": "2025-09-24",
+     "accn": "0000796343-25-000107",
+     "derived": false,
+     "concept": "Revenues",
+     "fy": 2024,
+     "fq": 3
+    },
+    {
+     "start": "2024-08-31",
+     "end": "2024-11-29",
+     "value": 5606000000,
+     "form": "10-K",
+     "filed": "2026-01-15",
+     "accn": "0000796343-26-000003",
+     "derived": true,
+     "concept": "Revenues",
+     "fy": 2024,
+     "fq": 4
+    },
+    {
+     "start": "2024-11-30",
+     "end": "2025-02-28",
+     "value": 5714000000,
+     "form": "10-Q",
+     "filed": "2026-03-25",
+     "accn": "0000796343-26-000056",
+     "derived": false,
+     "concept": "Revenues",
+     "fy": 2025,
+     "fq": 1
+    },
+    {
+     "start": "2025-03-01",
+     "end": "2025-05-30",
+     "value": 5873000000,
+     "form": "10-Q",
+     "filed": "2026-06-15",
+     "accn": "0000796343-26-000112",
+     "derived": false,
+     "concept": "Revenues",
+     "fy": 2025,
+     "fq": 2
+    },
+    {
+     "start": "2025-05-31",
+     "end": "2025-08-29",
+     "value": 5988000000,
+     "form": "10-Q",
+     "filed": "2026-09-22",
+     "accn": "0000796343-26-000156",
+     "derived": false,
+     "concept": "Revenues",
+     "fy": 2025,
+     "fq": 3
+    },
+    {
+     "start": "2025-08-30",
+     "end": "2025-11-28",
+     "value": 6194000000,
+     "form": "10-K",
+     "filed": "2026-01-15",
+     "accn": "0000796343-26-000003",
+     "derived": true,
+     "concept": "Revenues",
+     "fy": 2025,
+     "fq": 4
+    },
+    {
+     "start": "2025-11-29",
+     "end": "2026-02-27",
+     "value": 6398000000,
+     "form": "10-Q",
+     "filed": "2026-03-25",
+     "accn": "0000796343-26-000056",
+     "derived": false,
+     "concept": "Revenues",
+     "fy": 2026,
+     "fq": 1
+    },
+    {
+     "start": "2026-02-28",
+     "end": "2026-05-29",
+     "value": 6618000000,
+     "form": "10-Q",
+     "filed": "2026-06-15",
+     "accn": "0000796343-26-000112",
+     "derived": false,
+     "concept": "Revenues",
+     "fy": 2026,
+     "fq": 2
+    },
+    {
+     "start": "2026-05-30",
+     "end": "2026-08-28",
+     "value": 6760000000,
+     "form": "10-Q",
+     "filed": "2026-09-22",
+     "accn": "0000796343-26-000156",
+     "derived": false,
+     "concept": "Revenues",
+     "fy": 2026,
+     "fq": 3
+    }
+   ]
+  },
+  "cost_of_revenue": {
+   "label": "매출원가",
+   "unit": "USD",
+   "concepts": [
+    "CostOfRevenue"
+   ],
+   "quarters": [
+    {
+     "start": "2023-09-02",
+     "end": "2023-12-01",
+     "value": 634000000,
+     "form": "10-K",
+     "filed": "2026-01-15",
+     "accn": "0000796343-26-000003",
+     "derived": true,
+     "concept": "CostOfRevenue",
+     "fy": 2023,
+     "fq": 4
+    },
+    {
+     "start": "2023-12-02",
+     "end": "2024-03-01",
+     "value": 590000000,
+     "form": "10-Q",
+     "filed": "2025-03-26",
+     "accn": "0000796343-25-000059",
+     "derived": false,
+     "concept": "CostOfRevenue",
+     "fy": 2024,
+     "fq": 1
+    },
+    {
+     "start": "2024-03-02",
+     "end": "2024-05-31",
+     "value": 598000000,
+     "form": "10-Q",
+     "filed": "2025-06-25",
+     "accn": "0000796343-25-000073",
+     "derived": false,
+     "concept": "CostOfRevenue",
+     "fy": 2024,
+     "fq": 2
+    },
+    {
+     "start": "2024-06-01",
+     "end": "2024-08-30",
+     "value": 554000000,
+     "form": "10-Q",
+     "filed": "2025-09-24",
+     "accn": "0000796343-25-000107",
+     "derived": false,
+     "concept": "CostOfRevenue",
+     "fy": 2024,
+     "fq": 3
+    },
+    {
+     "start": "2024-08-31",
+     "end": "2024-11-29",
+     "value": 616000000,
+     "form": "10-K",
+     "filed": "2026-01-15",
+     "accn": "0000796343-26-000003",
+     "derived": true,
+     "concept": "CostOfRevenue",
+     "fy": 2024,
+     "fq": 4
+    },
+    {
+     "start": "2024-11-30",
+     "end": "2025-02-28",
+     "value": 622000000,
+     "form": "10-Q",
+     "filed": "2026-03-25",
+     "accn": "0000796343-26-000056",
+     "derived": false,
+     "concept": "CostOfRevenue",
+     "fy": 2025,
+     "fq": 1
+    },
+    {
+     "start": "2025-03-01",
+     "end": "2025-05-30",
+     "value": 638000000,
+     "form": "10-Q",
+     "filed": "2026-06-15",
+     "accn": "0000796343-26-000112",
+     "derived": false,
+     "concept": "CostOfRevenue",
+     "fy": 2025,
+     "fq": 2
+    },
+    {
+     "start": "2025-05-31",
+     "end": "2025-08-29",
+     "value": 642000000,
+     "form": "10-Q",
+     "filed": "2026-09-22",
+     "accn": "0000796343-26-000156",
+     "derived": false,
+     "concept": "CostOfRevenue",
+     "fy": 2025,
+     "fq": 3
+    },
+    {
+     "start": "2025-08-30",
+     "end": "2025-11-28",
+     "value": 649000000,
+     "form": "10-K",
+     "filed": "2026-01-15",
+     "accn": "0000796343-26-000003",
+     "derived": true,
+     "concept": "CostOfRevenue",
+     "fy": 2025,
+     "fq": 4
+    },
+    {
+     "start": "2025-11-29",
+     "end": "2026-02-27",
+     "value": 664000000,
+     "form": "10-Q",
+     "filed": "2026-03-25",
+     "accn": "0000796343-26-000056",
+     "derived": false,
+     "concept": "CostOfRevenue",
+     "fy": 2026,
+     "fq": 1
+    },
+    {
+     "start": "2026-02-28",
+     "end": "2026-05-29",
+     "value": 715000000,
+     "form": "10-Q",
+     "filed": "2026-06-15",
+     "accn": "0000796343-26-000112",
+     "derived": false,
+     "concept": "CostOfRevenue",
+     "fy": 2026,
+     "fq": 2
+    },
+    {
+     "start": "2026-05-30",
+     "end": "2026-08-28",
+     "value": 763000000,
+     "form": "10-Q",
+     "filed": "2026-09-22",
+     "accn": "0000796343-26-000156",
+     "derived": false,
+     "concept": "CostOfRevenue",
+     "fy": 2026,
+     "fq": 3
+    }
+   ]
+  },
+  "gross_profit": {
+   "label": "매출총이익",
+   "unit": "USD",
+   "concepts": [
+    "GrossProfit"
+   ],
+   "quarters": [
+    {
+     "start": "2023-09-02",
+     "end": "2023-12-01",
+     "value": 4414000000,
+     "form": "10-K",
+     "filed": "2026-01-15",
+     "accn": "0000796343-26-000003",
+     "derived": true,
+     "concept": "GrossProfit",
+     "fy": 2023,
+     "fq": 4
+    },
+    {
+     "start": "2023-12-02",
+     "end": "2024-03-01",
+     "value": 4592000000,
+     "form": "10-Q",
+     "filed": "2025-03-26",
+     "accn": "0000796343-25-000059",
+     "derived": false,
+     "concept": "GrossProfit",
+     "fy": 2024,
+     "fq": 1
+    },
+    {
+     "start": "2024-03-02",
+     "end": "2024-05-31",
+     "value": 4711000000,
+     "form": "10-Q",
+     "filed": "2025-06-25",
+     "accn": "0000796343-25-000073",
+     "derived": false,
+     "concept": "GrossProfit",
+     "fy": 2024,
+     "fq": 2
+    },
+    {
+     "start": "2024-06-01",
+     "end": "2024-08-30",
+     "value": 4854000000,
+     "form": "10-Q",
+     "filed": "2025-09-24",
+     "accn": "0000796343-25-000107",
+     "derived": false,
+     "concept": "GrossProfit",
+     "fy": 2024,
+     "fq": 3
+    },
+    {
+     "start": "2024-08-31",
+     "end": "2024-11-29",
+     "value": 4990000000,
+     "form": "10-K",
+     "filed": "2026-01-15",
+     "accn": "0000796343-26-000003",
+     "derived": true,
+     "concept": "GrossProfit",
+     "fy": 2024,
+     "fq": 4
+    },
+    {
+     "start": "2024-11-30",
+     "end": "2025-02-28",
+     "value": 5092000000,
+     "form": "10-Q",
+     "filed": "2026-03-25",
+     "accn": "0000796343-26-000056",
+     "derived": false,
+     "concept": "GrossProfit",
+     "fy": 2025,
+     "fq": 1
+    },
+    {
+     "start": "2025-03-01",
+     "end": "2025-05-30",
+     "value": 5235000000,
+     "form": "10-Q",
+     "filed": "2026-06-15",
+     "accn": "0000796343-26-000112",
+     "derived": false,
+     "concept": "GrossProfit",
+     "fy": 2025,
+     "fq": 2
+    },
+    {
+     "start": "2025-05-31",
+     "end": "2025-08-29",
+     "value": 5346000000,
+     "form": "10-Q",
+     "filed": "2026-09-22",
+     "accn": "0000796343-26-000156",
+     "derived": false,
+     "concept": "GrossProfit",
+     "fy": 2025,
+     "fq": 3
+    },
+    {
+     "start": "2025-08-30",
+     "end": "2025-11-28",
+     "value": 5545000000,
+     "form": "10-K",
+     "filed": "2026-01-15",
+     "accn": "0000796343-26-000003",
+     "derived": true,
+     "concept": "GrossProfit",
+     "fy": 2025,
+     "fq": 4
+    },
+    {
+     "start": "2025-11-29",
+     "end": "2026-02-27",
+     "value": 5734000000,
+     "form": "10-Q",
+     "filed": "2026-03-25",
+     "accn": "0000796343-26-000056",
+     "derived": false,
+     "concept": "GrossProfit",
+     "fy": 2026,
+     "fq": 1
+    },
+    {
+     "start": "2026-02-28",
+     "end": "2026-05-29",
+     "value": 5903000000,
+     "form": "10-Q",
+     "filed": "2026-06-15",
+     "accn": "0000796343-26-000112",
+     "derived": false,
+     "concept": "GrossProfit",
+     "fy": 2026,
+     "fq": 2
+    },
+    {
+     "start": "2026-05-30",
+     "end": "2026-08-28",
+     "value": 5997000000,
+     "form": "10-Q",
+     "filed": "2026-09-22",
+     "accn": "0000796343-26-000156",
+     "derived": false,
+     "concept": "GrossProfit",
+     "fy": 2026,
+     "fq": 3
+    }
+   ]
+  },
+  "operating_income": {
+   "label": "영업이익",
+   "unit": "USD",
+   "concepts": [
+    "OperatingIncomeLoss"
+   ],
+   "quarters": [
+    {
+     "start": "2023-09-02",
+     "end": "2023-12-01",
+     "value": 1743000000,
+     "form": "10-K",
+     "filed": "2026-01-15",
+     "accn": "0000796343-26-000003",
+     "derived": true,
+     "concept": "OperatingIncomeLoss",
+     "fy": 2023,
+     "fq": 4
+    },
+    {
+     "start": "2023-12-02",
+     "end": "2024-03-01",
+     "value": 907000000,
+     "form": "10-Q",
+     "filed": "2025-03-26",
+     "accn": "0000796343-25-000059",
+     "derived": false,
+     "concept": "OperatingIncomeLoss",
+     "fy": 2024,
+     "fq": 1
+    },
+    {
+     "start": "2024-03-02",
+     "end": "2024-05-31",
+     "value": 1885000000,
+     "form": "10-Q",
+     "filed": "2025-06-25",
+     "accn": "0000796343-25-000073",
+     "derived": false,
+     "concept": "OperatingIncomeLoss",
+     "fy": 2024,
+     "fq": 2
+    },
+    {
+     "start": "2024-06-01",
+     "end": "2024-08-30",
+     "value": 1992000000,
+     "form": "10-Q",
+     "filed": "2025-09-24",
+     "accn": "0000796343-25-000107",
+     "derived": false,
+     "concept": "OperatingIncomeLoss",
+     "fy": 2024,
+     "fq": 3
+    },
+    {
+     "start": "2024-08-31",
+     "end": "2024-11-29",
+     "value": 1957000000,
+     "form": "10-K",
+     "filed": "2026-01-15",
+     "accn": "0000796343-26-000003",
+     "derived": true,
+     "concept": "OperatingIncomeLoss",
+     "fy": 2024,
+     "fq": 4
+    },
+    {
+     "start": "2024-11-30",
+     "end": "2025-02-28",
+     "value": 2163000000,
+     "form": "10-Q",
+     "filed": "2026-03-25",
+     "accn": "0000796343-26-000056",
+     "derived": false,
+     "concept": "OperatingIncomeLoss",
+     "fy": 2025,
+     "fq": 1
+    },
+    {
+     "start": "2025-03-01",
+     "end": "2025-05-30",
+     "value": 2109000000,
+     "form": "10-Q",
+     "filed": "2026-06-15",
+     "accn": "0000796343-26-000112",
+     "derived": false,
+     "concept": "OperatingIncomeLoss",
+     "fy": 2025,
+     "fq": 2
+    },
+    {
+     "start": "2025-05-31",
+     "end": "2025-08-29",
+     "value": 2173000000,
+     "form": "10-Q",
+     "filed": "2026-09-22",
+     "accn": "0000796343-26-000156",
+     "derived": false,
+     "concept": "OperatingIncomeLoss",
+     "fy": 2025,
+     "fq": 3
+    },
+    {
+     "start": "2025-08-30",
+     "end": "2025-11-28",
+     "value": 2261000000,
+     "form": "10-K",
+     "filed": "2026-01-15",
+     "accn": "0000796343-26-000003",
+     "derived": true,
+     "concept": "OperatingIncomeLoss",
+     "fy": 2025,
+     "fq": 4
+    },
+    {
+     "start": "2025-11-29",
+     "end": "2026-02-27",
+     "value": 2418000000,
+     "form": "10-Q",
+     "filed": "2026-03-25",
+     "accn": "0000796343-26-000056",
+     "derived": false,
+     "concept": "OperatingIncomeLoss",
+     "fy": 2026,
+     "fq": 1
+    },
+    {
+     "start": "2026-02-28",
+     "end": "2026-05-29",
+     "value": 2238000000,
+     "form": "10-Q",
+     "filed": "2026-06-15",
+     "accn": "0000796343-26-000112",
+     "derived": false,
+     "concept": "OperatingIncomeLoss",
+     "fy": 2026,
+     "fq": 2
+    },
+    {
+     "start": "2026-05-30",
+     "end": "2026-08-28",
+     "value": 2354000000,
+     "form": "10-Q",
+     "filed": "2026-09-22",
+     "accn": "0000796343-26-000156",
+     "derived": false,
+     "concept": "OperatingIncomeLoss",
+     "fy": 2026,
+     "fq": 3
+    }
+   ]
+  },
+  "net_income": {
+   "label": "순이익",
+   "unit": "USD",
+   "concepts": [
+    "NetIncomeLoss"
+   ],
+   "quarters": [
+    {
+     "start": "2023-09-02",
+     "end": "2023-12-01",
+     "value": 1483000000,
+     "form": "10-K",
+     "filed": "2026-01-15",
+     "accn": "0000796343-26-000003",
+     "derived": true,
+     "concept": "NetIncomeLoss",
+     "fy": 2023,
+     "fq": 4
+    },
+    {
+     "start": "2023-12-02",
+     "end": "2024-03-01",
+     "value": 620000000,
+     "form": "10-Q",
+     "filed": "2025-03-26",
+     "accn": "0000796343-25-000059",
+     "derived": false,
+     "concept": "NetIncomeLoss",
+     "fy": 2024,
+     "fq": 1
+    },
+    {
+     "start": "2024-03-02",
+     "end": "2024-05-31",
+     "value": 1573000000,
+     "form": "10-Q",
+     "filed": "2025-06-25",
+     "accn": "0000796343-25-000073",
+     "derived": false,
+     "concept": "NetIncomeLoss",
+     "fy": 2024,
+     "fq": 2
+    },
+    {
+     "start": "2024-06-01",
+     "end": "2024-08-30",
+     "value": 1684000000,
+     "form": "10-Q",
+     "filed": "2025-09-24",
+     "accn": "0000796343-25-000107",
+     "derived": false,
+     "concept": "NetIncomeLoss",
+     "fy": 2024,
+     "fq": 3
+    },
+    {
+     "start": "2024-08-31",
+     "end": "2024-11-29",
+     "value": 1683000000,
+     "form": "10-K",
+     "filed": "2026-01-15",
+     "accn": "0000796343-26-000003",
+     "derived": true,
+     "concept": "NetIncomeLoss",
+     "fy": 2024,
+     "fq": 4
+    },
+    {
+     "start": "2024-11-30",
+     "end": "2025-02-28",
+     "value": 1811000000,
+     "form": "10-Q",
+     "filed": "2026-03-25",
+     "accn": "0000796343-26-000056",
+     "derived": false,
+     "concept": "NetIncomeLoss",
+     "fy": 2025,
+     "fq": 1
+    },
+    {
+     "start": "2025-03-01",
+     "end": "2025-05-30",
+     "value": 1691000000,
+     "form": "10-Q",
+     "filed": "2026-06-15",
+     "accn": "0000796343-26-000112",
+     "derived": false,
+     "concept": "NetIncomeLoss",
+     "fy": 2025,
+     "fq": 2
+    },
+    {
+     "start": "2025-05-31",
+     "end": "2025-08-29",
+     "value": 1772000000,
+     "form": "10-Q",
+     "filed": "2026-09-22",
+     "accn": "0000796343-26-000156",
+     "derived": false,
+     "concept": "NetIncomeLoss",
+     "fy": 2025,
+     "fq": 3
+    },
+    {
+     "start": "2025-08-30",
+     "end": "2025-11-28",
+     "value": 1856000000,
+     "form": "10-K",
+     "filed": "2026-01-15",
+     "accn": "0000796343-26-000003",
+     "derived": true,
+     "concept": "NetIncomeLoss",
+     "fy": 2025,
+     "fq": 4
+    },
+    {
+     "start": "2025-11-29",
+     "end": "2026-02-27",
+     "value": 1889000000,
+     "form": "10-Q",
+     "filed": "2026-03-25",
+     "accn": "0000796343-26-000056",
+     "derived": false,
+     "concept": "NetIncomeLoss",
+     "fy": 2026,
+     "fq": 1
+    },
+    {
+     "start": "2026-02-28",
+     "end": "2026-05-29",
+     "value": 1712000000,
+     "form": "10-Q",
+     "filed": "2026-06-15",
+     "accn": "0000796343-26-000112",
+     "derived": false,
+     "concept": "NetIncomeLoss",
+     "fy": 2026,
+     "fq": 2
+    },
+    {
+     "start": "2026-05-30",
+     "end": "2026-08-28",
+     "value": 1827000000,
+     "form": "10-Q",
+     "filed": "2026-09-22",
+     "accn": "0000796343-26-000156",
+     "derived": false,
+     "concept": "NetIncomeLoss",
+     "fy": 2026,
+     "fq": 3
+    }
+   ]
+  },
+  "operating_cash_flow": {
+   "label": "영업활동 현금흐름",
+   "unit": "USD",
+   "concepts": [
+    "NetCashProvidedByUsedInOperatingActivities"
+   ],
+   "quarters": [
+    {
+     "start": "2023-09-02",
+     "end": "2023-12-01",
+     "value": 1597000000,
+     "form": "10-K",
+     "filed": "2026-01-15",
+     "accn": "0000796343-26-000003",
+     "derived": true,
+     "concept": "NetCashProvidedByUsedInOperatingActivities",
+     "fy": 2023,
+     "fq": 4
+    },
+    {
+     "start": "2023-12-02",
+     "end": "2024-03-01",
+     "value": 1174000000,
+     "form": "10-Q",
+     "filed": "2025-03-26",
+     "accn": "0000796343-25-000059",
+     "derived": false,
+     "concept": "NetCashProvidedByUsedInOperatingActivities",
+     "fy": 2024,
+     "fq": 1
+    },
+    {
+     "start": "2024-03-02",
+     "end": "2024-05-31",
+     "value": 1940000000,
+     "form": "10-Q",
+     "filed": "2025-06-25",
+     "accn": "0000796343-25-000073",
+     "derived": true,
+     "concept": "NetCashProvidedByUsedInOperatingActivities",
+     "fy": 2024,
+     "fq": 2
+    },
+    {
+     "start": "2024-06-01",
+     "end": "2024-08-30",
+     "value": 2021000000,
+     "form": "10-Q",
+     "filed": "2025-09-24",
+     "accn": "0000796343-25-000107",
+     "derived": true,
+     "concept": "NetCashProvidedByUsedInOperatingActivities",
+     "fy": 2024,
+     "fq": 3
+    },
+    {
+     "start": "2024-08-31",
+     "end": "2024-11-29",
+     "value": 2921000000,
+     "form": "10-K",
+     "filed": "2026-01-15",
+     "accn": "0000796343-26-000003",
+     "derived": true,
+     "concept": "NetCashProvidedByUsedInOperatingActivities",
+     "fy": 2024,
+     "fq": 4
+    },
+    {
+     "start": "2024-11-30",
+     "end": "2025-02-28",
+     "value": 2482000000,
+     "form": "10-Q",
+     "filed": "2026-03-25",
+     "accn": "0000796343-26-000056",
+     "derived": false,
+     "concept": "NetCashProvidedByUsedInOperatingActivities",
+     "fy": 2025,
+     "fq": 1
+    },
+    {
+     "start": "2025-03-01",
+     "end": "2025-05-30",
+     "value": 2191000000,
+     "form": "10-Q",
+     "filed": "2026-06-15",
+     "accn": "0000796343-26-000112",
+     "derived": true,
+     "concept": "NetCashProvidedByUsedInOperatingActivities",
+     "fy": 2025,
+     "fq": 2
+    },
+    {
+     "start": "2025-05-31",
+     "end": "2025-08-29",
+     "value": 2198000000,
+     "form": "10-Q",
+     "filed": "2026-09-22",
+     "accn": "0000796343-26-000156",
+     "derived": true,
+     "concept": "NetCashProvidedByUsedInOperatingActivities",
+     "fy": 2025,
+     "fq": 3
+    },
+    {
+     "start": "2025-08-30",
+     "end": "2025-11-28",
+     "value": 3160000000,
+     "form": "10-K",
+     "filed": "2026-01-15",
+     "accn": "0000796343-26-000003",
+     "derived": true,
+     "concept": "NetCashProvidedByUsedInOperatingActivities",
+     "fy": 2025,
+     "fq": 4
+    },
+    {
+     "start": "2025-11-29",
+     "end": "2026-02-27",
+     "value": 2958000000,
+     "form": "10-Q",
+     "filed": "2026-03-25",
+     "accn": "0000796343-26-000056",
+     "derived": false,
+     "concept": "NetCashProvidedByUsedInOperatingActivities",
+     "fy": 2026,
+     "fq": 1
+    },
+    {
+     "start": "2026-02-28",
+     "end": "2026-05-29",
+     "value": 2165000000,
+     "form": "10-Q",
+     "filed": "2026-06-15",
+     "accn": "0000796343-26-000112",
+     "derived": true,
+     "concept": "NetCashProvidedByUsedInOperatingActivities",
+     "fy": 2026,
+     "fq": 2
+    },
+    {
+     "start": "2026-05-30",
+     "end": "2026-08-28",
+     "value": 2523000000,
+     "form": "10-Q",
+     "filed": "2026-09-22",
+     "accn": "0000796343-26-000156",
+     "derived": true,
+     "concept": "NetCashProvidedByUsedInOperatingActivities",
+     "fy": 2026,
+     "fq": 3
+    }
+   ]
+  },
+  "capex": {
+   "label": "설비투자",
+   "unit": "USD",
+   "concepts": [
+    "PaymentsToAcquirePropertyPlantAndEquipment"
+   ],
+   "quarters": [
+    {
+     "start": "2023-09-02",
+     "end": "2023-12-01",
+     "value": 47000000,
+     "form": "10-K",
+     "filed": "2026-01-15",
+     "accn": "0000796343-26-000003",
+     "derived": true,
+     "concept": "PaymentsToAcquirePropertyPlantAndEquipment",
+     "fy": 2023,
+     "fq": 4
+    },
+    {
+     "start": "2023-12-02",
+     "end": "2024-03-01",
+     "value": 37000000,
+     "form": "10-Q",
+     "filed": "2025-03-26",
+     "accn": "0000796343-25-000059",
+     "derived": false,
+     "concept": "PaymentsToAcquirePropertyPlantAndEquipment",
+     "fy": 2024,
+     "fq": 1
+    },
+    {
+     "start": "2024-03-02",
+     "end": "2024-05-31",
+     "value": 41000000,
+     "form": "10-Q",
+     "filed": "2025-06-25",
+     "accn": "0000796343-25-000073",
+     "derived": true,
+     "concept": "PaymentsToAcquirePropertyPlantAndEquipment",
+     "fy": 2024,
+     "fq": 2
+    },
+    {
+     "start": "2024-06-01",
+     "end": "2024-08-30",
+     "value": 57000000,
+     "form": "10-Q",
+     "filed": "2025-09-24",
+     "accn": "0000796343-25-000107",
+     "derived": true,
+     "concept": "PaymentsToAcquirePropertyPlantAndEquipment",
+     "fy": 2024,
+     "fq": 3
+    },
+    {
+     "start": "2024-08-31",
+     "end": "2024-11-29",
+     "value": 48000000,
+     "form": "10-K",
+     "filed": "2026-01-15",
+     "accn": "0000796343-26-000003",
+     "derived": true,
+     "concept": "PaymentsToAcquirePropertyPlantAndEquipment",
+     "fy": 2024,
+     "fq": 4
+    },
+    {
+     "start": "2024-11-30",
+     "end": "2025-02-28",
+     "value": 26000000,
+     "form": "10-Q",
+     "filed": "2026-03-25",
+     "accn": "0000796343-26-000056",
+     "derived": false,
+     "concept": "PaymentsToAcquirePropertyPlantAndEquipment",
+     "fy": 2025,
+     "fq": 1
+    },
+    {
+     "start": "2025-03-01",
+     "end": "2025-05-30",
+     "value": 47000000,
+     "form": "10-Q",
+     "filed": "2026-06-15",
+     "accn": "0000796343-26-000112",
+     "derived": true,
+     "concept": "PaymentsToAcquirePropertyPlantAndEquipment",
+     "fy": 2025,
+     "fq": 2
+    },
+    {
+     "start": "2025-05-31",
+     "end": "2025-08-29",
+     "value": 72000000,
+     "form": "10-Q",
+     "filed": "2026-09-22",
+     "accn": "0000796343-26-000156",
+     "derived": true,
+     "concept": "PaymentsToAcquirePropertyPlantAndEquipment",
+     "fy": 2025,
+     "fq": 3
+    },
+    {
+     "start": "2025-08-30",
+     "end": "2025-11-28",
+     "value": 34000000,
+     "form": "10-K",
+     "filed": "2026-01-15",
+     "accn": "0000796343-26-000003",
+     "derived": true,
+     "concept": "PaymentsToAcquirePropertyPlantAndEquipment",
+     "fy": 2025,
+     "fq": 4
+    },
+    {
+     "start": "2025-11-29",
+     "end": "2026-02-27",
+     "value": 37000000,
+     "form": "10-Q",
+     "filed": "2026-03-25",
+     "accn": "0000796343-26-000056",
+     "derived": false,
+     "concept": "PaymentsToAcquirePropertyPlantAndEquipment",
+     "fy": 2026,
+     "fq": 1
+    },
+    {
+     "start": "2026-02-28",
+     "end": "2026-05-29",
+     "value": 58000000,
+     "form": "10-Q",
+     "filed": "2026-06-15",
+     "accn": "0000796343-26-000112",
+     "derived": true,
+     "concept": "PaymentsToAcquirePropertyPlantAndEquipment",
+     "fy": 2026,
+     "fq": 2
+    },
+    {
+     "start": "2026-05-30",
+     "end": "2026-08-28",
+     "value": 85000000,
+     "form": "10-Q",
+     "filed": "2026-09-22",
+     "accn": "0000796343-26-000156",
+     "derived": true,
+     "concept": "PaymentsToAcquirePropertyPlantAndEquipment",
+     "fy": 2026,
+     "fq": 3
+    }
+   ]
+  },
+  "eps_diluted": {
+   "label": "희석 주당순이익",
+   "unit": "USD/shares",
+   "concepts": [
+    "EarningsPerShareDiluted"
+   ],
+   "quarters": [
+    {
+     "start": "2022-12-03",
+     "end": "2023-03-03",
+     "value": 2.71,
+     "form": "10-Q",
+     "filed": "2024-03-27",
+     "accn": "0000796343-24-000065",
+     "derived": false,
+     "concept": "EarningsPerShareDiluted",
+     "fy": 2023,
+     "fq": 1
+    },
+    {
+     "start": "2023-03-04",
+     "end": "2023-06-02",
+     "value": 2.82,
+     "form": "10-Q",
+     "filed": "2024-06-26",
+     "accn": "0000796343-24-000150",
+     "derived": false,
+     "concept": "EarningsPerShareDiluted",
+     "fy": 2023,
+     "fq": 2
+    },
+    {
+     "start": "2023-06-03",
+     "end": "2023-09-01",
+     "value": 3.05,
+     "form": "10-Q",
+     "filed": "2024-09-25",
+     "accn": "0000796343-24-000208",
+     "derived": false,
+     "concept": "EarningsPerShareDiluted",
+     "fy": 2023,
+     "fq": 3
+    },
+    {
+     "start": "2023-12-02",
+     "end": "2024-03-01",
+     "value": 1.36,
+     "form": "10-Q",
+     "filed": "2025-03-26",
+     "accn": "0000796343-25-000059",
+     "derived": false,
+     "concept": "EarningsPerShareDiluted",
+     "fy": 2024,
+     "fq": 1
+    },
+    {
+     "start": "2024-03-02",
+     "end": "2024-05-31",
+     "value": 3.49,
+     "form": "10-Q",
+     "filed": "2025-06-25",
+     "accn": "0000796343-25-000073",
+     "derived": false,
+     "concept": "EarningsPerShareDiluted",
+     "fy": 2024,
+     "fq": 2
+    },
+    {
+     "start": "2024-06-01",
+     "end": "2024-08-30",
+     "value": 3.76,
+     "form": "10-Q",
+     "filed": "2025-09-24",
+     "accn": "0000796343-25-000107",
+     "derived": false,
+     "concept": "EarningsPerShareDiluted",
+     "fy": 2024,
+     "fq": 3
+    },
+    {
+     "start": "2024-11-30",
+     "end": "2025-02-28",
+     "value": 4.14,
+     "form": "10-Q",
+     "filed": "2026-03-25",
+     "accn": "0000796343-26-000056",
+     "derived": false,
+     "concept": "EarningsPerShareDiluted",
+     "fy": 2025,
+     "fq": 1
+    },
+    {
+     "start": "2025-03-01",
+     "end": "2025-05-30",
+     "value": 3.94,
+     "form": "10-Q",
+     "filed": "2026-06-15",
+     "accn": "0000796343-26-000112",
+     "derived": false,
+     "concept": "EarningsPerShareDiluted",
+     "fy": 2025,
+     "fq": 2
+    },
+    {
+     "start": "2025-05-31",
+     "end": "2025-08-29",
+     "value": 4.18,
+     "form": "10-Q",
+     "filed": "2026-09-22",
+     "accn": "0000796343-26-000156",
+     "derived": false,
+     "concept": "EarningsPerShareDiluted",
+     "fy": 2025,
+     "fq": 3
+    },
+    {
+     "start": "2025-11-29",
+     "end": "2026-02-27",
+     "value": 4.6,
+     "form": "10-Q",
+     "filed": "2026-03-25",
+     "accn": "0000796343-26-000056",
+     "derived": false,
+     "concept": "EarningsPerShareDiluted",
+     "fy": 2026,
+     "fq": 1
+    },
+    {
+     "start": "2026-02-28",
+     "end": "2026-05-29",
+     "value": 4.25,
+     "form": "10-Q",
+     "filed": "2026-06-15",
+     "accn": "0000796343-26-000112",
+     "derived": false,
+     "concept": "EarningsPerShareDiluted",
+     "fy": 2026,
+     "fq": 2
+    },
+    {
+     "start": "2026-05-30",
+     "end": "2026-08-28",
+     "value": 4.62,
+     "form": "10-Q",
+     "filed": "2026-09-22",
+     "accn": "0000796343-26-000156",
+     "derived": false,
+     "concept": "EarningsPerShareDiluted",
+     "fy": 2026,
+     "fq": 3
+    }
+   ]
+  },
+  "free_cash_flow": {
+   "label": "잉여현금흐름",
+   "unit": "USD",
+   "concepts": [
+    "operating_cash_flow - capex"
+   ],
+   "quarters": [
+    {
+     "start": "2023-09-02",
+     "end": "2023-12-01",
+     "value": 1550000000,
+     "form": "10-K",
+     "filed": "2026-01-15",
+     "accn": "0000796343-26-000003",
+     "derived": true,
+     "concept": "영업활동 현금흐름 - 설비투자",
+     "fy": 2023,
+     "fq": 4
+    },
+    {
+     "start": "2023-12-02",
+     "end": "2024-03-01",
+     "value": 1137000000,
+     "form": "10-Q",
+     "filed": "2025-03-26",
+     "accn": "0000796343-25-000059",
+     "derived": true,
+     "concept": "영업활동 현금흐름 - 설비투자",
+     "fy": 2024,
+     "fq": 1
+    },
+    {
+     "start": "2024-03-02",
+     "end": "2024-05-31",
+     "value": 1899000000,
+     "form": "10-Q",
+     "filed": "2025-06-25",
+     "accn": "0000796343-25-000073",
+     "derived": true,
+     "concept": "영업활동 현금흐름 - 설비투자",
+     "fy": 2024,
+     "fq": 2
+    },
+    {
+     "start": "2024-06-01",
+     "end": "2024-08-30",
+     "value": 1964000000,
+     "form": "10-Q",
+     "filed": "2025-09-24",
+     "accn": "0000796343-25-000107",
+     "derived": true,
+     "concept": "영업활동 현금흐름 - 설비투자",
+     "fy": 2024,
+     "fq": 3
+    },
+    {
+     "start": "2024-08-31",
+     "end": "2024-11-29",
+     "value": 2873000000,
+     "form": "10-K",
+     "filed": "2026-01-15",
+     "accn": "0000796343-26-000003",
+     "derived": true,
+     "concept": "영업활동 현금흐름 - 설비투자",
+     "fy": 2024,
+     "fq": 4
+    },
+    {
+     "start": "2024-11-30",
+     "end": "2025-02-28",
+     "value": 2456000000,
+     "form": "10-Q",
+     "filed": "2026-03-25",
+     "accn": "0000796343-26-000056",
+     "derived": true,
+     "concept": "영업활동 현금흐름 - 설비투자",
+     "fy": 2025,
+     "fq": 1
+    },
+    {
+     "start": "2025-03-01",
+     "end": "2025-05-30",
+     "value": 2144000000,
+     "form": "10-Q",
+     "filed": "2026-06-15",
+     "accn": "0000796343-26-000112",
+     "derived": true,
+     "concept": "영업활동 현금흐름 - 설비투자",
+     "fy": 2025,
+     "fq": 2
+    },
+    {
+     "start": "2025-05-31",
+     "end": "2025-08-29",
+     "value": 2126000000,
+     "form": "10-Q",
+     "filed": "2026-09-22",
+     "accn": "0000796343-26-000156",
+     "derived": true,
+     "concept": "영업활동 현금흐름 - 설비투자",
+     "fy": 2025,
+     "fq": 3
+    },
+    {
+     "start": "2025-08-30",
+     "end": "2025-11-28",
+     "value": 3126000000,
+     "form": "10-K",
+     "filed": "2026-01-15",
+     "accn": "0000796343-26-000003",
+     "derived": true,
+     "concept": "영업활동 현금흐름 - 설비투자",
+     "fy": 2025,
+     "fq": 4
+    },
+    {
+     "start": "2025-11-29",
+     "end": "2026-02-27",
+     "value": 2921000000,
+     "form": "10-Q",
+     "filed": "2026-03-25",
+     "accn": "0000796343-26-000056",
+     "derived": true,
+     "concept": "영업활동 현금흐름 - 설비투자",
+     "fy": 2026,
+     "fq": 1
+    },
+    {
+     "start": "2026-02-28",
+     "end": "2026-05-29",
+     "value": 2107000000,
+     "form": "10-Q",
+     "filed": "2026-06-15",
+     "accn": "0000796343-26-000112",
+     "derived": true,
+     "concept": "영업활동 현금흐름 - 설비투자",
+     "fy": 2026,
+     "fq": 2
+    },
+    {
+     "start": "2026-05-30",
+     "end": "2026-08-28",
+     "value": 2438000000,
+     "form": "10-Q",
+     "filed": "2026-09-22",
+     "accn": "0000796343-26-000156",
+     "derived": true,
+     "concept": "영업활동 현금흐름 - 설비투자",
+     "fy": 2026,
+     "fq": 3
+    }
+   ]
+  }
+ }
+}
