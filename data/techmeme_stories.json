@@ -5092,11 +5092,23 @@
 {
 "name": "GSMArena.com",
 "url": "https://www.gsmarena.com/google_rolls_out_gemini_4_live_with_faster_replies_and_live_translation-news-75747.php"
+},
+{
+"name": "The Rundown AI",
+"url": "https://www.therundown.ai/articles/bernie-sanders-declares-ai-a-national-emergency"
+},
+{
+"name": "Digital Trends",
+"url": "https://www.digitaltrends.com/computing/gemini-4-live-translate-cuts-the-awkward-lag-from-translated-google-meet-calls/"
+},
+{
+"name": "SammyGuru",
+"url": "https://sammyguru.com/google-gemini-4-live-live-translate-with-faster-responses/"
 }
 ],
 "original": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
 "outlet": "Google",
-"updated": "2026-12-03T11:27:49.023415+00:00"
+"updated": "2026-12-03T14:27:14.159348+00:00"
 },
 "261202p31": {
 "first_seen": "2026-12-02T20:27:55.336021+00:00",
@@ -5228,11 +5240,19 @@
 {
 "name": "American Greatness",
 "url": "https://amgreatness.com/2026/12/03/flock-safety-to-cut-roughly-28-percent-of-workforce-amid-privacy-backlash/"
+},
+{
+"name": "Fortune",
+"url": "https://fortune.com/2026/12/03/time-to-rethink-the-china-us-innovation-gap/"
+},
+{
+"name": "New York Post",
+"url": "https://nypost.com/2026/12/03/us-news/flock-safety-cuts-28-of-workforce-amid-california-backlash/"
 }
 ],
 "original": "https://www.axios.com/2026/12/02/flock-safety-layoffs",
 "outlet": "Axios",
-"updated": "2026-12-03T11:27:49.023415+00:00"
+"updated": "2026-12-03T14:27:14.159348+00:00"
 },
 "261202p32": {
 "first_seen": "2026-12-02T20:27:55.336021+00:00",
@@ -5336,11 +5356,23 @@
 {
 "name": "Streaming News",
 "url": "https://streamscharts.com/news/dan-clancy-stepping-down-twitch-ceo"
+},
+{
+"name": "Music Ally",
+"url": "https://musically.com/2026/12/03/twitch-ceo-to-step-down-but-hell-still-be-streaming-on-it/"
+},
+{
+"name": "Dexerto",
+"url": "https://www.dexerto.com/twitch/asmongold-says-hed-ban-himself-if-he-took-over-as-new-twitch-ceo-3433635/"
+},
+{
+"name": "PocketGamer.biz",
+"url": "https://www.pocketgamer.biz/twitch-ceo-dan-clancy-to-step-down-after-nearly-four-years/"
 }
 ],
 "original": "https://kotaku.com/dan-clancy-steps-down-as-twitch-ceo-2001002686",
 "outlet": "Kotaku",
-"updated": "2026-12-03T11:27:49.023415+00:00"
+"updated": "2026-12-03T14:27:14.159348+00:00"
 },
 "261202p33": {
 "first_seen": "2026-12-02T20:27:55.336021+00:00",
@@ -5472,11 +5504,27 @@
 {
 "name": "CryptoPotato",
 "url": "https://cryptopotato.com/bitcoin-crashes-to-56k-as-us-agencies-warn-of-new-cryptography-threat-is-btc-actually-safe/"
+},
+{
+"name": "Decrypt",
+"url": "https://decrypt.co/384468/morning-minute-bitcoin-plummets-as-the-nsa-warns-post-quantum-crypto-needed-now"
+},
+{
+"name": "CoinDesk",
+"url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-sinks-to-lowest-since-2024-as-nsa-and-cloudflare-warnings-stoke-cryptography-fears"
+},
+{
+"name": "Tom's Guide",
+"url": "https://www.tomsguide.com/computing/online-security/nsa-delivers-bombshell-warning-over-significant-threat-to-global-cryptography-following-anthropic-research-what-you-need-to-know"
+},
+{
+"name": "Blockchain.News",
+"url": "https://blockchain.news/flashnews/bitcoin-drops-below-53-000-nsa-quantum-alert"
 }
 ],
 "original": "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance",
 "outlet": "The Record",
-"updated": "2026-12-03T11:27:49.023415+00:00"
+"updated": "2026-12-03T14:27:14.159348+00:00"
 },
 "261202p34": {
 "first_seen": "2026-12-02T20:27:55.336021+00:00",
@@ -5552,11 +5600,35 @@
 {
 "name": "Coinpedia Fintech News",
 "url": "https://coinpedia.org/crypto-live-news/xrp-news-today-xrpl-fast-tracks-post-quantum-security-plan-after-nsa-advisory/"
+},
+{
+"name": "Wall Street Journal",
+"url": "https://www.wsj.com/tech/ai/nsa-urges-immediate-cryptographic-upgrade-citing-ai-and-quantum-advances-da78cdfc?st=fWstQS&reflink=desktopwebshare_permalink"
+},
+{
+"name": "CoinDesk",
+"url": "https://www.coindesk.com/tech/2026/12/03/zcash-developers-line-up-quantum-resistant-upgrades-as-nsa-urges-faster-shift"
+},
+{
+"name": "Decrypt",
+"url": "https://decrypt.co/384463/algorand-rallies-double-digits-as-fears-of-ai-threat-to-encryption-rattle-crypto"
+},
+{
+"name": "Forbes",
+"url": "https://www.forbes.com/sites/siladityaray/2026/12/03/bitcoin-plummets-more-than-10-as-tech-giants-and-nsa-issue-encryption-warnings/"
+},
+{
+"name": "Cointelegraph",
+"url": "https://cointelegraph.com/news/crypto-protocols-accelerate-post-quantum-upgrades-nsa-warning"
+},
+{
+"name": "Yahoo Finance",
+"url": "https://finance.yahoo.com/markets/crypto/articles/algorand-rallies-double-digits-fears-111140973.html"
 }
 ],
 "original": "https://www.nextgov.com/cybersecurity/2026/12/nsa-urges-faster-shift-quantum-resistant-encryption-national-security-systems/417516/",
 "outlet": "Nextgov/FCW",
-"updated": "2026-12-03T11:27:49.023415+00:00"
+"updated": "2026-12-03T14:27:14.159348+00:00"
 },
 "261202p35": {
 "first_seen": "2026-12-02T20:27:55.336021+00:00",
@@ -5580,11 +5652,19 @@
 {
 "name": "Motley Fool",
 "url": "https://www.fool.com/investing/2026/12/03/google-just-said-it-expects-more-partners-to-sell-its-ai-chips-here-s-what-i-think-of-alphabet-stock-now/"
+},
+{
+"name": "DatacenterDynamics",
+"url": "https://www.datacenterdynamics.com/en/news/meta-negotiating-deal-with-blackstone-backed-neocloud-crux-ai-to-lease-375mw-of-tpu-capacity-report/"
+},
+{
+"name": "WinBuzzer",
+"url": "https://winbuzzer.com/2026/12/03/meta-reportedly-nears-two-deals-to-rent-googles-ai-chips-xcxwbn/"
 }
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-02/meta-nears-deal-to-lease-ai-chips-from-google-blackstone-venture?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjIzODg0NywiZXhwIjoxNzk2ODQzNjQ3LCJhcnRpY2xlSWQiOiJUUEY5T01LSzNOWTgwMCIsImJjb25uZWN0SWQiOiJEQ0FGMjNFM0YyMkE0Qzk5OTM0RUMyRDEwNkM0ODc0NyJ9.3AhxERVYqP0-QEuZUykWJ5j8SFooDcVzIPKk6kljsUs",
 "outlet": "Bloomberg",
-"updated": "2026-12-03T11:27:49.023415+00:00"
+"updated": "2026-12-03T14:27:14.159348+00:00"
 },
 "261202p36": {
 "first_seen": "2026-12-02T23:27:32.244551+00:00",
@@ -5676,11 +5756,27 @@
 {
 "name": "Livemint",
 "url": "https://www.livemint.com/technology/bought-apples-rs-3-lakh-iphone-duo-a-cracked-screen-could-be-hard-to-deal-with-but-getting-it-repaired-may-be-harder-11796274393736.html"
+},
+{
+"name": "PCMag",
+"url": "https://www.pcmag.com/news/apple-stores-are-reportedly-running-out-of-iphone-duo-replacement-screens"
+},
+{
+"name": "IBTimes India",
+"url": "https://www.ibtimes.co.in/apple-iphone-duo-screen-repair-costs-rs-1-49-lakh-amid-cracked-display-complaints-supply-shortage-908888"
+},
+{
+"name": "ZeroHedge News",
+"url": "https://www.zerohedge.com/technology/iphone-duo-crackgate-widespread-apple-stores-suffer-screen-shortages"
+},
+{
+"name": "Phandroid",
+"url": "https://phandroid.com/2026/12/03/apple-stores-are-running-low-on-iphone-duo-repair-parts/"
 }
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-02/apple-faces-shortages-of-iphone-duo-screens-and-other-repair-parts-amid-cracks?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjI0MzI2MiwiZXhwIjoxNzk2ODQ4MDYyLCJhcnRpY2xlSWQiOiJUUEZJWEFLSzNOWUQwMCIsImJjb25uZWN0SWQiOiJDNEVEQ0FFMUZBMDU0MEJFQTI0QTlGMjExQzFFOTA4MCJ9.LsrXF_VbLEI92TfGIIxjU9tp5jMI1HZsL3t1cQ_QAs0",
 "outlet": "Bloomberg",
-"updated": "2026-12-03T11:27:49.023415+00:00"
+"updated": "2026-12-03T14:27:14.159348+00:00"
 },
 "261202p37": {
 "first_seen": "2026-12-02T23:27:32.244551+00:00",
@@ -5856,11 +5952,15 @@
 {
 "name": "Bitcoin Insider",
 "url": "https://www.bitcoininsider.org/article/california-attorney-general-sues-kalshi-sports-event-contracts"
+},
+{
+"name": "Straight to the Point",
+"url": "https://straighttothepoint.substack.com/p/california-knows-how-to-party"
 }
 ],
 "original": "https://www.reuters.com/legal/government/california-sues-kalshi-over-alleged-sports-gambling-2026-12-02/",
 "outlet": "Reuters",
-"updated": "2026-12-03T11:27:49.023415+00:00"
+"updated": "2026-12-03T14:27:14.159348+00:00"
 },
 "261202p39": {
 "first_seen": "2026-12-02T23:27:32.244551+00:00",
@@ -5948,11 +6048,19 @@
 {
 "name": "RuntimeWire",
 "url": "https://runtimewire.com/article/databricks-talks-232-billion-valuation-tpg"
+},
+{
+"name": "PYMNTS.com",
+"url": "https://www.pymnts.com/news/investment-tracker/2026/databricks-new-funding-round-targets-232-billion-valuation/"
+},
+{
+"name": "Tech Funding News",
+"url": "https://techfundingnews.com/databricks-in-talks-to-raise-up-to-3b-led-by-tpg-at-232b-pre-money-valuation-report/"
 }
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-02/databricks-in-talks-for-232-billion-value-with-new-funding",
 "outlet": "Bloomberg",
-"updated": "2026-12-03T11:27:49.023415+00:00"
+"updated": "2026-12-03T14:27:14.159348+00:00"
 },
 "261202p41": {
 "first_seen": "2026-12-02T23:27:32.244551+00:00",
@@ -6036,10 +6144,15 @@
 },
 "261202p43": {
 "first_seen": "2026-12-03T02:27:44.757946+00:00",
-"more": [],
+"more": [
+{
+"name": "Implicator.ai",
+"url": "https://www.implicator.ai/amazon-ergo-overpay-tencent-chips-closer-home/"
+}
+],
 "original": "https://www.dwarkesh.com/p/no-internal-external-gap",
 "outlet": "Dwarkesh Podcast",
-"updated": "2026-12-03T11:27:49.023415+00:00"
+"updated": "2026-12-03T14:27:14.159348+00:00"
 },
 "261202p44": {
 "first_seen": "2026-12-03T02:27:44.757946+00:00",
@@ -6091,11 +6204,15 @@
 {
 "name": "Neowin",
 "url": "https://www.neowin.net/news/openai-reverses-its-decision-to-cut-off-cursor-strikes-a-new-deal-with-elon-musks-spacex/"
+},
+{
+"name": "24/7 Wall St.",
+"url": "https://finance.yahoo.com/technology/ai/articles/openai-elon-musk-spacex-strike-133722828.html"
 }
 ],
 "original": "https://www.reuters.com/business/media-telecom/openai-spacex-reach-deal-bring-openai-models-grok-build-2026-12-03/",
 "outlet": "Reuters",
-"updated": "2026-12-03T11:27:49.023415+00:00"
+"updated": "2026-12-03T14:27:14.159348+00:00"
 },
 "261202p45": {
 "first_seen": "2026-12-03T02:27:44.757946+00:00",
@@ -6179,11 +6296,31 @@
 {
 "name": "Korea JoongAng Daily",
 "url": "https://www.koreajoongangdaily.com/business/alice-huang-sought-nvidia-job-companys-general-counsel-testifies/13004728"
+},
+{
+"name": "Bloomberg",
+"url": "https://www.bloomberg.com/news/live-blog/2026-12-03/nvidia-ceo-jensen-huang-testifies-before-senate-live-updates?taid=6b117840e32d330001133864"
+},
+{
+"name": "Engadget",
+"url": "https://www.engadget.com/2334570/us-lawmakers-say-nvidia-lawyer-absolutely-contradicted-jensen-huangs-testimony/"
+},
+{
+"name": "WhoWhatWhy",
+"url": "https://whowhatwhy.org/politics/us-politics/trumps-jensen-huang-problem-keeps-getting-worse/"
+},
+{
+"name": "Irish Examiner",
+"url": "https://www.irishexaminer.com/world/arid-41945832.html"
+},
+{
+"name": "Semafor",
+"url": "https://www.semafor.com/article/12/03/2026/nvidia-ceo-jensen-huang-faces-us-senators-in-public-grilling"
 }
 ],
 "original": "https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html",
 "outlet": "CNBC",
-"updated": "2026-12-03T11:27:49.023415+00:00"
+"updated": "2026-12-03T14:27:14.159348+00:00"
 },
 "261202p46": {
 "first_seen": "2026-12-03T02:27:44.757946+00:00",
@@ -6319,18 +6456,50 @@
 {
 "name": "Wall Street Journal",
 "url": "https://www.wsj.com/politics/national-security/takeaways-from-day-two-of-clashing-nvidia-testimonies-on-capitol-hill-36724e1f"
+},
+{
+"name": "Reuters",
+"url": "https://www.reuters.com/world/china/key-takeaways-nvidias-testimony-congress-2026-12-03/"
+},
+{
+"name": "Agence France-Presse",
+"url": "https://economictimes.indiatimes.com/tech/technology/suspected-spy-china-chip-trail-and-willful-blindness-what-the-closed-door-nvidia-hearings-have-revealed/articleshow/136422293.cms"
+},
+{
+"name": "The Hill",
+"url": "https://thehill.com/policy/technology/6256046-jensen-huang-senate-banking-committee-testimony/"
+},
+{
+"name": "Associated Press",
+"url": "https://www.dailymail.com/wires/ap/article-16342359/The-Latest-Jensen-Huang-testify-publicly-following-closed-door-interview-earlier-week.html"
+},
+{
+"name": "Financial Times",
+"url": "https://www.ft.com/content/39746b8b-96cf-46d9-8df5-23f3581522ce"
+},
+{
+"name": "24/7 Wall St.",
+"url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-top-lawyer-contradicted-jensen-141311184.html"
+},
+{
+"name": "Daily Caller News Foundation",
+"url": "https://dailycallernewsfoundation.org/2026/12/03/jensen-huang-claims-feds-never-warned-him-his-lover-was-suspected-chinese-spy/"
+},
+{
+"name": "Newser",
+"url": "https://www.newser.com/story/401016/lawmakers-flag-nvidia-leaders-alarming-cluelessness.html"
 }
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-03/alleged-chinese-spy-asked-huang-for-an-nvidia-job-lawmaker-says",
 "outlet": "Bloomberg",
-"updated": "2026-12-03T11:27:49.023415+00:00"
+"updated": "2026-12-03T14:27:14.159348+00:00"
 },
 "261202p47": {
 "first_seen": "2026-12-03T02:27:44.757946+00:00",
 "more": [],
 "original": "https://www.theinformation.com/articles/googles-gemini-becomes-hottest-distillation-target-china-rivals-crack",
 "outlet": "The Information",
-"updated": "2026-12-03T11:27:49.023415+00:00"
+"updated": "2026-12-03T14:27:14.159348+00:00"
 },
 "261202p48": {
 "first_seen": "2026-12-03T05:28:42.766040+00:00",
@@ -6350,11 +6519,23 @@
 {
 "name": "Forbes",
 "url": "https://www.forbes.com/sites/siladityaray/2026/12/03/nvidias-top-lawyer-contradicted-jensen-huangs-testimony-lawmakers-say-as-china-probe-widens/"
+},
+{
+"name": "Finbold",
+"url": "https://finbold.com/heres-how-much-nvidia-investors-will-receive-in-decembers-dividend/"
+},
+{
+"name": "Fortune",
+"url": "https://fortune.com/2026/12/03/jensen-huang-china-links-affair-congressman-claims/"
+},
+{
+"name": "Mediaite",
+"url": "https://www.mediaite.com/media/news/gop-rep-accuses-trump-administration-official-of-helping-nvidia-evade-u-s-export-rules-i-think-hes-the-one-guilty-in-all-of-this/"
 }
 ],
 "original": "https://www.axios.com/2026/12/03/brian-mast-huang-nvidia-scandal-larger",
 "outlet": "Axios",
-"updated": "2026-12-03T11:27:49.023415+00:00"
+"updated": "2026-12-03T14:27:14.159348+00:00"
 },
 "261202p49": {
 "first_seen": "2026-12-03T05:28:42.766040+00:00",
@@ -6438,7 +6619,7 @@
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-03/dayone-cuts-ties-with-megaspeed-unit-following-us-chip-curbs",
 "outlet": "Bloomberg",
-"updated": "2026-12-03T11:27:49.023415+00:00"
+"updated": "2026-12-03T14:27:14.159348+00:00"
 },
 "261202p51": {
 "first_seen": "2026-12-03T05:28:42.766040+00:00",
@@ -6586,11 +6767,135 @@
 {
 "name": "Cyber Security News",
 "url": "https://cybersecuritynews.com/cisa-call-for-post-quantum-encryption/"
+},
+{
+"name": "The Guardian",
+"url": "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption"
+},
+{
+"name": "New York Times",
+"url": "https://www.nytimes.com/2026/12/03/business/cybersecurity-encryption-ai-nsa.html"
+},
+{
+"name": "Wired",
+"url": "https://www.wired.com/story/openai-and-anthropic-among-those-to-sound-big-alarm-over-global-cyber-security/"
+},
+{
+"name": "9to5Google",
+"url": "https://9to5google.com/2026/12/03/google-anthropic-openai-big-tech-encryption-push/"
+},
+{
+"name": "The Block",
+"url": "https://www.theblock.co/news/markets/2026-12-03-bitcoin-plunges-15-amid-renewed-cryptography-warnings-as-liquidations-top-2-billion-449627"
+},
+{
+"name": "Gizmodo",
+"url": "https://gizmodo.com/eight-of-the-worlds-biggest-tech-companies-just-issued-a-cryptic-warning-about-encryption-2000848558"
+},
+{
+"name": "Neowin",
+"url": "https://www.neowin.net/news/tech-giants-back-us-push-to-speed-up-post-quantum-encryption-switch/"
+},
+{
+"name": "Forbes",
+"url": "https://www.forbes.com/sites/barrycollins/2026/12/03/panic-dont-panic-big-techs-mixed-messaging-on-cryptography-crisis/"
+},
+{
+"name": "The Hill",
+"url": "https://thehill.com/policy/technology/6256090-tech-firms-advanced-encryption-calls/"
+},
+{
+"name": "AppleInsider",
+"url": "https://appleinsider.com/articles/26/12/03/apple-google-microsoft-anthropic-all-urge-adoption-of-post-quantum-encryption"
+},
+{
+"name": "The Verge",
+"url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement"
+},
+{
+"name": "Investor's Business Daily",
+"url": "https://www.investors.com/news/technology/bitcoin-dives-cryptocurrency-stocks-tech-giants-government-post-quantum-encryption-artificial-intelligence/"
+},
+{
+"name": "International Business Times",
+"url": "https://www.ibtimes.com/tech-giants-back-us-post-quantum-encryption-push-3810454"
+},
+{
+"name": "Decrypt",
+"url": "https://decrypt.co/384466/vitalik-buterin-criticizes-vagueposting-over-ai-threats-to-cryptography"
+},
+{
+"name": "BBC",
+"url": "https://www.bbc.com/news/articles/cm9w9xrkqk5no"
+},
+{
+"name": "CoinDesk",
+"url": "https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000"
+},
+{
+"name": "Agence France-Presse",
+"url": "https://www.dw.com/en/bitcoin-crypto-shares-tumble-after-ai-giants-encryption-warning/a-80129587"
+},
+{
+"name": "Fast Company",
+"url": "https://www.fastcompany.com/91652207/bitcoin-bloodbath-crypto-crashes-today-encryption-nightmare-fears"
+},
+{
+"name": "WinBuzzer",
+"url": "https://winbuzzer.com/2026/12/03/nsa-and-tech-firms-urge-faster-shift-to-quantum-resistant-cryptography-xcxwbn/"
+},
+{
+"name": "SecurityWeek",
+"url": "https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography/"
+},
+{
+"name": "Newser",
+"url": "https://www.newser.com/story/401024/tech-titans-issue-an-extraordinary-late-night-call.html"
+},
+{
+"name": "Bitcoin Magazine",
+"url": "https://bitcoinmagazine.com/news/tech-giants-back-nsa-post-quantum-push"
+},
+{
+"name": "iPhone in Canada",
+"url": "https://www.iphoneincanada.ca/2026/12/03/apple-post-quantum-encryption-imessage-canada/"
+},
+{
+"name": "GB News",
+"url": "https://www.gbnews.com/tech/ai-threat-nsa-encryption-warning-upgrade"
+},
+{
+"name": "crypto.news",
+"url": "https://crypto.news/aave-founder-quantum-security-fears-aave-price-decline/"
+},
+{
+"name": "Bitcoin News",
+"url": "https://news.bitcoin.com/security/do-not-ignore-this-cloudflare-ceo-sounds-ai-crypto-alarm/"
+},
+{
+"name": "Symbolic Software",
+"url": "https://symbolic.software/blog/2026-12-02-post-quantum-transition/"
+},
+{
+"name": "Mediaite",
+"url": "https://www.mediaite.com/media/news/no-longer-a-drill-tech-giants-sound-alarm-in-rare-joint-statement-over-ai-encryption-threat/"
+},
+{
+"name": "Capital Brief",
+"url": "https://www.capitalbrief.com/briefing/bitcoin-crashes-to-two-year-low-on-cryptography-fears-3c025995-8fdc-4aab-8c68-82b356602473/"
+},
+{
+"name": "TheStreet",
+"url": "https://finance.yahoo.com/markets/crypto/articles/elon-musk-sends-blunt-message-102414504.html"
+},
+{
+"name": "Business Insider",
+"url": "https://www.businessinsider.com/cryptography-encryption-upgrade-nsa-ai-anthropic-openai-apple-google-2026-12"
 }
 ],
 "original": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
 "outlet": "Anthropic",
-"updated": "2026-12-03T11:27:49.023415+00:00"
+"updated": "2026-12-03T14:27:14.159348+00:00"
 },
 "261202p52": {
 "first_seen": "2026-12-03T05:28:42.766040+00:00",
@@ -6614,11 +6919,27 @@
 {
 "name": "The Economist",
 "url": "http://www.economist.com/the-world-in-brief/2026/12/03/14d2dfe2-2a12-45f9-9abf-05883bcfd55f"
+},
+{
+"name": "Bloomberg",
+"url": "https://www.bloomberg.com/news/live-blog/2026-12-03/nvidia-ceo-jensen-huang-testifies-before-senate-live-updates"
+},
+{
+"name": "Fox News",
+"url": "https://www.foxnews.com/politics/live-chat-nvidias-jensen-huang-testifies-public-senate-hearing"
+},
+{
+"name": "ABC13",
+"url": "https://abc13.com/live-updates/nvidia-ceo-jensen-huang-public-testimony-senate-banking-committee/20111461/"
+},
+{
+"name": "JusttheNews.com",
+"url": "https://justthenews.com/government/congress/nvidia-ceo-jensen-huang-set-testify-publicly-investigation-security-risks"
 }
 ],
 "original": "https://www.cbsnews.com/news/nvidia-ceo-jensen-huang-opening-statement-senate-banking-committee/",
 "outlet": "CBS News",
-"updated": "2026-12-03T11:27:49.023415+00:00"
+"updated": "2026-12-03T14:27:14.159348+00:00"
 },
 "261202p53": {
 "first_seen": "2026-12-03T05:28:42.766040+00:00",
@@ -6646,11 +6967,15 @@
 {
 "name": "Seoul Economic Daily",
 "url": "https://en.sedaily.com/world/2026/12/03/meta-brings-ai-to-facebook-dating-after-muse-hit"
+},
+{
+"name": "WinBuzzer",
+"url": "https://winbuzzer.com/2026/12/03/facebook-dating-adds-instagram-photos-to-profile-setup-xcxwbn/"
 }
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-02/facebook-dating-updated-with-new-ai-features-improved-instagram-integration",
 "outlet": "Bloomberg",
-"updated": "2026-12-03T11:27:49.023415+00:00"
+"updated": "2026-12-03T14:27:14.159348+00:00"
 },
 "261202p6": {
 "first_seen": "2026-12-02T11:28:17.362645+00:00",
@@ -7063,7 +7388,7 @@
 "more": [],
 "original": "https://www.anthropic.com/research/finding-logic-bugs",
 "outlet": "Anthropic",
-"updated": "2026-12-03T11:27:49.023415+00:00"
+"updated": "2026-12-03T14:27:14.159348+00:00"
 },
 "261203p11": {
 "first_seen": "2026-12-03T11:27:49.023415+00:00",
@@ -7119,11 +7444,59 @@
 {
 "name": "The Register",
 "url": "https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095"
+},
+{
+"name": "Business Insider",
+"url": "https://www.businessinsider.com/bitcoin-price-crashes-ai-encryption-breakthrough-fears-crypto-2026-12"
+},
+{
+"name": "PYMNTS.com",
+"url": "https://www.pymnts.com/cybersecurity/2026/tech-giants-urge-companies-to-adopt-post-quantum-cryptography/"
+},
+{
+"name": "Business Standard",
+"url": "https://www.business-standard.com/technology/tech-news/what-is-post-quantum-cryptography-nsa-big-tech-encryption-security-anthropic-126120300732_1.html"
+},
+{
+"name": "Reuters",
+"url": "https://nypost.com/2026/12/03/tech/openai-anthropic-google-and-apple-warn-world-to-adopt-advanced-encryption-as-ai-advances/"
+},
+{
+"name": "Security Affairs",
+"url": "https://securityaffairs.com/204594/security/nsa-urges-immediate-move-to-post-quantum-cryptography.html"
+},
+{
+"name": "The Hacker News",
+"url": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html"
+},
+{
+"name": "Euronews",
+"url": "https://www.euronews.com/2026/12/03/bitcoin-plunges-to-two-year-low-after-nsa-warns-ai-discoveries-threaten-cryptography"
+},
+{
+"name": "Semafor",
+"url": "https://www.semafor.com/article/12/03/2026/bitcoin-plunges-after-encryption-warnings"
+},
+{
+"name": "CoinGape",
+"url": "https://coingape.com/markets/bitcoin-price-prediction-for-december-is-a-santa-rally-coming-or-will-btc-fall-further/"
+},
+{
+"name": "Bitcoin Magazine",
+"url": "https://bitcoinmagazine.com/markets/bitcoin-price-crashes-quantum-fears"
+},
+{
+"name": "Silicon Republic",
+"url": "https://www.siliconrepublic.com/enterprise/big-tech-joins-nsa-in-urging-faster-move-to-post-quantum-cryptography"
+},
+{
+"name": "CryptoPotato",
+"url": "https://cryptopotato.com/bitcoin-crashes-to-56k-as-us-agencies-warn-of-new-cryptography-threat-is-btc-actually-safe/"
 }
 ],
 "original": "https://www.reuters.com/legal/government/crypto-prices-sink-us-tech-companies-sound-quantum-security-alarm-2026-12-03/",
 "outlet": "Reuters",
-"updated": "2026-12-03T11:27:49.023415+00:00"
+"updated": "2026-12-03T14:27:14.159348+00:00"
 },
 "261203p12": {
 "first_seen": "2026-12-03T11:27:49.023415+00:00",
@@ -7147,18 +7520,177 @@
 {
 "name": "AIM",
 "url": "https://analyticsindiamag.com/ai-news/us-urges-tech-industry-to-accelerate-post-quantum-cryptography-transition"
+},
+{
+"name": "Financial Times",
+"url": "https://www.ft.com/content/d88ba7c1-c028-4be9-81ce-d76c88d70ffc?accessToken=zwAAAaI68TmCkdPYi6fBwChL6dOBztdsiNcP_A.MEUCIC2_H9_cAVK-5VdlNW_k0-LAVWaMirz6hBRt-fjzmwOiAiEAzWBWkvbqcms4unuJFjhaUm11tfynK2l6iTgm5gwZyL0&segmentId=e95a9ae7-622c-6235-5f87-51e412b47e97&shareId=56caad37-0da4-4f7d-8b73-c26201aad9a6&shareType=enterprise&syn-25a6b1a6=1"
+},
+{
+"name": "Solana Media",
+"url": "https://solana.com/news/solana-is-going-post-quantum"
+},
+{
+"name": "Mashable",
+"url": "https://mashable.com/tech/bitcoin-ai-cryptography-plunge"
+},
+{
+"name": "The Crypto Basic",
+"url": "https://thecryptobasic.com/2026/12/03/bitcoin-quantum-security-proposal-author-reveals-he-sold-btc-as-prominent-bitcoin-advocate-dumps-50-of-his-holdings/"
+},
+{
+"name": "Implicator.ai",
+"url": "https://www.implicator.ai/anthropics-breakthroughs-nsas-warnings-spark-crypto-industry/"
+},
+{
+"name": "The Coin Republic",
+"url": "https://www.thecoinrepublic.com/2026/12/03/vitalik-buterin-demands-answers-over-cryptography-threats/"
 }
 ],
 "original": "https://www.wsj.com/cio-journal/ai-cryptography-breakthroughs-spark-fears-of-a-bitcoin-doomsday-edbd6609?st=JRGYjx&reflink=desktopwebshare_permalink",
 "outlet": "Wall Street Journal",
-"updated": "2026-12-03T11:27:49.023415+00:00"
+"updated": "2026-12-03T14:27:14.159348+00:00"
 },
 "261203p13": {
 "first_seen": "2026-12-03T11:27:49.023415+00:00",
-"more": [],
+"more": [
+{
+"name": "Daily Mail",
+"url": "https://www.dailymail.com/news/article-16341631/Robots-intimate-physical-interactions-humans-restricted-China.html"
+},
+{
+"name": "Unite.AI",
+"url": "https://www.unite.ai/miit-unit-consults-on-nine-proposed-mandatory-humanoid-standards/"
+}
+],
 "original": "https://www.ft.com/content/cf496c43-e354-4373-90fe-d6fe23f6467b",
 "outlet": "Financial Times",
-"updated": "2026-12-03T11:27:49.023415+00:00"
+"updated": "2026-12-03T14:27:14.159348+00:00"
+},
+"261203p14": {
+"first_seen": "2026-12-03T14:27:14.159348+00:00",
+"more": [
+{
+"name": "Al Jazeera",
+"url": "https://www.aljazeera.com/economy/2026/12/3/ai-users-as-satisfied-with-life-as-general-public-anthropic-study-says"
+}
+],
+"original": "https://www.anthropic.com/research/wellbeing-ai-use",
+"outlet": "Anthropic",
+"updated": "2026-12-03T14:27:14.159348+00:00"
+},
+"261203p15": {
+"first_seen": "2026-12-03T14:27:14.159348+00:00",
+"more": [],
+"original": "https://www.bloomberg.com/news/articles/2026-12-03/ai-writes-almost-half-of-linkedin-posts-despite-slop-crackdown",
+"outlet": "Bloomberg",
+"updated": "2026-12-03T14:27:14.159348+00:00"
+},
+"261203p16": {
+"first_seen": "2026-12-03T14:27:14.159348+00:00",
+"more": [
+{
+"name": "Bloomberg",
+"url": "https://www.bloomberg.com/news/articles/2026-12-03/eu-escalates-meta-probe-over-ai-scams-on-facebook-instagram"
+},
+{
+"name": "European Commission",
+"url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2670"
+},
+{
+"name": "Wccftech",
+"url": "https://wccftech.com/instagram-declares-war-on-undisclosed-ai-generated-content-will-restrict-the-reach-of-posts-and-repeat-offenders/"
+},
+{
+"name": "Reuters",
+"url": "https://www.reuters.com/legal/litigation/meta-faces-fines-eu-accuses-it-failing-protect-facebook-instagram-users-scammers-2026-12-03/"
+},
+{
+"name": "Wall Street Journal",
+"url": "https://www.wsj.com/tech/eu-says-meta-might-be-breaching-digital-services-act-over-scam-ad-risks-9e0738d5"
+},
+{
+"name": "RuntimeWire",
+"url": "https://runtimewire.com/article/meta-faces-eu-fine-over-scam-ads-brussels-says-it-should-have-seen-coming"
+},
+{
+"name": "Agence France-Presse",
+"url": "https://www.france24.com/en/live-news/20261203-eu-says-meta-failing-to-protect-facebook-instagram-users-from-scam-ads"
+}
+],
+"original": "https://www.nytimes.com/2026/12/03/business/meta-instagram-facebook-ai-ads-europe.html?unlocked_article_code=1.VFE.3V4W.HiQCABFz6HpW&smid=url-share",
+"outlet": "New York Times",
+"updated": "2026-12-03T14:27:14.159348+00:00"
+},
+"261203p17": {
+"first_seen": "2026-12-03T14:27:14.159348+00:00",
+"more": [],
+"original": "https://www.ft.com/content/8b2ef544-e3b7-439f-b250-07caef6f90c6",
+"outlet": "Financial Times",
+"updated": "2026-12-03T14:27:14.159348+00:00"
+},
+"261203p18": {
+"first_seen": "2026-12-03T14:27:14.159348+00:00",
+"more": [
+{
+"name": "Ars Technica",
+"url": "https://arstechnica.com/space/2026/12/amazon-just-broke-its-own-record-for-the-largest-launch-contract-in-history/"
+},
+{
+"name": "About Amazon",
+"url": "https://www.aboutamazon.com/news/amazon-leo/amazon-leo-satellite-factory-seattle-bellevue"
+},
+{
+"name": "About Amazon",
+"url": "https://www.aboutamazon.com/news/amazon-leo/amazon-leo-blue-origin-launch-deal"
+},
+{
+"name": "Reuters",
+"url": "https://www.reuters.com/business/aerospace-defense/amazon-buy-120-blue-origin-rocket-launches-upgraded-internet-satellites-2026-12-03/"
+},
+{
+"name": "Aviation Week",
+"url": "https://aviationweek.com/space/launch-vehicles-propulsion/amazon-commits-120-additional-new-glenn-launches"
+},
+{
+"name": "Dow Jones Newswires",
+"url": "https://www.morningstar.com/news/dow-jones/202612032993/amazon-signs-contract-with-blue-origin-to-launch-leo-satellites"
+},
+{
+"name": "AIM",
+"url": "https://analyticsindiamag.com/ai-news/amazon-doubles-satellite-launch-capacity-with-blue-origin-targets-120-launches"
+}
+],
+"original": "https://www.bloomberg.com/news/articles/2026-12-03/amazon-buys-120-more-rocket-launches-from-bezos-blue-origin",
+"outlet": "Bloomberg",
+"updated": "2026-12-03T14:27:14.159348+00:00"
+},
+"261203p19": {
+"first_seen": "2026-12-03T14:27:14.159348+00:00",
+"more": [
+{
+"name": "Unchained",
+"url": "https://unchainedcrypto.com/trump-media-signed-over-bitcoin-title-to-blockchain-com-for-200m-loan/"
+},
+{
+"name": "CNBC",
+"url": "https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html"
+},
+{
+"name": "Forbes",
+"url": "https://www.forbes.com/sites/siladityaray/2026/12/03/trump-media-reveals-terms-of-450-million-in-bitcoin-backed-loans/"
+},
+{
+"name": "CoinGape",
+"url": "https://coingape.com/trump-media-hands-bitcoin-ownership-to-blockchain-com-in-200m-loan-deal/"
+},
+{
+"name": "The Block",
+"url": "https://www.theblock.co/news/business/2026-12-03-trump-media-borrowed-450-million-from-coinbase-and-blockchain-com-to-pay-off-883-5-million-in-debt-filing-449605"
+}
+],
+"original": "https://www.nytimes.com/2026/12/02/business/trump-media-loans-coinbaise-blockchain.html?unlocked_article_code=1.VFE.ltKh.XRrjvw3Ke6Qx&smid=tw-share",
+"outlet": "New York Times",
+"updated": "2026-12-03T14:27:14.159348+00:00"
 },
 "261203p2": {
 "first_seen": "2026-12-03T11:27:49.023415+00:00",
@@ -7204,6 +7736,192 @@
 "outlet": "Financial Times",
 "updated": "2026-12-03T11:27:49.023415+00:00"
 },
+"261203p20": {
+"first_seen": "2026-12-03T14:27:14.159348+00:00",
+"more": [
+{
+"name": "The Block",
+"url": "https://www.theblock.co/news/defi/2026-12-03-bitcoin-og-miners-wake-up-from-17-year-dormancy-ai-quantum-449608"
+},
+{
+"name": "Bitcoin Magazine",
+"url": "https://bitcoinmagazine.com/news/dormant-2009-bitcoin-wallets-move-800-btc"
+},
+{
+"name": "CoinGape",
+"url": "https://coingape.com/dormant-wallet-moves-800-btc-mined-nearly-17-years-ago-as-crypto-plunges-over-quantum-fears/"
+},
+{
+"name": "CryptoPotato",
+"url": "https://cryptopotato.com/dormant-bitcoin-miners-wake-up-after-17-years-as-ai-quantum-fears-rattle-crypto/"
+},
+{
+"name": "Cointelegraph",
+"url": "https://cointelegraph.com/news/bitcoin-miner-moves-300-btc-17-years-of-dormancy-cryptographic-concerns"
+}
+],
+"original": "https://www.coindesk.com/markets/2026/12/03/four-satoshi-era-wallets-move-50-btc-each-after-nearly-17-years",
+"outlet": "CoinDesk",
+"updated": "2026-12-03T14:27:14.159348+00:00"
+},
+"261203p21": {
+"first_seen": "2026-12-03T14:27:14.159348+00:00",
+"more": [
+{
+"name": "MediaNama",
+"url": "https://www.medianama.com/2026/12/223-meta-limit-unlabelled-ai-content-instagram-facebook/"
+},
+{
+"name": "The Peninsula Newspaper",
+"url": "https://thepeninsulaqatar.com/article/03/12/2026/instagram-updates-ai-content-rules-limits-reach-of-undisclosed-realistic-ai-content"
+}
+],
+"original": "https://www.bloomberg.com/news/articles/2026-12-03/andreessen-horowitz-leads-50-million-funding-for-ai-detection-startup-pangram",
+"outlet": "Bloomberg",
+"updated": "2026-12-03T14:27:14.159348+00:00"
+},
+"261203p22": {
+"first_seen": "2026-12-03T14:27:14.159348+00:00",
+"more": [
+{
+"name": "The Guardian",
+"url": "https://www.theguardian.com/business/2026/dec/03/arm-ceo-rene-haas-pay-rise-nvidia-approach-jensen-huang"
+}
+],
+"original": "https://www.ft.com/content/ea9ff2b5-fc60-4fde-b636-6eeeb11ea63e",
+"outlet": "Financial Times",
+"updated": "2026-12-03T14:27:14.159348+00:00"
+},
+"261203p23": {
+"first_seen": "2026-12-03T14:27:14.159348+00:00",
+"more": [],
+"original": "https://www.nytimes.com/2026/12/03/books/ai-used-books-amazon-anthropic.html?unlocked_article_code=1.VFE.Oz_S.6EZVjVRWY4Hc&smid=url-share",
+"outlet": "New York Times",
+"updated": "2026-12-03T14:27:14.159348+00:00"
+},
+"261203p24": {
+"first_seen": "2026-12-03T14:27:14.159348+00:00",
+"more": [
+{
+"name": "New Scientist",
+"url": "https://www.newscientist.com/article/2602183-is-encryption-in-danger-and-do-we-need-to-move-fast-to-fix-it/"
+}
+],
+"original": "https://blog.cloudflare.com/project-quantum-leap/",
+"outlet": "Cloudflare",
+"updated": "2026-12-03T14:27:14.159348+00:00"
+},
+"261203p25": {
+"first_seen": "2026-12-03T14:27:14.159348+00:00",
+"more": [
+{
+"name": "GOV.UK",
+"url": "https://www.gov.uk/government/news/government-to-make-uk-hardest-place-in-the-world-to-conduct-ransomware-cyber-attacks-by-introducing-first-of-its-kind-ban"
+},
+{
+"name": "The Record",
+"url": "https://therecord.media/ransomware-united-kingdom-ban"
+},
+{
+"name": "Help Net Security",
+"url": "https://www.helpnetsecurity.com/2026/12/03/uk-ransomware-payments-ban/"
+},
+{
+"name": "BBC",
+"url": "https://www.bbc.com/news/articles/c804wv23dk5yo"
+},
+{
+"name": "Reuters",
+"url": "https://www.reuters.com/legal/government/britain-ban-ransom-payments-tighten-cyberattack-reporting-rules-2026-12-03/"
+},
+{
+"name": "GOV.UK",
+"url": "https://www.gov.uk/government/consultations/ransomware-proposals-to-increase-incident-reporting-and-reduce-payments-to-criminals/ransomware-legislative-proposals-reducing-payments-to-cyber-criminals-and-increasing-incident-reporting-accessible"
+},
+{
+"name": "Neowin",
+"url": "https://www.neowin.net/news/uk-introduces-first-of-its-kind-ban-to-shut-down-cyber-extortion/"
+},
+{
+"name": "The Japan Times",
+"url": "https://www.japantimes.co.jp/news/2026/12/03/world/uk-ban-schools-hospitals-ransomware/"
+},
+{
+"name": "Politico",
+"url": "https://www.politico.eu/article/uk-bans-public-sector-from-paying-off-hackers/"
+}
+],
+"original": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
+"outlet": "BleepingComputer",
+"updated": "2026-12-03T14:27:14.159348+00:00"
+},
+"261203p26": {
+"first_seen": "2026-12-03T14:27:14.159348+00:00",
+"more": [],
+"original": "https://fortune.com/2026/12/03/roger-healthcare-lands-30-million-series-a-to-take-the-paperwork-off-nurses-plates/",
+"outlet": "Fortune",
+"updated": "2026-12-03T14:27:14.159348+00:00"
+},
+"261203p27": {
+"first_seen": "2026-12-03T14:27:14.159348+00:00",
+"more": [
+{
+"name": "Amazon Web Services",
+"url": "https://aws.amazon.com/ec2/graviton/"
+}
+],
+"original": "https://stratechery.com/2026/an-interview-with-aws-ceo-matt-garman-about-awss-past-and-future/",
+"outlet": "Stratechery",
+"updated": "2026-12-03T14:27:14.159348+00:00"
+},
+"261203p28": {
+"first_seen": "2026-12-03T14:27:14.159348+00:00",
+"more": [
+{
+"name": "CTech",
+"url": "https://www.calcalistech.com/ctechnews/article/thnk4pzhi"
+},
+{
+"name": "Globes",
+"url": "https://en.globes.co.il/en/article-nvidia-rival-majestic-labs-reports-600m-orders-for-ai-server-1001566196"
+},
+{
+"name": "RuntimeWire",
+"url": "https://runtimewire.com/article/majestic-labs-600m-prometheus-orders-2027"
+},
+{
+"name": "Majestic Labs",
+"url": "https://www.businesswire.com/news/home/20261203125247/en/Majestic-Labs-Lands-Over-%24600-Million-in-Customer-Orders-as-Prometheus-Outperforms-Leading-Servers-for-Agentic-AI-Workloads"
+}
+],
+"original": "https://www.bloomberg.com/news/articles/2026-12-03/nvidia-rival-majestic-wins-600-million-in-orders-for-ai-server",
+"outlet": "Bloomberg",
+"updated": "2026-12-03T14:27:14.159348+00:00"
+},
+"261203p29": {
+"first_seen": "2026-12-03T14:27:14.159348+00:00",
+"more": [
+{
+"name": "International Business Times",
+"url": "https://www.ibtimes.com/nvidia-chips-iranian-satellite-military-target-identification-3810462"
+},
+{
+"name": "Hindustan Times",
+"url": "https://www.hindustantimes.com/world-news/us-news/nvidia-chips-trained-chinese-satellite-ai-linked-to-irans-attacks-on-us-forces-report-says-101796301936278.html"
+},
+{
+"name": "Anadolu Ajansı …",
+"url": "https://aa.com.tr/en/economy/-nvidia-chips-trained-ai-for-chinese-satellite-network-linked-to-iranian-strikes-on-us-bases-report/4146668"
+},
+{
+"name": "Raw Story",
+"url": "https://www.rawstory.com/trump-impeachment-watergate-new-report/"
+}
+],
+"original": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
+"outlet": "CNBC",
+"updated": "2026-12-03T14:27:14.159348+00:00"
+},
 "261203p3": {
 "first_seen": "2026-12-03T11:27:49.023415+00:00",
 "more": [
@@ -7230,11 +7948,74 @@
 {
 "name": "The Business Times",
 "url": "https://www.businesstimes.com.sg/international/global/nvidia-lawyer-tim-teter-contradicted-jensen-huang-had-concerns-about-ceos-return-us-lawmakers"
+},
+{
+"name": "CNN",
+"url": "https://www.cnn.com/2026/12/02/politics/nvidia-tim-teter-testimony-congress?Date=20261203&Profile=cnn"
+},
+{
+"name": "Politico",
+"url": "https://www.politico.com/news/2026/12/02/nvidia-lawyers-account-diverged-from-huangs-lawmakers-say-01190835"
+},
+{
+"name": "The Hill",
+"url": "https://thehill.com/policy/technology/6255672-nvidia-attorney-testifies-china-spy/"
+},
+{
+"name": "The North West Star",
+"url": "https://www.northweststar.com.au/story/9402384/nvidias-top-lawyer-contradicts-boss-huang-at-inquiry/"
 }
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-03/teter-had-concerns-over-huang-s-return-as-ceo-us-lawmaker-says",
 "outlet": "Bloomberg",
-"updated": "2026-12-03T11:27:49.023415+00:00"
+"updated": "2026-12-03T14:27:14.159348+00:00"
+},
+"261203p30": {
+"first_seen": "2026-12-03T14:27:14.159348+00:00",
+"more": [
+{
+"name": "CNET",
+"url": "https://www.cnet.com/tech/computing/snap-specs-augmented-reality-glasses-review/"
+},
+{
+"name": "9to5Mac",
+"url": "https://9to5mac.com/2026/12/03/snapchat-snap-specs-ar-glasses-review/"
+},
+{
+"name": "Engadget",
+"url": "https://www.engadget.com/2334218/snap-specs-review/"
+},
+{
+"name": "The Deep View",
+"url": "https://www.thedeepview.com/articles/snap-specs-put-the-laptop-era-on-notice"
+}
+],
+"original": "https://www.bloomberg.com/news/features/2026-12-03/snap-specs-review-2-195-ar-glasses-aren-t-ready-for-consumers",
+"outlet": "Bloomberg",
+"updated": "2026-12-03T14:27:14.159348+00:00"
+},
+"261203p31": {
+"first_seen": "2026-12-03T14:27:14.159348+00:00",
+"more": [],
+"original": "https://www.axios.com/pro/health-tech-deals/2026/12/03/antidote-200-million-series-b-flint-capital",
+"outlet": "Axios",
+"updated": "2026-12-03T14:27:14.159348+00:00"
+},
+"261203p32": {
+"first_seen": "2026-12-03T14:27:14.159348+00:00",
+"more": [
+{
+"name": "Bloomberg",
+"url": "https://www.bloomberg.com/news/articles/2026-12-03/plaud-one-ai-earbuds-review-half-baked-for-now-with-more-features-coming"
+},
+{
+"name": "Stuff",
+"url": "https://www.stuff.tv/features/plauds-futuristic-ai-earbuds-are-now-available-and-ive-tried-them-out/"
+}
+],
+"original": "https://www.engadget.com/2331559/plaud-one-review/",
+"outlet": "Engadget",
+"updated": "2026-12-03T14:27:14.159348+00:00"
 },
 "261203p4": {
 "first_seen": "2026-12-03T11:27:49.023415+00:00",
@@ -7246,7 +8027,7 @@
 ],
 "original": "https://www.theblock.co/news/ecosystems/2026-12-02-telegram-adds-gram-staking-backs-ton-prediction-market-new-era-overhaul-449524",
 "outlet": "The Block",
-"updated": "2026-12-03T11:27:49.023415+00:00"
+"updated": "2026-12-03T14:27:14.159348+00:00"
 },
 "261203p5": {
 "first_seen": "2026-12-03T11:27:49.023415+00:00",
@@ -7258,18 +8039,26 @@
 {
 "name": "One America News Network",
 "url": "https://www.oann.com/newsroom/cbs-report-nvidia-lawyer-ran-10m-lobbying-push-for-chip-sales-to-china/"
+},
+{
+"name": "New York Times",
+"url": "https://www.nytimes.com/2026/12/03/business/dealbook/round-2-in-washington-for-jensen-huang.html"
+},
+{
+"name": "Reuters",
+"url": "https://www.reuters.com/legal/government/nvidia-lawyer-says-chinese-tech-giants-gave-us-government-feedback-planned-chip-2026-12-03/"
 }
 ],
 "original": "https://www.politico.com/news/2026/12/02/jerked-around-chip-industry-frozen-out-of-capitol-hill-debate-01190846",
 "outlet": "Politico",
-"updated": "2026-12-03T11:27:49.023415+00:00"
+"updated": "2026-12-03T14:27:14.159348+00:00"
 },
 "261203p6": {
 "first_seen": "2026-12-03T11:27:49.023415+00:00",
 "more": [],
 "original": "https://www.scmp.com/tech/tech-war/article/3376671/chinas-memory-giant-cxmt-bets-domestic-ai-chip-design-us-tightens-curbs",
 "outlet": "South China Morning Post",
-"updated": "2026-12-03T11:27:49.023415+00:00"
+"updated": "2026-12-03T14:27:14.159348+00:00"
 },
 "261203p7": {
 "first_seen": "2026-12-03T11:27:49.023415+00:00",
@@ -7281,11 +8070,23 @@
 {
 "name": "Coinpedia Fintech News",
 "url": "https://coinpedia.org/crypto-live-news/cloudflare-ceo-warns-of-major-encryption-threat-urges-post-quantum-security-shift/"
+},
+{
+"name": "International Business Times",
+"url": "https://www.ibtimes.com/bitcoin-ether-fall-cryptography-fears-crypto-market-3810456"
+},
+{
+"name": "New Scientist",
+"url": "https://www.newscientist.com/article/2602229-what-is-post-quantum-cryptography-and-why-does-it-matter/"
+},
+{
+"name": "Bitcoin Magazine",
+"url": "https://bitcoinmagazine.com/markets/cybersecurity-stocks-jump-bitcoin-sinks-quantum"
 }
 ],
 "original": "https://x.com/eastdakota/status/2128333858798186982",
 "outlet": "@eastdakota",
-"updated": "2026-12-03T11:27:49.023415+00:00"
+"updated": "2026-12-03T14:27:14.159348+00:00"
 },
 "261203p8": {
 "first_seen": "2026-12-03T11:27:49.023415+00:00",
@@ -7305,17 +8106,33 @@
 {
 "name": "VentureBeat",
 "url": "https://venturebeat.com/security/nsa-cites-ai-discoveries-in-encryption-warning-as-a-cryptographer-says-the-threat-may-not-require-quantum-computers"
+},
+{
+"name": "Wccftech",
+"url": "https://wccftech.com/elon-musk-warns-older-encryption-is-no-longer-secure-then-jokes-to-bitcoin-holders-that-ur-btc-is-safe-for-now/"
+},
+{
+"name": "24/7 Wall St.",
+"url": "https://finance.yahoo.com/markets/crypto/articles/nsa-encryption-warning-means-bitcoin-123906891.html"
+},
+{
+"name": "National Cyber Security Centre",
+"url": "https://www.ncsc.gov.uk/blogs/cryptographic-agility-part-of-your-pqc-migration"
+},
+{
+"name": "CoinGape",
+"url": "https://coingape.com/nsa-calls-for-immediate-transition-to-post-quantum-cryptography/"
 }
 ],
 "original": "https://words.filippo.io/nsa-advisory/",
 "outlet": "Filippo Valsorda",
-"updated": "2026-12-03T11:27:49.023415+00:00"
+"updated": "2026-12-03T14:27:14.159348+00:00"
 },
 "261203p9": {
 "first_seen": "2026-12-03T11:27:49.023415+00:00",
 "more": [],
 "original": "https://www.bloomberg.com/news/articles/2026-12-03/ai-chip-loan-worth-3-1-billion-stalls-despite-nvidia-backstop",
 "outlet": "Bloomberg",
-"updated": "2026-12-03T11:27:49.023415+00:00"
+"updated": "2026-12-03T14:27:14.159348+00:00"
 }
 }
