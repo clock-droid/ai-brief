@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T23:28+09:00",
+ "generated_at": "2026-12-04T02:29+09:00",
  "groups": {
   "valuation": "밸류에이션",
   "index": "지수",
@@ -161,8 +161,8 @@
    "group": "risk",
    "label": "VIX (변동성 지수)",
    "unit": "pt",
-   "value": 19.3,
-   "asof": "2026-12-01",
+   "value": 18.4,
+   "asof": "2026-12-02",
    "refs": [
     {
      "label": "1990년 이후 평균",
