@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T02:27+09:00",
+ "generated_at": "2026-12-05T05:28+09:00",
  "groups": {
   "valuation": "밸류에이션",
   "index": "지수",
@@ -12,12 +12,12 @@
    "group": "valuation",
    "label": "S&P 500 선행 PER (12개월)",
    "unit": "배",
-   "value": 17.1,
-   "asof": "2026-11-20",
+   "value": 17.5,
+   "asof": "2026-12-04",
    "refs": [
     {
      "label": "5년 평균",
-     "value": 19.8
+     "value": 19.7
     },
     {
      "label": "10년 평균",
@@ -26,7 +26,7 @@
    ],
    "source": {
     "name": "FactSet Earnings Insight",
-    "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_112026.pdf"
+    "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_120426.pdf"
    },
    "digits": 1
   },
