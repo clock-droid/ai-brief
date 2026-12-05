@@ -8027,3 +8027,46 @@
 {"url": "https://www.bloomberg.com/news/articles/2026-12-05/oil-firm-with-indian-roots-is-quietly-building-a-nigerian-empire", "reason": "나이지리아 석유 기업 기획 기사 — 2-1 기준 미달", "at": "2026-12-05T17:55:00+09:00"}
 {"url": "https://www.bloomberg.com/news/articles/2026-12-05/cash-strapped-spicejet-to-suspend-flights-for-six-days", "reason": "인도 항공사 운항 중단 — 2-1 기준 미달", "at": "2026-12-05T17:55:00+09:00"}
 {"url": "https://www.ft.com/content/44e59c50-8197-49a9-a835-f048f0e5b0a5?syn-25a6b1a6=1", "reason": "FT 시황 칼럼 제목뿐 — 큰 사건 아님, 출처 없는 시황 전망", "at": "2026-12-05T17:55:00+09:00"}
+{"url": "https://x.com/thsottiaux/status/2129126998606024901", "reason": "'Perplexing' 한 단어뿐인 트윗, 무엇을 가리키는지 맥락 없음 — 사소함", "at": "2026-12-05T21:00+09:00"}
+{"url": "https://podcasts.apple.com/us/podcast/are-we-ready-for-what-happens-when-ai-starts-hacking/id1191775648", "reason": "임팩트 시어리 팟캐스트, 에피소드 설명뿐이고 출연자·발언 확인 불가(유튜브판 미확인) — 대체 확인 불가", "at": "2026-12-05T21:00+09:00"}
+{"url": "https://www.youtube.com/watch?v=ou3eQpH8fMw", "reason": "르쿤 쇼츠 클립, 새 발언 아닌 짧은 편집 영상 — 사소함", "at": "2026-12-05T21:00+09:00"}
+{"url": "https://x.com/Cheering_ChoCo/status/2128960031248794034", "reason": "큐비트 파마슈티컬 폐업 — 개인 계정 요약글, 회사 공식 발표 원문 미확인이고 업계 단신 — 사소함", "at": "2026-12-05T21:00+09:00"}
+{"url": "https://x.com/GaoShanZkk/status/2128909838319297001", "reason": "안티그래비티 Cua Driver 연동 가이드 소개 — 제3자 홍보성 요약, 구글 공식 발표 아님 — 홍보성", "at": "2026-12-05T21:00+09:00"}
+{"url": "https://www.youtube.com/watch?v=VdDxm3Y4yZg", "reason": "20VC 축구 VAR 주제 — AI 무관", "at": "2026-12-05T21:00+09:00"}
+{"url": "https://x.com/adam3us/status/2129091466794586353", "reason": "비트코인 코어 개발자 BIP 초안 계획 — AI 무관, 양자 대응 작업 일정 발표뿐 — 사소함", "at": "2026-12-05T21:00+09:00"}
+{"url": "https://www.youtube.com/watch?v=8byqj9xUQ7c", "reason": "게이밍 카드 두 장이 AI 혁명을 일으킨 이야기(알렉스넷 회고) — 새 발언 없는 역사 해설 영상", "at": "2026-12-05T21:00+09:00"}
+{"url": "https://www.youtube.com/watch?v=l-apLh8VmLg", "reason": "AI 면접에서 노래하기 코미디 영상 — 사소함(농담)", "at": "2026-12-05T21:00+09:00"}
+{"url": "https://www.youtube.com/watch?v=ivRHfOZ6soM", "reason": "89시간 전 영상(4일 한도 근접), 'AI 전문가 90% 경고' 제목의 재가공 클립 — 새 사실 없음", "at": "2026-12-05T21:00+09:00"}
+{"url": "https://news.hada.io/topic?id=38412&utm_source=geeknews&utm_medium=rss&utm_campaign=news", "reason": "눈 운동 앱 Show GN — AI 무관, 홍보성", "at": "2026-12-05T21:00+09:00"}
+{"url": "https://news.hada.io/topic?id=38410&utm_source=geeknews&utm_medium=rss&utm_campaign=news", "reason": "코딩과 바이브 코딩 스펙트럼 — 개인 의견 글, 근거 자료 없음", "at": "2026-12-05T21:00+09:00"}
+{"url": "https://news.hada.io/topic?id=38413&utm_source=geeknews&utm_medium=rss&utm_campaign=news", "reason": "Google Play Integrity 대체 OS 차단 — AI 무관 모바일 정책 논쟁", "at": "2026-12-05T21:00+09:00"}
+{"url": "https://www.aitimes.com/news/articleView.html?idxno=218143", "reason": "이미 다룸 (2026-12-04-1800-chrome-p256-ca-distrust)", "at": "2026-12-05T21:00+09:00"}
+{"url": "https://www.aitimes.com/news/articleView.html?idxno=218144", "reason": "이미 다룸 (2026-12-05-0900-samsung-modexus-15b)", "at": "2026-12-05T21:00+09:00"}
+{"url": "https://x.com/nabeelqu/status/2128911525834285283", "reason": "이미 다룸 (2026-12-05-0600-anthropic-under-1e26-flops)", "at": "2026-12-05T21:00+09:00"}
+{"url": "https://huggingface.co/jesdga/Qwen4-35B-A3B-Basalt", "reason": "개인 미세조정 모델, 새 방식 아님 — 사소함", "at": "2026-12-05T21:00+09:00"}
+{"url": "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/", "reason": "이미 다룸 (2026-12-02-0600-aisi-zero-energy-astra) — 168·429달러 등 같은 수치", "at": "2026-12-05T21:00+09:00"}
+{"url": "https://x.com/LH/status/2128956286591197394", "reason": "이미 다룸 (2026-12-05-1800-glazer-p256-over-bqp)", "at": "2026-12-05T21:00+09:00"}
+{"url": "https://www.techmeme.com/261205/p3#a261205p3", "reason": "이미 다룸 (2026-12-05-1800-huang-met-alice-after-may-trip)", "at": "2026-12-05T21:00+09:00"}
+{"url": "https://news.hada.io/topic?id=38411&utm_source=geeknews&utm_medium=rss&utm_campaign=news", "reason": "이미 다룸 (2026-12-05-0900-nvidia-material-weakness-10q)", "at": "2026-12-05T21:00+09:00"}
+{"url": "https://news.hada.io/topic?id=38414&utm_source=geeknews&utm_medium=rss&utm_campaign=news", "reason": "이미 다룸 (2026-12-05-1500-openai-smooth-poincare-4d)", "at": "2026-12-05T21:00+09:00"}
+{"url": "https://www.aitimes.com/news/articleView.html?idxno=218142", "reason": "이미 다룸 (2026-12-05-0300-suleyman-rsi-started)", "at": "2026-12-05T21:00+09:00"}
+{"url": "https://x.com/johncornyn/status/2128892166684737896", "reason": "VSTECS 조사 보도에 대한 상원의원 반응 트윗 — 당사자 반응뿐, 새 사실은 이미 다룸 (2026-11-24-1111-jensen-huang-ouster-return)", "at": "2026-12-05T21:00+09:00"}
+{"url": "https://x.com/ansgar_3/status/2128977101722452111", "reason": "이미 다룸 (2026-12-05-0600-tsmc-arizona-fifth-fab)", "at": "2026-12-05T21:00+09:00"}
+{"url": "https://x.com/amy_siskind/status/2128963351241965615", "reason": "이미 다룸 (2026-12-05-0900-china-hackers-artex-cia-fbi)", "at": "2026-12-05T21:00+09:00"}
+{"url": "https://x.com/mauerback/status/2128990309560332712", "reason": "트럼프 '범죄 없음' 발언 반응 트윗 — 이미 다룸 (2026-12-05-1200-huang-house-transcript)", "at": "2026-12-05T21:00+09:00"}
+{"url": "https://podcasts.apple.com/us/podcast/how-to-train-your-robot-with-odyssey-ceo-oliver-cameron/id1011668648", "reason": "Decoder 팟캐스트 오디세이 CEO 인터뷰 — 에피소드 설명뿐, 전사본 미확인 — 대체 확인 불가", "at": "2026-12-05T21:00+09:00"}
+{"url": "https://www.youtube.com/watch?v=my_Hh8GGmKw", "reason": "이미 다룸 (2026-12-01-1800-mallaby-hassabis-keen-on-summary) — 같은 책 홍보 인터뷰", "at": "2026-12-05T21:00+09:00"}
+{"url": "https://www.youtube.com/watch?v=qp_YsqM0Ta8", "reason": "이미 다룸 (2026-11-29-0112-tao-big-math-toxic-waste) — 2분짜리 같은 발언 클립", "at": "2026-12-05T21:00+09:00"}
+{"url": "https://www.youtube.com/watch?v=YfcaJcj6gAA", "reason": "씀 (2026-12-05-2100-bengio-all-in-honesty-summary)", "at": "2026-12-05T21:00+09:00"}
+{"url": "https://www.youtube.com/watch?v=GLSGKQeP0ro", "reason": "씀 (2026-12-05-2100-wall-street-week-gic-nvidia-summary)", "at": "2026-12-05T21:00+09:00"}
+{"url": "https://www.bloomberg.com/news/videos/2026-12-05/wall-street-week-jensen-s-second-term-housing-paradox-video", "reason": "씀 (2026-12-05-2100-wall-street-week-gic-nvidia-summary)", "at": "2026-12-05T21:00+09:00"}
+{"url": "https://www.ft.com/content/69f9f605-0ec0-43fd-826a-afd0f077c5dd?syn-25a6b1a6=1", "reason": "FT 유료, 버핏 수익률 회고 칼럼 — 시장 뉴스 제목 단독 카드 기준(큰 사건) 미달", "at": "2026-12-05T21:00+09:00"}
+{"url": "https://www.bloomberg.com/news/articles/2026-12-05/philippines-central-bank-says-may-raise-benchmark-rate-further", "reason": "필리핀 중앙은행 추가 인상 시사 — 2-1 큰 사건 기준 미달", "at": "2026-12-05T21:00+09:00"}
+{"url": "https://www.bloomberg.com/news/articles/2026-12-05/investors-ditched-bullish-european-stocks-call-and-got-burned", "reason": "유럽 주식 시황 기사 — 장중·시황 단신", "at": "2026-12-05T21:00+09:00"}
+{"url": "https://www.bloomberg.com/news/articles/2026-12-05/saudi-arabia-cuts-all-oil-prices-to-asia-for-january-2027", "reason": "사우디 1월 아시아 판매가 인하 — 월례 가격 조정, 큰 사건 기준 미달", "at": "2026-12-05T21:00+09:00"}
+{"url": "https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption/", "reason": "씀 (2026-12-05-2100-shkreli-bqp-source)", "at": "2026-12-05T21:00+09:00"}
+{"url": "https://www.youtube.com/watch?v=uM1_BbokF6Y", "reason": "웨스 로스 해설 영상, 셰크렐리 P=BQP 소문 재정리 — 이미 다룸 (2026-12-05-2100-shkreli-bqp-source)", "at": "2026-12-05T21:00+09:00"}
+{"url": "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/", "reason": "씀 (2026-12-05-2100-anthropic-refuses-metr-unredacted)", "at": "2026-12-05T21:00+09:00"}
+{"url": "https://x.com/viemccoy/status/2128999039001915859", "reason": "씀 (2026-12-05-2100-viemccoy-leaves-openai)", "at": "2026-12-05T21:00+09:00"}
+{"url": "https://newsletter.doomberg.com/p/cold-dish", "reason": "Doomberg 유료 글, 공개 미리보기는 시베리아 한파 예보 도입부뿐이라 논리 구조 확인 불가 — 대체 확인 불가", "at": "2026-12-05T21:00+09:00"}
+{"url": "https://www.conks.plumbing/p/plumbing-feed-dark-spots-and-auctions", "reason": "Concoda 피드 글 모음(라운드업) — 단일 분석이 아닌 링크 모음, 새 결론 없음", "at": "2026-12-05T21:00+09:00"}
