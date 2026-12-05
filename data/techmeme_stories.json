@@ -11423,11 +11423,15 @@
 {
 "name": "Government Technology …",
 "url": "https://www.govtech.com/question-of-the-day/why-did-the-nsa-ask-ai-companies-to-stop-researching-cryptography"
+},
+{
+"name": "Anthropic",
+"url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
 }
 ],
 "original": "https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html?unlocked_article_code=1.VFE.f28J.N8JwGPx1-bwU&smid=url-share",
 "outlet": "New York Times",
-"updated": "2026-12-04T23:26:57.678916+00:00"
+"updated": "2026-12-05T02:27:01.239464+00:00"
 },
 "261203p58": {
 "first_seen": "2026-12-03T23:27:04.936799+00:00",
@@ -12565,7 +12569,7 @@
 ],
 "original": "https://www.wsj.com/tech/chip-maker-stmicroelectronics-to-buy-photonics-specialist-picadvanced-2378843f",
 "outlet": "Wall Street Journal",
-"updated": "2026-12-04T23:26:57.678916+00:00"
+"updated": "2026-12-05T02:27:01.239464+00:00"
 },
 "261204p11": {
 "first_seen": "2026-12-04T14:27:37.678181+00:00",
@@ -12695,16 +12699,16 @@
 "url": "https://managingeditor.substack.com/p/follow-the-honey"
 }
 ],
-"original": "https://www.nytimes.com/2026/12/04/business/alice-huang-husband-nvidia.html",
+"original": "https://www.nytimes.com/2026/12/04/business/alice-huang-husband-nvidia.html?unlocked_article_code=1.VVE.iXg4.d9q0bkf0B3hk&smid=nytcore-ios-share",
 "outlet": "New York Times",
-"updated": "2026-12-04T23:26:57.678916+00:00"
+"updated": "2026-12-05T02:27:01.239464+00:00"
 },
 "261204p13": {
 "first_seen": "2026-12-04T14:27:37.678181+00:00",
 "more": [],
 "original": "https://www.reuters.com/business/finance/new-us-chip-curbs-prompt-tighter-bank-scrutiny-asia-ai-data-centre-financing-2026-12-04/",
 "outlet": "Reuters",
-"updated": "2026-12-04T23:26:57.678916+00:00"
+"updated": "2026-12-05T02:27:01.239464+00:00"
 },
 "261204p14": {
 "first_seen": "2026-12-04T14:27:37.678181+00:00",
@@ -12736,11 +12740,15 @@
 {
 "name": "New York Post",
 "url": "https://nypost.com/2026/12/04/business/china-tech-spat-sinks-sk-hynixs-planned-45b-chip-plant-in-new-york-sources/"
+},
+{
+"name": "Reuters",
+"url": "https://asia.nikkei.com/business/tech/semiconductors/sk-hynix-drops-plans-for-45bn-chip-factory-in-new-york"
 }
 ],
 "original": "https://www.reuters.com/business/media-telecom/sk-hynix-drops-45-billion-nand-factory-plan-upstate-new-york-sources-2026-12-04/",
 "outlet": "Reuters",
-"updated": "2026-12-04T23:26:57.678916+00:00"
+"updated": "2026-12-05T02:27:01.239464+00:00"
 },
 "261204p15": {
 "first_seen": "2026-12-04T14:27:37.678181+00:00",
@@ -12864,11 +12872,19 @@
 {
 "name": "Seth Larson",
 "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys"
+},
+{
+"name": "TheStreet",
+"url": "https://finance.yahoo.com/markets/crypto/articles/google-reveals-major-deadline-amid-010000505.html"
+},
+{
+"name": "Windows Blog",
+"url": "https://blogs.windows.com/msedgedev/2026/12/04/post-quantum-certificate-changes-coming-to-microsoft-edge/"
 }
 ],
 "original": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
 "outlet": "Google",
-"updated": "2026-12-04T23:26:57.678916+00:00"
+"updated": "2026-12-05T02:27:01.239464+00:00"
 },
 "261204p16": {
 "first_seen": "2026-12-04T17:26:57.434802+00:00",
@@ -12928,7 +12944,7 @@
 ],
 "original": "https://www.politico.eu/article/big-tech-ai-principles-king-charles-andy-burnham-anthropic-openai-deepmind/",
 "outlet": "Politico",
-"updated": "2026-12-04T23:26:57.678916+00:00"
+"updated": "2026-12-05T02:27:01.239464+00:00"
 },
 "261204p17": {
 "first_seen": "2026-12-04T17:26:57.434802+00:00",
@@ -13028,11 +13044,23 @@
 {
 "name": "Joe.My.God.",
 "url": "https://www.joemygod.com/2026/12/felon-claims-jensen-huang-did-nothing-criminal/"
+},
+{
+"name": "Daring Fireball",
+"url": "https://daringfireball.net/linked/2026/12/04/huang-testimony"
+},
+{
+"name": "HotAir",
+"url": "https://hotair.com/ed-morrissey/2026/12/04/hmmm-trump-tossing-huang-under-the-senate-gop-bus-n3821600"
+},
+{
+"name": "Ukrainian National News",
+"url": "https://unn.ua/en/news/the-nvidia-scandal-has-shaken-trumps-support-among-republicans-talk-of-a-third-impeachment-has-begun"
 }
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-04/trump-says-he-saw-nothing-criminal-in-huang-s-senate-testimony",
 "outlet": "Bloomberg",
-"updated": "2026-12-04T23:26:57.678916+00:00"
+"updated": "2026-12-05T02:27:01.239464+00:00"
 },
 "261204p18": {
 "first_seen": "2026-12-04T17:26:57.434802+00:00",
@@ -13044,7 +13072,7 @@
 ],
 "original": "https://www.reuters.com/world/china/chinese-ai-firms-halt-ipo-plans-after-shanghai-party-chiefs-downfall-sources-say-2026-12-04/",
 "outlet": "Reuters",
-"updated": "2026-12-04T23:26:57.678916+00:00"
+"updated": "2026-12-05T02:27:01.239464+00:00"
 },
 "261204p19": {
 "first_seen": "2026-12-04T17:26:57.434802+00:00",
@@ -13068,7 +13096,7 @@
 ],
 "original": "https://www.theinformation.com/articles/youtube-discusses-opening-ad-sales-outside-firms-yahoo",
 "outlet": "The Information",
-"updated": "2026-12-04T23:26:57.678916+00:00"
+"updated": "2026-12-05T02:27:01.239464+00:00"
 },
 "261204p2": {
 "first_seen": "2026-12-04T08:27:13.015725+00:00",
@@ -13164,7 +13192,7 @@
 ],
 "original": "https://x.com/alibaba_qwen/status/2128672205282435077",
 "outlet": "@alibaba_qwen",
-"updated": "2026-12-04T23:26:57.678916+00:00"
+"updated": "2026-12-05T02:27:01.239464+00:00"
 },
 "261204p21": {
 "first_seen": "2026-12-04T17:26:57.434802+00:00",
@@ -13184,11 +13212,15 @@
 {
 "name": "Jerusalem Post",
 "url": "https://www.jpost.com/business-and-innovation/article-917141"
+},
+{
+"name": "NewsNation",
+"url": "https://www.newsnationnow.com/on-balance-with-leland-vittert/vitterts-war-notes/leland-vitterts-war-notes-is-nvidia-different-maybe-not/"
 }
 ],
 "original": "https://www.cbsnews.com/news/nvidia-core-partner-part-owned-beijing-links-chinese-military/",
 "outlet": "CBS News",
-"updated": "2026-12-04T23:26:57.678916+00:00"
+"updated": "2026-12-05T02:27:01.239464+00:00"
 },
 "261204p22": {
 "first_seen": "2026-12-04T17:26:57.434802+00:00",
@@ -13300,11 +13332,31 @@
 {
 "name": "Bloomberg",
 "url": "https://www.bloomberg.com/news/articles/2026-12-03/nvidia-issuing-one-time-stock-grants-to-some-workers-after-rout"
+},
+{
+"name": "Telegraph",
+"url": "https://www.telegraph.co.uk/business/2026/12/05/nvidia-delays-quarterly-report-over-jensen-huang-affair/"
+},
+{
+"name": "Gizmodo",
+"url": "https://gizmodo.com/nvidia-torches-another-400-billion-or-so-in-value-as-it-misses-quarterly-sec-deadline-2000849358"
+},
+{
+"name": "Yahoo Finance",
+"url": "https://finance.yahoo.com/technology/article/nvidia-delays-10-q-report-after-revealing-a-breakdown-in-internal-safeguards-what-else-dont-investors-know-232919684.html"
+},
+{
+"name": "Investopedia",
+"url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-extends-retreat-company-221725479.html"
+},
+{
+"name": "ABC17NEWS",
+"url": "https://abc17news.com/money/cnn-business-consumer/2026/12/04/nvidia-is-investigating-jensen-huang-over-conflicts-of-interest/"
 }
 ],
 "original": "https://www.semafor.com/article/12/04/2026/nvidia-likely-to-delay-quarterly-filing-in-midst-of-ceo-jensen-huangs-dc-testimony",
 "outlet": "Semafor",
-"updated": "2026-12-04T23:26:57.678916+00:00"
+"updated": "2026-12-05T02:27:01.239464+00:00"
 },
 "261204p23": {
 "first_seen": "2026-12-04T20:27:37.096695+00:00",
@@ -13336,11 +13388,15 @@
 {
 "name": "Seeking Alpha",
 "url": "https://seekingalpha.com/news/4679417-f5-to-buy-ai-security-firm-zenity-for-700m-lifts-fy2027-revenue-growth-outlook"
+},
+{
+"name": "SiliconANGLE",
+"url": "https://siliconangle.com/2026/12/04/f5-to-acquire-ai-agent-security-specialist-zenity-for-700m/"
 }
 ],
 "original": "https://en.globes.co.il/en/article-f5-to-acquire-israeli-cybersecurity-co-zenity-for-900m-1001566344",
 "outlet": "Globes",
-"updated": "2026-12-04T23:26:57.678916+00:00"
+"updated": "2026-12-05T02:27:01.239464+00:00"
 },
 "261204p24": {
 "first_seen": "2026-12-04T20:27:37.096695+00:00",
@@ -13380,14 +13436,14 @@
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes",
 "outlet": "Bloomberg",
-"updated": "2026-12-04T23:26:57.678916+00:00"
+"updated": "2026-12-05T02:27:01.239464+00:00"
 },
 "261204p25": {
 "first_seen": "2026-12-04T20:27:37.096695+00:00",
 "more": [],
 "original": "https://www.reuters.com/business/media-telecom/tiktok-removes-some-migrant-boat-content-response-senegal-complaint-2026-12-04/",
 "outlet": "Reuters",
-"updated": "2026-12-04T23:26:57.678916+00:00"
+"updated": "2026-12-05T02:27:01.239464+00:00"
 },
 "261204p26": {
 "first_seen": "2026-12-04T20:27:37.096695+00:00",
@@ -13403,11 +13459,15 @@
 {
 "name": "nltimes.nl",
 "url": "https://nltimes.nl/2026/12/04/dutch-pm-urges-us-congress-reject-match-act-defending-asml-shared-interest"
+},
+{
+"name": "Motley Fool",
+"url": "https://www.fool.com/investing/2026/12/04/asml-can-t-build-enough-machines-is-the-stock-still-worth-holding/"
 }
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-04/dutch-reject-us-concessions-on-asml-export-curbs-in-match-act",
 "outlet": "Bloomberg",
-"updated": "2026-12-04T23:26:57.678916+00:00"
+"updated": "2026-12-05T02:27:01.239464+00:00"
 },
 "261204p27": {
 "first_seen": "2026-12-04T20:27:37.096695+00:00",
@@ -13487,18 +13547,30 @@
 {
 "name": "Bitcoin Magazine",
 "url": "https://bitcoinmagazine.com/markets/bitcoin-price-50000-test-jobs-report"
+},
+{
+"name": "Bloomberg",
+"url": "https://www.bloomberg.com/news/articles/2026-12-04/in-the-wreckage-of-crypto-a-warning-for-wall-street-s-tech-boom"
+},
+{
+"name": "Bloomberg",
+"url": "https://www.bloomberg.com/news/articles/2026-12-03/bitcoin-fear-gauge-hits-post-ftx-high-as-traders-eye-40-000"
+},
+{
+"name": "Yahoo Finance",
+"url": "https://finance.yahoo.com/markets/crypto/article/bitcoin-plunges-below-43000-as-quantum-computing-fears-mount-235705075.html"
 }
 ],
 "original": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
 "outlet": "CNBC",
-"updated": "2026-12-04T23:26:57.678916+00:00"
+"updated": "2026-12-05T02:27:01.239464+00:00"
 },
 "261204p28": {
 "first_seen": "2026-12-04T20:27:37.096695+00:00",
 "more": [],
 "original": "https://x.com/sam_mccandlish/status/2128885908955160845",
 "outlet": "@sam_mccandlish",
-"updated": "2026-12-04T23:26:57.678916+00:00"
+"updated": "2026-12-05T02:27:01.239464+00:00"
 },
 "261204p29": {
 "first_seen": "2026-12-04T20:27:37.096695+00:00",
@@ -13522,11 +13594,31 @@
 {
 "name": "Unite.AI",
 "url": "https://www.unite.ai/openai-memo-prioritizes-revenue-over-user-growth-before-possible-ipo/"
+},
+{
+"name": "Gizmodo",
+"url": "https://gizmodo.com/openai-has-a-new-north-star-and-its-not-more-users-2000849290"
+},
+{
+"name": "WinBuzzer",
+"url": "https://winbuzzer.com/2026/12/04/ai-stocks-fall-as-openai-reportedly-trails-revenue-target-xcxwbn/"
+},
+{
+"name": "Futurism",
+"url": "https://futurism.com/artificial-intelligence/openai-revenue-desperate-growth"
+},
+{
+"name": "Adweek",
+"url": "https://www.adweek.com/media/chatgpt-ads-hit-a-3b-run-rate-as-openais-growth-stalls/"
+},
+{
+"name": "Wall Street Journal",
+"url": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56?st=2gzGWv"
 }
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-04/openai-tells-staff-to-target-revenue-as-north-star-before-ipo?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjQxMjE1MiwiZXhwIjoxNzk3MDE2OTUyLCJhcnRpY2xlSWQiOiJUUEhYQ0JSMjRVODMwMCIsImJjb25uZWN0SWQiOiJFODA3NUYyRkZGMjA0NUI2QTlEQzA5M0EyQTdEQTE4NiJ9.koR15TdIOISc4hHkIkmHhjaFKX0GrnKdaW6HOq-aE28",
 "outlet": "Bloomberg",
-"updated": "2026-12-04T23:26:57.678916+00:00"
+"updated": "2026-12-05T02:27:01.239464+00:00"
 },
 "261204p3": {
 "first_seen": "2026-12-04T08:27:13.015725+00:00",
@@ -13550,7 +13642,7 @@
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-04/airtrunk-plans-about-20-billion-for-japan-data-center-buildout",
 "outlet": "Bloomberg",
-"updated": "2026-12-04T23:26:57.678916+00:00"
+"updated": "2026-12-05T02:27:01.239464+00:00"
 },
 "261204p30": {
 "first_seen": "2026-12-04T20:27:37.096695+00:00",
@@ -13566,7 +13658,7 @@
 ],
 "original": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
 "outlet": "Anthropic",
-"updated": "2026-12-04T23:26:57.678916+00:00"
+"updated": "2026-12-05T02:27:01.239464+00:00"
 },
 "261204p31": {
 "first_seen": "2026-12-04T23:26:57.678916+00:00",
@@ -13598,11 +13690,39 @@
 {
 "name": "RuntimeWire",
 "url": "https://runtimewire.com/article/us-officials-say-china-linked-hackers-used-an-ai-tool-to-breach-cia-and-fbi"
+},
+{
+"name": "PYMNTS.com",
+"url": "https://www.pymnts.com/cybersecurity/2026/us-officials-link-recent-cia-and-fbi-hacks-to-chinese-operatives-using-ai/"
+},
+{
+"name": "Seeking Alpha",
+"url": "https://seekingalpha.com/news/4679708-china-was-behind-hacks-on-us-agencies-using-ai-report"
+},
+{
+"name": "Fox News",
+"url": "https://www.foxnews.com/us/china-linked-hackers-likely-behind-ai-driven-breaches-cia-fbi-usda-networks-report"
+},
+{
+"name": "Raw Story",
+"url": "https://www.rawstory.com/trump-china-hack/"
+},
+{
+"name": "One America News Network",
+"url": "https://www.oann.com/newsroom/report-china-linked-hackers-suspected-in-si-assisted-breaches-of-cia-and-fbi-networks/"
+},
+{
+"name": "The Daily Wire",
+"url": "https://www.dailywire.com/news/china-linked-hackers-eyed-ai-powered-breaches-of-cia-fbi-and-a-third-target"
+},
+{
+"name": "The Parnas Perspective",
+"url": "https://aaronparnas.substack.com/p/news-republicans-turn-on-lutnick"
 }
 ],
 "original": "https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html?unlocked_article_code=1.VVE.F9A1.uDTis9Mj9gtK&smid=url-share",
 "outlet": "New York Times",
-"updated": "2026-12-04T23:26:57.678916+00:00"
+"updated": "2026-12-05T02:27:01.239464+00:00"
 },
 "261204p32": {
 "first_seen": "2026-12-04T23:26:57.678916+00:00",
@@ -13710,11 +13830,27 @@
 {
 "name": "New York Times",
 "url": "https://www.nytimes.com/2026/12/04/technology/taiwan-tsmc-ai-chips-arizona-trump.html"
+},
+{
+"name": "Reuters",
+"url": "https://www.reuters.com/world/asia-pacific/tsmc-says-it-has-not-increased-investment-arizona-factory-2026-12-05/"
+},
+{
+"name": "SiliconANGLE",
+"url": "https://siliconangle.com/2026/12/04/tsmc-to-invest-another-100b-in-us-chip-infrastructure/"
+},
+{
+"name": "Taiwan Semiconductor …",
+"url": "https://pr.tsmc.com/english/news/3358"
+},
+{
+"name": "Daily Kos",
+"url": "https://www.dailykos.com/stories/2026/12/4/800137911/videos/trump-gives-wandering-speech-at-chip-factory-groundbreaking/"
 }
 ],
 "original": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
 "outlet": "CNBC",
-"updated": "2026-12-04T23:26:57.678916+00:00"
+"updated": "2026-12-05T02:27:01.239464+00:00"
 },
 "261204p33": {
 "first_seen": "2026-12-04T23:26:57.678916+00:00",
@@ -13726,7 +13862,7 @@
 ],
 "original": "https://www.theblock.co/news/ecosystems/2026-12-04-f2pool-cofounder-backs-post-quantum-bitcoin-upgrade-developers-target-january-proposals-450176",
 "outlet": "The Block",
-"updated": "2026-12-04T23:26:57.678916+00:00"
+"updated": "2026-12-05T02:27:01.239464+00:00"
 },
 "261204p34": {
 "first_seen": "2026-12-04T23:26:57.678916+00:00",
@@ -13734,11 +13870,15 @@
 {
 "name": "Bloomberg",
 "url": "https://www.bloomberg.com/news/articles/2026-12-04/india-eases-tax-rule-in-relief-to-tiger-global-pe-investments"
+},
+{
+"name": "Times of India",
+"url": "https://timesofindia.indiatimes.com/business/india-business/tax-treaty-gains-government-seeks-to-address-investor-worries/articleshow/136468589.cms"
 }
 ],
 "original": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
 "outlet": "TechCrunch",
-"updated": "2026-12-04T23:26:57.678916+00:00"
+"updated": "2026-12-05T02:27:01.239464+00:00"
 },
 "261204p35": {
 "first_seen": "2026-12-04T23:26:57.678916+00:00",
@@ -13766,11 +13906,23 @@
 {
 "name": "RuntimeWire",
 "url": "https://runtimewire.com/article/youtube-stops-subscription-royalties-for-fully-ai-made-songs-keeps-ad-money"
+},
+{
+"name": "Engadget",
+"url": "https://www.engadget.com/2336963/youtube-is-cutting-off-ai-music-from-subscription-revenue/"
+},
+{
+"name": "Billboard",
+"url": "https://www.billboard.com/pro/youtube-demonetizes-ai-music-track-ai-deepfakes/"
+},
+{
+"name": "Digital Music News",
+"url": "https://www.digitalmusicnews.com/2026/12/04/youtube-ai-guardrails-announced/"
 }
 ],
 "original": "https://www.ft.com/content/b28b124c-f509-4c3e-80cf-2ae3af68b0f2",
 "outlet": "Financial Times",
-"updated": "2026-12-04T23:26:57.678916+00:00"
+"updated": "2026-12-05T02:27:01.239464+00:00"
 },
 "261204p36": {
 "first_seen": "2026-12-04T23:26:57.678916+00:00",
@@ -13822,11 +13974,59 @@
 {
 "name": "Yahoo Finance",
 "url": "https://finance.yahoo.com/technology/article/nvidia-delays-quarterly-filing-citing-ceo-jensen-huangs-affairs-with-employees-222314847.html"
+},
+{
+"name": "TechCrunch",
+"url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
+},
+{
+"name": "Fortune",
+"url": "https://fortune.com/2026/12/04/nvidia-investigation-jay-puri-cenly-chen-jensen-alice-super-micro-computer/"
+},
+{
+"name": "Bloomberg",
+"url": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-to-delay-sec-report-in-wake-of-jensen-huang-scandal"
+},
+{
+"name": "Nikkei Asia",
+"url": "https://asia.nikkei.com/business/technology/artificial-intelligence/nvidia-probes-taiwan-shipments-delays-earnings-filing"
+},
+{
+"name": "Gizmodo",
+"url": "https://gizmodo.com/nvidia-misses-deadline-to-file-quarterly-report-over-material-weaknesses-in-financial-reporting-2000849397"
+},
+{
+"name": "Associated Press",
+"url": "https://apnews.com/article/nvidia-jensen-huang-sec-deadline-missed-0c915a08f80750566fd90d8086f9e270"
+},
+{
+"name": "Livemint",
+"url": "https://www.livemint.com/companies/news/nvidia-misses-quarterly-filing-deadline-for-first-time-in-20-years-amid-jensen-huang-controversy-what-we-know-so-far-11796433618680.html"
+},
+{
+"name": "CBS News",
+"url": "https://www.cbsnews.com/news/nvidia-delays-sec-quarterly-report-material-weaknesses-internal-controls-jensen-huang/"
+},
+{
+"name": "The Economic Times",
+"url": "https://economictimes.indiatimes.com/news/international/business/nvidias-troubles-mount-as-lawmakers-flag-huangs-testimony-gaps-sec-filing-reveals-control-lapses/articleshow/136468512.cms"
+},
+{
+"name": "Reuters",
+"url": "https://finance.yahoo.com/news/nvidia-likely-delay-quarterly-financial-161325786.html"
+},
+{
+"name": "Barron's Online",
+"url": "https://www.barrons.com/articles/ai-sec-filings-investing-eb7cd191"
+},
+{
+"name": "Investor's Business Daily",
+"url": "https://www.investors.com/news/technology/nvidia-stock-delayed-10-q-jensen-huang-congress/"
 }
 ],
 "original": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
 "outlet": "CNBC",
-"updated": "2026-12-04T23:26:57.678916+00:00"
+"updated": "2026-12-05T02:27:01.239464+00:00"
 },
 "261204p37": {
 "first_seen": "2026-12-04T23:26:57.678916+00:00",
@@ -13882,11 +14082,27 @@
 {
 "name": "New York Times",
 "url": "https://www.nytimes.com/2026/12/03/business/jensen-huang-security-clearance-testimony.html"
+},
+{
+"name": "Bloomberg",
+"url": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-ceo-had-security-clearance-until-november-lawmaker-says?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjQyMDMwMywiZXhwIjoxNzk3MDI1MTAzLCJhcnRpY2xlSWQiOiJUUEpENkpUOTZPU0cwMCIsImJjb25uZWN0SWQiOiJBQUM2RjU0NjdBQTg0NjhFOThBNkJGNEIxQjg1MEZFOSJ9.PDwGMLb1hvk7AgDahDvzcKs9w39i4FAYGl10D6Uj2jw&leadSource=article-gifting&fbclid=IwdGRleAWAUNBleHRuA2FlbQIxMQBwZG9mAWZkaWQWUTiE_U5dmKMSGvOJq9cZ0laxeM8ZlHNydGMGYXBwX2lkCjY2Mjg1NjgzNzkAAR9_RBRHUzIDKzGkHKZCAto0_VbQ6J2WGF3xmjfmKUt85f-a-mwLFI8MlaT_uQ_aem_IBvI5P_KPvhod75uVv7iJA&utm_id=97758_v0_s00_e0_tv2"
+},
+{
+"name": "New York Times",
+"url": "https://www.nytimes.com/2026/12/04/us/politics/jensen-huang-security-clearance-nvidia.html"
+},
+{
+"name": "The Japan Times",
+"url": "https://www.japantimes.co.jp/business/2026/12/05/tech/huang-security-clearance/"
+},
+{
+"name": "Bloomberg Law",
+"url": "https://news.bloomberglaw.com/tech-and-telecom-law/nvidia-ceo-had-security-clearance-until-november-lawmaker-says"
 }
 ],
 "original": "https://www.cbsnews.com/news/jensen-huang-nvidia-security-clearance-resignation/",
 "outlet": "CBS News",
-"updated": "2026-12-04T23:26:57.678916+00:00"
+"updated": "2026-12-05T02:27:01.239464+00:00"
 },
 "261204p38": {
 "first_seen": "2026-12-04T23:26:57.678916+00:00",
@@ -13922,11 +14138,35 @@
 {
 "name": "Techstrong.ai",
 "url": "https://techstrong.ai/articles/nvidia-shares-plunge-8-on-reported-10-q-filing-delay-amid-congressional-scrutiny/"
+},
+{
+"name": "Financial Times",
+"url": "https://www.ft.com/content/5b6c122b-1b13-4d06-8f4e-b43705b68803"
+},
+{
+"name": "Mercury News",
+"url": "https://www.mercurynews.com/2026/12/04/nvidia-quarterly-report-ajay-puri-supermicro-investigation/"
+},
+{
+"name": "New York Times",
+"url": "https://www.nytimes.com/2026/12/04/technology/nvidia-lays-out-internal-failures-in-communications-and-controls.html"
+},
+{
+"name": "Australian Financial Review",
+"url": "https://www.afr.com/world/north-america/nvidia-delays-quarterly-report-says-pwc-audit-no-longer-reliable-20261205-p61k21"
+},
+{
+"name": "Unite.AI",
+"url": "https://www.unite.ai/nvidia-delays-10-q-over-financial-reporting-control-weaknesses/"
+},
+{
+"name": "NBC News",
+"url": "https://www.nbcnews.com/business/corporations/nvidia-10q-jensen-huang-ajay-puri-rcna612878"
 }
 ],
 "original": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645?st=WcNT8a",
 "outlet": "Wall Street Journal",
-"updated": "2026-12-04T23:26:57.678916+00:00"
+"updated": "2026-12-05T02:27:01.239464+00:00"
 },
 "261204p39": {
 "first_seen": "2026-12-04T23:26:57.678916+00:00",
@@ -13946,11 +14186,19 @@
 {
 "name": "RuntimeWire",
 "url": "https://runtimewire.com/article/nvidia-jensen-huang-classified-house-intelligence-hearing-december-10th"
+},
+{
+"name": "Hindustan Times",
+"url": "https://www.hindustantimes.com/world-news/us-news/nvidia-ceo-jensen-huang-to-face-us-house-intelligence-panel-on-december-10-amid-china-chip-probe-101796428797651.html"
+},
+{
+"name": "NTD",
+"url": "https://www.ntd.com/nvidia-ceo-jensen-huang-to-testify-before-house-intelligence-committee-on-dec-10_1189219.html"
 }
 ],
 "original": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html",
 "outlet": "CNBC",
-"updated": "2026-12-04T23:26:57.678916+00:00"
+"updated": "2026-12-05T02:27:01.239464+00:00"
 },
 "261204p4": {
 "first_seen": "2026-12-04T08:27:13.015725+00:00",
@@ -13986,11 +14234,255 @@
 {
 "name": "Seeking Alpha",
 "url": "https://seekingalpha.com/news/4679723-modexus-jumps-on-report-samsung-near-15b-takeover"
+},
+{
+"name": "Seoul Economic Daily",
+"url": "https://en.sedaily.com/world/2026/12/05/samsung-in-talks-for-15-billion-us-data-center-cooling-deal"
 }
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-04/samsung-is-said-to-near-15-billion-deal-for-modexus-solutions",
 "outlet": "Bloomberg",
-"updated": "2026-12-04T23:26:57.678916+00:00"
+"updated": "2026-12-05T02:27:01.239464+00:00"
+},
+"261204p41": {
+"first_seen": "2026-12-05T02:27:01.239464+00:00",
+"more": [
+{
+"name": "New York Post",
+"url": "https://nypost.com/2026/12/04/business/anthropic-and-openais-ai-models-are-highly-vulnerable-to-chinese-hackers-report/"
+},
+{
+"name": "Channel NewsAsia",
+"url": "https://www.channelnewsasia.com/business/anthropic-and-openai-systems-vulnerable-chinese-state-hackers-ft-reports-6605986"
+},
+{
+"name": "Hindustan Times",
+"url": "https://www.hindustantimes.com/world-news/us-news/openai-and-anthropic-systems-vulnerable-to-chinese-and-other-government-hackers-report-101796422828655.html"
+},
+{
+"name": "Seeking Alpha",
+"url": "https://seekingalpha.com/news/4679707-anthropic-and-openai-systems-remain-vulnerable-to-chinese-hackers-report"
+},
+{
+"name": "Daily Sabah",
+"url": "https://www.dailysabah.com/business/tech/openai-anthropic-models-vulnerable-to-state-backed-hackers-report"
+},
+{
+"name": "RuntimeWire",
+"url": "https://runtimewire.com/article/anthropic-and-openai-defenses-fall-short-against-nation-state-hackers-ft-reports"
+}
+],
+"original": "https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3",
+"outlet": "Financial Times",
+"updated": "2026-12-05T02:27:01.239464+00:00"
+},
+"261204p42": {
+"first_seen": "2026-12-05T02:27:01.239464+00:00",
+"more": [
+{
+"name": "The House Foreign Affairs Committee",
+"url": "https://assets.bwbx.io/documents/users/iqjWHBFdfxIU/rmj85rb7Yf2w/v0"
+},
+{
+"name": "Bloomberg",
+"url": "https://www.bloomberg.com/news/articles/2026-12-05/nvidia-evaluates-50-to-100-investments-per-year-huang-says"
+},
+{
+"name": "Bloomberg Law",
+"url": "https://news.bloomberglaw.com/tech-and-telecom-law/nvidias-huang-asserted-lack-of-knowledge-about-megaspeed-chips"
+},
+{
+"name": "Reuters",
+"url": "https://economictimes.indiatimes.com/news/international/business/alice-huang-sought-nvidia-job-company-lawyer-tells-us-lawmakers/articleshow/136433324.cms"
+},
+{
+"name": "ZeroHedge News",
+"url": "https://www.zerohedge.com/ai/enough-rope-huang-himself-jensens-contradictory-testimony-may-give-dems-ammo-they-need"
+},
+{
+"name": "Anadolu Ajansı …",
+"url": "https://www.aa.com.tr/en/americas/i-do-not-recall-138-times-us-house-chairmen-release-nvidia-chiefs-sworn-interview/4148527"
+},
+{
+"name": "Yahoo Finance",
+"url": "https://finance.yahoo.com/markets/article/jensen-huang-said-i-do-not-recall-138-times-in-nvidia-spy-probe-testimony-002608945.html"
+},
+{
+"name": "CBS News",
+"url": "https://www.cbsnews.com/news/jensen-huang-nvidia-house-interview-transcript-read/"
+}
+],
+"original": "https://www.reuters.com/world/us/us-lawmakers-release-transcript-nvidia-ceo-huangs-tuesday-testimony-2026-12-05/",
+"outlet": "Reuters",
+"updated": "2026-12-05T02:27:01.239464+00:00"
+},
+"261204p43": {
+"first_seen": "2026-12-05T02:27:01.239464+00:00",
+"more": [
+{
+"name": "CoinDesk",
+"url": "https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says"
+},
+{
+"name": "The Block",
+"url": "https://www.theblock.co/news/business/2026-12-04-trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-450761"
+},
+{
+"name": "CNBC",
+"url": "https://www.cnbc.com/2026/12/04/bitcoin-sell-off-tests-trump-media-new-200-million-loan.html"
+},
+{
+"name": "Bloomberg",
+"url": "https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-plunge-puts-trump-media-s-200-million-loan-in-focus"
+},
+{
+"name": "Decrypt",
+"url": "https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation"
+},
+{
+"name": "Bitcoin Magazine",
+"url": "https://bitcoinmagazine.com/news/trump-media-margin-call-bitcoin-loan"
+},
+{
+"name": "24/7 Wall St.",
+"url": "https://finance.yahoo.com/markets/crypto/articles/trump-media-reportedly-hit-margin-005301183.html"
+},
+{
+"name": "CoinGeek",
+"url": "https://coingeek.com/trump-450-million-crypto-bailout-from-coinbase-blockchain-com/"
+}
+],
+"original": "https://www.reuters.com/world/trump-media-transfers-25-million-cover-blockchaincom-margin-call-source-says-2026-12-04/",
+"outlet": "Reuters",
+"updated": "2026-12-05T02:27:01.239464+00:00"
+},
+"261204p44": {
+"first_seen": "2026-12-05T02:27:01.239464+00:00",
+"more": [
+{
+"name": "Business Insider",
+"url": "https://www.businessinsider.com/jensen-huang-full-transcript-congress-testimony-2026-12"
+},
+{
+"name": "BBC",
+"url": "https://www.bbc.com/news/articles/c3zxv7r15wpno"
+},
+{
+"name": "Dow Jones Newswires",
+"url": "https://www.morningstar.com/news/marketwatch/20261204500/jensen-huang-said-i-do-not-recall-more-than-100-times-in-house-testimony-and-other-new-takeaways"
+}
+],
+"original": "https://apnews.com/article/nvidia-jensen-huang-trump-congress-03fc40c64c91eb145d892ad6d4fe299f",
+"outlet": "Associated Press",
+"updated": "2026-12-05T02:27:01.239464+00:00"
+},
+"261204p45": {
+"first_seen": "2026-12-05T02:27:01.239464+00:00",
+"more": [
+{
+"name": "Associated Press",
+"url": "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-transcript-congressional-testimony-released"
+},
+{
+"name": "Bloomberg Law",
+"url": "https://news.bloomberglaw.com/tech-and-telecom-law/read-jensen-huangs-11-hours-of-testimony-to-congress-here"
+},
+{
+"name": "The Washington Sun",
+"url": "https://www.washingtonsun.com/congress/jensen-huang-nvidia-transcript-house-committee-interview"
+},
+{
+"name": "Newsweek",
+"url": "https://www.newsweek.com/jensen-huang-trump-relationship-closed-door-testimony-transcript-12796348"
+},
+{
+"name": "New York Times",
+"url": "https://www.nytimes.com/2026/12/04/us/politics/jensen-huang-china-blind-spot.html"
+}
+],
+"original": "https://www.bloomberg.com/news/articles/2026-12-05/nvidia-s-huang-asserted-lack-of-knowledge-about-megaspeed-chips",
+"outlet": "Bloomberg",
+"updated": "2026-12-05T02:27:01.239464+00:00"
+},
+"261204p46": {
+"first_seen": "2026-12-05T02:27:01.239464+00:00",
+"more": [
+{
+"name": "Republican Foreign …",
+"url": "https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interview"
+},
+{
+"name": "The Hill",
+"url": "https://thehill.com/policy/technology/6260847-nvidia-ceo-security-clearance-revoked/"
+},
+{
+"name": "Politico",
+"url": "https://www.politico.com/news/2026/12/04/jensen-huang-testimony-transcript-released-01194498"
+},
+{
+"name": "Unite.AI",
+"url": "https://www.unite.ai/house-panels-release-jensen-huang-transcript-on-chip-diversion/"
+},
+{
+"name": "CBS News",
+"url": "https://www.cbsnews.com/news/jensen-huang-transcript-release/"
+},
+{
+"name": "JusttheNews.com",
+"url": "https://justthenews.com/government/congress/house-foreign-affairs-committee-releases-transcript-jensen-huang-closed-door"
+},
+{
+"name": "CNBC",
+"url": "https://www.cnbc.com/2026/12/04/jensen-huang-testimony-transcript-live-updates.html"
+}
+],
+"original": "https://www.nbcnews.com/business/corporations/house-releases-transcript-jensen-huangs-closed-door-testimony-nvidia-rcna612897",
+"outlet": "NBC News",
+"updated": "2026-12-05T02:27:01.239464+00:00"
+},
+"261204p47": {
+"first_seen": "2026-12-05T02:27:01.239464+00:00",
+"more": [
+{
+"name": "Android Developers",
+"url": "https://developer.android.com/blog/posts/the-first-beta-of-android-18"
+},
+{
+"name": "9to5Google",
+"url": "https://9to5google.com/2026/12/04/android-18-pixel-lock-screen-shortcut-notification-badge-prep/"
+},
+{
+"name": "Android Police",
+"url": "https://www.androidpolice.com/android-18-beta-1-rolls-out-to-pixel/"
+},
+{
+"name": "Phandroid",
+"url": "https://phandroid.com/2026/12/04/google-finally-announces-the-first-android-18-beta-build/"
+},
+{
+"name": "PhoneArena",
+"url": "https://www.phonearena.com/news/android-18-beta-1-is-available-for-pixel-phones-months-earlier-than-expected_id185372"
+},
+{
+"name": "The Verge",
+"url": "https://www.theverge.com/tech/1050688/android-18s-first-beta-is-starting-to-drop"
+},
+{
+"name": "Droid Life",
+"url": "https://www.droid-life.com/2026/12/04/how-to-download-android-18-on-your-pixel-phone/"
+},
+{
+"name": "Android Headlines",
+"url": "https://www.androidheadlines.com/2026/12/android-18-beta-1-is-out-and-it-adds-a-pretty-handy-lock-screen-feature.html"
+},
+{
+"name": "Droid Life",
+"url": "https://www.droid-life.com/2026/12/04/android-18-goes-official/"
+}
+],
+"original": "https://9to5google.com/2026/12/04/android-18-beta-1-pixel/",
+"outlet": "9to5Google",
+"updated": "2026-12-05T02:27:01.239464+00:00"
 },
 "261204p5": {
 "first_seen": "2026-12-04T08:27:13.015725+00:00",
@@ -14033,7 +14525,7 @@
 ],
 "original": "https://www.axios.com/2026/12/04/bill-gates-ai-safety-jobs-children-legislation",
 "outlet": "Axios",
-"updated": "2026-12-04T23:26:57.678916+00:00"
+"updated": "2026-12-05T02:27:01.239464+00:00"
 },
 "261204p7": {
 "first_seen": "2026-12-04T11:27:10.942297+00:00",
@@ -14069,7 +14561,7 @@
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-04/japan-s-kioxia-to-buy-back-up-to-2-2-trillion-of-shares",
 "outlet": "Bloomberg",
-"updated": "2026-12-04T23:26:57.678916+00:00"
+"updated": "2026-12-05T02:27:01.239464+00:00"
 },
 "261204p8": {
 "first_seen": "2026-12-04T11:27:10.942297+00:00",
@@ -14105,11 +14597,19 @@
 {
 "name": "Times of India",
 "url": "https://timesofindia.indiatimes.com/world/us/jensen-huang-too-big-to-fail-too-hot-to-bail/articleshow/136461780.cms"
+},
+{
+"name": "Investor's Business Daily",
+"url": "https://www.investors.com/news/nvidia-stock-nvda-ceo-jensen-huang-hearing-senate/"
+},
+{
+"name": "Axios",
+"url": "https://www.axios.com/2026/12/04/trump-nvidia-impeachment-jensen-huang"
 }
 ],
 "original": "https://www.reuters.com/world/china/under-fire-washington-nvidias-huang-finds-sympathy-china-2026-12-04/",
 "outlet": "Reuters",
-"updated": "2026-12-04T23:26:57.678916+00:00"
+"updated": "2026-12-05T02:27:01.239464+00:00"
 },
 "261204p9": {
 "first_seen": "2026-12-04T14:27:37.678181+00:00",
@@ -14181,6 +14681,6 @@
 ],
 "original": "https://www.thetimes.com/uk/politics/article/andy-burnham-putin-weakened-bbc-licence-fee-38s7c9t3n",
 "outlet": "The Times",
-"updated": "2026-12-04T23:26:57.678916+00:00"
+"updated": "2026-12-05T02:27:01.239464+00:00"
 }
 }
