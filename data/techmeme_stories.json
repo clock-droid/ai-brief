@@ -1,784 +1,4 @@
 {
-"261201p28": {
-"first_seen": "2026-12-02T05:27:42.094147+00:00",
-"more": [
-{
-"name": "Pulse 2.0",
-"url": "https://pulse2.com/mwm-secures-150-million-to-buy-consumer-apps-as-founder-and-employees-regain-control/"
-}
-],
-"original": "https://siliconangle.com/2026/12/01/mobile-app-publisher-mwm-secures-150m-as-management-regains-majority-control/",
-"outlet": "SiliconANGLE",
-"updated": "2026-12-02T05:27:42.094147+00:00"
-},
-"261201p60": {
-"first_seen": "2026-12-02T05:27:42.094147+00:00",
-"more": [
-{
-"name": "USA Today",
-"url": "https://www.usatoday.com/story/news/politics/2026/12/01/howard-lutnick-testify-congress-nvidia-john-kennedy/93038660007/"
-},
-{
-"name": "Reuters",
-"url": "https://www.reuters.com/world/us/us-commerce-secretary-lutnick-refuses-testify-senate-committee-republican-2026-12-01/"
-},
-{
-"name": "Gizmodo",
-"url": "https://gizmodo.com/commerce-secretary-howard-lutnick-to-delay-nvidia-testimony-2000847809"
-},
-{
-"name": "Associated Press",
-"url": "https://apnews.com/article/nvidia-lutnick-jensen-huang-congress-subpoena-b198d4b37821cf50c874e6e0cdc87da9"
-},
-{
-"name": "New York Times",
-"url": "https://www.nytimes.com/2026/12/01/business/economy/lutnick-nvidia-testify.html"
-},
-{
-"name": "Hindustan Times",
-"url": "https://www.hindustantimes.com/world-news/us-news/white-house-says-commerce-secretary-howard-lutnick-will-testify-before-congress-on-nvidia-after-gop-chair-threatens-subpoena-101796185358988.html"
-},
-{
-"name": "The Hill",
-"url": "https://thehill.com/homenews/senate/6253104-lutnick-reverses-decision-to-pull-out-of-senate-hearing/"
-},
-{
-"name": "Channel NewsAsia",
-"url": "https://www.channelnewsasia.com/business/lutnick-testify-nvidia-exports-senate-committee-6597581"
-},
-{
-"name": "Washington Examiner",
-"url": "https://www.washingtonexaminer.com/news/senate/4819723/lutnick-testify-tim-scott-subpoena-threat-letter-compel-him-to-do-so/"
-},
-{
-"name": "CNBC",
-"url": "https://www.cnbc.com/2026/12/01/lutnick-senate-testimony-nvidia-huang.html"
-},
-{
-"name": "ANI News",
-"url": "https://www.aninews.in/news/business/us-senate-banking-committee-slams-lutnick-for-backing-out-of-spygate-hearing-summons-top-export-official20261202092524/"
-},
-{
-"name": "Times of India",
-"url": "https://timesofindia.indiatimes.com/world/us/nvidia-controversy-white-house-reverses-course-as-howard-lutnick-agrees-to-testify-in-senate/articleshow/136355262.cms"
-},
-{
-"name": "JusttheNews.com",
-"url": "https://justthenews.com/government/congress/white-house-says-lutnick-will-testify-front-senate-banking-regarding-nvidia"
-},
-{
-"name": "Mediaite",
-"url": "https://www.mediaite.com/politics/white-house-reverses-course-after-subpoena-threat-now-says-lutnick-will-testify-before-congress/"
-},
-{
-"name": "Semafor",
-"url": "https://www.semafor.com/article/12/01/2026/lutnick-reverses-will-testify-before-congress-after-white-house-directive"
-},
-{
-"name": "KRDO",
-"url": "https://krdo.com/news/2026/12/01/white-house-official-says-lutnick-will-reschedule-congressional-testimony-after-gop-chairman-blasts-him-for-withdrawing/"
-},
-{
-"name": "New York Post",
-"url": "https://nypost.com/2026/12/01/business/commerce-secretary-howard-lutnick-refuses-to-testify-about-china-chip-sales-senator-says/"
-},
-{
-"name": "The Washington Sun",
-"url": "https://www.washingtonsun.com/administration/howard-lutnick-nvidia-chip-testimony-john-kennedy-senate"
-},
-{
-"name": "Seeking Alpha",
-"url": "https://seekingalpha.com/news/4678351-commerce-secretary-lutnick-wont-testify-at-nvidia-hearing-next-week--report"
-},
-{
-"name": "Washington Post",
-"url": "https://www.washingtonpost.com/business/2026/12/01/gop-senator-floats-lutnick-subpoena-nvidia-case/"
-},
-{
-"name": "Fox News",
-"url": "https://www.foxnews.com/politics/lutnick-testify-nvidia-scandal-senate-gop-subpoena-threat"
-},
-{
-"name": "Seeking Alpha",
-"url": "https://seekingalpha.com/news/4678453-lutnick-to-testify-after-refusal-amid-nvidia-china-chip-probe-report"
-},
-{
-"name": "NBC News",
-"url": "https://www.nbcnews.com/politics/trump-administration/howard-lutnick-no-longer-expected-testify-senate-nvidia-chips-rcna612250"
-},
-{
-"name": "Newsmax",
-"url": "https://www.newsmax.com/us/lutnick-faces-subpoena-threat-in-nvidia-probe/2026/12/01/id/1278116/"
-},
-{
-"name": "WTOP News",
-"url": "https://wtop.com/national/2026/12/gop-senate-chair-floats-subpoena-after-lutnick-backs-out-of-appearance-on-nvidia-china-chip-exports/"
-},
-{
-"name": "Newsweek",
-"url": "https://www.newsweek.com/gop-senator-threatens-to-subpoena-trump-commerce-secretary-howard-lutnick-12784380"
-},
-{
-"name": "The Washington Sun",
-"url": "https://www.washingtonsun.com/newsletters/is-it-really-only-wednesday"
-},
-{
-"name": "Raw Story",
-"url": "https://www.rawstory.com/tim-scott-2678593535/"
-},
-{
-"name": "The Daily Beast",
-"url": "https://www.thedailybeast.com/howard-lutnick-retreats-with-humiliating-reversal"
-}
-],
-"original": "https://www.politico.com/live-updates/2026/12/01/congress/white-house-says-lutnick-will-testify-on-nvidia-after-gop-outrage-01188114",
-"outlet": "Politico",
-"updated": "2026-12-02T14:27:54.436654+00:00"
-},
-"261201p61": {
-"first_seen": "2026-12-02T05:27:42.094147+00:00",
-"more": [
-{
-"name": "France 24",
-"url": "https://www.france24.com/en/technology/20261202-nvidia-chief-accused-willful-blindness-us-national-security-risks"
-},
-{
-"name": "BBC",
-"url": "https://www.bbc.com/news/articles/ckjrej1x8zdno"
-},
-{
-"name": "Politico",
-"url": "https://www.politico.com/news/2026/12/01/willful-blindness-house-members-rip-jensen-huang-following-marathon-hearing-01188242"
-},
-{
-"name": "ANI News",
-"url": "https://www.aninews.in/news/business/us-lawmaker-says-jensen-huang-revealed-trump-admin-solicited-donation-from-nvidia-later-okayed-chip-sale-to-china20261202092118/"
-},
-{
-"name": "CBS News",
-"url": "https://www.cbsnews.com/news/jensen-huang-testimony-nvidia-house-foreign-affairs-megaspeed-china/"
-},
-{
-"name": "RTÉ",
-"url": "https://www.rte.ie/news/2026/1202/1601390-nvidia-huang-congress/"
-},
-{
-"name": "Channel NewsAsia",
-"url": "https://www.channelnewsasia.com/business/nvidia-jensen-huang-accused-willful-blindness-us-congress-6597131"
-},
-{
-"name": "Semafor",
-"url": "https://www.semafor.com/article/12/01/2026/lawmakers-fault-nvidia-ceos-evasions-in-marathon-testimony"
-},
-{
-"name": "Macau Business",
-"url": "https://macaubusiness.com/nvidia-chief-accused-of-willful-blindness-after-us-congress-grilling/"
-},
-{
-"name": "Tom's Hardware",
-"url": "https://www.tomshardware.com/tech-industry/policy/jensen-huang-accused-of-willful-blindness-over-testimony-given-in-committee-hearings-admitted-chips-were-diverted-to-china-lawmakers-complain-nvidia-ceo-couldnt-recall-key-details-about-megaspeed-affair-with-alice-huang"
-},
-{
-"name": "NBC News",
-"url": "https://www.nbcnews.com/news/us-news/lawmakers-react-jensen-huang-warren-buffett-dies-morning-rundown-rcna612290"
-},
-{
-"name": "Newsmax",
-"url": "https://www.newsmax.com/finance/streettalk/nvidia-jensen-huang-testimony/2026/12/02/id/1278166/"
-},
-{
-"name": "PC Gamer",
-"url": "https://www.pcgamer.com/hardware/graphics-cards/jensen-huang-very-naive-about-the-challenge-we-face-from-china-says-us-congressman-ranking-democrats-target-nvidia-ceos-relationship-with-white-house/"
-},
-{
-"name": "KKCO 11 News",
-"url": "https://www.kkco11news.com/politics/congress/lawmakers-accuse-nvidia-ceo-of-willful-blindness-to-national-security-risks"
-},
-{
-"name": "Tech Brew",
-"url": "https://www.techbrew.com/stories/jensen-huangs-not-so-total-recall"
-},
-{
-"name": "Wall Street Journal",
-"url": "https://www.wsj.com/business/nvidia-executive-who-had-affair-with-huang-is-on-leave-49b7194a?st=8oW7sH&reflink=desktopwebshare_permalink"
-},
-{
-"name": "Daily Kos",
-"url": "https://www.dailykos.com/stories/2026/12/2/800136603/congress/maga-republicans-openly-defy-trump-over-nvidia-scandal/"
-},
-{
-"name": "One America News Network",
-"url": "https://www.oann.com/newsroom/gop-lawmakers-jensen-huangs-testimony-showed-willful-blindness-and-professed-obliviousness-to-natl-security-risks/"
-}
-],
-"original": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html",
-"outlet": "CNBC",
-"updated": "2026-12-02T23:27:32.244551+00:00"
-},
-"261201p62": {
-"first_seen": "2026-12-02T05:27:42.094147+00:00",
-"more": [
-{
-"name": "Nikkei Asia",
-"url": "https://asia.nikkei.com/business/tech/semiconductors/nvidia-s-huang-leaves-us-lawmakers-with-questions-after-12-hour-grilling"
-},
-{
-"name": "Washington Examiner",
-"url": "https://www.washingtonexaminer.com/news/4819745/jensen-huang-12-hour-testimony/"
-},
-{
-"name": "TheWrap",
-"url": "https://www.thewrap.com/media-platforms/politics/jensen-huang-reveals-that-vance-not-trump-made-call-to-nvidia-board-for-reinstatement/"
-},
-{
-"name": "USA Today",
-"url": "https://www.usatoday.com/story/news/politics/2026/12/01/vance-nvidia-jensen-huang-reinstatement-khanna/93043114007/"
-},
-{
-"name": "RuntimeWire",
-"url": "https://runtimewire.com/article/lawmakers-jensen-huang-12-hours-nvidia-china-oversight-unexplained"
-},
-{
-"name": "ANI News",
-"url": "https://www.aninews.in/news/business/us-house-chair-says-huangs-nearly-12-hour-grilling-covered-everything-as-commerce-secy-pulls-out-of-senate-hearing20261202082832/"
-},
-{
-"name": "Techstrong.ai",
-"url": "https://techstrong.ai/articles/nvidia-ceo-jensen-huang-finishes-grueling-12-hour-house-questioning-over-export-controls-affair-with-suspected-chinese-spy/"
-},
-{
-"name": "Raw Story",
-"url": "https://www.rawstory.com/jd-vance-jensen-huang-2678590413/"
-},
-{
-"name": "Mediaite",
-"url": "https://www.mediaite.com/politics/ro-khanna-says-jd-vance-lobbied-for-reinstatement-of-disgraced-ceo-the-vice-president-has-a-lot-to-answer-for/"
-},
-{
-"name": "Business Today",
-"url": "https://www.businesstoday.in/latest/corporate/story/i-didnt-believe-she-was-a-chinese-spy-what-nvidias-jensen-huang-said-in-12-hour-grilling-about-scandal-570655-2026-12-02"
-},
-{
-"name": "South China Morning Post",
-"url": "https://www.scmp.com/tech/tech-war/article/3376502/nvidias-jensen-huang-warns-us-chip-curbs-could-strengthen-chinese-firm-huawei"
-},
-{
-"name": "Fortune",
-"url": "https://fortune.com/2026/12/02/jensen-huang-chips-smuggled-china-left-phone-unattended-suspected-spy/"
-},
-{
-"name": "Associated Press",
-"url": "https://www.thestar.com/news/world/united-states/nvidia-s-jensen-huang-to-appear-for-questioning-on-capitol-hill-as-probes-begin/article_53d7278c-12fb-5e13-98a2-c7c4cee8635c.html"
-},
-{
-"name": "ANI News",
-"url": "https://www.aninews.in/news/business/nvidia-claims-open-engagement-with-us-congress-after-huangs-testimony-lawmakers-accuse-him-of-willful-blindness16020261202085616/"
-},
-{
-"name": "Euronews",
-"url": "https://www.euronews.com/2026/12/02/nvidias-jensen-huang-accused-of-willful-blindness-after-12-hour-us-congress-hearing"
-},
-{
-"name": "TMZ.com",
-"url": "https://www.tmz.com/2026/12/02/jensen-huang-says-jd-vance-called-nvidia-board-to-reinstate-him-as-ceo/"
-},
-{
-"name": "WNYW-TV",
-"url": "https://www.fox5ny.com/news/nvidia-ceo-jensen-huangs-marathon-house-interview-leaves-lawmakers-unconvinced"
-},
-{
-"name": "PCMag",
-"url": "https://www.pcmag.com/news/jensen-huangs-12-hour-closed-door-grilling-leaves-lawmakers-frustrated"
-},
-{
-"name": "Talking Points Memo",
-"url": "https://talkingpointsmemo.com/news/jd-vances-role-in-the-nvidia-affair-revealed-in-closed-door-testimony"
-},
-{
-"name": "The Hollywood Gossip",
-"url": "https://www.thehollywoodgossip.com/jensen-huang-jd-vance-personally-contacted-nvidia-corruption/"
-},
-{
-"name": "Reality Tea",
-"url": "https://www.realitytea.com/2026/12/02/jensen-huang-drops-major-jd-vance-revelation-testimony/"
-},
-{
-"name": "The Hill",
-"url": "https://thehill.com/homenews/house/6253505-khanna-vance-nvidia-jensen-huang-involvement/"
-},
-{
-"name": "The American Bazaar",
-"url": "https://americanbazaaronline.com/2026/12/02/ro-khanna-questions-jd-vances-role-in-huangs-reinstatement-493577/"
-},
-{
-"name": "KYMA-TV",
-"url": "https://kyma.com/decision-politics/national-politics/2026/12/02/nvidia-ceo-jensen-huang-testifies-on-capitol-hill-for-12-hours/"
-},
-{
-"name": "Fox News",
-"url": "https://www.foxnews.com/politics/jensen-huang-back-hill-after-12-hour-grilling-dems-seek-expanding-probe-trumps-circle"
-},
-{
-"name": "Newsweek",
-"url": "https://www.newsweek.com/nvidia-jensen-huang-transcript-testimony-affair-12786743"
-},
-{
-"name": "International Business Times",
-"url": "https://www.ibtimes.com/khanna-says-vance-pressed-nvidia-board-reinstate-huang-3810416"
-},
-{
-"name": "New York Post",
-"url": "https://nypost.com/2026/12/02/us-news/jensen-huang-surprises-nvidias-gtc-conference-in-dc-after-grueling-12-hour-testimony-on-chinese-spy-scandal/"
-},
-{
-"name": "New Republic",
-"url": "https://newrepublic.com/post/218513/nvidia-ceo-jensen-huang-jd-vance"
-}
-],
-"original": "https://www.axios.com/2026/12/02/vance-huang-nvidia-congress-interview-khanna",
-"outlet": "Axios",
-"updated": "2026-12-02T20:27:55.336021+00:00"
-},
-"261201p63": {
-"first_seen": "2026-12-02T05:27:42.094147+00:00",
-"more": [
-{
-"name": "South China Morning Post",
-"url": "https://www.scmp.com/plus/tech/tech-war/article/3376501/jensen-huangs-opening-statement-congress"
-},
-{
-"name": "The Economist",
-"url": "http://www.economist.com/the-world-in-brief/2026/12/02/b4aadcf5-1005-4143-ae29-9b4e223f4e85"
-},
-{
-"name": "PolitiFact",
-"url": "https://politifact.com/article/2026/dec/01/ai-chips-export-controls-nvidia/"
-},
-{
-"name": "Ukrainian National News",
-"url": "https://unn.ua/en/news/nvidia-chief-jensen-huang-acknowledged-the-diversion-of-ai-chips-to-china"
-},
-{
-"name": "SiliconANGLE",
-"url": "https://siliconangle.com/2026/12/01/nvidia-chief-jensen-huang-denies-giving-sensitive-information-to-an-alleged-chinese-spy/"
-},
-{
-"name": "The Guam Daily Post",
-"url": "https://www.postguam.com/news/nation/nvidia-s-huang-tells-house-he-didn-t-share-sensitive-data/article_1c104279-c134-4378-afee-7e11b2fde3e6.html"
-},
-{
-"name": "Times of India",
-"url": "https://timesofindia.indiatimes.com/world/us/never-shared-secrets-nvidia-ceo-jensen-huang-denies-giving-information-to-chinese-spy/articleshow/136352710.cms"
-},
-{
-"name": "New York Times",
-"url": "https://www.nytimes.com/2026/12/01/business/nvidia-china-ai-chips.html?unlocked_article_code=1.UlE.pJHT.UxCwTDE0Joh4&smid=url-share"
-},
-{
-"name": "CNBC",
-"url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html"
-},
-{
-"name": "Financial Times",
-"url": "https://www.ft.com/content/efe15b29-ac21-474b-aa6a-9f64c636a450"
-},
-{
-"name": "Engadget",
-"url": "https://www.engadget.com/2333270/jensen-huang-admits-nvidia-ai-chips-were-shipped-to-china/"
-},
-{
-"name": "Barron's Online",
-"url": "https://www.barrons.com/articles/nvidia-stock-huang-congress-4fac4123"
-},
-{
-"name": "Reuters",
-"url": "https://www.aljazeera.com/news/2026/12/2/nvidias-huang-denies-sharing-secrets-key-takeaways-from-congress-hearing"
-},
-{
-"name": "Forbes",
-"url": "https://www.forbes.com/sites/siladityaray/2026/12/02/lawmakers-question-nvidia-ceos-credibility-reveal-alice-huang-had-access-to-his-phone-and-computer/"
-},
-{
-"name": "War on the Rocks",
-"url": "https://warontherocks.com/cogs-of-war/mapping-the-nvidia-scandal/?singlepage=1"
-},
-{
-"name": "AIM",
-"url": "https://analyticsindiamag.com/ai-news/jensen-huang-admits-nvidia-chips-were-diverted-to-china-during-12-hour-congressional-questioning"
-},
-{
-"name": "JusttheNews.com",
-"url": "https://justthenews.com/government/security/possible-nvidia-chip-diversion-china-becomes-core-issue-administration-house"
-},
-{
-"name": "NBC News",
-"url": "https://www.nbcnews.com/business/corporations/justice-huang-nvidia-subpoenas-megaspeed-rcna612280"
-},
-{
-"name": "Bloomberg Law",
-"url": "https://news.bloomberglaw.com/tech-and-telecom-law/doj-sent-subpoenas-to-nvidia-for-help-in-chip-smuggling-probes"
-},
-{
-"name": "Digit",
-"url": "https://www.digit.in/news/general/nvidia-ceo-jensen-huang-admits-ai-chips-reached-china-despite-us-ban-here-is-what-he-told-congress.html"
-},
-{
-"name": "Türkiye Today",
-"url": "https://www.turkiyetoday.com/business/us-asks-nvidia-for-information-in-china-chip-smuggling-probe-report-3233651"
-},
-{
-"name": "BBC",
-"url": "https://www.bbc.com/news/articles/ckjrej1x8zdno"
-},
-{
-"name": "Bloomberg",
-"url": "https://www.bloomberg.com/news/articles/2026-12-02/doj-sent-subpoenas-to-nvidia-for-help-in-chip-smuggling-probes"
-},
-{
-"name": "TechCrunch",
-"url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/"
-},
-{
-"name": "Breitbart",
-"url": "https://www.breitbart.com/tech/2026/12/02/jensen-huang-admits-that-nvidia-chips-have-been-smuggled-into-china/"
-},
-{
-"name": "Constellation Research",
-"url": "https://www.constellationr.com/insights/news/nvidia-execs-huang-and-kress-divide-and-try-conquer"
-},
-{
-"name": "HotAir",
-"url": "https://hotair.com/ed-morrissey/2026/12/02/huang-on-second-thought-nvidia-chips-did-go-to-china-n3821531"
-},
-{
-"name": "Times of India",
-"url": "https://timesofindia.indiatimes.com/world/us/nvidia-vows-cooperation-with-us-probe-into-alleged-diversion-of-ai-chips-to-china-us-state-secretary-rubio/articleshow/136379750.cms"
-},
-{
-"name": "NTD",
-"url": "https://www.ntd.com/jensen-huang-admits-nvidia-chips-reached-china-despite-export-controls_1188648.html"
-},
-{
-"name": "Deadline",
-"url": "https://deadline.com/2026/12/jensen-huang-nvidia-china-trump-1237238250/"
-},
-{
-"name": "Futurism",
-"url": "https://futurism.com/artificial-intelligence/jensen-huang-admits-selling-ai-chips-to-china"
-},
-{
-"name": "TMZ.com",
-"url": "https://www.tmz.com/2026/12/02/jensen-huang-congressional-testimony/"
-},
-{
-"name": "France 24",
-"url": "https://www.france24.com/en/video/20261202-the-race-for-ai-nvidia-under-pressure-over-ai-chip-smuggling-to-china"
-},
-{
-"name": "The American Bazaar",
-"url": "https://americanbazaaronline.com/2026/12/02/jensen-huang-admits-nvidia-chips-were-smuggled-into-china-493574/"
-},
-{
-"name": "CNBC",
-"url": "https://www.cnbc.com/2026/12/02/warren-wyden-nvidia-accounting-china-chip-smuggling.html"
-},
-{
-"name": "Forbes",
-"url": "https://www.forbes.com/sites/chuckbrooks/2026/12/02/four-key-security-takeaways-from-jensen-huangs-capitol-hill-appearances/"
-},
-{
-"name": "International Business Times",
-"url": "https://www.ibtimes.com/nvidia-ceo-huang-chip-diversion-china-congress-3810408"
-},
-{
-"name": "The Guardian",
-"url": "https://www.theguardian.com/technology/video/2026/dec/02/us-republican-lawmaker-accuses-nvidia-ceo-jensen-huang-of-wilful-blindness-video"
-},
-{
-"name": "NPR",
-"url": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings"
-},
-{
-"name": "The National",
-"url": "https://www.thenationalnews.com/future/technology/2026/12/02/jensen-huang-gtc-capitol-hill-congress-nvidia/"
-},
-{
-"name": "Semafor",
-"url": "https://www.semafor.com/article/12/02/2026/the-american-right-debates-huang-and-chip-exports"
-},
-{
-"name": "Coinpaper",
-"url": "https://coinpaper.com/39749/nvidia-stock-falls-ahead-of-jensen-huang-s-december-3-senate-hearing"
-},
-{
-"name": "House Foreign Affairs …",
-"url": "https://democrats-foreignaffairs.house.gov/2026/12/meeks-issues-statement-on-transcribed-interview-with-nvidia-ceo-jensen-huang/"
-},
-{
-"name": "The Indian Express",
-"url": "https://indianexpress.com/article/world/nvidia-ceo-jensen-huang-admits-ai-chips-reached-china-left-devices-unattended-alleged-chinese-spy-alice-huang-10988818/"
-},
-{
-"name": "Wired",
-"url": "https://www.wired.com/story/congress-isnt-going-to-be-done-with-jensen-huang-and-nvidia-anytime-soon/"
-},
-{
-"name": "Bloomberg Law",
-"url": "https://news.bloomberglaw.com/tech-and-telecom-law/nvidias-revenue-disclosures-probed-by-key-senate-democrats"
-},
-{
-"name": "CBS News",
-"url": "https://www.cbsnews.com/news/jensen-huang-house-testimony-china-megaspeed-chips/"
-},
-{
-"name": "Irish Examiner",
-"url": "https://www.irishexaminer.com/world/arid-41945637.html"
-},
-{
-"name": "The North West Star",
-"url": "https://www.northweststar.com.au/story/9402384/nvidia-boss-and-companys-lawyers-grilled-over-ai-chips/"
-},
-{
-"name": "Ace of Spades HQ",
-"url": "https://acecomments.mu.nu/?post=422408"
-},
-{
-"name": "Unite.AI",
-"url": "https://www.unite.ai/lutnick-agrees-to-closed-door-senate-panel-interview-on-nvidia-exports/"
-},
-{
-"name": "Livemint",
-"url": "https://www.livemint.com/market/stock-market-news/nvidia-share-price-slips-3-what-ceo-jensen-huang-said-about-chips-diverted-to-china-11796262260070.html"
-},
-{
-"name": "Channel NewsAsia",
-"url": "https://www.channelnewsasia.com/singapore/cna-now-dec-3-live-blog-6599036"
-},
-{
-"name": "New York Post",
-"url": "https://nypost.com/2026/12/02/us-news/republican-sen-tom-cotton-blasts-jensen-huangs-nvidia-comeback-in-bed-with-communist-china/"
-},
-{
-"name": "ABC",
-"url": "https://www.abc.net.au/news/2026-12-03/nvidia-jensen-huang-china-risk-testimony-house-china-affair/107454714"
-},
-{
-"name": "Hindustan Times",
-"url": "https://www.hindustantimes.com/world-news/us-news/jensen-huang-faces-willful-blindness-charge-as-us-lawmakers-question-nvidia-china-chip-smuggling-101796223207565.html"
-},
-{
-"name": "Unite.AI",
-"url": "https://www.unite.ai/warren-and-wyden-question-nvidias-singapore-revenue-disclosure/"
-}
-],
-"original": "https://www.bloomberg.com/news/articles/2026-12-02/jensen-huang-admits-nvidia-ai-chips-were-diverted-to-china?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjIxNjkxMiwiZXhwIjoxNzk2ODIxNzEyLCJhcnRpY2xlSWQiOiJUUEVGS0NLSzNOWUYwMCIsImJjb25uZWN0SWQiOiJFOTUyQTVENzk3QjI0N0IzQTE4NkIyQzg2RjhDMDU5RCJ9.-RaqbP4ze6LaFu2GSr9Ve7CEYWyU6spk0qcVeNlu4ko",
-"outlet": "Bloomberg",
-"updated": "2026-12-03T02:27:44.757946+00:00"
-},
-"261201p64": {
-"first_seen": "2026-12-02T05:27:42.094147+00:00",
-"more": [
-{
-"name": "The Hill",
-"url": "https://thehill.com/policy/technology/6253087-nvidia-ceo-house-hearing-national-security/"
-},
-{
-"name": "The Information",
-"url": "https://www.theinformation.com/briefings/nvidia-ceo-gave-answers-china-left-devices-unattended-mistress-u-s-reps-said"
-},
-{
-"name": "Los Angeles Times",
-"url": "https://www.latimes.com/politics/story/2026-12-01/nvidias-jensen-huang-wraps-marathon-12-hour-interview-but-leaves-lawmakers-frustrated"
-},
-{
-"name": "Times of India",
-"url": "https://timesofindia.indiatimes.com/world/us/vance-called-nvidia-board-to-reinstate-huang-what-we-know-from-nvidia-ceos-12-hour-congressional-grilling/articleshow/136358542.cms"
-},
-{
-"name": "HuffPost",
-"url": "https://www.huffpost.com/entry/jensen-huang-nvidia-house-interview_n_6b0f9000e4b0df7d9582f1f1"
-},
-{
-"name": "Hindustan Times",
-"url": "https://www.hindustantimes.com/world-news/us-news/jensen-huang-revealed-us-vice-president-jd-vance-called-nvidia-board-to-get-him-reinstated-as-ceo-rep-ro-khanna-101796186011401.html"
-},
-{
-"name": "Seeking Alpha",
-"url": "https://seekingalpha.com/news/4678447-nvidia-ceo-jensen-huang-testifies-on-china-chip-diversion"
-},
-{
-"name": "The North West Star",
-"url": "https://www.northweststar.com.au/story/9401805/nvidia-boss-evasive-after-denying-sharing-secrets/"
-},
-{
-"name": "ANI News",
-"url": "https://www.aninews.in/news/business/ro-khanna-says-jensen-huang-revealed-us-vp-vance-called-nvidia-board-to-push-for-his-reinstatement-as-ceo20261202094712/"
-},
-{
-"name": "KRDO",
-"url": "https://krdo.com/politics/cnn-us-politics/2026/12/01/jensen-huang-leaves-capitol-hill-after-marathon-closed-door-questioning-from-lawmakers/"
-},
-{
-"name": "Bloomberg",
-"url": "https://www.bloomberg.com/news/articles/2026-12-02/five-takeaways-from-huang-s-11-hour-questioning-in-washington"
-},
-{
-"name": "Coinpedia Fintech News",
-"url": "https://coinpedia.org/news/nvidia-ceo-interviewed-for-12-hours-over-china-chip-sales-what-did-he-reveal/"
-},
-{
-"name": "Implicator.ai",
-"url": "https://www.implicator.ai/huang-under-oath-lawmakers-unsatisfied/"
-},
-{
-"name": "Livemint",
-"url": "https://www.livemint.com/companies/news/huangs-national-security-credibility-has-taken-a-hit-us-lawmakers-criticise-nvidia-ceo-after-marathon-questioning-11796180164020.html"
-},
-{
-"name": "Politico",
-"url": "https://www.politico.com/news/2026/12/01/nvidia-huang-congress-01187369"
-},
-{
-"name": "The Hill",
-"url": "https://thehill.com/policy/technology/6252497-nvidia-ceo-jensen-huang-house-briefing/"
-},
-{
-"name": "South China Morning Post",
-"url": "https://www.scmp.com/plus/tech/tech-war/article/3376578/nvidias-huang-denies-sharing-chip-secrets-marathon-testimony"
-},
-{
-"name": "Livemint",
-"url": "https://www.livemint.com/companies/news/i-dont-recall-what-nvidia-ceo-jensen-huang-couldnt-answer-in-over-11-hours-of-questioning-11796208057887.html"
-},
-{
-"name": "Reuters",
-"url": "https://www.dealstreetasia.com/stories/megaspeed-records-show-13b-in-nvidia-deals-with-alibaba-unit-inspur-linked-supplier-502805/"
-},
-{
-"name": "The Observer",
-"url": "https://observer.co.uk/news/the-sensemaker/article/the-questions-facing-jensen-huang"
-},
-{
-"name": "The Verge",
-"url": "https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics"
-},
-{
-"name": "Business Today",
-"url": "https://www.businesstoday.in/technology/news/story/jensen-huang-left-laptop-phone-unattended-with-alice-huang-5-key-takeaways-from-11-hour-congress-grilling-570783-2026-12-02"
-},
-{
-"name": "Daily Mail",
-"url": "https://www.dailymail.com/news/article-16339153/nvidia-jensen-huang-jd-vance-trump-ballroom-donation.html"
-},
-{
-"name": "New York Post",
-"url": "https://nypost.com/2026/12/02/business/nvidias-jensen-huang-naive-about-chinese-spy-threat-house-chair-says-a-dangerous-situation/"
-},
-{
-"name": "Yahoo Finance",
-"url": "https://finance.yahoo.com/markets/article/huang-acknowledges-ai-chips-have-been-diverted-to-china-in-congressional-hearing-135351716.html"
-},
-{
-"name": "Select Committee on the CCP",
-"url": "https://chinaselectcommittee.house.gov/media/press-releases/moolenaar-jensen-huang-has-been-very-naive-about-the-challenge-we-face-from-china"
-},
-{
-"name": "Wired",
-"url": "https://www.wired.com/video/watch/nvidia-ceo-jensen-huang-accused-of-wilful-blindness-in-12-hour-congress-hearing"
-},
-{
-"name": "Newser",
-"url": "https://www.newser.com/story/400938/lawmakers-accuse-huang-of-being-naive-blind.html"
-},
-{
-"name": "El País",
-"url": "https://english.elpais.com/usa/2026-12-02/jensen-huangs-willful-blindness-us-congress-grills-nvidia-founder-for-more-than-11-hours.html"
-},
-{
-"name": "Semafor",
-"url": "https://www.semafor.com/article/12/01/2026/lawmakers-fault-nvidia-ceos-evasions-in-marathon-testimony"
-},
-{
-"name": "Dow Jones Newswires",
-"url": "https://www.morningstar.com/news/marketwatch/20261202139/republican-and-democratic-lawmakers-are-frustrated-with-jensen-huangs-evasiveness-now-theyre-grilling-nvidias-top-lawyer"
-},
-{
-"name": "The Daily Beast",
-"url": "https://www.thedailybeast.com/republican-skewers-sex-mad-jensen-huang-after-shaky-capitol-hill-appearance"
-},
-{
-"name": "Fortune",
-"url": "https://fortune.com/2026/12/02/government-warn-nvidia-jensen-huang-hearings-testimony-congress/"
-},
-{
-"name": "Axios",
-"url": "https://www.axios.com/2026/12/02/jensen-huang-nvidia-gop-rebuke-china-smuggling"
-},
-{
-"name": "24/7 Wall St.",
-"url": "https://finance.yahoo.com/technology/articles/no-one-seems-believe-jensen-155626995.html"
-},
-{
-"name": "New Republic",
-"url": "https://newrepublic.com/post/218501/congress-nvidia-ceo-jensen-huang-testimony"
-},
-{
-"name": "Raw Story",
-"url": "https://www.rawstory.com/jensen-huang-2678596137/"
-},
-{
-"name": "Yahoo Finance",
-"url": "https://finance.yahoo.com/markets/article/i-had-a-hard-time-believing-what-he-was-saying-lawmakers-are-dissatisfied-with-huangs-testimony-122624199.html"
-},
-{
-"name": "The Verge",
-"url": "https://www.theverge.com/policy/1048879/jensen-huang-tim-teter-nvidia-congress"
-},
-{
-"name": "Mashable",
-"url": "https://mashable.com/tech/how-to-watch-jensen-huang-testimony"
-},
-{
-"name": "CNBC",
-"url": "https://www.cnbc.com/video/2026/12/02/rep-moolenaar-on-jensen-huang-his-national-security-credibility-has-taken-a-significant-hit.html"
-},
-{
-"name": "The Status Kuo",
-"url": "https://statuskuo.substack.com/p/a-capitol-round-up"
-},
-{
-"name": "CNN",
-"url": "https://www.cnn.com/2026/12/02/politics/republicans-trump-nvidia-scandal"
-},
-{
-"name": "Peoples Gazette Nigeria",
-"url": "https://gazettengr.com/u-s-lawmakers-doubt-nvidia-ceo-huangs-testimony-over-national-security/"
-},
-{
-"name": "Bloomberg",
-"url": "https://www.bloomberg.com/news/articles/2026-12-02/wait-continues-for-jensen-huang-s-11-hour-interview-transcript"
-},
-{
-"name": "ABC",
-"url": "https://www.abc.net.au/news/2026-12-03/nvidia-jensen-huang-china-risk-testimony-house-china-affair/107454714"
-},
-{
-"name": "KEYE",
-"url": "https://cbsaustin.com/news/nation-world/lawmaker-says-jensen-huang-showed-willful-blindness-regarding-national-security-chinese-spy-florida-brian-mast-rrt"
-},
-{
-"name": "Axios",
-"url": "https://www.axios.com/2026/12/03/brian-mast-huang-nvidia-scandal-larger"
-},
-{
-"name": "BBC",
-"url": "https://www.bbc.com/news/articles/cw1l0r63np6qo"
-}
-],
-"original": "https://www.washingtonsun.com/congress/house-lawmakers-unsatisfied-jensen-huangs-interview",
-"outlet": "The Washington Sun",
-"updated": "2026-12-03T02:27:44.757946+00:00"
-},
 "261202p1": {
 "first_seen": "2026-12-02T08:28:09.023959+00:00",
 "more": [
@@ -10083,7 +9303,7 @@
 ],
 "original": "https://www.reuters.com/business/media-telecom/sk-hynix-drops-45-billion-nand-factory-plan-upstate-new-york-sources-2026-12-04/",
 "outlet": "Reuters",
-"updated": "2026-12-05T05:27:13.257397+00:00"
+"updated": "2026-12-05T08:26:56.067170+00:00"
 },
 "261204p15": {
 "first_seen": "2026-12-04T14:27:37.678181+00:00",
@@ -10215,11 +9435,23 @@
 {
 "name": "Windows Blog",
 "url": "https://blogs.windows.com/msedgedev/2026/12/04/post-quantum-certificate-changes-coming-to-microsoft-edge/"
+},
+{
+"name": "CyberInsider",
+"url": "https://cyberinsider.com/chrome-https-certificate-post-quantum-cryptography/"
+},
+{
+"name": "Cyber Security News",
+"url": "https://cybersecuritynews.com/nist-quantum-vulnerable-encryption/"
+},
+{
+"name": "RuntimeWire",
+"url": "https://runtimewire.com/article/chrome-sets-a-march-15th-deadline-for-p-256-ca-keys-and-ssh-keys-are-next-in"
 }
 ],
 "original": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
 "outlet": "Google",
-"updated": "2026-12-05T05:27:13.257397+00:00"
+"updated": "2026-12-05T08:26:56.067170+00:00"
 },
 "261204p16": {
 "first_seen": "2026-12-04T17:26:57.434802+00:00",
@@ -10275,11 +9507,15 @@
 {
 "name": "Channel NewsAsia",
 "url": "https://www.channelnewsasia.com/business/king-charles-unveiling-human-centered-ai-principles-tech-giants-6605211"
+},
+{
+"name": "GB News",
+"url": "https://www.gbnews.com/royal/king-charles-machina-carta-protect-humanity-ai"
 }
 ],
 "original": "https://www.politico.eu/article/big-tech-ai-principles-king-charles-andy-burnham-anthropic-openai-deepmind/",
 "outlet": "Politico",
-"updated": "2026-12-05T05:27:13.257397+00:00"
+"updated": "2026-12-05T08:26:56.067170+00:00"
 },
 "261204p17": {
 "first_seen": "2026-12-04T17:26:57.434802+00:00",
@@ -10395,11 +9631,23 @@
 {
 "name": "New York Times",
 "url": "https://www.nytimes.com/live/2026/12/04/us/jensen-huang-nvidia-trump?unlocked_article_code=1.VlE.7TDd.z9uhbBvlDyQF&smid=nytcore-ios-share"
+},
+{
+"name": "Business Today",
+"url": "https://www.businesstoday.in/technology/news/story/nvidias-jensen-huang-faces-tough-questions-from-us-lawmakers-over-ai-chip-smuggling-heres-what-happened-571375-2026-12-05"
+},
+{
+"name": "New York Times",
+"url": "https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html"
+},
+{
+"name": "Axios",
+"url": "https://www.axios.com/2026/12/04/trump-nvidia-impeachment-jensen-huang"
 }
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-04/trump-says-he-saw-nothing-criminal-in-huang-s-senate-testimony",
 "outlet": "Bloomberg",
-"updated": "2026-12-05T05:27:13.257397+00:00"
+"updated": "2026-12-05T08:26:56.067170+00:00"
 },
 "261204p18": {
 "first_seen": "2026-12-04T17:26:57.434802+00:00",
@@ -10411,7 +9659,7 @@
 ],
 "original": "https://www.reuters.com/world/china/chinese-ai-firms-halt-ipo-plans-after-shanghai-party-chiefs-downfall-sources-say-2026-12-04/",
 "outlet": "Reuters",
-"updated": "2026-12-05T05:27:13.257397+00:00"
+"updated": "2026-12-05T08:26:56.067170+00:00"
 },
 "261204p19": {
 "first_seen": "2026-12-04T17:26:57.434802+00:00",
@@ -10439,7 +9687,7 @@
 ],
 "original": "https://www.theinformation.com/articles/youtube-discusses-opening-ad-sales-outside-firms-yahoo",
 "outlet": "The Information",
-"updated": "2026-12-05T05:27:13.257397+00:00"
+"updated": "2026-12-05T08:26:56.067170+00:00"
 },
 "261204p2": {
 "first_seen": "2026-12-04T08:27:13.015725+00:00",
@@ -10547,7 +9795,7 @@
 ],
 "original": "https://x.com/alibaba_qwen/status/2128672205282435077",
 "outlet": "@alibaba_qwen",
-"updated": "2026-12-05T05:27:13.257397+00:00"
+"updated": "2026-12-05T08:26:56.067170+00:00"
 },
 "261204p21": {
 "first_seen": "2026-12-04T17:26:57.434802+00:00",
@@ -10575,7 +9823,7 @@
 ],
 "original": "https://www.cbsnews.com/news/nvidia-core-partner-part-owned-beijing-links-chinese-military/",
 "outlet": "CBS News",
-"updated": "2026-12-05T05:27:13.257397+00:00"
+"updated": "2026-12-05T08:26:56.067170+00:00"
 },
 "261204p22": {
 "first_seen": "2026-12-04T17:26:57.434802+00:00",
@@ -10711,11 +9959,15 @@
 {
 "name": "Business Insider",
 "url": "https://www.businessinsider.com/jensen-huang-sex-scandal-affair-detail-nvidia-2026-12"
+},
+{
+"name": "Malay Mail",
+"url": "https://www.malaymail.com/news/money/2026/12/05/nvidia-delays-quarterly-report-over-internal-control-failures-amid-probe-into-ceo-jensen-huangs-affairs/246054"
 }
 ],
 "original": "https://www.semafor.com/article/12/04/2026/nvidia-likely-to-delay-quarterly-filing-in-midst-of-ceo-jensen-huangs-dc-testimony",
 "outlet": "Semafor",
-"updated": "2026-12-05T05:27:13.257397+00:00"
+"updated": "2026-12-05T08:26:56.067170+00:00"
 },
 "261204p23": {
 "first_seen": "2026-12-04T20:27:37.096695+00:00",
@@ -10755,7 +10007,7 @@
 ],
 "original": "https://en.globes.co.il/en/article-f5-to-acquire-israeli-cybersecurity-co-zenity-for-900m-1001566344",
 "outlet": "Globes",
-"updated": "2026-12-05T05:27:13.257397+00:00"
+"updated": "2026-12-05T08:26:56.067170+00:00"
 },
 "261204p24": {
 "first_seen": "2026-12-04T20:27:37.096695+00:00",
@@ -10795,14 +10047,19 @@
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes",
 "outlet": "Bloomberg",
-"updated": "2026-12-05T05:27:13.257397+00:00"
+"updated": "2026-12-05T08:26:56.067170+00:00"
 },
 "261204p25": {
 "first_seen": "2026-12-04T20:27:37.096695+00:00",
-"more": [],
+"more": [
+{
+"name": "Chambers",
+"url": "https://chambers.com/articles/how-to-remove-your-name-from-google-search"
+}
+],
 "original": "https://www.reuters.com/business/media-telecom/tiktok-removes-some-migrant-boat-content-response-senegal-complaint-2026-12-04/",
 "outlet": "Reuters",
-"updated": "2026-12-05T05:27:13.257397+00:00"
+"updated": "2026-12-05T08:26:56.067170+00:00"
 },
 "261204p26": {
 "first_seen": "2026-12-04T20:27:37.096695+00:00",
@@ -10826,7 +10083,7 @@
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-04/dutch-reject-us-concessions-on-asml-export-curbs-in-match-act",
 "outlet": "Bloomberg",
-"updated": "2026-12-05T05:27:13.257397+00:00"
+"updated": "2026-12-05T08:26:56.067170+00:00"
 },
 "261204p27": {
 "first_seen": "2026-12-04T20:27:37.096695+00:00",
@@ -10918,18 +10175,34 @@
 {
 "name": "Yahoo Finance",
 "url": "https://finance.yahoo.com/markets/crypto/article/bitcoin-plunges-below-43000-as-quantum-computing-fears-mount-235705075.html"
+},
+{
+"name": "The Jakarta Post",
+"url": "https://www.thejakartapost.com/business/2026/12/05/bitcoin-slumps-10-to-fall-below-50000-as-tech-doubts-deepen"
+},
+{
+"name": "Coinpedia Fintech News",
+"url": "https://coinpedia.org/news/bitcoin-crashes-to-42k-as-3-91b-gets-liquidated-4-reasons-behind-the-drop/"
+},
+{
+"name": "Türkiye Today",
+"url": "https://www.turkiyetoday.com/business/bitcoin-market-cap-slips-under-1t-as-price-plunges-to-45000-3233857"
+},
+{
+"name": "TheStreet",
+"url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-crashes-below-44-000-051050409.html"
 }
 ],
 "original": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
 "outlet": "CNBC",
-"updated": "2026-12-05T05:27:13.257397+00:00"
+"updated": "2026-12-05T08:26:56.067170+00:00"
 },
 "261204p28": {
 "first_seen": "2026-12-04T20:27:37.096695+00:00",
 "more": [],
 "original": "https://x.com/sam_mccandlish/status/2128885908955160845",
 "outlet": "@sam_mccandlish",
-"updated": "2026-12-05T05:27:13.257397+00:00"
+"updated": "2026-12-05T08:26:56.067170+00:00"
 },
 "261204p29": {
 "first_seen": "2026-12-04T20:27:37.096695+00:00",
@@ -10977,7 +10250,7 @@
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-04/openai-tells-staff-to-target-revenue-as-north-star-before-ipo?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjQxMjE1MiwiZXhwIjoxNzk3MDE2OTUyLCJhcnRpY2xlSWQiOiJUUEhYQ0JSMjRVODMwMCIsImJjb25uZWN0SWQiOiJFODA3NUYyRkZGMjA0NUI2QTlEQzA5M0EyQTdEQTE4NiJ9.koR15TdIOISc4hHkIkmHhjaFKX0GrnKdaW6HOq-aE28",
 "outlet": "Bloomberg",
-"updated": "2026-12-05T05:27:13.257397+00:00"
+"updated": "2026-12-05T08:26:56.067170+00:00"
 },
 "261204p3": {
 "first_seen": "2026-12-04T08:27:13.015725+00:00",
@@ -11017,7 +10290,7 @@
 ],
 "original": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
 "outlet": "Anthropic",
-"updated": "2026-12-05T05:27:13.257397+00:00"
+"updated": "2026-12-05T08:26:56.067170+00:00"
 },
 "261204p31": {
 "first_seen": "2026-12-04T23:26:57.678916+00:00",
@@ -11085,7 +10358,7 @@
 ],
 "original": "https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html?unlocked_article_code=1.VVE.F9A1.uDTis9Mj9gtK&smid=url-share",
 "outlet": "New York Times",
-"updated": "2026-12-05T05:27:13.257397+00:00"
+"updated": "2026-12-05T08:26:56.067170+00:00"
 },
 "261204p32": {
 "first_seen": "2026-12-04T23:26:57.678916+00:00",
@@ -11225,11 +10498,19 @@
 {
 "name": "GamesBeat",
 "url": "https://gamesbeat.com/tsmc-will-invest-100b-more-in-a-fifth-chip-factory-in-arizona/"
+},
+{
+"name": "iThinkDifferent",
+"url": "https://www.ithinkdiff.com/tsmc-arizona-fab-5-apple-chips/"
+},
+{
+"name": "Newsmax",
+"url": "https://www.newsmax.com/finance/streettalk/donald-trump-tsmc-arizona/2026/12/04/id/1278502/"
 }
 ],
 "original": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
 "outlet": "CNBC",
-"updated": "2026-12-05T05:27:13.257397+00:00"
+"updated": "2026-12-05T08:26:56.067170+00:00"
 },
 "261204p33": {
 "first_seen": "2026-12-04T23:26:57.678916+00:00",
@@ -11241,7 +10522,7 @@
 ],
 "original": "https://www.theblock.co/news/ecosystems/2026-12-04-f2pool-cofounder-backs-post-quantum-bitcoin-upgrade-developers-target-january-proposals-450176",
 "outlet": "The Block",
-"updated": "2026-12-05T05:27:13.257397+00:00"
+"updated": "2026-12-05T08:26:56.067170+00:00"
 },
 "261204p34": {
 "first_seen": "2026-12-04T23:26:57.678916+00:00",
@@ -11253,11 +10534,15 @@
 {
 "name": "Times of India",
 "url": "https://timesofindia.indiatimes.com/business/india-business/tax-treaty-gains-government-seeks-to-address-investor-worries/articleshow/136468589.cms"
+},
+{
+"name": "The Tech Portal",
+"url": "https://thetechportal.com/2026/12/05/india-provides-clarity-on-what-global-vcs-must-show-to-get-tax-relief/"
 }
 ],
 "original": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
 "outlet": "TechCrunch",
-"updated": "2026-12-05T05:27:13.257397+00:00"
+"updated": "2026-12-05T08:26:56.067170+00:00"
 },
 "261204p35": {
 "first_seen": "2026-12-04T23:26:57.678916+00:00",
@@ -11301,11 +10586,15 @@
 {
 "name": "Digital Trends",
 "url": "https://www.digitaltrends.com/computing/youtube-just-made-mass-producing-ai-songs-a-whole-lot-less-profitable-and-real-artists-should-be-cheering/"
+},
+{
+"name": "Business Standard",
+"url": "https://www.business-standard.com/technology/tech-news/youtube-to-stop-subscription-payouts-for-fully-ai-generated-music-126120500286_1.html"
 }
 ],
 "original": "https://www.ft.com/content/b28b124c-f509-4c3e-80cf-2ae3af68b0f2",
 "outlet": "Financial Times",
-"updated": "2026-12-05T05:27:13.257397+00:00"
+"updated": "2026-12-05T08:26:56.067170+00:00"
 },
 "261204p36": {
 "first_seen": "2026-12-04T23:26:57.678916+00:00",
@@ -11433,11 +10722,19 @@
 {
 "name": "Dow Jones Newswires",
 "url": "https://www.morningstar.com/news/marketwatch/20261204212/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline"
+},
+{
+"name": "Digit",
+"url": "https://www.digit.in/news/general/nvidia-admits-management-failures-delays-sec-filing-amid-probe-into-ceo-jensen-huang.html"
+},
+{
+"name": "The Straits Times",
+"url": "https://www.straitstimes.com/asia/nvidia-delays-10-q-admits-management-failings-as-scrutiny-over-huang-mounts"
 }
 ],
 "original": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
 "outlet": "CNBC",
-"updated": "2026-12-05T05:27:13.257397+00:00"
+"updated": "2026-12-05T08:26:56.067170+00:00"
 },
 "261204p37": {
 "first_seen": "2026-12-04T23:26:57.678916+00:00",
@@ -11513,7 +10810,7 @@
 ],
 "original": "https://www.cbsnews.com/news/jensen-huang-nvidia-security-clearance-resignation/",
 "outlet": "CBS News",
-"updated": "2026-12-05T05:27:13.257397+00:00"
+"updated": "2026-12-05T08:26:56.067170+00:00"
 },
 "261204p38": {
 "first_seen": "2026-12-04T23:26:57.678916+00:00",
@@ -11585,7 +10882,7 @@
 ],
 "original": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645?st=WcNT8a",
 "outlet": "Wall Street Journal",
-"updated": "2026-12-05T05:27:13.257397+00:00"
+"updated": "2026-12-05T08:26:56.067170+00:00"
 },
 "261204p39": {
 "first_seen": "2026-12-04T23:26:57.678916+00:00",
@@ -11633,11 +10930,19 @@
 {
 "name": "TRT World",
 "url": "https://www.trtworld.com/article/7527efed66af"
+},
+{
+"name": "Times of India",
+"url": "https://timesofindia.indiatimes.com/india/nvidia-ceo-jensen-huang-to-appear-before-us-house-intelligence-panel-on-december-10/articleshow/136472239.cms"
+},
+{
+"name": "Seoul Economic Daily",
+"url": "https://en.sedaily.com/business/2026/12/05/jensen-huang-says-i-dont-know-260-times-closed-hearing-set"
 }
 ],
 "original": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html",
 "outlet": "CNBC",
-"updated": "2026-12-05T05:27:13.257397+00:00"
+"updated": "2026-12-05T08:26:56.067170+00:00"
 },
 "261204p4": {
 "first_seen": "2026-12-04T08:27:13.015725+00:00",
@@ -11681,7 +10986,7 @@
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-04/samsung-is-said-to-near-15-billion-deal-for-modexus-solutions",
 "outlet": "Bloomberg",
-"updated": "2026-12-05T05:27:13.257397+00:00"
+"updated": "2026-12-05T08:26:56.067170+00:00"
 },
 "261204p41": {
 "first_seen": "2026-12-05T02:27:01.239464+00:00",
@@ -11713,7 +11018,7 @@
 ],
 "original": "https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3",
 "outlet": "Financial Times",
-"updated": "2026-12-05T05:27:13.257397+00:00"
+"updated": "2026-12-05T08:26:56.067170+00:00"
 },
 "261204p42": {
 "first_seen": "2026-12-05T02:27:01.239464+00:00",
@@ -11773,11 +11078,19 @@
 {
 "name": "Unite.AI",
 "url": "https://www.unite.ai/house-panels-release-jensen-huang-transcript-on-chip-diversion/"
+},
+{
+"name": "Financial Times",
+"url": "https://www.ft.com/content/1e34bcd0-7762-42b4-a6a5-798f8aa55c15"
+},
+{
+"name": "Implicator.ai",
+"url": "https://www.implicator.ai/nvidia-huang-naive-china-national-security/"
 }
 ],
 "original": "https://www.reuters.com/world/us/us-lawmakers-release-transcript-nvidia-ceo-huangs-tuesday-testimony-2026-12-05/",
 "outlet": "Reuters",
-"updated": "2026-12-05T05:27:13.257397+00:00"
+"updated": "2026-12-05T08:26:56.067170+00:00"
 },
 "261204p43": {
 "first_seen": "2026-12-05T02:27:01.239464+00:00",
@@ -11817,11 +11130,27 @@
 {
 "name": "Gizmodo",
 "url": "https://gizmodo.com/trump-media-forced-to-cough-up-25-million-to-cover-margin-call-after-bitcoin-crash-report-2000849434"
+},
+{
+"name": "The Crypto Basic",
+"url": "https://thecryptobasic.com/2026/12/05/trump-medias-200-million-bitcoin-backed-loan-has-an-87-liquidation-threshold-sec-filing-reveals/"
+},
+{
+"name": "Cointelegraph",
+"url": "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report"
+},
+{
+"name": "CryptoPotato",
+"url": "https://cryptopotato.com/trump-media-hit-by-25-million-margin-call-as-bitcoins-price-collapses-report/"
+},
+{
+"name": "Memeburn",
+"url": "https://memeburn.com/trump-media-margin-call/"
 }
 ],
 "original": "https://www.reuters.com/world/trump-media-transfers-25-million-cover-blockchaincom-margin-call-source-says-2026-12-04/",
 "outlet": "Reuters",
-"updated": "2026-12-05T05:27:13.257397+00:00"
+"updated": "2026-12-05T08:26:56.067170+00:00"
 },
 "261204p44": {
 "first_seen": "2026-12-05T02:27:01.239464+00:00",
@@ -11857,11 +11186,27 @@
 {
 "name": "NPR",
 "url": "https://www.npr.org/2026/12/04/nx-s1-6066030/jensen-huang-nvidia-house-testimony"
+},
+{
+"name": "The Irish Times",
+"url": "https://www.irishtimes.com/business/2026/12/05/nvidia-boss-huang-said-i-dont-know-or-i-do-not-recall-over-250-times-in-testimony/"
+},
+{
+"name": "The Standard",
+"url": "https://www.standard.co.uk/news/politics/donald-trump-elizabeth-warren-ceo-select-committee-senate-b1307782.html"
+},
+{
+"name": "New York Post",
+"url": "https://nypost.com/2026/12/05/us-news/nvidia-ceo-jensen-huang-was-asked-if-he-had-a-memory-disorder-during-congressional-hearing-where-he-responded-i-dont-know-or-i-do-not-recall-260-times/"
+},
+{
+"name": "Reuters",
+"url": "https://www.reuters.com/business/huangs-testimony-provides-him-legal-flexibility-cost-angering-us-congress-2026-12-04/"
 }
 ],
 "original": "https://apnews.com/article/nvidia-jensen-huang-trump-congress-03fc40c64c91eb145d892ad6d4fe299f",
 "outlet": "Associated Press",
-"updated": "2026-12-05T05:27:13.257397+00:00"
+"updated": "2026-12-05T08:26:56.067170+00:00"
 },
 "261204p45": {
 "first_seen": "2026-12-05T02:27:01.239464+00:00",
@@ -11913,11 +11258,15 @@
 {
 "name": "NZ Herald",
 "url": "https://www.nzherald.co.nz/world/us-congress-releases-transcript-of-jensen-huangs-closed-door-testimony/K5UIPSJEGBFJ3A7WT5BJU3NWUI/"
+},
+{
+"name": "USA Today",
+"url": "https://www.usatoday.com/story/news/politics/2026/12/04/never-crossed-my-mind-huang-says-in-private-testimony-of-chinese-spy/93095629007/"
 }
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-05/nvidia-s-huang-asserted-lack-of-knowledge-about-megaspeed-chips",
 "outlet": "Bloomberg",
-"updated": "2026-12-05T05:27:13.257397+00:00"
+"updated": "2026-12-05T08:26:56.067170+00:00"
 },
 "261204p46": {
 "first_seen": "2026-12-05T02:27:01.239464+00:00",
@@ -11949,11 +11298,15 @@
 {
 "name": "CNBC",
 "url": "https://www.cnbc.com/2026/12/04/jensen-huang-testimony-transcript-live-updates.html"
+},
+{
+"name": "The Hill",
+"url": "https://thehill.com/homenews/house/6260900-read-huangs-over-250-page-testimony-from-his-closed-door-house-hearing/"
 }
 ],
 "original": "https://www.nbcnews.com/business/corporations/house-releases-transcript-jensen-huangs-closed-door-testimony-nvidia-rcna612897",
 "outlet": "NBC News",
-"updated": "2026-12-05T05:27:13.257397+00:00"
+"updated": "2026-12-05T08:26:56.067170+00:00"
 },
 "261204p47": {
 "first_seen": "2026-12-05T02:27:01.239464+00:00",
@@ -11997,11 +11350,23 @@
 {
 "name": "MakeUseOf",
 "url": "https://www.makeuseof.com/android-18-beta-1-pixel-features-not-live-developers-first/"
+},
+{
+"name": "The Hindu",
+"url": "https://www.thehindu.com/sci-tech/technology/google-announces-android-18-beta-1-with-faster-responsiveness-easier-photo-sharing/article71780257.ece"
+},
+{
+"name": "Digital Trends",
+"url": "https://www.digitaltrends.com/phones/android-18-just-dropped-early-and-google-is-finally-going-after-your-phones-lag-problem/"
+},
+{
+"name": "NPowerUser",
+"url": "https://nokiapoweruser.com/android-18-beta-1-new-features-build-release-date/"
 }
 ],
 "original": "https://9to5google.com/2026/12/04/android-18-beta-1-pixel/",
 "outlet": "9to5Google",
-"updated": "2026-12-05T05:27:13.257397+00:00"
+"updated": "2026-12-05T08:26:56.067170+00:00"
 },
 "261204p48": {
 "first_seen": "2026-12-05T05:27:13.257397+00:00",
@@ -12025,7 +11390,7 @@
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-05/nvidia-ceo-says-lutnick-one-of-his-primary-white-house-contacts",
 "outlet": "Bloomberg",
-"updated": "2026-12-05T05:27:13.257397+00:00"
+"updated": "2026-12-05T08:26:56.067170+00:00"
 },
 "261204p49": {
 "first_seen": "2026-12-05T05:27:13.257397+00:00",
@@ -12041,7 +11406,7 @@
 ],
 "original": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/",
 "outlet": "TechCrunch",
-"updated": "2026-12-05T05:27:13.257397+00:00"
+"updated": "2026-12-05T08:26:56.067170+00:00"
 },
 "261204p5": {
 "first_seen": "2026-12-04T08:27:13.015725+00:00",
@@ -12245,5 +11610,77 @@
 "original": "https://www.thetimes.com/uk/politics/article/andy-burnham-putin-weakened-bbc-licence-fee-38s7c9t3n",
 "outlet": "The Times",
 "updated": "2026-12-05T02:27:01.239464+00:00"
+},
+"261205p1": {
+"first_seen": "2026-12-05T08:26:56.067170+00:00",
+"more": [],
+"original": "https://www.theinformation.com/briefings/huang-says-trump-asked-50-nvidia-china-chip-sales",
+"outlet": "The Information",
+"updated": "2026-12-05T08:26:56.067170+00:00"
+},
+"261205p2": {
+"first_seen": "2026-12-05T08:26:56.067170+00:00",
+"more": [],
+"original": "https://www.bloomberg.com/news/articles/2026-12-05/key-takeaways-from-jensen-huang-s-11-hour-hearing-transcript",
+"outlet": "Bloomberg",
+"updated": "2026-12-05T08:26:56.067170+00:00"
+},
+"261205p3": {
+"first_seen": "2026-12-05T08:26:56.067170+00:00",
+"more": [
+{
+"name": "HuffPost",
+"url": "https://www.huffpost.com/entry/cnn-legal-analyst-elie-honig-shreds-jensen-huang-implausible-senate-testimony-disaster_n_6b12f538e4b0113c43a9d8f3"
+},
+{
+"name": "Bloomberg",
+"url": "https://www.bloomberg.com/news/articles/2026-12-03/nvidia-s-conciliatory-shift-follows-year-of-megaspeed-deflection"
+}
+],
+"original": "https://www.nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html?unlocked_article_code=1.VlE.1GqV.tga-W4OI6kCX&smid=url-share",
+"outlet": "New York Times",
+"updated": "2026-12-05T08:26:56.067170+00:00"
+},
+"261205p4": {
+"first_seen": "2026-12-05T08:26:56.067170+00:00",
+"more": [
+{
+"name": "The Elec",
+"url": "https://www.thelec.net/news/articleView.html?idxno=16082"
+},
+{
+"name": "Seoul Economic Daily",
+"url": "https://en.sedaily.com/world/2026/12/02/japans-ibiden-to-invest-130-billion-in-ai-chip-substrates"
+}
+],
+"original": "https://asia.nikkei.com/business/tech/semiconductors/nvidia-supplier-ibiden-bets-12.5bn-on-ai-chip-substrate-capacity",
+"outlet": "Nikkei Asia",
+"updated": "2026-12-05T08:26:56.067170+00:00"
+},
+"261205p5": {
+"first_seen": "2026-12-05T08:26:56.067170+00:00",
+"more": [],
+"original": "https://www.a16z.news/p/charts-of-the-week-situation-monitoring",
+"outlet": "a16z",
+"updated": "2026-12-05T08:26:56.067170+00:00"
+},
+"261205p6": {
+"first_seen": "2026-12-05T08:26:56.067170+00:00",
+"more": [],
+"original": "https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna",
+"outlet": "SemiAnalysis",
+"updated": "2026-12-05T08:26:56.067170+00:00"
+},
+"261205p7": {
+"first_seen": "2026-12-05T08:26:56.067170+00:00",
+"more": [
+{
+"name": "Washington Post",
+"url": "https://www.washingtonpost.com/technology/2026/12/04/nvidia-reveals-internal-management-failures-it-probes-ceo-chip-shipments/"
+}
+],
+"original": "https://www.bloomberg.com/news/articles/2026-12-05/nvidia-flags-taiwan-chip-shipments-in-us-compliance-review",
+"outlet": "Bloomberg",
+"updated": "2026-12-05T08:26:56.067170+00:00"
 }
 }
