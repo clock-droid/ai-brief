@@ -8319,3 +8319,40 @@
 {"url": "https://www.bloomberg.com/news/articles/2026-12-06/china-s-top-fund-managers-pivot-beyond-ai-after-painful-reversal", "reason": "유료, 이번 기사의 새 사실을 확인할 무료 보도 없음(SCMP 등은 이전 보도) — 확인 불가", "at": "2026-12-06T11:55+09:00"}
 {"url": "https://www.wsj.com/buyside/personal-finance/financial-advisors/best-wealth-management-firms?mod=rss_markets_main", "reason": "자산관리사 추천 목록 — 홍보성", "at": "2026-12-06T11:55+09:00"}
 {"url": "https://www.wsj.com/finance/investing/warren-buffett-berkshire-hathaway-quotes-quiz-06468644?mod=rss_markets_main", "reason": "버핏 어록 퀴즈 — 새 사실 없음, 이미 다룸 (2026-12-02-0900-warren-buffett-dies-96)", "at": "2026-12-06T11:55+09:00"}
+{"url": "https://www.youtube.com/watch?v=nDAu6O-l4GE", "reason": "스트리머 하산 파이커의 AI 슬롭 반응 방송 — 핵심 인물 아님, 새 사실 없음", "at": "2026-12-06T15:00+09:00"}
+{"url": "https://x.com/leo114119/status/2129377477391003979", "reason": "GPT-6.3 아스트라 회색 테스트로 만들었다는 MV 시연 — 미출시 모델 사용자 시연, 출처 없는 소문", "at": "2026-12-06T15:00+09:00"}
+{"url": "https://x.com/0xrhinox/status/2129305583815729182", "reason": "GPT-6.3 아스트라를 미리 썼다는 익명 계정의 비교 — 미출시 모델 사용자 비교, 출처 없는 소문", "at": "2026-12-06T15:00+09:00"}
+{"url": "https://www.youtube.com/watch?v=Gb7J2CD0e_o", "reason": "PBD 팟캐스트 패널의 젠슨 황 상원 증언 반응 — 새 사실 없음, 이미 다룸 (2026-12-04-0300-huang-senate-smuggling-admission)", "at": "2026-12-06T15:00+09:00"}
+{"url": "https://x.com/0chob/status/2129323669235101932", "reason": "GPT-6.3 아스트라 도넛 생성 시연 — 미출시 모델 사용자 시연, 출처 없는 소문", "at": "2026-12-06T15:00+09:00"}
+{"url": "https://x.com/chetaslua/status/2129297980960436440", "reason": "Wan 4.0(Black Falcon) 가격이 시댄스 2.5의 절반일 것이라는 추측 — 본인도 미확인이라 밝힘, 블라인드 테스트 영상만 근거", "at": "2026-12-06T15:00+09:00"}
+{"url": "https://www.youtube.com/watch?v=ynaZF3YR9Xw", "reason": "올트먼·아모데이·황의 예전 발언을 인용해 진행자들이 토론 — 새 발언 없음", "at": "2026-12-06T15:00+09:00"}
+{"url": "https://www.youtube.com/watch?v=Ap7zpy0UeaU", "reason": "포르투갈어 유튜버의 올트먼 해설 — 당사자 발언 아님, 새 사실 없음", "at": "2026-12-06T15:00+09:00"}
+{"url": "https://www.thelec.kr/news/articleView.html?idxno=66410", "reason": "코웨이 음식물 처리기 출시 — AI 무관 가전", "at": "2026-12-06T15:00+09:00"}
+{"url": "https://quantumcomputingreport.com/iqm-selected-to-lead-14-million-18-2-million-usd-uk-proqure-consortium-for-superconducting-quantum-testbed/", "reason": "이번 실행 프로큐어 카드로 다룸 (2026-12-06-1500-uk-proqure-quantum-140m)", "at": "2026-12-06T15:00+09:00"}
+{"url": "https://quantumcomputingreport.com/quantum-motion-wins-14-million-18-2-million-usd-uk-proqure-contract-to-deploy-next-generation-silicon-spin-quantum-computer-at-nqcc/", "reason": "퀀텀모션 계약 — 프로큐어 카드에 포함 (2026-12-06-1500-uk-proqure-quantum-140m)", "at": "2026-12-06T15:00+09:00"}
+{"url": "https://quantumcomputingreport.com/rigetti-secures-8-5-million-11-04-million-usd-uk-proqure-contract-to-deploy-108-qubit-chiplet-testbed/", "reason": "리게티 108큐비트 계약 — 프로큐어 카드에 포함 (2026-12-06-1500-uk-proqure-quantum-140m)", "at": "2026-12-06T15:00+09:00"}
+{"url": "https://quantumcomputingreport.com/oxford-quantum-circuits-selected-for-uk-proqure-program-to-deploy-dual-rail-superconducting-testbed-at-nqcc/", "reason": "OQC 선정 — 프로큐어 카드에 포함 (2026-12-06-1500-uk-proqure-quantum-140m)", "at": "2026-12-06T15:00+09:00"}
+{"url": "https://quantumcomputingreport.com/diraq-expands-into-the-uk-with-14-million-18-2-million-usd-proqure-contract-to-deploy-two-silicon-spin-quantum-computers/", "reason": "Diraq 계약 — 프로큐어 카드에 포함 (2026-12-06-1500-uk-proqure-quantum-140m)", "at": "2026-12-06T15:00+09:00"}
+{"url": "https://quantumcomputingreport.com/quantinuum-awarded-uk-proqure-contract-to-build-trapped-ion-development-testbed-with-nu-quantum-and-riverlane/", "reason": "퀀티뉴엄 계약 — 프로큐어 카드에 포함 (2026-12-06-1500-uk-proqure-quantum-140m)", "at": "2026-12-06T15:00+09:00"}
+{"url": "https://quantumcomputingreport.com/planqc-announces-first-stage-of-series-b-financing-co-led-by-scaleup-europe-fund-artal-group-and-firgun-ventures/", "reason": "planqc 시리즈 B 1차 — 금액 미공개, 소형 투자 단신", "at": "2026-12-06T15:00+09:00"}
+{"url": "https://quantumcomputingreport.com/rigetti-computing-research-shows-qaoa-navigates-spin-glass-optimization-landscapes-without-exploiting-classical-parisi-structure/", "reason": "리게티 QAOA 연구 — 기록 갱신·사람 대상·승인·대형 투자 아님, AI·경제 연결 없음", "at": "2026-12-06T15:00+09:00"}
+{"url": "https://quantumcomputingreport.com/turing-quantum-and-xian-university-of-science-and-technology-establish-joint-lab-for-mine-ventilation-modeling/", "reason": "광산 환기 모델링 공동 연구실 — 업계 단신", "at": "2026-12-06T15:00+09:00"}
+{"url": "https://www.youtube.com/watch?v=wH0txtAdj_0", "reason": "알렉스 존스와 AI 아바타 말다툼 오락 영상 — 사소함", "at": "2026-12-06T15:00+09:00"}
+{"url": "https://x.com/RachidSettas/status/2128892083574341727", "reason": "텐센트 연산의 큰 몫이 PPT 작성이라는 '친구에게 들은 얘기' — 출처 없는 소문", "at": "2026-12-06T15:00+09:00"}
+{"url": "https://www.thelec.kr/news/articleView.html?idxno=66416", "reason": "한화시스템 SAR 군집위성 수주 — 방산 업계 단신, AI·경제 연결 약함", "at": "2026-12-06T15:00+09:00"}
+{"url": "https://www.youtube.com/watch?v=___ZfgnqX8k", "reason": "코미디 팟캐스트의 AI 면접 잡담 — 사소함", "at": "2026-12-06T15:00+09:00"}
+{"url": "https://www.youtube.com/watch?v=R8rZad4YCYc", "reason": "AI 경찰 장난 영상, 84시간 경과 — 사소함", "at": "2026-12-06T15:00+09:00"}
+{"url": "https://news.hada.io/topic?id=38447&utm_source=geeknews&utm_medium=rss&utm_campaign=news", "reason": "STOP CSAM 법안과 암호화 메시징 — AI와 직접 관련 없음", "at": "2026-12-06T15:00+09:00"}
+{"url": "https://www.thelec.kr/news/articleView.html?idxno=66415", "reason": "수출의 탑 수상 — AI 무관", "at": "2026-12-06T15:00+09:00"}
+{"url": "https://news.hada.io/topic?id=38444&utm_source=geeknews&utm_medium=rss&utm_campaign=news", "reason": "올빼미 사진 모음 — AI 무관", "at": "2026-12-06T15:00+09:00"}
+{"url": "https://www.aitimes.com/news/articleView.html?idxno=218151", "reason": "KT 임원 25% 축소·AX 조직 재편 — 국내 통신사 인사, 산업 판도 영향 작음", "at": "2026-12-06T15:00+09:00"}
+{"url": "https://news.hada.io/topic?id=38443&utm_source=geeknews&utm_medium=rss&utm_campaign=news", "reason": "산업용 UI 표준 OpenBridge — AI 무관", "at": "2026-12-06T15:00+09:00"}
+{"url": "https://www.aitimes.com/news/articleView.html?idxno=218117", "reason": "EU 인버터 규제로 태양광·ESS 비용 상승 전망 — AI·데이터센터 연결 없음", "at": "2026-12-06T15:00+09:00"}
+{"url": "https://metr.org/notes/2026-12-05-possible-explanation-for-trend-break-discrepancies/", "reason": "이번 실행 카드·요약으로 다룸 (2026-12-06-1500-metr-trend-break-tokens)", "at": "2026-12-06T15:00+09:00"}
+{"url": "https://x.com/Leviwoyun/status/2129429974562341128", "reason": "크립톤·아스트라 6.3 회색 테스트 비교 — 미출시 모델 사용자 비교, 출처 없는 소문", "at": "2026-12-06T15:00+09:00"}
+{"url": "https://www.youtube.com/watch?v=1H6-64NpaIk", "reason": "믹스 의원의 테터 증언 해석(볼룸 기부·라이선스 수수료) — 이미 다룸 (2026-12-03-1200-teter-contradicts-huang)", "at": "2026-12-06T15:00+09:00"}
+{"url": "https://www.youtube.com/watch?v=ilFTzfBDCSI", "reason": "코코타일로 렉스 프리드먼 인터뷰의 발췌 클립 — 이미 다룸 (2026-12-02-1500-kokotajlo-lex-fridman-summary)", "at": "2026-12-06T15:00+09:00"}
+{"url": "https://www.youtube.com/watch?v=NgYf2yESVQA", "reason": "타오 '혼란이 끔찍하다' 1분 재편집 클립 — 원 인터뷰와 시점을 확인할 수 없음", "at": "2026-12-06T15:00+09:00"}
+{"url": "https://www.youtube.com/watch?v=ra2AqnezNcY", "reason": "젠슨 황 상원 증언 하이라이트 — 이미 다룸 (2026-12-04-0300-huang-senate-smuggling-admission)", "at": "2026-12-06T15:00+09:00"}
+{"url": "https://www.aitimes.com/news/articleView.html?idxno=218152", "reason": "앤트로픽 내부 모델 손실·AECI 공개 — 이미 다룸 (2026-12-05-0600-kaplan-loss-pacing-summary)", "at": "2026-12-06T15:00+09:00"}
+{"url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448210", "reason": "엔키화이트햇 코스닥 상장 — 소형 공모주, 경제 섹션 큰 사건 아님", "at": "2026-12-06T15:00+09:00"}

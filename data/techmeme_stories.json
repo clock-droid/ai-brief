@@ -1,479 +1,4 @@
 {
-"261202p42": {
-"first_seen": "2026-12-03T02:27:44.757946+00:00",
-"more": [
-{
-"name": "PYMNTS.com",
-"url": "https://www.pymnts.com/news/investment-tracker/2026/narrative-raises-30-million-for-risk-and-compliance-platform/"
-},
-{
-"name": "Law.com",
-"url": "https://www.law.com/legaltechnews/2026/12/02/compliance-startup-narrative-publicly-launches-with-30m-in-funding-/"
-},
-{
-"name": "Narrative",
-"url": "https://www.businesswire.com/news/home/20261202535319/en/Narrative-Raises-%2430-Million-to-Modernize-Risk-and-Compliance-Across-Regulated-Businesses"
-},
-{
-"name": "The SaaS News",
-"url": "https://www.thesaasnews.com/news/narrative-raises-30m-other/"
-}
-],
-"original": "https://www.axios.com/pro/fintech-deals/2026/12/02/narrative-30m-bank-compliance-ai",
-"outlet": "Axios",
-"updated": "2026-12-03T11:27:49.023415+00:00"
-},
-"261202p43": {
-"first_seen": "2026-12-03T02:27:44.757946+00:00",
-"more": [
-{
-"name": "Implicator.ai",
-"url": "https://www.implicator.ai/amazon-ergo-overpay-tencent-chips-closer-home/"
-}
-],
-"original": "https://www.dwarkesh.com/p/no-internal-external-gap",
-"outlet": "Dwarkesh Podcast",
-"updated": "2026-12-03T14:27:14.159348+00:00"
-},
-"261202p44": {
-"first_seen": "2026-12-03T02:27:44.757946+00:00",
-"more": [
-{
-"name": "OpenAI",
-"url": "https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex/"
-},
-{
-"name": "TechCrunch",
-"url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/"
-},
-{
-"name": "Unite.AI",
-"url": "https://www.unite.ai/openai-reaches-spacex-agreement-to-keep-models-in-grok-build/"
-},
-{
-"name": "Gizmodo",
-"url": "https://gizmodo.com/openai-and-grok-build-formerly-cursor-can-be-friends-again-2000848432"
-},
-{
-"name": "Reuters",
-"url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/openai-reverses-plan-to-cut-spacex-owned-grok-build-access-to-its-models/articleshow/136397914.cms"
-},
-{
-"name": "AIM",
-"url": "https://analyticsindiamag.com/ai-news/a-rare-truce-between-openai-and-elon-musk-as-it-brings-its-models-to-grok-build"
-},
-{
-"name": "Bitcoin Insider",
-"url": "https://www.bitcoininsider.org/article/grok-build-restores-openais-gpt-6-models-after-spacex-dispute-ends"
-},
-{
-"name": "RuntimeWire",
-"url": "https://runtimewire.com/article/grok-build-lists-seven-openai-models-after-new-spacex-deal-keeps-gpt-in-the"
-},
-{
-"name": "The New Stack",
-"url": "https://thenewstack.io/openai-spacex-grok-build/"
-},
-{
-"name": "Business Today",
-"url": "https://www.businesstoday.in/technology/news/story/openai-reverses-course-keeps-gpt-6-models-on-spacex-owned-grok-build-for-developers-570990-2026-12-03"
-},
-{
-"name": "WinBuzzer",
-"url": "https://winbuzzer.com/2026/12/03/openai-deal-keeps-gpt-models-in-spacex-coding-app-xcxwbn/"
-},
-{
-"name": "Neowin",
-"url": "https://www.neowin.net/news/openai-reverses-its-decision-to-cut-off-cursor-strikes-a-new-deal-with-elon-musks-spacex/"
-},
-{
-"name": "24/7 Wall St.",
-"url": "https://finance.yahoo.com/technology/ai/articles/openai-elon-musk-spacex-strike-133722828.html"
-}
-],
-"original": "https://www.reuters.com/business/media-telecom/openai-spacex-reach-deal-bring-openai-models-grok-build-2026-12-03/",
-"outlet": "Reuters",
-"updated": "2026-12-03T14:27:14.159348+00:00"
-},
-"261202p45": {
-"first_seen": "2026-12-03T02:27:44.757946+00:00",
-"more": [
-{
-"name": "The Information",
-"url": "https://www.theinformation.com/articles/nvidias-top-lawyer-day-washington"
-},
-{
-"name": "The Guardian",
-"url": "https://www.theguardian.com/technology/2026/dec/02/nvidia-tim-teter-jenson-huang"
-},
-{
-"name": "Bloomberg Law",
-"url": "https://news.bloomberglaw.com/tech-and-telecom-law/nvidias-top-lawyer-heads-into-lawmakers-grilling-on-compliance"
-},
-{
-"name": "ANI News",
-"url": "https://www.aninews.in/news/world/us/lawmakers-say-top-nvidia-lawyer-contradicted-ceo-jensen-huang-in-candid-testimony-on-capitol-hill20261203072300/"
-},
-{
-"name": "Financial Times",
-"url": "https://www.ft.com/content/cb35c556-53fa-435b-84d5-47ec585088a0"
-},
-{
-"name": "Associated Press",
-"url": "https://www.aljazeera.com/economy/2026/12/3/nvidias-top-lawyer-contradicted-ceo-huang-in-testimony-us-lawmakers-say"
-},
-{
-"name": "Washington Examiner",
-"url": "https://www.washingtonexaminer.com/news/house/4821246/moolenaar-nvidia-lawyer-conflicting-testimony/"
-},
-{
-"name": "Times of India",
-"url": "https://timesofindia.indiatimes.com/world/us/bit-of-contradiction-jensen-huang-nvidia-lawyer-give-conflicting-accounts-to-congress/articleshow/136399280.cms"
-},
-{
-"name": "RTÉ",
-"url": "https://www.rte.ie/news/us/2026/1203/1601519-nvidia-congress/"
-},
-{
-"name": "JusttheNews.com",
-"url": "https://justthenews.com/government/congress/house-foreign-affairs-chairman-says-nvidia-lawyer-contradicted-jensen-huang"
-},
-{
-"name": "ANI News",
-"url": "https://www.aninews.in/news/world/us/nvidia-showed-pattern-of-disregard-for-national-security-endangered-us-ai-lead-us-house-select-committee-on-china20261203083010/"
-},
-{
-"name": "Raw Story",
-"url": "https://www.rawstory.com/jen-psaki-2678602236/"
-},
-{
-"name": "ABC News",
-"url": "https://abcnews.com/US/nvidia-general-counsel-faces-questions-lawmakers-export-controls/story?id=138592889"
-},
-{
-"name": "ABC",
-"url": "https://www.abc.net.au/news/2026-12-03/nvidia-lawyer-questioned-on-smuggling-ai-chips-to-china/107454638"
-},
-{
-"name": "Forbes Middle East",
-"url": "https://www.forbesmiddleeast.com/featured/politics-security/jensen-huangs-testimony-puts-nvidia-top-lawyer-under-congressional-scrutiny"
-},
-{
-"name": "Bloomberg",
-"url": "https://www.bloomberg.com/news/articles/2026-12-03/five-takeaways-from-day-two-of-nvidia-s-trip-to-washington"
-},
-{
-"name": "Time",
-"url": "https://time.com/article/2026/12/03/jensen-huang-nvidia-affair-china-megaspeed-testimony-senate/"
-},
-{
-"name": "ANI News",
-"url": "https://www.aninews.in/news/business/nvidia-lawyer-contradicts-ceo-on-export-controls-reveals-job-request-from-alleged-chinese-spy20261203150719/"
-},
-{
-"name": "Telegraph",
-"url": "https://www.telegraph.co.uk/business/2026/12/03/nvidia-lawyer-absolutely-contradicted-huang-on-china-smuggl/"
-},
-{
-"name": "Korea JoongAng Daily",
-"url": "https://www.koreajoongangdaily.com/business/alice-huang-sought-nvidia-job-companys-general-counsel-testifies/13004728"
-},
-{
-"name": "Bloomberg",
-"url": "https://www.bloomberg.com/news/live-blog/2026-12-03/nvidia-ceo-jensen-huang-testifies-before-senate-live-updates?taid=6b117840e32d330001133864"
-},
-{
-"name": "Engadget",
-"url": "https://www.engadget.com/2334570/us-lawmakers-say-nvidia-lawyer-absolutely-contradicted-jensen-huangs-testimony/"
-},
-{
-"name": "WhoWhatWhy",
-"url": "https://whowhatwhy.org/politics/us-politics/trumps-jensen-huang-problem-keeps-getting-worse/"
-},
-{
-"name": "Irish Examiner",
-"url": "https://www.irishexaminer.com/world/arid-41945832.html"
-},
-{
-"name": "Semafor",
-"url": "https://www.semafor.com/article/12/03/2026/nvidia-ceo-jensen-huang-faces-us-senators-in-public-grilling"
-},
-{
-"name": "International Business Times",
-"url": "https://www.ibtimes.com/nvidia-general-counsel-suspected-chinese-asset-job-request-3810469"
-},
-{
-"name": "Politico",
-"url": "https://www.politico.com/news/2026/12/02/nvidia-lawyers-account-diverged-from-huangs-lawmakers-say-01190835"
-},
-{
-"name": "Dean Blundell",
-"url": "https://deanblundell.substack.com/p/the-daily-dean-newsletter-thursday-400"
-},
-{
-"name": "Axios",
-"url": "https://www.axios.com/newsletters/axios-ai-plus-6c7746e9-1235-4d76-9822-0426b40529c3"
-},
-{
-"name": "Fortune",
-"url": "https://fortune.com/2026/12/03/big-tech-nsa-post-quantum-encryption-warning-ai-anthropic-cloudflare/"
-},
-{
-"name": "Bloomberg",
-"url": "https://www.bloomberg.com/news/newsletters/2026-12-03/nvidia-lawyer-contradicts-parts-of-huang-testimony"
-},
-{
-"name": "Daily Kos",
-"url": "https://www.dailykos.com/stories/2026/12/3/800137142/videos/corrupt-or-dumb-lawmakers-slam-nvidia-testimonies/"
-},
-{
-"name": "NTD",
-"url": "https://www.ntd.com/nvidia-lawyer-reveals-suspected-chinese-agent-sought-liaison-role-during-trump-trip_1188937.html"
-},
-{
-"name": "CNN",
-"url": "https://www.cnn.com/2026/12/02/politics/nvidia-tim-teter-testimony-congress?Date=20261203&Profile=cnn"
-},
-{
-"name": "Axios",
-"url": "https://www.axios.com/2026/12/03/brian-mast-huang-nvidia-scandal-larger"
-}
-],
-"original": "https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html",
-"outlet": "CNBC",
-"updated": "2026-12-03T20:27:25.111260+00:00"
-},
-"261202p46": {
-"first_seen": "2026-12-03T02:27:44.757946+00:00",
-"more": [
-{
-"name": "The Hill",
-"url": "https://thehill.com/policy/technology/6255672-nvidia-attorney-testifies-china-spy/"
-},
-{
-"name": "Gizmodo",
-"url": "https://gizmodo.com/nvidias-china-scandal-may-have-found-its-fall-guy-2000848277"
-},
-{
-"name": "Associated Press",
-"url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/03/nvidias-top-lawyer-contradicts-ceo-jensen-huang-testimony-in-widening-inquiry/"
-},
-{
-"name": "CBS News",
-"url": "https://www.cbsnews.com/news/nvidia-lawyer-tim-teter-contradicted-jensen-huang-interview/"
-},
-{
-"name": "KEYT-TV",
-"url": "https://keyt.com/politics/cnn-us-politics/2026/12/02/lawmakers-say-top-nvidia-lawyer-contradicted-ceo-jensen-huang-in-candid-testimony-on-capitol-hill/"
-},
-{
-"name": "NTD",
-"url": "https://www.ntd.com/lawmakers-probe-nvidias-general-counsel-tim-teter_1188689.html"
-},
-{
-"name": "Techstrong.ai",
-"url": "https://techstrong.ai/articles/nvidia-general-counsel-contradicts-ceo-jensen-huangs-testimony-on-china-chip-diversion/"
-},
-{
-"name": "Raw Story",
-"url": "https://www.rawstory.com/jensen-huang-trump-2678601311/"
-},
-{
-"name": "NZ Herald",
-"url": "https://www.nzherald.co.nz/world/nvidias-top-lawyer-faces-us-congress-as-ceo-jensen-huang-deflects-scrutiny/HK4CERIOINA5RAIKD4NB2PJP64/"
-},
-{
-"name": "Breitbart",
-"url": "https://www.breitbart.com/tech/2026/12/02/nvidia-general-counsel-tim-teter-faces-closed-door-interview-on-capitol-hill/"
-},
-{
-"name": "The Verge",
-"url": "https://www.theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview"
-},
-{
-"name": "Washington Examiner",
-"url": "https://www.washingtonexaminer.com/policy/technology/4821202/alleged-chinese-spy-jensen-huang-nvidia-job/"
-},
-{
-"name": "CoinDesk",
-"url": "https://www.coindesk.com/markets/2026/12/03/nvidia-s-general-counsel-contradicts-ceo-jensen-huang-before-congress"
-},
-{
-"name": "CNN",
-"url": "https://www.cnn.com/2026/12/02/politics/nvidia-tim-teter-testimony-congress?Date=20261203&Profile=cnn"
-},
-{
-"name": "Politico",
-"url": "https://www.politico.com/news/2026/12/02/nvidia-lawyers-account-diverged-from-huangs-lawmakers-say-01190835"
-},
-{
-"name": "Seoul Economic Daily",
-"url": "https://en.sedaily.com/world/2026/12/03/nvidia-legal-chiefs-testimony-contradicts-jensen-huang"
-},
-{
-"name": "The North West Star",
-"url": "https://www.northweststar.com.au/story/9402384/nvidias-top-lawyer-contradicts-boss-huang-at-inquiry/"
-},
-{
-"name": "Livemint",
-"url": "https://www.livemint.com/companies/news/chinese-spy-asked-jensen-huang-for-job-what-nvidias-tim-teter-told-us-lawmakers-during-testimony-rep-meeks-reveals-11796265184602.html"
-},
-{
-"name": "TRT World",
-"url": "https://www.trtworld.com/article/1b4a2ff24be2"
-},
-{
-"name": "Hindustan Times",
-"url": "https://www.hindustantimes.com/world-news/us-news/nvidia-lawyer-provided-details-on-china-links-that-jensen-huang-did-not-us-lawmakers-say-101796264676592.html"
-},
-{
-"name": "The Business Times",
-"url": "https://www.businesstimes.com.sg/international/us-lawmakers-say-nvidia-lawyer-tim-teter-contradicted-jensen-huang"
-},
-{
-"name": "Breitbart",
-"url": "https://www.breitbart.com/clips/2026/12/02/house-foreign-affairs-chair-mast-huang-was-not-truthful-nvidia-lawyer-contradicted-him/"
-},
-{
-"name": "The Jakarta Post",
-"url": "https://www.thejakartapost.com/business/2026/12/03/us-lawmaker-says-nvidia-chief-explored-job-for-alice-huang"
-},
-{
-"name": "New York Times",
-"url": "https://www.nytimes.com/2026/12/02/technology/nvidia-tim-teter-congress.html"
-},
-{
-"name": "New York Times",
-"url": "https://www.nytimes.com/2026/12/03/podcasts/the-daily/alice-huang-nvidia-spy.html"
-},
-{
-"name": "The Guardian",
-"url": "https://www.theguardian.com/technology/2026/dec/03/jensen-huang-testimony-nvidia-china"
-},
-{
-"name": "The Information",
-"url": "https://www.theinformation.com/briefings/alice-huang-asked-nvidia-ceo-government-relations-job-lawmaker-says"
-},
-{
-"name": "The Economist",
-"url": "http://www.economist.com/the-world-in-brief/2026/12/03/5f2efd95-7eec-4c90-88c8-aed1f93734e4"
-},
-{
-"name": "Peoples Gazette Nigeria",
-"url": "https://gazettengr.com/nvidia-lawyers-testimony-questioned-jensen-huangs-megaspeed-role-house-committee/"
-},
-{
-"name": "NewsNation",
-"url": "https://www.newsnationnow.com/politics/nvidia-ceo-alice-huang-testimony/"
-},
-{
-"name": "Seoul Economic Daily",
-"url": "https://en.sedaily.com/world/2026/12/03/nvidia-lawyer-says-alice-huang-sought-government-affairs"
-},
-{
-"name": "Daily Sabah",
-"url": "https://www.dailysabah.com/business/economy/nvidia-lawyer-says-alleged-chinese-spy-sought-job-at-chipmaker"
-},
-{
-"name": "Wall Street Journal",
-"url": "https://www.wsj.com/politics/national-security/takeaways-from-day-two-of-clashing-nvidia-testimonies-on-capitol-hill-36724e1f"
-},
-{
-"name": "Reuters",
-"url": "https://www.reuters.com/world/china/key-takeaways-nvidias-testimony-congress-2026-12-03/"
-},
-{
-"name": "Agence France-Presse",
-"url": "https://economictimes.indiatimes.com/tech/technology/suspected-spy-china-chip-trail-and-willful-blindness-what-the-closed-door-nvidia-hearings-have-revealed/articleshow/136422293.cms"
-},
-{
-"name": "The Hill",
-"url": "https://thehill.com/policy/technology/6256046-jensen-huang-senate-banking-committee-testimony/"
-},
-{
-"name": "Associated Press",
-"url": "https://www.dailymail.com/wires/ap/article-16342359/The-Latest-Jensen-Huang-testify-publicly-following-closed-door-interview-earlier-week.html"
-},
-{
-"name": "Financial Times",
-"url": "https://www.ft.com/content/39746b8b-96cf-46d9-8df5-23f3581522ce"
-},
-{
-"name": "24/7 Wall St.",
-"url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-top-lawyer-contradicted-jensen-141311184.html"
-},
-{
-"name": "Daily Caller News Foundation",
-"url": "https://dailycallernewsfoundation.org/2026/12/03/jensen-huang-claims-feds-never-warned-him-his-lover-was-suspected-chinese-spy/"
-},
-{
-"name": "Newser",
-"url": "https://www.newser.com/story/401016/lawmakers-flag-nvidia-leaders-alarming-cluelessness.html"
-},
-{
-"name": "New York Times",
-"url": "https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress"
-},
-{
-"name": "TechCrunch",
-"url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/"
-},
-{
-"name": "Breitbart",
-"url": "https://www.breitbart.com/tech/2026/12/03/lawmakers-nvidia-general-counsels-capitol-hill-testimony-contradicts-jensen-huang/"
-},
-{
-"name": "Esquire",
-"url": "https://www.esquire.com/news-politics/politics/a74601942/jensen-huang-hearings-elizabeth-warren-gregory-meeks/"
-},
-{
-"name": "Times of India",
-"url": "https://timesofindia.indiatimes.com/world/us/alice-huang-sought-job-at-nvidia-company-lawyers-warned-jensen-huang-against-hiring/articleshow/136427054.cms"
-},
-{
-"name": "The Hill",
-"url": "https://thehill.com/homenews/house/6256477-ro-khanna-jensen-huang-nvidia-us-policy-china-criticism/"
-},
-{
-"name": "KEYE",
-"url": "https://cbsaustin.com/news/nation-world/jensen-huang-says-he-never-gave-confidential-information-to-alleged-chinese-spy-nvidia-us-government-chip-smuggling-rrt"
-},
-{
-"name": "Select Committee on the CCP",
-"url": "https://chinaselectcommittee.house.gov/media/press-releases/moolenaar-nvidia-s-top-lawyer-deepens-national-security-concerns"
-},
-{
-"name": "2paragraph News",
-"url": "https://2paragraphs.com/2026/12/suspected-chinese-spy-asked-jensen-huang-for-a-job-says-rep-meeks-he-didnt-mention-that-yesterday/"
-},
-{
-"name": "Bloomberg",
-"url": "https://www.bloomberg.com/news/articles/2026-12-03/teter-had-concerns-over-huang-s-return-as-ceo-us-lawmaker-says"
-},
-{
-"name": "National Review",
-"url": "http://www.nationalreview.com/corner/huang-s-paramour-asked-for-a-job-as-nvidia-s-liaison-to-the-communist-chinese-regime"
-},
-{
-"name": "Hindustan Times",
-"url": "https://www.hindustantimes.com/world-news/nvidia-ceo-jensen-huang-says-relationship-with-alice-huang-lasted-from-late-2024-to-early-2026-report-101796317086046.html"
-},
-{
-"name": "The Independent",
-"url": "https://www.the-independent.com/news/world/americas/us-politics/jensen-huang-nvidia-hearing-senate-john-kennedy-b3096420.html"
-}
-],
-"original": "https://www.bloomberg.com/news/articles/2026-12-03/alleged-chinese-spy-asked-huang-for-an-nvidia-job-lawmaker-says",
-"outlet": "Bloomberg",
-"updated": "2026-12-03T20:27:25.111260+00:00"
-},
-"261202p47": {
-"first_seen": "2026-12-03T02:27:44.757946+00:00",
-"more": [],
-"original": "https://www.theinformation.com/articles/googles-gemini-becomes-hottest-distillation-target-china-rivals-crack",
-"outlet": "The Information",
-"updated": "2026-12-03T17:28:28.732022+00:00"
-},
 "261202p48": {
 "first_seen": "2026-12-03T05:28:42.766040+00:00",
 "more": [
@@ -6582,7 +6107,7 @@
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-04/trump-says-he-saw-nothing-criminal-in-huang-s-senate-testimony",
 "outlet": "Bloomberg",
-"updated": "2026-12-06T02:27:40.519857+00:00"
+"updated": "2026-12-06T05:27:29.870098+00:00"
 },
 "261204p18": {
 "first_seen": "2026-12-04T17:26:57.434802+00:00",
@@ -7649,7 +7174,7 @@
 ],
 "original": "https://www.ft.com/content/b28b124c-f509-4c3e-80cf-2ae3af68b0f2",
 "outlet": "Financial Times",
-"updated": "2026-12-06T02:27:40.519857+00:00"
+"updated": "2026-12-06T05:27:29.870098+00:00"
 },
 "261204p36": {
 "first_seen": "2026-12-04T23:26:57.678916+00:00",
@@ -7837,7 +7362,7 @@
 ],
 "original": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
 "outlet": "CNBC",
-"updated": "2026-12-06T02:27:40.519857+00:00"
+"updated": "2026-12-06T05:27:29.870098+00:00"
 },
 "261204p37": {
 "first_seen": "2026-12-04T23:26:57.678916+00:00",
@@ -7937,11 +7462,15 @@
 {
 "name": "Forbes",
 "url": "https://www.forbes.com/sites/siladityaray/2026/12/04/jensen-huang-reportedly-held-security-clearance-granting-access-to-us-nuclear-secrets-until-recently/"
+},
+{
+"name": "Associated Press",
+"url": "https://apnews.com/article/nvidia-jensen-huang-trump-congress-03fc40c64c91eb145d892ad6d4fe299f"
 }
 ],
 "original": "https://www.cbsnews.com/news/jensen-huang-nvidia-security-clearance-resignation/",
 "outlet": "CBS News",
-"updated": "2026-12-06T02:27:40.519857+00:00"
+"updated": "2026-12-06T05:27:29.870098+00:00"
 },
 "261204p38": {
 "first_seen": "2026-12-04T23:26:57.678916+00:00",
@@ -8669,7 +8198,7 @@
 ],
 "original": "https://www.nbcnews.com/business/corporations/house-releases-transcript-jensen-huangs-closed-door-testimony-nvidia-rcna612897",
 "outlet": "NBC News",
-"updated": "2026-12-06T02:27:40.519857+00:00"
+"updated": "2026-12-06T05:27:29.870098+00:00"
 },
 "261204p47": {
 "first_seen": "2026-12-05T02:27:01.239464+00:00",
@@ -8761,7 +8290,7 @@
 ],
 "original": "https://9to5google.com/2026/12/04/android-18-beta-1-pixel/",
 "outlet": "9to5Google",
-"updated": "2026-12-06T02:27:40.519857+00:00"
+"updated": "2026-12-06T05:27:29.870098+00:00"
 },
 "261204p48": {
 "first_seen": "2026-12-05T05:27:13.257397+00:00",
@@ -8805,7 +8334,7 @@
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-05/nvidia-ceo-says-lutnick-one-of-his-primary-white-house-contacts",
 "outlet": "Bloomberg",
-"updated": "2026-12-06T02:27:40.519857+00:00"
+"updated": "2026-12-06T05:27:29.870098+00:00"
 },
 "261204p49": {
 "first_seen": "2026-12-05T05:27:13.257397+00:00",
@@ -9124,11 +8653,15 @@
 {
 "name": "Channel 4 News",
 "url": "https://www.channel4.com/news/why-mi6-chief-says-ai-poses-great-peril-to-uk"
+},
+{
+"name": "Implicator.ai",
+"url": "https://www.implicator.ai/mi6-chief-ai-crisis-hotlines-china/"
 }
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-05/mi6-chief-urges-ai-crisis-hotlines-for-unprecedented-danger",
 "outlet": "Bloomberg",
-"updated": "2026-12-06T02:27:40.519857+00:00"
+"updated": "2026-12-06T05:27:29.870098+00:00"
 },
 "261205p11": {
 "first_seen": "2026-12-05T17:27:38.197744+00:00",
@@ -9180,7 +8713,7 @@
 ],
 "original": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
 "outlet": "TechCrunch",
-"updated": "2026-12-06T02:27:40.519857+00:00"
+"updated": "2026-12-06T05:27:29.870098+00:00"
 },
 "261205p12": {
 "first_seen": "2026-12-05T20:27:39.063791+00:00",
@@ -9376,11 +8909,27 @@
 {
 "name": "NZ Herald",
 "url": "https://www.nzherald.co.nz/world/ai-companies-aggressively-update-systems-over-security-threats/GUKWAA6XNZATZHCHTL2AZWLU7E/"
+},
+{
+"name": "Business Today",
+"url": "https://www.businesstoday.in/technology/artificial-intelligence/story/openai-anthropic-uncover-encryption-weaknesses-in-cryptography-using-unreleased-ai-what-they-found-571470-2026-12-06"
+},
+{
+"name": "Fortune India",
+"url": "https://www.fortuneindia.com/technology/openai-anthropic-to-accelerate-encryption-upgrades-after-ai-models-uncover-cryptographic-weaknesses/174130"
+},
+{
+"name": "Bitcoin News",
+"url": "https://news.bitcoin.com/featured/robert-kiyosaki-says-he-sold-all-his-crypto-after-ai-hack-warning/"
+},
+{
+"name": "Coinpedia Fintech News",
+"url": "https://coinpedia.org/news/bitcoin-news-today-elliptic-curve-weakness-confirmed-as-expert-urges-btc-to-go-post-quantum/"
 }
 ],
 "original": "https://www.anthropic.com/news/joint-statement-cryptography",
 "outlet": "Anthropic",
-"updated": "2026-12-06T02:27:40.519857+00:00"
+"updated": "2026-12-06T05:27:29.870098+00:00"
 },
 "261205p13": {
 "first_seen": "2026-12-05T20:27:39.063791+00:00",
@@ -9404,14 +8953,14 @@
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-05/lawyers-suing-nvidia-seize-gold-mine-in-huang-senate-testimony",
 "outlet": "Bloomberg",
-"updated": "2026-12-06T02:27:40.519857+00:00"
+"updated": "2026-12-06T05:27:29.870098+00:00"
 },
 "261205p14": {
 "first_seen": "2026-12-05T23:27:24.960087+00:00",
 "more": [],
 "original": "https://www.theinformation.com/articles/softbank-quietly-flipped-megaspeed-linked-data-center-firm",
 "outlet": "The Information",
-"updated": "2026-12-06T02:27:40.519857+00:00"
+"updated": "2026-12-06T05:27:29.870098+00:00"
 },
 "261205p15": {
 "first_seen": "2026-12-05T23:27:24.960087+00:00",
@@ -9423,7 +8972,7 @@
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-05/in-ai-tug-of-war-us-bond-investors-gain-ground-credit-weekly",
 "outlet": "Bloomberg",
-"updated": "2026-12-06T02:27:40.519857+00:00"
+"updated": "2026-12-06T05:27:29.870098+00:00"
 },
 "261205p2": {
 "first_seen": "2026-12-05T08:26:56.067170+00:00",
@@ -9455,11 +9004,15 @@
 {
 "name": "Associated Press",
 "url": "https://apnews.com/article/nvidia-jensen-huang-trump-congress-03fc40c64c91eb145d892ad6d4fe299f"
+},
+{
+"name": "Bloomberg Law",
+"url": "https://news.bloomberglaw.com/tech-and-telecom-law/key-takeaways-from-jensen-huangs-11-hour-hearing-transcript"
 }
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-05/key-takeaways-from-jensen-huang-s-11-hour-hearing-transcript",
 "outlet": "Bloomberg",
-"updated": "2026-12-06T02:27:40.519857+00:00"
+"updated": "2026-12-06T05:27:29.870098+00:00"
 },
 "261205p3": {
 "first_seen": "2026-12-05T08:26:56.067170+00:00",
@@ -9519,11 +9072,19 @@
 {
 "name": "TheJournal.ie",
 "url": "https://www.thejournal.ie/jensen-huang-testimony-transcript-7248699-Dec2026/"
+},
+{
+"name": "Wall Street Journal",
+"url": "https://www.wsj.com/politics/policy/eight-new-things-we-learned-from-the-jensen-huang-testimony-transcript-972cf0d3?st=UXtMZf&reflink=desktopwebshare_permalink"
+},
+{
+"name": "The Information",
+"url": "https://www.theinformation.com/briefings/huang-says-trump-asked-50-nvidia-china-chip-sales"
 }
 ],
 "original": "https://www.nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html?unlocked_article_code=1.VlE.1GqV.tga-W4OI6kCX&smid=url-share",
 "outlet": "New York Times",
-"updated": "2026-12-06T02:27:40.519857+00:00"
+"updated": "2026-12-06T05:27:29.870098+00:00"
 },
 "261205p4": {
 "first_seen": "2026-12-05T08:26:56.067170+00:00",
@@ -9539,7 +9100,7 @@
 ],
 "original": "https://asia.nikkei.com/business/tech/semiconductors/nvidia-supplier-ibiden-bets-12.5bn-on-ai-chip-substrate-capacity",
 "outlet": "Nikkei Asia",
-"updated": "2026-12-06T02:27:40.519857+00:00"
+"updated": "2026-12-06T05:27:29.870098+00:00"
 },
 "261205p5": {
 "first_seen": "2026-12-05T08:26:56.067170+00:00",
@@ -9555,14 +9116,14 @@
 ],
 "original": "https://www.a16z.news/p/charts-of-the-week-situation-monitoring",
 "outlet": "a16z",
-"updated": "2026-12-06T02:27:40.519857+00:00"
+"updated": "2026-12-06T05:27:29.870098+00:00"
 },
 "261205p6": {
 "first_seen": "2026-12-05T08:26:56.067170+00:00",
 "more": [],
 "original": "https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna",
 "outlet": "SemiAnalysis",
-"updated": "2026-12-06T02:27:40.519857+00:00"
+"updated": "2026-12-06T05:27:29.870098+00:00"
 },
 "261205p7": {
 "first_seen": "2026-12-05T08:26:56.067170+00:00",
@@ -9586,7 +9147,7 @@
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-05/nvidia-flags-taiwan-chip-shipments-in-us-compliance-review",
 "outlet": "Bloomberg",
-"updated": "2026-12-06T02:27:40.519857+00:00"
+"updated": "2026-12-06T05:27:29.870098+00:00"
 },
 "261205p8": {
 "first_seen": "2026-12-05T14:27:01.588165+00:00",
@@ -9598,13 +9159,13 @@
 ],
 "original": "https://www.bloomberg.com/features/2026-ai-companionship-robot-girlfriends/?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjM4NDUxNSwiZXhwIjoxNzk2OTg5MzE1LCJhcnRpY2xlSWQiOiJUUEhYR0xLSVAzSUMwMCIsImJjb25uZWN0SWQiOiIzODVFNEE2NEJBNTU0QzA5OTAyRTE3QzM2MjM4OTBBRSJ9.AqEElLXzBPvlfc1C2c8706o5Hf6wJGw3lHG3O6pHw7g",
 "outlet": "Bloomberg",
-"updated": "2026-12-06T02:27:40.519857+00:00"
+"updated": "2026-12-06T05:27:29.870098+00:00"
 },
 "261205p9": {
 "first_seen": "2026-12-05T17:27:38.197744+00:00",
 "more": [],
 "original": "https://www.nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html?unlocked_article_code=1.VlE.CoXB.UEmyowqsKF1V&smid=url-share",
 "outlet": "New York Times",
-"updated": "2026-12-06T02:27:40.519857+00:00"
+"updated": "2026-12-06T05:27:29.870098+00:00"
 }
 }
