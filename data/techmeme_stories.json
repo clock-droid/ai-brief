@@ -5966,7 +5966,7 @@
 ],
 "original": "https://www.nbcnews.com/business/corporations/house-releases-transcript-jensen-huangs-closed-door-testimony-nvidia-rcna612897",
 "outlet": "NBC News",
-"updated": "2026-12-06T14:27:39.331201+00:00"
+"updated": "2026-12-06T17:27:22.016795+00:00"
 },
 "261204p47": {
 "first_seen": "2026-12-05T02:27:01.239464+00:00",
@@ -6441,11 +6441,19 @@
 {
 "name": "Mirror",
 "url": "https://www.mirror.co.uk/news/world-news/mi6-warning-russia-dramatically-steps-37949688"
+},
+{
+"name": "Joe.My.God.",
+"url": "https://www.joemygod.com/2026/12/british-spy-chief-warns-of-catastrophic-risks-of-ai-spawning-biological-and-chemical-weapons-video/"
+},
+{
+"name": "Seoul Economic Daily",
+"url": "https://en.sedaily.com/business/2026/12/06/uk-spy-chief-warns-of-coming-era-of-widespread-cyber"
 }
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-05/mi6-chief-urges-ai-crisis-hotlines-for-unprecedented-danger",
 "outlet": "Bloomberg",
-"updated": "2026-12-06T14:27:39.331201+00:00"
+"updated": "2026-12-06T17:27:22.016795+00:00"
 },
 "261205p11": {
 "first_seen": "2026-12-05T17:27:38.197744+00:00",
@@ -6509,7 +6517,7 @@
 ],
 "original": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
 "outlet": "TechCrunch",
-"updated": "2026-12-06T14:27:39.331201+00:00"
+"updated": "2026-12-06T17:27:22.016795+00:00"
 },
 "261205p12": {
 "first_seen": "2026-12-05T20:27:39.063791+00:00",
@@ -6781,11 +6789,31 @@
 {
 "name": "Syrian Arab News Agency",
 "url": "https://sana.sy/en/miscellaneous/2365211/"
+},
+{
+"name": "CyberScoop",
+"url": "https://cyberscoop.com/anthropic-openai-cryptography-weaknesses-post-quantum-migration/"
+},
+{
+"name": "Gizmodo",
+"url": "https://gizmodo.com/here-are-the-best-guesses-about-the-undisclosed-encryption-flaws-found-by-anthropic-and-openai-2000849470"
+},
+{
+"name": "Nikkei Asia",
+"url": "https://asia.nikkei.com/business/technology/artificial-intelligence/anthropic-openai-no-immediate-threat-from-internet-weaknesses-shared-with-us"
+},
+{
+"name": "Bitcoin Magazine",
+"url": "https://bitcoinmagazine.com/markets/bitcoin-price-rebounds-46000"
+},
+{
+"name": "Security Boulevard",
+"url": "https://securityboulevard.com/2026/12/anthropic-openai-say-their-ai-models-found-weaknesses-in-encryption/"
 }
 ],
 "original": "https://www.anthropic.com/news/joint-statement-cryptography",
 "outlet": "Anthropic",
-"updated": "2026-12-06T14:27:39.331201+00:00"
+"updated": "2026-12-06T17:27:22.016795+00:00"
 },
 "261205p13": {
 "first_seen": "2026-12-05T20:27:39.063791+00:00",
@@ -6813,18 +6841,27 @@
 {
 "name": "The Hindu BusinessLine",
 "url": "https://www.thehindubusinessline.com/companies/nvidia-to-delay-sec-report-in-wake-of-jensen-huang-scandal/article71780021.ece"
+},
+{
+"name": "Tech Policy Press",
+"url": "https://www.techpolicy.press/jensen-huang-says-quiet-part-out-loud-in-silicon-valley-laws-are-optional/"
 }
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-05/lawyers-suing-nvidia-seize-gold-mine-in-huang-senate-testimony",
 "outlet": "Bloomberg",
-"updated": "2026-12-06T14:27:39.331201+00:00"
+"updated": "2026-12-06T17:27:22.016795+00:00"
 },
 "261205p14": {
 "first_seen": "2026-12-05T23:27:24.960087+00:00",
-"more": [],
+"more": [
+{
+"name": "RuntimeWire",
+"url": "https://runtimewire.com/article/softbank-pitched-skyvault-to-lordstown-as-its-portfolio-company-before-selling"
+}
+],
 "original": "https://www.theinformation.com/articles/softbank-quietly-flipped-megaspeed-linked-data-center-firm",
 "outlet": "The Information",
-"updated": "2026-12-06T14:27:39.331201+00:00"
+"updated": "2026-12-06T17:27:22.016795+00:00"
 },
 "261205p15": {
 "first_seen": "2026-12-05T23:27:24.960087+00:00",
@@ -6836,7 +6873,7 @@
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-05/in-ai-tug-of-war-us-bond-investors-gain-ground-credit-weekly",
 "outlet": "Bloomberg",
-"updated": "2026-12-06T14:27:39.331201+00:00"
+"updated": "2026-12-06T17:27:22.016795+00:00"
 },
 "261205p2": {
 "first_seen": "2026-12-05T08:26:56.067170+00:00",
@@ -6984,14 +7021,14 @@
 ],
 "original": "https://www.a16z.news/p/charts-of-the-week-situation-monitoring",
 "outlet": "a16z",
-"updated": "2026-12-06T11:27:14.571752+00:00"
+"updated": "2026-12-06T17:27:22.016795+00:00"
 },
 "261205p6": {
 "first_seen": "2026-12-05T08:26:56.067170+00:00",
 "more": [],
 "original": "https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna",
 "outlet": "SemiAnalysis",
-"updated": "2026-12-06T11:27:14.571752+00:00"
+"updated": "2026-12-06T17:27:22.016795+00:00"
 },
 "261205p7": {
 "first_seen": "2026-12-05T08:26:56.067170+00:00",
@@ -7031,7 +7068,7 @@
 ],
 "original": "https://www.bloomberg.com/features/2026-ai-companionship-robot-girlfriends/?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjM4NDUxNSwiZXhwIjoxNzk2OTg5MzE1LCJhcnRpY2xlSWQiOiJUUEhYR0xLSVAzSUMwMCIsImJjb25uZWN0SWQiOiIzODVFNEE2NEJBNTU0QzA5OTAyRTE3QzM2MjM4OTBBRSJ9.AqEElLXzBPvlfc1C2c8706o5Hf6wJGw3lHG3O6pHw7g",
 "outlet": "Bloomberg",
-"updated": "2026-12-06T11:27:14.571752+00:00"
+"updated": "2026-12-06T17:27:22.016795+00:00"
 },
 "261205p9": {
 "first_seen": "2026-12-05T17:27:38.197744+00:00",
@@ -7043,7 +7080,7 @@
 ],
 "original": "https://www.nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html?unlocked_article_code=1.VlE.CoXB.UEmyowqsKF1V&smid=url-share",
 "outlet": "New York Times",
-"updated": "2026-12-06T14:27:39.331201+00:00"
+"updated": "2026-12-06T17:27:22.016795+00:00"
 },
 "261206p1": {
 "first_seen": "2026-12-06T08:26:52.612557+00:00",
@@ -7099,7 +7136,7 @@
 ],
 "original": "https://variety.com/2026/gaming/news/drakes-fortnite-concert-draws-19-million-players-1236966764/",
 "outlet": "Variety",
-"updated": "2026-12-06T14:27:39.331201+00:00"
+"updated": "2026-12-06T17:27:22.016795+00:00"
 },
 "261206p2": {
 "first_seen": "2026-12-06T08:26:52.612557+00:00",
@@ -7119,7 +7156,7 @@
 ],
 "original": "https://www.ft.com/content/557f53e8-f2d7-4595-9525-d7c12f1b2d63",
 "outlet": "Financial Times",
-"updated": "2026-12-06T14:27:39.331201+00:00"
+"updated": "2026-12-06T17:27:22.016795+00:00"
 },
 "261206p3": {
 "first_seen": "2026-12-06T08:26:52.612557+00:00",
@@ -7143,18 +7180,22 @@
 {
 "name": "RuntimeWire",
 "url": "https://runtimewire.com/article/meta-says-it-barred-1-5-million-australian-teen-accounts-in-the-ban-s-first-year"
+},
+{
+"name": "Anadolu Ajansı …",
+"url": "https://www.aa.com.tr/en/science-technology/meta-removes-over-15m-teen-accounts-under-australias-social-media-ban/4149663"
 }
 ],
 "original": "https://www.theguardian.com/australia-news/2026/dec/06/more-than-15m-meta-accounts-removed-in-first-year-of-under-16s-social-media-ban-company-says",
 "outlet": "The Guardian",
-"updated": "2026-12-06T14:27:39.331201+00:00"
+"updated": "2026-12-06T17:27:22.016795+00:00"
 },
 "261206p4": {
 "first_seen": "2026-12-06T08:26:52.612557+00:00",
 "more": [],
 "original": "https://www.ft.com/content/3466afbc-a801-4513-8e3a-bf05690cd7da?accessToken=zwAAAaJFMoNRkc80Zq-8qAFFE9OOOr8FaQzX2g.MEUCIQD_aIdjfkV5XyXREfIaq_J1i_YS4D8TcfuX-JFLF4SGqwIgSw2CltV9pym14Dttb655mTuMTPMCS8EjhboCMY4t6EA&sharetype=gift&token=b0de2f5c-a557-4d19-86c6-234abb53d4cc",
 "outlet": "Financial Times",
-"updated": "2026-12-06T14:27:39.331201+00:00"
+"updated": "2026-12-06T17:27:22.016795+00:00"
 },
 "261206p5": {
 "first_seen": "2026-12-06T11:27:14.571752+00:00",
@@ -7198,11 +7239,27 @@
 {
 "name": "Bloomberg",
 "url": "https://www.bloomberg.com/news/videos/2026-12-06/cia-director-flags-china-risks-in-nvidia-scandal-video"
+},
+{
+"name": "RedState",
+"url": "https://redstate.com/jenvanlaar/2026/12/06/cia-director-ratcliffe-weighs-in-on-alice-huangs-connection-to-the-chinese-government-n2210183"
+},
+{
+"name": "Techstrong.ai",
+"url": "https://techstrong.ai/articles/cia-director-confirms-intelligence-scrutiny-of-nvidia-chiefs-affair-chinese-espionage-links/"
+},
+{
+"name": "ZeroHedge News",
+"url": "https://www.zerohedge.com/geopolitical/cia-head-ratcliffe-rekindles-nvidia-spy-controversy-first-public-remarks-alice-huangs"
+},
+{
+"name": "ABC17NEWS",
+"url": "https://abc17news.com/news/national-world/cnn-world/2026/12/06/putin-misled-about-battlefield-situation-says-cia-director/"
 }
 ],
 "original": "https://www.nytimes.com/2026/12/05/us/politics/ratcliffe-cia-alice-huang-chinese-intelligence.html?unlocked_article_code=1.V1E.OOw7.eHVhcE2628Mc&smid=url-share",
 "outlet": "New York Times",
-"updated": "2026-12-06T14:27:39.331201+00:00"
+"updated": "2026-12-06T17:27:22.016795+00:00"
 },
 "261206p6": {
 "first_seen": "2026-12-06T14:27:39.331201+00:00",
@@ -7214,6 +7271,66 @@
 ],
 "original": "https://www.bloomberg.com/news/features/2026-12-03/anthropic-s-claude-helped-in-an-insider-plot-to-steal-code-from-a-danish-startup?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjI5NjI1OSwiZXhwIjoxNzk2OTAxMDU5LCJhcnRpY2xlSWQiOiJUUEdEWTNLSVVQU0UwMCIsImJjb25uZWN0SWQiOiI1RTgwNzAzQzhERTM0N0Q4QTY4RkNGM0EwQUZGQjFCQiJ9.g6WuAfRjxrd31qdDKD9mQboML5jefP8K-Xzbj9oCims&leadSource=article-gifting",
 "outlet": "Bloomberg",
-"updated": "2026-12-06T14:27:39.331201+00:00"
+"updated": "2026-12-06T17:27:22.016795+00:00"
+},
+"261206p7": {
+"first_seen": "2026-12-06T17:27:22.016795+00:00",
+"more": [
+{
+"name": "9to5Mac",
+"url": "https://9to5mac.com/2026/12/06/techwoven-apple-cases-iphone/"
+},
+{
+"name": "AppleInsider",
+"url": "https://appleinsider.com/articles/26/12/06/budget-product-line-launches-will-be-early-2027-priorities-for-apple"
+},
+{
+"name": "AppleInsider",
+"url": "https://appleinsider.com/articles/26/12/06/apple-tried-mushroom-fibers-to-make-a-leather-substitute-techwoven-replacement"
+},
+{
+"name": "PhoneArena",
+"url": "https://www.phonearena.com/news/innovators-dilemma-facing-apple-it-needs-to-kill-the-iphone_id185387"
+},
+{
+"name": "iThinkDifferent",
+"url": "https://www.ithinkdiff.com/apple-app-store-ai-agents/"
+},
+{
+"name": "iClarified",
+"url": "https://www.iclarified.com/104130/apple-considers-an-app-store-for-ai-agents-gurman"
+},
+{
+"name": "iClarified",
+"url": "https://www.iclarified.com/104133/apple-explores-mushroom-based-leather-to-replace-techwoven-report"
+},
+{
+"name": "The Hindu BusinessLine",
+"url": "https://www.thehindubusinessline.com/info-tech/apple-fans-wish-company-went-further-with-new-productred-line/article71783076.ece"
+}
+],
+"original": "https://www.bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjU2OTU4OSwiZXhwIjoxNzk3MTc0Mzg5LCJhcnRpY2xlSWQiOiJUUE1QTzFUM0JaTFowMCIsImJjb25uZWN0SWQiOiJDNEVEQ0FFMUZBMDU0MEJFQTI0QTlGMjExQzFFOTA4MCJ9.Y1Qz_H4H-Urru7d6NVf1QUa1yLXcc0Zo4OrdIggIDyM",
+"outlet": "Bloomberg",
+"updated": "2026-12-06T17:27:22.016795+00:00"
+},
+"261206p8": {
+"first_seen": "2026-12-06T17:27:22.016795+00:00",
+"more": [
+{
+"name": "Telegraph",
+"url": "https://www.telegraph.co.uk/business/2026/12/06/business-secretary-rejects-calls-ai-despite-security-fears/"
+},
+{
+"name": "Financial Times",
+"url": "https://www.ft.com/content/cfb56b85-d80f-4131-9e1e-b71332489116"
+},
+{
+"name": "RuntimeWire",
+"url": "https://runtimewire.com/article/uk-rejects-mandatory-frontier-ai-testing-to-keep-access-to-us-models"
+}
+],
+"original": "https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai",
+"outlet": "The Guardian",
+"updated": "2026-12-06T17:27:22.016795+00:00"
 }
 }
