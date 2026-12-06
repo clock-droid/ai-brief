@@ -8283,3 +8283,39 @@
 {"url": "https://x.com/_philschmid/status/2129024489946247267", "reason": "네온 100조 토큰 반응 — 이미 다룸 (2026-12-05-1200-gemini-4-neon-100t-tokens)", "at": "2026-12-06T08:52+09:00"}
 {"url": "https://x.com/OfficialLoganK/status/2129011456029122582", "reason": "네온 100조 토큰 — 이미 다룸 (2026-12-05-1200-gemini-4-neon-100t-tokens)", "at": "2026-12-06T08:52+09:00"}
 {"url": "https://x.com/OpenAI/status/2129265016436334731", "reason": "공동 성명 — 이미 다룸 (2026-12-06-0600-openai-anthropic-crypto-joint-statement)", "at": "2026-12-06T08:52+09:00"}
+{"url": "https://x.com/SemiAnalysis_/status/2129245532287578133", "reason": "이미 다룸 (2026-12-06-0900-semianalysis-full-duplex-voice) — 전이중 음성 스레드의 벤치마크 대목, 새 사실 없음", "at": "2026-12-06T11:55+09:00"}
+{"url": "https://x.com/SemiAnalysis_/status/2129245530563702905", "reason": "이미 다룸 (2026-12-06-0900-semianalysis-full-duplex-voice) — 같은 스레드의 서빙 과제 대목", "at": "2026-12-06T11:55+09:00"}
+{"url": "https://simonwillison.net/2026/Dec/5/datasette-agent/", "reason": "Datasette Agent는 5월 공개된 오픈소스 플러그인이고 이번 글은 어드벤트 소개 영상 — 새 기능·수치 없음", "at": "2026-12-06T11:55+09:00"}
+{"url": "https://simonwillison.net/2026/Dec/5/datasette-llm/", "reason": "datasette-llm 알파 릴리스, 하위 명령 추가뿐 — 사소함", "at": "2026-12-06T11:55+09:00"}
+{"url": "https://x.com/sundarpichai/status/2129340863381942277", "reason": "피차이가 바룬 모한의 안티그래비티 할당량 초기화 글에 단 한 줄 반응 — 이미 다룸 (2026-12-06-0900-antigravity-5m-wau)", "at": "2026-12-06T11:55+09:00"}
+{"url": "https://x.com/pr0mptcat/status/2129370401679839507", "reason": "익명 사용자의 한 줄 모델 비교 소감 — 사소함", "at": "2026-12-06T11:55+09:00"}
+{"url": "https://x.com/xanderwow_a/status/2129288038060552535", "reason": "출처 없는 밈 영상 한 줄 글 — 사소한 잡담", "at": "2026-12-06T11:55+09:00"}
+{"url": "https://x.com/robinstetic/status/2129287497741938950", "reason": "월드랩스 아틀라스(9월 공개·11월 확대) 사용자 시연 — 새 사실 없음", "at": "2026-12-06T11:55+09:00"}
+{"url": "https://x.com/VeknQAQ/status/2129193770801676525", "reason": "2024년 공개된 막스플랑크 연구(arXiv 2409.01754, 74만 시간 담화 분석) 재유포, 연구자 본인 아님 — 새 사실 없음", "at": "2026-12-06T11:55+09:00"}
+{"url": "https://podcasts.apple.com/us/podcast/my-thanksgiving-tesla-nightmare-ai-pricing-tricks-my/id1120941458", "reason": "소비자 테크 팟캐스트, 핵심 인물 발언 아님", "at": "2026-12-06T11:55+09:00"}
+{"url": "https://news.hada.io/topic?id=38437&utm_source=geeknews&utm_medium=rss&utm_campaign=news", "reason": "비밀번호 공유 오픈소스 도구 — AI 무관", "at": "2026-12-06T11:55+09:00"}
+{"url": "https://podcasts.apple.com/us/podcast/one-dominant-ai-model-would-flatten-culture-riva-tez/id1891088763", "reason": "리바 테즈 출연 팟캐스트, 설명만 있고 핵심 인물 발언 아님", "at": "2026-12-06T11:55+09:00"}
+{"url": "https://news.hada.io/topic?id=38436&utm_source=geeknews&utm_medium=rss&utm_campaign=news", "reason": "원문(LessWrong, So8res 'Anthropic is not living up to its ideals')이 11월 19일 글 — 48시간 초과, 긱뉴스 번역 요약만 새로움", "at": "2026-12-06T11:55+09:00"}
+{"url": "https://x.com/davidsven/status/2129004155889189107", "reason": "스포티파이 제품 칭찬 한 줄 — 사소함", "at": "2026-12-06T11:55+09:00"}
+{"url": "https://news.hada.io/topic?id=38441&utm_source=geeknews&utm_medium=rss&utm_campaign=news", "reason": "앤트로픽 기업용 코딩 에이전트 보안 가이드, 원문 11월 23일 게시 — 48시간 초과·자사 제품 안내 성격", "at": "2026-12-06T11:55+09:00"}
+{"url": "https://news.hada.io/topic?id=38440&utm_source=geeknews&utm_medium=rss&utm_campaign=news", "reason": "Rust 이전 의견 글 — AI 무관", "at": "2026-12-06T11:55+09:00"}
+{"url": "https://news.hada.io/topic?id=38438&utm_source=geeknews&utm_medium=rss&utm_campaign=news", "reason": "RSS 사용 의견 글 — AI 무관", "at": "2026-12-06T11:55+09:00"}
+{"url": "https://podcasts.apple.com/us/podcast/why-openai-and-anthropic-cant-own-wall-street-gabe-stengel/id1891088763", "reason": "게이브 스텐절 출연 팟캐스트, 설명만 있고 핵심 인물 발언 아님", "at": "2026-12-06T11:55+09:00"}
+{"url": "https://podcasts.apple.com/us/podcast/cyber-defenders-have-6-months-to-catch-up-dan-kelly/id1891088763", "reason": "댄 켈리 출연 팟캐스트, 설명만 있고 핵심 인물 발언 아님", "at": "2026-12-06T11:55+09:00"}
+{"url": "https://news.hada.io/topic?id=38442&utm_source=geeknews&utm_medium=rss&utm_campaign=news", "reason": "int08h 글 요약 — 렛츠인크립트 카드(2026-12-06-1200-letsencrypt-p384-mtc)와 정리 글 35번에 반영", "at": "2026-12-06T11:55+09:00"}
+{"url": "https://podcasts.apple.com/us/podcast/breaking-u-s-job-growth-turns-negative-and-the-fed/id1506469669", "reason": "유로달러 유니버시티 시황 팟캐스트 — 의견뿐, 고수 원문 아님", "at": "2026-12-06T11:55+09:00"}
+{"url": "https://podcasts.apple.com/us/podcast/%D1%80%D0%B0%D0%B4%D0%B8%D0%BE-%D1%82-1041/id256504435", "reason": "러시아어 일반 테크 팟캐스트 — 설명에 AI 소식 없음", "at": "2026-12-06T11:55+09:00"}
+{"url": "https://www.youtube.com/watch?v=kWQ_nz8wkRI", "reason": "유토파이 스튜디오 행사 기조연설 — 홍보성, 84시간 경과", "at": "2026-12-06T11:55+09:00"}
+{"url": "https://x.com/n1njacodex/status/2129369655806713966", "reason": "사용자의 블렌더 장난감 병정 비교 시연 — 사소함, 측정 근거 없음", "at": "2026-12-06T11:55+09:00"}
+{"url": "https://www.youtube.com/watch?v=1zOb-evR1wg", "reason": "렉스 프리드먼 코코타일로 대담 클립 — 이미 다룸 (2026-12-02-1500-kokotajlo-lex-fridman-summary)", "at": "2026-12-06T11:55+09:00"}
+{"url": "https://x.com/Mashiro_0619/status/2129211611793785032", "reason": "개인 계정의 페이블 라우팅 시험 관측, 근거 한 건 — 출처 없는 소문", "at": "2026-12-06T11:55+09:00"}
+{"url": "https://x.com/7uomoki/status/2129151445455040785", "reason": "캐플런 손실 곡선 공유 — 이미 다룸 (2026-12-05-0600-anthropic-loss-curve)", "at": "2026-12-06T11:55+09:00"}
+{"url": "https://www.aitimes.com/news/articleView.html?idxno=218147", "reason": "NYT 보도 재정리 — 이미 다룸 (2026-12-05-0900-china-hackers-artex-cia-fbi). 한국 은행 공격은 10월 사건으로 새 사실 아님", "at": "2026-12-06T11:55+09:00"}
+{"url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448203", "reason": "대통령의 자본시장 선진화 원론 발언 — 시장 영향 큰 사건 아님", "at": "2026-12-06T11:55+09:00"}
+{"url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448204", "reason": "법안 조항 삭제 경위 — 시장 영향 큰 사건 아님", "at": "2026-12-06T11:55+09:00"}
+{"url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448202", "reason": "미국 상장 한국 재벌 ETF 출시 — 사소함", "at": "2026-12-06T11:55+09:00"}
+{"url": "https://www.wsj.com/finance/investing/retirement-selling-home-80f303bc?mod=rss_markets_main", "reason": "은퇴 후 주택 처분 개인 재무 기사 — 경제 섹션 기준 밖", "at": "2026-12-06T11:55+09:00"}
+{"url": "https://www.bloomberg.com/news/articles/2026-12-06/iran-to-lose-all-oil-revenue-by-end-of-year-cia-chief-says", "reason": "유료, CIA 국장 발언을 다룬 무료·한국 보도 못 찾음 — 확인 불가", "at": "2026-12-06T11:55+09:00"}
+{"url": "https://www.bloomberg.com/news/articles/2026-12-06/china-s-top-fund-managers-pivot-beyond-ai-after-painful-reversal", "reason": "유료, 이번 기사의 새 사실을 확인할 무료 보도 없음(SCMP 등은 이전 보도) — 확인 불가", "at": "2026-12-06T11:55+09:00"}
+{"url": "https://www.wsj.com/buyside/personal-finance/financial-advisors/best-wealth-management-firms?mod=rss_markets_main", "reason": "자산관리사 추천 목록 — 홍보성", "at": "2026-12-06T11:55+09:00"}
+{"url": "https://www.wsj.com/finance/investing/warren-buffett-berkshire-hathaway-quotes-quiz-06468644?mod=rss_markets_main", "reason": "버핏 어록 퀴즈 — 새 사실 없음, 이미 다룸 (2026-12-02-0900-warren-buffett-dies-96)", "at": "2026-12-06T11:55+09:00"}
