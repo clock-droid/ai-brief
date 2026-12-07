@@ -4641,18 +4641,22 @@
 {
 "name": "Unite.AI",
 "url": "https://www.unite.ai/anthropic-and-openai-move-up-post-quantum-migration-after-ai-discoveries/"
+},
+{
+"name": "Bloomberg",
+"url": "https://www.bloomberg.com/news/articles/2026-12-06/nsa-mulls-curbs-on-ai-backed-cryptography-work-reuters-says"
 }
 ],
 "original": "https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models",
 "outlet": "Axios",
-"updated": "2026-12-07T02:27:16.904511+00:00"
+"updated": "2026-12-07T05:26:47.165294+00:00"
 },
 "261206p11": {
 "first_seen": "2026-12-06T20:27:05.960080+00:00",
 "more": [],
 "original": "https://sfstandard.com/2026/12/06/ron-conway-project-blueprint-democrats-silicon-valley/",
 "outlet": "The San Francisco Standard",
-"updated": "2026-12-07T02:27:16.904511+00:00"
+"updated": "2026-12-07T05:26:47.165294+00:00"
 },
 "261206p12": {
 "first_seen": "2026-12-06T23:27:13.212278+00:00",
@@ -4696,18 +4700,51 @@
 {
 "name": "Anthropic",
 "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+},
+{
+"name": "CoinDesk",
+"url": "https://www.coindesk.com/tech/2026/12/07/google-openai-and-anthropic-reportedly-froze-ai-encryption-research-at-the-nsa-s-request"
+},
+{
+"name": "Business Today",
+"url": "https://www.businesstoday.in/technology/artificial-intelligence/story/us-nsa-weighs-ai-cryptography-curbs-google-openai-anthropic-pause-research-571517-2026-12-07"
+},
+{
+"name": "CoinMarketCap Academy",
+"url": "https://coinmarketcap.com/academy/article/nsa-security-clearances-ai-cryptography-research"
+},
+{
+"name": "RedState",
+"url": "https://redstate.com/kyle-becker/2026/12/06/openai-google-and-anthropic-reportedly-hit-pause-on-ai-development-at-nsas-request-n2210202"
+},
+{
+"name": "The Japan Times",
+"url": "https://www.japantimes.co.jp/business/2026/12/06/tech/anthropic-openai-cryptography-weakness/"
+},
+{
+"name": "RTÉ",
+"url": "https://www.rte.ie/news/2026/1206/1601844-ai-cryptography/"
+},
+{
+"name": "Fortune",
+"url": "https://fortune.com/2026/12/05/anthropic-openai-post-quantum-cryptography-security-2027-nsa-cryptographic-research/"
 }
 ],
 "original": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
 "outlet": "Reuters",
-"updated": "2026-12-07T02:27:16.904511+00:00"
+"updated": "2026-12-07T05:26:47.165294+00:00"
 },
 "261206p13": {
 "first_seen": "2026-12-06T23:27:13.212278+00:00",
-"more": [],
+"more": [
+{
+"name": "Business Today",
+"url": "https://www.businesstoday.in/technology/story/moving-beyond-datacenter-geniuses-why-nadella-says-ai-advantage-lives-outside-the-model-571508-2026-12-07"
+}
+],
 "original": "https://snscratchpad.com/posts/two-frontiers-of-intelligence/",
 "outlet": "sn scratchpad",
-"updated": "2026-12-07T02:27:16.904511+00:00"
+"updated": "2026-12-07T05:26:47.165294+00:00"
 },
 "261206p14": {
 "first_seen": "2026-12-07T02:27:16.904511+00:00",
@@ -4723,11 +4760,27 @@
 {
 "name": "Implicator.ai",
 "url": "https://www.implicator.ai/sources-doj-investigating-alice-huang-possibly-violating/"
+},
+{
+"name": "Telegraph",
+"url": "https://www.telegraph.co.uk/us/news/2026/12/07/doj-investigates-alice-huang-foreign-agent-violations/"
+},
+{
+"name": "CNBC",
+"url": "https://www.cnbc.com/2026/12/07/doj-alice-huang-nvidia-ai-security.html"
+},
+{
+"name": "Bloomberg",
+"url": "https://www.bloomberg.com/news/articles/2026-12-06/doj-probing-alice-huang-for-potential-violations-cbs"
+},
+{
+"name": "New York Times",
+"url": "https://www.nytimes.com/2026/12/05/us/politics/ratcliffe-cia-alice-huang-chinese-intelligence.html?unlocked_article_code=1.V1E.OOw7.eHVhcE2628Mc&smid=url-share"
 }
 ],
 "original": "https://www.cbsnews.com/news/alice-huang-justice-department-investigation-foreign-agent-violations-nvidia/",
 "outlet": "CBS News",
-"updated": "2026-12-07T02:27:16.904511+00:00"
+"updated": "2026-12-07T05:26:47.165294+00:00"
 },
 "261206p15": {
 "first_seen": "2026-12-07T02:27:16.904511+00:00",
@@ -4743,11 +4796,27 @@
 {
 "name": "RuntimeWire",
 "url": "https://runtimewire.com/article/moore-threads-delivers-20-000-gpus-into-a-single-ai-training-cluster"
+},
+{
+"name": "Bloomberg",
+"url": "https://www.bloomberg.com/news/articles/2026-12-07/moore-threads-shares-rise-as-lockup-of-1-2-billion-ipo-expires"
+},
+{
+"name": "South China Morning Post",
+"url": "https://www.scmp.com/tech/tech-war/article/3377076/moore-threads-jumps-record-20000-gpu-cluster-goes-live-defying-lock-expiry"
+},
+{
+"name": "TheEnergyMag",
+"url": "https://theenergymag.com/news/market-news/moore-threads-gpu-ai-delivery"
+},
+{
+"name": "DigiTimes",
+"url": "https://www.digitimes.com/news/a20261207VL213.html"
 }
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-06/china-s-moore-threads-delivers-20-000-gpus-for-ai-cluster",
 "outlet": "Bloomberg",
-"updated": "2026-12-07T02:27:16.904511+00:00"
+"updated": "2026-12-07T05:26:47.165294+00:00"
 },
 "261206p16": {
 "first_seen": "2026-12-07T02:27:16.904511+00:00",
@@ -4779,7 +4848,58 @@
 ],
 "original": "https://www.tomshardware.com/pc-components/ssds/micron-exits-mobile-nand-after-dropping-its-crucial-retail-business-ceo-shifts-3d-nand-output-to-high-margin-data-center-ssds-keeps-lpddr5x-and-lpddr6",
 "outlet": "Tom's Hardware",
-"updated": "2026-12-07T02:27:16.904511+00:00"
+"updated": "2026-12-07T05:26:47.165294+00:00"
+},
+"261206p17": {
+"first_seen": "2026-12-07T05:26:47.165294+00:00",
+"more": [
+{
+"name": "The Neuron",
+"url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-7-2026/"
+},
+{
+"name": "RuntimeWire",
+"url": "https://runtimewire.com/article/deepmind-moves-the-smooth-4d-poincare-conjecture-to-solved-as-a-disproof"
+},
+{
+"name": "alphaXiv",
+"url": "https://www.alphaxiv.org/abs/2612.exotic-four-spheres-khovanov-homology"
+},
+{
+"name": "OpenAI on GitHub",
+"url": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026"
+},
+{
+"name": "alphaXiv",
+"url": "https://www.alphaxiv.org/pdf/2612.exotic-four-spheres-khovanov-homology"
+},
+{
+"name": "The Decoder",
+"url": "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/"
+}
+],
+"original": "https://www.nature.com/articles/d41586-026-03994-0",
+"outlet": "Nature",
+"updated": "2026-12-07T05:26:47.165294+00:00"
+},
+"261206p18": {
+"first_seen": "2026-12-07T05:26:47.165294+00:00",
+"more": [],
+"original": "https://tech.eu/2026/12/01/sunrise-robotics-raises-40m/",
+"outlet": "Tech.eu",
+"updated": "2026-12-07T05:26:47.165294+00:00"
+},
+"261206p19": {
+"first_seen": "2026-12-07T05:26:47.165294+00:00",
+"more": [
+{
+"name": "RuntimeWire",
+"url": "https://runtimewire.com/article/anything-will-shut-its-ai-app-builder-with-hosting-ending-january-4th"
+}
+],
+"original": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+"outlet": "TechCrunch",
+"updated": "2026-12-07T05:26:47.165294+00:00"
 },
 "261206p2": {
 "first_seen": "2026-12-06T08:26:52.612557+00:00",
@@ -4812,6 +4932,66 @@
 "original": "https://www.ft.com/content/557f53e8-f2d7-4595-9525-d7c12f1b2d63",
 "outlet": "Financial Times",
 "updated": "2026-12-07T02:27:16.904511+00:00"
+},
+"261206p20": {
+"first_seen": "2026-12-07T05:26:47.165294+00:00",
+"more": [
+{
+"name": "Korea JoongAng Daily",
+"url": "https://www.koreajoongangdaily.com/business/openai-to-open-first-korea-popup-store-for-chatgpt-agent-dots/13009510"
+},
+{
+"name": "The Korea Herald",
+"url": "https://www.koreaherald.com/article/10961225"
+}
+],
+"original": "https://biz.chosun.com/en/en-it/2026/12/07/4GIKKLIO4VFYLKWLRBXIBR42WE/",
+"outlet": "CHOSUNBIZ",
+"updated": "2026-12-07T05:26:47.165294+00:00"
+},
+"261206p21": {
+"first_seen": "2026-12-07T05:26:47.165294+00:00",
+"more": [
+{
+"name": "Augment",
+"url": "https://www.businesswire.com/news/home/20261201834247/en/Augment-Raises-%24100M-Series-B-to-Scale-Supply-Chains-Leading-Agentic-AI-Platform"
+},
+{
+"name": "Augment",
+"url": "https://www.goaugment.com/blog/augment-100m-series-b"
+},
+{
+"name": "WWD",
+"url": "https://wwd.com/sourcing-journal/logistics/augment-raises-100-million-series-b-agentic-ai-supply-chain-funding-augie-1239478867/"
+},
+{
+"name": "FinSMEs",
+"url": "https://www.finsmes.com/2026/12/augment-raises-100m-in-series-b-funding.html"
+},
+{
+"name": "WOWTALE",
+"url": "https://en.wowtale.net/2026/12/02/236238/"
+},
+{
+"name": "The SaaS News",
+"url": "https://www.thesaasnews.com/news/augment-raises-100m-series-b/"
+}
+],
+"original": "https://www.freightwaves.com/news/augment-raises-100-million-to-expand-ai-agents-across-freight-and-distribution",
+"outlet": "FreightWaves",
+"updated": "2026-12-07T05:26:47.165294+00:00"
+},
+"261206p22": {
+"first_seen": "2026-12-07T05:26:47.165294+00:00",
+"more": [
+{
+"name": "Outset",
+"url": "https://outset.ai/resources/blog/outset-raises-series-c"
+}
+],
+"original": "https://fortune.com/2026/12/02/aaron-cannon-outset-ai-interviews-customer-research/",
+"outlet": "Fortune",
+"updated": "2026-12-07T05:26:47.165294+00:00"
 },
 "261206p3": {
 "first_seen": "2026-12-06T08:26:52.612557+00:00",
@@ -4966,7 +5146,7 @@
 ],
 "original": "https://www.bloomberg.com/news/features/2026-12-03/anthropic-s-claude-helped-in-an-insider-plot-to-steal-code-from-a-danish-startup?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjI5NjI1OSwiZXhwIjoxNzk2OTAxMDU5LCJhcnRpY2xlSWQiOiJUUEdEWTNLSVVQU0UwMCIsImJjb25uZWN0SWQiOiI1RTgwNzAzQzhERTM0N0Q4QTY4RkNGM0EwQUZGQjFCQiJ9.g6WuAfRjxrd31qdDKD9mQboML5jefP8K-Xzbj9oCims&leadSource=article-gifting",
 "outlet": "Bloomberg",
-"updated": "2026-12-07T02:27:16.904511+00:00"
+"updated": "2026-12-07T05:26:47.165294+00:00"
 },
 "261206p7": {
 "first_seen": "2026-12-06T17:27:22.016795+00:00",
@@ -5030,11 +5210,23 @@
 {
 "name": "MacRumors",
 "url": "https://www.macrumors.com/2026/12/06/apple-not-fundamentally-rebuilding-ios/"
+},
+{
+"name": "Business Today",
+"url": "https://www.businesstoday.in/technology/news/story/apple-may-bring-ai-agents-to-iphones-could-this-change-how-you-download-and-use-apps-571528-2026-12-07"
+},
+{
+"name": "Business Standard",
+"url": "https://www.business-standard.com/technology/tech-news/apple-mulls-to-bring-ai-agents-to-app-store-products-to-chatbots-report-126120700214_1.html"
+},
+{
+"name": "Digit",
+"url": "https://www.digit.in/news/general/apple-considers-building-app-store-for-ai-agents-here-is-how-it-may-work.html"
 }
 ],
 "original": "https://www.bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjU2OTU4OSwiZXhwIjoxNzk3MTc0Mzg5LCJhcnRpY2xlSWQiOiJUUE1QTzFUM0JaTFowMCIsImJjb25uZWN0SWQiOiJDNEVEQ0FFMUZBMDU0MEJFQTI0QTlGMjExQzFFOTA4MCJ9.Y1Qz_H4H-Urru7d6NVf1QUa1yLXcc0Zo4OrdIggIDyM",
 "outlet": "Bloomberg",
-"updated": "2026-12-07T02:27:16.904511+00:00"
+"updated": "2026-12-07T05:26:47.165294+00:00"
 },
 "261206p8": {
 "first_seen": "2026-12-06T17:27:22.016795+00:00",
@@ -5062,7 +5254,7 @@
 ],
 "original": "https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai",
 "outlet": "The Guardian",
-"updated": "2026-12-07T02:27:16.904511+00:00"
+"updated": "2026-12-07T05:26:47.165294+00:00"
 },
 "261206p9": {
 "first_seen": "2026-12-06T20:27:05.960080+00:00",
@@ -5078,6 +5270,22 @@
 ],
 "original": "https://www.nytimes.com/2026/12/05/opinion/anthropic-ai-panic-research.html?unlocked_article_code=1.VlE.vZWC.1XlFfS9UC-KB&smid=nytcore-ios-share",
 "outlet": "New York Times",
-"updated": "2026-12-07T02:27:16.904511+00:00"
+"updated": "2026-12-07T05:26:47.165294+00:00"
+},
+"261207p1": {
+"first_seen": "2026-12-07T05:26:47.165294+00:00",
+"more": [
+{
+"name": "Motley Fool",
+"url": "https://www.fool.com/investing/2026/12/06/michael-saylor-just-weighed-in-on-bitcoin-s-quantum-leap-here-s-what-investors-should-know/"
+},
+{
+"name": "Bitcoin News",
+"url": "https://news.bitcoin.com/crypto-news/saylor-signals-another-bitcoin-buy-and-clarifies-coin-freeze-stance/"
+}
+],
+"original": "https://www.theblock.co/news/business/2026-12-06-michael-saylor-strategy-bitcoin-purchase-quantum-transition-450824",
+"outlet": "The Block",
+"updated": "2026-12-07T05:26:47.165294+00:00"
 }
 }
