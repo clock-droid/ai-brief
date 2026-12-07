@@ -2,6 +2,7 @@
 title: "올트먼 \"특이점 전야…AI 지능에 한계 둬야 할 수도\""
 date: 2026-12-06T21:00:00+09:00
 category: future
+post: 2026-12-07-1200-altman-a16z-singularity-summary
 sources:
   - name: "The a16z Show (애플 팟캐스트) — Sam Altman: We're on the Eve of the Singularity"
     url: https://podcasts.apple.com/us/podcast/sam-altman-were-on-the-eve-of-the-singularity/id842818711
