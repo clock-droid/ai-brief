@@ -10154,3 +10154,96 @@
 {"url": "https://www.bloomberg.com/news/articles/2026-12-08/jpmorgan-shares-quickly-fall-to-session-low-leading-banks-lower", "reason": "장중 등락 단신 — JP모건 해킹설 부인", "at": "2026-12-09T06:00:00+09:00"}
 {"url": "https://www.bloomberg.com/news/articles/2026-12-08/wall-street-joins-race-to-save-crypto-from-existential-ai-threat", "reason": "이미 다룸 (2026-11-27-1313-ai-lab-crypto-rumor-roundup) — 월가의 양자내성 대응 합류, 유료라 새 사실 확인 불가", "at": "2026-12-09T06:00:00+09:00"}
 {"url": "https://x.com/chaidiscovery/status/2130313214550331573", "reason": "바이오 설계 — 이 실행 마지막에 시도, 안전 필터로 끊기면 다시 시도하지 않음", "at": "2026-12-09T06:00:00+09:00"}
+{"url": "https://x.com/sama/status/2130437180019638711", "reason": "사소한 잡담 — 올트먼이 어린 시절 노래를 찾아 준 개인 경험담 답글", "at": "2026-12-09T09:00:00+09:00"}
+{"url": "https://x.com/apples_jimmy/status/2130396883168416149", "reason": "사소한 잡담 — 올트먼 외모를 두고 한 농담", "at": "2026-12-09T09:00:00+09:00"}
+{"url": "https://x.com/ChatGPT/status/2130400766175387734", "reason": "트윗 본문 확인 불가(oEmbed·대체 조회 모두 빈 응답), 제목도 '게시물'뿐", "at": "2026-12-09T09:00:00+09:00"}
+{"url": "https://www.youtube.com/watch?v=GAOr9ZFvUe8", "reason": "홍보성 — 카파시 이름을 단 제3자 '프롬프트 하나로 만들기' 튜토리얼", "at": "2026-12-09T09:00:00+09:00"}
+{"url": "https://x.com/sethabramson/status/2130416633822728525", "reason": "이미 다룸 (2026-12-09-0000-microsoft-congress-ai-safety-law) — 같은 MS 의회 제안, 새 사실 없음", "at": "2026-12-09T09:00:00+09:00"}
+{"url": "https://x.com/diz__zee/status/2130404665867076087", "reason": "이미 다룸 (2026-12-09-0600-claude-dwarf-planet-candidate) — 클로드 제9행성 탐색 반응", "at": "2026-12-09T09:00:00+09:00"}
+{"url": "https://www.youtube.com/watch?v=y_q26_H9zk0", "reason": "AI 무관 — 에릭 슈밋의 캐럴 노래 영상", "at": "2026-12-09T09:00:00+09:00"}
+{"url": "https://x.com/lightspeedvp/status/2130363058304209405", "reason": "이미 다룸 (2026-12-09-0900-mecka-126m-series-c) — 투자사 축하 트윗", "at": "2026-12-09T09:00:00+09:00"}
+{"url": "https://www.forbes.com/sites/the-prompt/2026/12/08/how-a-27-year-old-sci-fi-fan-built-a-14-billion-robotics-startup/", "reason": "이미 다룸 (2026-12-09-0900-mecka-126m-series-c) — 같은 투자 소식의 창업자 인물 기사", "at": "2026-12-09T09:00:00+09:00"}
+{"url": "https://www.genengnews.com/topics/drug-discovery/organ-chip-models-human-fallopian-tube-for-preclinical-contraceptive-testing/", "reason": "AI 무관 바이오 — 장기칩 피임약 시험 모델, AI 언급 없음", "at": "2026-12-09T09:00:00+09:00"}
+{"url": "https://www.youtube.com/watch?v=_Lh0ccSNk9w", "reason": "의견뿐 — 디아만디스 팟캐스트 클립, 설명에 구체 발언 없고 다룬 주제(캘리포니아 법안·암호)는 이미 다룸", "at": "2026-12-09T09:00:00+09:00"}
+{"url": "https://x.com/openrouter/status/2130331884265889892", "reason": "이미 다룸 (2026-12-09-0300-meta-muse-ember-1-1)", "at": "2026-12-09T09:00:00+09:00"}
+{"url": "https://www.aitimes.com/news/articleView.html?idxno=218236", "reason": "이미 다룸 (2026-12-09-0300-meta-muse-ember-1-1) — 국내 재보도", "at": "2026-12-09T09:00:00+09:00"}
+{"url": "https://spacepolicyonline.com/news/house-appropriators-introduce-cr-through-march-19-2027/", "reason": "AI·산업 연결 약함 — 미 하원 임시예산안, NASA 예산 단신", "at": "2026-12-09T09:00:00+09:00"}
+{"url": "https://simonwillison.net/2026/Dec/8/earshot/", "reason": "사소함 — 개인 개발자의 기기 내 음성 인식 앱 소개", "at": "2026-12-09T09:00:00+09:00"}
+{"url": "https://www.nasaspaceflight.com/2026/12/aitech-apl-sr-1-freedom-nasa-update/", "reason": "우주 업계 단신 — 부품·협력사 합류, AI·경제 연결 없음", "at": "2026-12-09T09:00:00+09:00"}
+{"url": "https://www.latitudemedia.com/news/can-dg-matrix-scale-before-the-sst-crowd-catches-up/", "reason": "사소함 — 전력 변환 장비 스타트업 경쟁 분석, AI 데이터센터 연결이 본문 중심 아님", "at": "2026-12-09T09:00:00+09:00"}
+{"url": "https://podcasts.apple.com/us/podcast/encryption-research-pause-california-ai-safety-audit/id1772360235", "reason": "에피소드 설명뿐, 다룬 주제(암호 연구 중단·캘리포니아 법안)는 이미 다룸 (2026-12-09-0600-anthropic-cryptanalysis-usage-policy, 2026-12-09-0900-amodei-state-bills-first-read)", "at": "2026-12-09T09:00:00+09:00"}
+{"url": "https://www.latitudemedia.com/news/open-circuit-was-the-permitting-bill-a-start-of-a-new-political-era/", "reason": "의견 팟캐스트 — 인허가 법안 정치 해설, AI 연결 약함", "at": "2026-12-09T09:00:00+09:00"}
+{"url": "https://www.techmeme.com/261208/p47#a261208p47", "reason": "사소함 — 1,800만 달러 초기 투자 단신(Concept)", "at": "2026-12-09T09:00:00+09:00"}
+{"url": "https://payloadspace.com/mda-space-canadarm3-tech-repurposed-for-moon-base/", "reason": "우주 단신 — 로봇팔 기술 달 기지 전용, AI·경제 연결 없음", "at": "2026-12-09T09:00:00+09:00"}
+{"url": "https://www.youtube.com/watch?v=4yK_vQ6PWhs", "reason": "제3자 해설 영상(대만 채널) — 아모데이 의회 발언은 이미 다룸 (2026-12-08-0900-amodei-global-pause-china)", "at": "2026-12-09T09:00:00+09:00"}
+{"url": "https://www.youtube.com/watch?v=HlJLLsW3qNg", "reason": "제3자 해설 영상(브라질 채널), 59시간 경과 — 아모데이 암 발언 재가공", "at": "2026-12-09T09:00:00+09:00"}
+{"url": "https://www.techmeme.com/261208/p55#a261208p55", "reason": "AI 무관 — EA 사우디 Savvy 합병 소문(게임 업계)", "at": "2026-12-09T09:00:00+09:00"}
+{"url": "https://www.techmeme.com/261208/p54#a261208p54", "reason": "이미 다룸 (2026-12-09-0900-searchlight-codex-dotnet-rce)", "at": "2026-12-09T09:00:00+09:00"}
+{"url": "https://www.techmeme.com/261208/p49#a261208p49", "reason": "사소함 — 금융 AI 에이전트 스타트업 2,800만 달러 시리즈 A", "at": "2026-12-09T09:00:00+09:00"}
+{"url": "https://x.com/firstadopter/status/2130345613078221004", "reason": "이미 다룸 (2026-12-09-0600-openrouter-state-of-ai-2026)", "at": "2026-12-09T09:00:00+09:00"}
+{"url": "https://www.thelec.kr/news/articleView.html?idxno=66562", "reason": "AI 무관 — 우주항공 투자 협약 단신", "at": "2026-12-09T09:00:00+09:00"}
+{"url": "https://www.thelec.kr/news/articleView.html?idxno=66561", "reason": "AI 무관 — 방산 협력 단신", "at": "2026-12-09T09:00:00+09:00"}
+{"url": "https://www.thelec.kr/news/articleView.html?idxno=66558", "reason": "AI 무관 — 함정용 무인기 개발 협력 단신", "at": "2026-12-09T09:00:00+09:00"}
+{"url": "https://news.hada.io/topic?id=38628&utm_source=geeknews&utm_medium=rss&utm_campaign=news", "reason": "의견뿐 — 로컬 LLM 개발 체감 커뮤니티 글", "at": "2026-12-09T09:00:00+09:00"}
+{"url": "https://news.hada.io/topic?id=38627&utm_source=geeknews&utm_medium=rss&utm_campaign=news", "reason": "AI 무관 — 만화가 부고", "at": "2026-12-09T09:00:00+09:00"}
+{"url": "https://news.hada.io/topic?id=38625&utm_source=geeknews&utm_medium=rss&utm_campaign=news", "reason": "사소함 — 3D 재구성 모델 소개 글, 원 출처·성능 근거 부족", "at": "2026-12-09T09:00:00+09:00"}
+{"url": "https://www.techmeme.com/261208/p48#a261208p48", "reason": "AI 연결 약함 — 데이터베이스 회사 투자 협상 소문, 유료·무료 보도 없음", "at": "2026-12-09T09:00:00+09:00"}
+{"url": "https://news.hada.io/topic?id=38622&utm_source=geeknews&utm_medium=rss&utm_campaign=news", "reason": "사소함 — 클라우드 저장소 요금 변경", "at": "2026-12-09T09:00:00+09:00"}
+{"url": "https://news.hada.io/topic?id=38620&utm_source=geeknews&utm_medium=rss&utm_campaign=news", "reason": "AI 무관 — EU 메시지 감시 정책", "at": "2026-12-09T09:00:00+09:00"}
+{"url": "https://www.thelec.kr/news/articleView.html?idxno=66563", "reason": "AI 무관 — 전차 부품 공급 계약", "at": "2026-12-09T09:00:00+09:00"}
+{"url": "https://news.hada.io/topic?id=38611&utm_source=geeknews&utm_medium=rss&utm_campaign=news", "reason": "AI 무관 보안 사고 — HashiCorp 침해", "at": "2026-12-09T09:00:00+09:00"}
+{"url": "https://news.hada.io/topic?id=38610&utm_source=geeknews&utm_medium=rss&utm_campaign=news", "reason": "홍보성 — 독서 앱 자기 소개", "at": "2026-12-09T09:00:00+09:00"}
+{"url": "https://www.thelec.kr/news/articleView.html?idxno=66528", "reason": "AI 무관 — 배전반 미국 생산 추진", "at": "2026-12-09T09:00:00+09:00"}
+{"url": "https://www.thelec.kr/news/articleView.html?idxno=66553", "reason": "AI 무관 — 배터리 보조금 제안", "at": "2026-12-09T09:00:00+09:00"}
+{"url": "https://www.thelec.kr/news/articleView.html?idxno=66556", "reason": "AI 무관 — 배전반 현지 생산 검토", "at": "2026-12-09T09:00:00+09:00"}
+{"url": "https://x.com/chinaselect/status/2130026713451233609", "reason": "이미 다룸 (2026-12-08-0300-cbs-nvidia-mellanox-filings)", "at": "2026-12-09T09:00:00+09:00"}
+{"url": "https://x.com/jonathanweisman/status/2130012534681780456", "reason": "이미 다룸 (2026-12-08-0300-cbs-nvidia-mellanox-filings)", "at": "2026-12-09T09:00:00+09:00"}
+{"url": "https://news.hada.io/topic?id=38616&utm_source=geeknews&utm_medium=rss&utm_campaign=news", "reason": "AI 무관 — 오픈소스 오피스 다운로드 기록", "at": "2026-12-09T09:00:00+09:00"}
+{"url": "https://news.hada.io/topic?id=38615&utm_source=geeknews&utm_medium=rss&utm_campaign=news", "reason": "사소함 — 천 시뮬레이션 학습 솔버 소개", "at": "2026-12-09T09:00:00+09:00"}
+{"url": "https://x.com/Marcus_J_W/status/2130399992393458108", "reason": "이미 다룸 (2026-12-09-0900-openai-update-aware-reasoning)", "at": "2026-12-09T09:00:00+09:00"}
+{"url": "https://www.techmeme.com/261208/p52#a261208p52", "reason": "이미 다룸 (2026-12-09-0900-openai-update-aware-reasoning)", "at": "2026-12-09T09:00:00+09:00"}
+{"url": "https://podcasts.apple.com/us/podcast/apparently-anthropic-just-solved-math/id1680633614", "reason": "이미 다룸 (2026-12-09-0600-anthropic-cryptanalysis-usage-policy) — 앤트로픽 수학자 정수론 주장, 팟캐스트 설명에 새 사실 없음", "at": "2026-12-09T09:00:00+09:00"}
+{"url": "https://x.com/mspaulareid/status/2130415483681755449", "reason": "이미 다룸 (2026-12-09-0300-megaspeed-shao-indictment)", "at": "2026-12-09T09:00:00+09:00"}
+{"url": "https://x.com/howardlutnick/status/2130360474973929631", "reason": "이미 다룸 (2026-12-09-0300-megaspeed-shao-indictment) — 장관 반응, 새 사실 없음", "at": "2026-12-09T09:00:00+09:00"}
+{"url": "https://x.com/sdnynews/status/2130339718432780497", "reason": "이미 다룸 (2026-12-09-0300-megaspeed-shao-indictment)", "at": "2026-12-09T09:00:00+09:00"}
+{"url": "https://x.com/taylorlorenz/status/2130411233954373908", "reason": "이미 다룸 (2026-12-09-0600-canva-cora-assistant)", "at": "2026-12-09T09:00:00+09:00"}
+{"url": "https://x.com/canva/status/2130361856879624651", "reason": "이미 다룸 (2026-12-09-0600-canva-cora-assistant)", "at": "2026-12-09T09:00:00+09:00"}
+{"url": "https://www.techmeme.com/261208/p53#a261208p53", "reason": "AI 무관 — 암호화폐 카지노 미국 철수(잘못 묶인 후속)", "at": "2026-12-09T09:00:00+09:00"}
+{"url": "https://x.com/kanishkanarayan/status/2130332048363802880", "reason": "이미 다룸 (2026-12-09-0300-aisi-kimi-k31-mythos5-cyber)", "at": "2026-12-09T09:00:00+09:00"}
+{"url": "https://www.techmeme.com/261208/p50#a261208p50", "reason": "AI 무관 — SEC 브로커 암호자산 보관 규칙(잘못 묶인 후속)", "at": "2026-12-09T09:00:00+09:00"}
+{"url": "https://www.youtube.com/watch?v=MKX3kSzLhKw", "reason": "이미 다룸 (2026-12-02-1500-kokotajlo-lex-2028-no-return) — 같은 대담의 클립", "at": "2026-12-09T09:00:00+09:00"}
+{"url": "https://www.aitimes.com/news/articleView.html?idxno=218235", "reason": "이미 다룸 (2026-12-09-0300-nano-banana-3)", "at": "2026-12-09T09:00:00+09:00"}
+{"url": "https://x.com/ns123abc/status/2130396300659318869", "reason": "이미 다룸 (2026-12-09-0600-anthropic-cryptanalysis-usage-policy)", "at": "2026-12-09T09:00:00+09:00"}
+{"url": "https://news.hada.io/topic?id=38623&utm_source=geeknews&utm_medium=rss&utm_campaign=news", "reason": "이미 다룸 (2026-12-08-0300-copilot-fusion-coding-index)", "at": "2026-12-09T09:00:00+09:00"}
+{"url": "https://the-decoder.com/anthropic-bans-cryptanalysis-with-claude-as-its-own-mathematician-claims-breakthroughs-in-number-theory/", "reason": "이미 다룸 (2026-12-09-0600-anthropic-cryptanalysis-usage-policy)", "at": "2026-12-09T09:00:00+09:00"}
+{"url": "https://www.aitimes.com/news/articleView.html?idxno=218208", "reason": "사소함 — 국내 매체의 해외 논평 재정리, 새 사실 없음", "at": "2026-12-09T09:00:00+09:00"}
+{"url": "https://news.hada.io/topic?id=38624&utm_source=geeknews&utm_medium=rss&utm_campaign=news", "reason": "이미 다룸 (2026-12-09-0600-openrouter-state-of-ai-2026)", "at": "2026-12-09T09:00:00+09:00"}
+{"url": "https://x.com/curt_pugh/status/2130094122749034612", "reason": "이미 다룸 (2026-12-09-0600-amazon-teesside-uk-datacenter)", "at": "2026-12-09T09:00:00+09:00"}
+{"url": "https://x.com/rikwassens/status/2130221759920255089", "reason": "이미 다룸 (2026-11-27-1313-ai-lab-crypto-rumor-roundup) — NYT 타원곡선 보도 반응", "at": "2026-12-09T09:00:00+09:00"}
+{"url": "https://x.com/andrewcurran_/status/2130207214120169839", "reason": "이미 다룸 (2026-11-27-1313-ai-lab-crypto-rumor-roundup)", "at": "2026-12-09T09:00:00+09:00"}
+{"url": "https://x.com/marybowdenmd/status/2129761297604677763", "reason": "이미 다룸 (2026-12-08-1800-amazon-rivr-stair-robot-test)", "at": "2026-12-09T09:00:00+09:00"}
+{"url": "https://www.bok.or.kr/portal/bbs/B0000501/view.do?nttId=11067596&menuNo=201264", "reason": "2-1 한국 기준(금리 결정·급변) 밖 — 3분기 국민소득 잠정치, 속보치 대비 큰 변화 확인 안 됨", "at": "2026-12-09T09:00:00+09:00"}
+{"url": "https://www.bloomberg.com/news/articles/2026-12-08/stock-market-today-dow-s-p-live-updates", "reason": "장중 시황 단신 — FOMC 앞둔 아시아 증시", "at": "2026-12-09T09:00:00+09:00"}
+{"url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448653", "reason": "시황 전망 — 개별 종목 수급 기대", "at": "2026-12-09T09:00:00+09:00"}
+{"url": "https://www.bloomberg.com/news/articles/2026-12-08/latest-oil-market-news-and-analysis-for-dec-9", "reason": "시황 단신 — 유가 일일 정리", "at": "2026-12-09T09:00:00+09:00"}
+{"url": "https://www.bloomberg.com/news/articles/2026-12-08/japan-s-corporate-law-overhaul-risks-foreign-investor-backlash", "reason": "큰 사건 아님 — 일본 회사법 개정 우려(유료)", "at": "2026-12-09T09:00:00+09:00"}
+{"url": "https://www.bloomberg.com/news/videos/2026-12-08/schroders-boyden-on-investor-demand-for-alts-in-401-k-s-video", "reason": "시황 인터뷰 영상 — 대체투자 401k 수요", "at": "2026-12-09T09:00:00+09:00"}
+{"url": "https://www.bloomberg.com/news/videos/2026-12-08/bmo-us-president-on-4q-fed-preview-bank-outlook-video", "reason": "시황 인터뷰 영상 — 은행 전망", "at": "2026-12-09T09:00:00+09:00"}
+{"url": "https://www.bloomberg.com/news/videos/2026-12-08/barclays-adrianne-yih-on-lulu-s-exit-from-footwear-video", "reason": "증권사 분석가 개별 종목 코멘트", "at": "2026-12-09T09:00:00+09:00"}
+{"url": "https://www.marketwatch.com/story/aside-from-tech-u-s-stocks-are-actually-holding-up-this-quarter-a54b7bf5?mod=mw_rss_topstories", "reason": "시황 해설 — 기술주 제외 S&P 분기 수익률", "at": "2026-12-09T09:00:00+09:00"}
+{"url": "https://www.marketwatch.com/story/investors-are-anxious-ahead-of-the-federal-reserves-interest-rate-decision-these-charts-show-why-825efae6?mod=mw_rss_topstories", "reason": "시황 해설 — FOMC 앞 불안, 결정 뒤에 다룸", "at": "2026-12-09T09:00:00+09:00"}
+{"url": "https://www.bloomberg.com/news/articles/2026-12-08/rio-tinto-plans-2-9-billion-expansion-of-giant-utah-copper-mine", "reason": "기업 단신 — 구리 광산 확장, 큰 사건 아님", "at": "2026-12-09T09:00:00+09:00"}
+{"url": "https://www.bloomberg.com/news/videos/2026-12-08/traders-bet-on-fed-hikes-while-hedging-against-a-pivot-video", "reason": "시황 영상 — 금리 선물 포지션", "at": "2026-12-09T09:00:00+09:00"}
+{"url": "https://www.marketwatch.com/story/lululemon-has-gotten-off-to-a-tough-start-this-holiday-season-3b2fee56?mod=mw_rss_topstories", "reason": "비AI 기업 실적 단신", "at": "2026-12-09T09:00:00+09:00"}
+{"url": "https://www.bloomberg.com/news/videos/2026-12-08/democratic-senators-back-aoc-s-run-for-schumer-s-seat-video", "reason": "경제 무관 — 상원 선거 정치", "at": "2026-12-09T09:00:00+09:00"}
+{"url": "https://www.bloomberg.com/news/articles/2026-12-08/brazil-fears-eu-trade-curbs-mask-protectionism-after-deal", "reason": "큰 사건 아님 — 브라질·EU 무역 우려", "at": "2026-12-09T09:00:00+09:00"}
+{"url": "https://www.ft.com/content/f060f5eb-465c-4a1e-b752-f9dde645e8d2?syn-25a6b1a6=1", "reason": "큰 사건 아님 — 2027년 디젤 가격 전망(유료)", "at": "2026-12-09T09:00:00+09:00"}
+{"url": "https://www.bloomberg.com/news/videos/2026-12-08/lululemon-trims-outlook-turnaround-may-take-more-time-video", "reason": "비AI 기업 실적 영상", "at": "2026-12-09T09:00:00+09:00"}
+{"url": "https://www.bloomberg.com/news/articles/2026-12-08/sec-pauses-nyse-bid-to-kick-off-tiny-firms-after-legal-fight", "reason": "사소함 — 소형주 상장폐지 규칙 보류", "at": "2026-12-09T09:00:00+09:00"}
+{"url": "https://www.ft.com/content/23ee2406-025d-46ac-ac42-c2b889a20a54?syn-25a6b1a6=1", "reason": "FT 칼럼(유료) — 제목뿐, 내용 확인 불가", "at": "2026-12-09T09:00:00+09:00"}
+{"url": "https://www.bloomberg.com/news/articles/2026-12-08/canadian-dollar-set-for-longest-quarterly-loss-streak-since-1992", "reason": "큰 사건 아님 — 캐나다 달러 분기 약세", "at": "2026-12-09T09:00:00+09:00"}
+{"url": "https://www.youtube.com/watch?v=rE4B-oYXUPI", "reason": "오래된 발언 — 9월 9일 골드만 콘퍼런스 녹화, 이후 실적 카드(2026-11-29-0040-msft-fy27-q1-earnings)가 더 최신", "at": "2026-12-09T09:00:00+09:00"}
+{"url": "https://www.marketwatch.com/story/teslas-stock-could-fall-another-26-now-that-a-spacex-merger-is-off-the-table-analyst-says-537bf982?mod=mw_rss_topstories", "reason": "분석가 목표 주가 기사(2-1 하지 않는다), 합병 무산은 이미 다룸 (2026-12-08-0000-spacex-tesla-merger-roundup)", "at": "2026-12-09T09:00:00+09:00"}
+{"url": "https://news.hada.io/topic?id=38619&utm_source=geeknews&utm_medium=rss&utm_campaign=news", "reason": "출처 불명확 — 상원의원 앤트로픽 기부금 120만 달러 주장, 원 조사 보도를 찾지 못하고 거래소 뉴스 집계만 확인됨", "at": "2026-12-09T09:00:00+09:00"}
+{"url": "https://www.bloomberg.com/news/articles/2026-12-08/jen-warns-ai-puts-china-on-path-toward-3-trillion-trade-surplus", "reason": "시장 뉴스 제목(유료) — 스티븐 젠 개인 전망, 큰 사건 아니고 무료 원문 없음", "at": "2026-12-09T09:00:00+09:00"}
+{"url": "https://www.bloomberg.com/news/articles/2026-12-08/anthropic-s-quick-entry-into-major-indexes-faces-state-pushback", "reason": "이미 다룸 (2026-12-09-0900-anthropic-index-entry-states-letter)", "at": "2026-12-09T09:00:00+09:00"}
