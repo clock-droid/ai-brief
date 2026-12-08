@@ -12,11 +12,6 @@ export const timeLabel = (d: Date) => timeFmt.format(d);
 
 const shortDayFmt = new Intl.DateTimeFormat('ko-KR', { timeZone: TZ, month: 'long', day: 'numeric' });
 
-const numDayFmt = new Intl.DateTimeFormat('en-US', { timeZone: TZ, month: 'numeric', day: 'numeric' });
-
-/** "11.22" — 좁은 시각 칸에 날짜를 함께 적을 때 */
-export const shortDayLabel = (d: Date) => numDayFmt.format(d).replace('/', '.');
-
 /** "11월 22일 18:05" */
 export const dateTimeLabel = (d: Date) => `${shortDayFmt.format(d)} ${timeFmt.format(d)}`;
 

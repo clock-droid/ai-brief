@@ -1,5 +1,5 @@
 ---
-import { shortDayLabel, timeLabel } from '../lib/format';
+import { timeLabel } from '../lib/format';
 
 interface Props {
   /** 주소 #id로 열 수 있게 붙는 id */
@@ -7,8 +7,6 @@ interface Props {
   /** 취향 신호에 쓰는 글 id (cards/<id>, posts/<id>). 펼침·읽은 시간·원문 클릭을 기록한다 (Signals.astro) */
   signal?: string;
   time: Date;
-  /** 시각 위에 날짜(11.30)도 적는다. 목록의 날짜 묶음과 다른 날의 시각일 때 */
-  dated?: boolean;
   title: string;
   /** 있으면 펼치지 않고 이 주소를 새 탭으로 연다 (긴 글 목록: 누르면 바로 전문을 처음부터, 2026-12-02 사용자 결정) */
   href?: string;
@@ -16,7 +14,7 @@ interface Props {
 
 // 목록의 한 줄: 시각과 제목만 보이고, 제목을 누르면 그 자리 아래로 내용(slot)이 열린다.
 // 여러 개를 함께 열어 둘 수 있다. 속보 카드(Card.astro)가 쓰고, 긴 글 목록은 href를 줘서 새 탭 링크로 쓴다.
-const { id, signal, time, dated, title, href } = Astro.props;
+const { id, signal, time, title, href } = Astro.props;
 const Wrap = href ? Fragment : 'details';
 const Line = href ? 'a' : 'summary';
 const link = href ? { href, target: '_blank', rel: 'noopener', 'data-row-open': '' } : {};
@@ -25,7 +23,7 @@ const link = href ? { href, target: '_blank', rel: 'noopener', 'data-row-open': 
 <article class="row" id={id} data-signal={signal}>
   <Wrap>
     <Line class="line" {...link}>
-      <time datetime={time.toISOString()}>{dated && <span class="day">{shortDayLabel(time)}</span>}{timeLabel(time)}</time>
+      <time datetime={time.toISOString()}>{timeLabel(time)}</time>
       <h2>{title}</h2>
       {
         signal && (
@@ -111,11 +109,6 @@ const link = href ? { href, target: '_blank', rel: 'noopener', 'data-row-open': 
   .line time {
     font-size: var(--fs-meta);
     color: var(--muted);
-  }
-
-  /* 다른 날 소식: 날짜를 시각 위에 한 줄로. 시각 칸 폭(40)은 그대로 */
-  .line time .day {
-    display: block;
   }
 
   h2 {

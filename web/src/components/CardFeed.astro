@@ -1,18 +1,14 @@
 ---
 import type { CollectionEntry } from 'astro:content';
 import Card from './Card.astro';
-import { dayKey, groupByDay, newsTime } from '../lib/format';
+import { groupByDay } from '../lib/format';
 
 interface Props {
   cards: CollectionEntry<'cards'>[];
 }
 
-// 올린 날로 묶고, 그날 안에서는 소식이 나온 시각(원문 시각) 순으로 세운다 (2026-12-02 사용자 결정).
-// 날짜 묶음을 올린 날로 두는 건 늦게 다룬 소식도 새 글로 맨 위 묶음에 보이게 하려는 것이다
-const shown = (c: CollectionEntry<'cards'>) => (newsTime(c.data.sources, c.data.tweet?.url) ?? c.data.date).getTime();
-const sorted = [...Astro.props.cards].sort(
-  (a, b) => dayKey(b.data.date).localeCompare(dayKey(a.data.date)) || shown(b) - shown(a),
-);
+// 줄의 시각과 순서는 올린 시각이다 (2026-12-08 사용자 결정: 원문 시각 표시를 되돌림). 원문 시각은 펼친 카드에 적힌다
+const sorted = [...Astro.props.cards].sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
 const days = groupByDay(sorted);
 ---
 
