@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T11:28+09:00",
+ "generated_at": "2026-12-08T14:27+09:00",
  "groups": {
   "valuation": "밸류에이션",
   "index": "지수",
@@ -75,8 +75,8 @@
    "group": "index",
    "label": "S&P 500 고점 대비",
    "unit": "%",
-   "value": -5.3,
-   "asof": "2026-12-03",
+   "value": -7.6,
+   "asof": "2026-12-07",
    "refs": [
     {
      "label": "코로나 폭락",
@@ -95,10 +95,10 @@
    ],
    "extra": {
     "level_label": "S&P 500",
-    "level": 7405.98,
+    "level": 7222.54,
     "high": 7818.93,
     "high_date": "2026-10-06",
-    "history_from": "2016-12-05"
+    "history_from": "2016-12-08"
    },
    "source": {
     "name": "FRED (세인트루이스 연준)",
@@ -111,8 +111,8 @@
    "group": "index",
    "label": "나스닥 100 고점 대비",
    "unit": "%",
-   "value": -13.9,
-   "asof": "2026-12-04",
+   "value": -15.3,
+   "asof": "2026-12-07",
    "refs": [
     {
      "label": "닷컴 붕괴",
@@ -145,7 +145,7 @@
    ],
    "extra": {
     "level_label": "나스닥 100",
-    "level": 26895.39,
+    "level": 26454.18,
     "high": 31224.69,
     "high_date": "2026-10-06",
     "history_from": "1986-01-02"
@@ -201,8 +201,8 @@
    "group": "risk",
    "label": "회사채 가산금리 (Baa − 10년물)",
    "unit": "%p",
-   "value": 1.52,
-   "asof": "2026-12-03",
+   "value": 1.56,
+   "asof": "2026-12-04",
    "refs": [
     {
      "label": "1986년 이후 평균",
@@ -378,11 +378,5 @@
    "digits": 2
   }
  ],
- "failures": [
-  {
-   "key": "cape",
-   "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>",
-   "kept_previous_asof": "2026-12"
-  }
- ]
+ "failures": []
 }
