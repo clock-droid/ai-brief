@@ -4829,11 +4829,15 @@
 {
 "name": "The Stack",
 "url": "https://www.thestack.technology/eu-labels-aws-microsoft-gatekeepers-applying-pressure-on-cloud-cost-flexibility/"
+},
+{
+"name": "The Indian Express",
+"url": "https://indianexpress.com/article/technology/tech-news-technology/amazon-microsoft-ordered-to-comply-with-eus-big-tech-gatekeeper-rules-10997741/"
 }
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-08/microsoft-amazon-cloud-units-hit-by-eu-s-big-tech-rules",
 "outlet": "Bloomberg",
-"updated": "2026-12-09T02:26:54.371143+00:00"
+"updated": "2026-12-09T05:27:32.695153+00:00"
 },
 "261208p12": {
 "first_seen": "2026-12-08T11:27:01.722564+00:00",
@@ -4949,11 +4953,15 @@
 {
 "name": "Financial Times",
 "url": "https://www.ft.com/content/fee70276-92d9-4a2d-a028-aa1a07c632df"
+},
+{
+"name": "Murmurations II",
+"url": "https://murmurationstwo.substack.com/p/bitcoins-migration-trilemma"
 }
 ],
 "original": "https://www.theblock.co/news/ecosystems/2026-12-08-bitcoin-developers-post-quantum-upgrade-proposal-451186",
 "outlet": "The Block",
-"updated": "2026-12-09T02:26:54.371143+00:00"
+"updated": "2026-12-09T05:27:32.695153+00:00"
 },
 "261208p15": {
 "first_seen": "2026-12-08T14:27:05.554193+00:00",
@@ -5237,11 +5245,23 @@
 {
 "name": "The Neuron",
 "url": "https://www.theneuron.ai/news/microsofts-ai-safety-plan-raises-a-hard-question-about-who-gets-access/"
+},
+{
+"name": "Computerworld",
+"url": "https://www.computerworld.com/article/4258302/microsoft-says-ai-safety-cant-wait-ai-agents-should-be-governed-as-if-they-were-insider-threats.html"
+},
+{
+"name": "The Register",
+"url": "https://www.theregister.com/ai-and-ml/2026/12/09/ai-may-have-become-dangerously-radioactive-microsoft-president-warns/5315457"
+},
+{
+"name": "Al Jazeera",
+"url": "https://www.aljazeera.com/economy/2026/12/9/ai-is-slipping-beyond-our-control-top-microsoft-executive-warns"
 }
 ],
 "original": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
 "outlet": "Microsoft",
-"updated": "2026-12-09T02:26:54.371143+00:00"
+"updated": "2026-12-09T05:27:32.695153+00:00"
 },
 "261208p17": {
 "first_seen": "2026-12-08T14:27:05.554193+00:00",
@@ -5301,7 +5321,7 @@
 ],
 "original": "https://www.theverge.com/games/1051753/roblox-build-ai-game-making-tool-us",
 "outlet": "The Verge",
-"updated": "2026-12-09T02:26:54.371143+00:00"
+"updated": "2026-12-09T05:27:32.695153+00:00"
 },
 "261208p19": {
 "first_seen": "2026-12-08T14:27:05.554193+00:00",
@@ -5369,11 +5389,19 @@
 {
 "name": "Tubefilter",
 "url": "https://www.tubefilter.com/2026/12/08/kai-cenat-uta-deal-amazon-mgm-studios-prime-video/"
+},
+{
+"name": "GamesBeat",
+"url": "https://gamesbeat.com/amazon-signs-kai-cenat-to-multi-year-deal-spanning-twitch-prime-video-and-amazon-mgm-studios/"
+},
+{
+"name": "Digiday",
+"url": "https://digiday.com/media/what-disneys-marvel-movie-deal-with-kai-cenat-could-mean-for-creator-streaming/"
 }
 ],
 "original": "https://variety.com/2026/digital/news/kai-cenat-amazon-exclusive-twitch-livestreams-prime-video-1236965613/",
 "outlet": "Variety",
-"updated": "2026-12-09T02:26:54.371143+00:00"
+"updated": "2026-12-09T05:27:32.695153+00:00"
 },
 "261208p2": {
 "first_seen": "2026-12-08T08:27:15.006446+00:00",
@@ -5628,11 +5656,19 @@
 {
 "name": "Great Power",
 "url": "https://www.greatpower.us/p/something-is-very-huang-here"
+},
+{
+"name": "CNBC",
+"url": "https://www.cnbc.com/2026/12/09/megaspeed-nvidia-china-spy-chip-diversion.html"
+},
+{
+"name": "Seoul Economic Daily",
+"url": "https://en.sedaily.com/world/2026/12/09/chinese-intelligence-contacted-multiple-megaspeed"
 }
 ],
 "original": "https://www.nytimes.com/2026/12/08/us/politics/nvidia-megaspeed-huang-china-mss.html?unlocked_article_code=1.WVE.zu88.KfFj0ktxvlkT&smid=url-share",
 "outlet": "New York Times",
-"updated": "2026-12-09T02:26:54.371143+00:00"
+"updated": "2026-12-09T05:27:32.695153+00:00"
 },
 "261208p24": {
 "first_seen": "2026-12-08T17:28:08.300739+00:00",
@@ -5692,7 +5728,7 @@
 ],
 "original": "https://www.calcalistech.com/ctechnews/article/r1x50drgql",
 "outlet": "CTech",
-"updated": "2026-12-08T23:27:06.016830+00:00"
+"updated": "2026-12-09T05:27:32.695153+00:00"
 },
 "261208p27": {
 "first_seen": "2026-12-08T17:28:08.300739+00:00",
@@ -5760,7 +5796,7 @@
 ],
 "original": "https://research.meta.ai/blog/muse-ember-1-1",
 "outlet": "Meta AI Research",
-"updated": "2026-12-09T02:26:54.371143+00:00"
+"updated": "2026-12-09T05:27:32.695153+00:00"
 },
 "261208p28": {
 "first_seen": "2026-12-08T17:28:08.300739+00:00",
@@ -6048,11 +6084,19 @@
 {
 "name": "Hindustan Times",
 "url": "https://www.hindustantimes.com/world-news/us-news/shuwei-sam-shao-us-charges-chinese-executive-linked-to-megaspeed-with-plot-to-divert-nvidia-chips-into-china-101796753197746.html"
+},
+{
+"name": "Bloomberg",
+"url": "https://www.bloomberg.com/opinion/articles/2026-12-09/daily-nvidia-revelations-expose-huang-s-deep-failure"
+},
+{
+"name": "KEYE",
+"url": "https://cbsaustin.com/news/nation-world/doj-charges-chinese-ceo-for-conspiring-to-smuggle-nvidia-chips-to-china-for-megaspeed-fbi-commerce-department-doj-jensen-huang-rrt"
 }
 ],
 "original": "https://apnews.com/article/nvidia-megaspeed-justice-department-chips-china-67fe564c3127ff479cc61f6b170ee8e5",
 "outlet": "Associated Press",
-"updated": "2026-12-09T02:26:54.371143+00:00"
+"updated": "2026-12-09T05:27:32.695153+00:00"
 },
 "261208p29": {
 "first_seen": "2026-12-08T17:28:08.300739+00:00",
@@ -6104,11 +6148,15 @@
 {
 "name": "Digit",
 "url": "https://www.digit.in/news/audio-video/nothing-ear-note-launches-with-ai-powered-essential-platform-check-specs-price-and-availability.html"
+},
+{
+"name": "Livemint",
+"url": "https://www.livemint.com/technology/gadgets/nothing-ear-note-launched-with-built-in-audio-recording-ai-transcription-and-45db-anc-price-features-11796789164675.html"
 }
 ],
 "original": "https://www.engadget.com/2339306/nothing-ear-note-earbuds-cost-199-and-come-with-300-monthly-minutes-of-free-transcription/",
 "outlet": "Engadget",
-"updated": "2026-12-09T02:26:54.371143+00:00"
+"updated": "2026-12-09T05:27:32.695153+00:00"
 },
 "261208p3": {
 "first_seen": "2026-12-08T08:27:15.006446+00:00",
@@ -6156,7 +6204,7 @@
 ],
 "original": "https://siliconangle.com/2026/12/08/silicon-photonics-startup-ceres-wants-to-accelerate-ai-inference-to-light-speed-after-raising-65m-in-funding/",
 "outlet": "SiliconANGLE",
-"updated": "2026-12-08T23:27:06.016830+00:00"
+"updated": "2026-12-09T05:27:32.695153+00:00"
 },
 "261208p31": {
 "first_seen": "2026-12-08T17:28:08.300739+00:00",
@@ -6224,11 +6272,15 @@
 {
 "name": "Google Cloud Blog",
 "url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana/"
+},
+{
+"name": "Flavio Copes",
+"url": "https://flaviocopes.com/nano-banana-3/"
 }
 ],
 "original": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
 "outlet": "Google",
-"updated": "2026-12-09T02:26:54.371143+00:00"
+"updated": "2026-12-09T05:27:32.695153+00:00"
 },
 "261208p32": {
 "first_seen": "2026-12-08T17:28:08.300739+00:00",
@@ -6240,7 +6292,7 @@
 ],
 "original": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
 "outlet": "AI Security Institute",
-"updated": "2026-12-09T02:26:54.371143+00:00"
+"updated": "2026-12-09T05:27:32.695153+00:00"
 },
 "261208p33": {
 "first_seen": "2026-12-08T17:28:08.300739+00:00",
@@ -6368,11 +6420,19 @@
 {
 "name": "Blockchain.News",
 "url": "https://blockchain.news/news/google-nano-banana-3-image-editing"
+},
+{
+"name": "Digital Trends",
+"url": "https://www.digitaltrends.com/computing/geminis-nano-banana-3-is-here-with-precise-object-edits-image-layers-and-transparent-backgrounds/"
+},
+{
+"name": "GSMArena.com",
+"url": "https://www.gsmarena.com/google_launches_nano_banana_3_with_precise_object_editing_and_layered_images-news-75823.php"
 }
 ],
 "original": "https://www.zdnet.com/innovation/google-nano-banana-3-release/",
 "outlet": "ZDNET",
-"updated": "2026-12-09T02:26:54.371143+00:00"
+"updated": "2026-12-09T05:27:32.695153+00:00"
 },
 "261208p34": {
 "first_seen": "2026-12-08T20:27:41.231705+00:00",
@@ -6388,11 +6448,15 @@
 {
 "name": "SiliconANGLE",
 "url": "https://siliconangle.com/2026/12/08/formal-raises-35m-to-enforce-least-privilege-security-for-ai-agents-at-the-network-layer/"
+},
+{
+"name": "RuntimeWire",
+"url": "https://runtimewire.com/article/formal-raises-35m-series-a-led-by-andreessen-horowitz"
 }
 ],
 "original": "https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/",
 "outlet": "TechCrunch",
-"updated": "2026-12-09T02:26:54.371143+00:00"
+"updated": "2026-12-09T05:27:32.695153+00:00"
 },
 "261208p35": {
 "first_seen": "2026-12-08T20:27:41.231705+00:00",
@@ -6404,11 +6468,27 @@
 {
 "name": "Reuters",
 "url": "https://finance.yahoo.com/news/us-nsa-says-collaborating-ai-163647655.html"
+},
+{
+"name": "The Guardian",
+"url": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption"
+},
+{
+"name": "Hindustan Times",
+"url": "https://www.hindustantimes.com/world-news/us-news/anthropic-bars-claude-from-breaking-encryption-amid-nsa-warning-over-cybersecurity-vulnerabilities-101796769833314.html"
+},
+{
+"name": "The Information",
+"url": "https://www.theinformation.com/briefings/openai-anthropic-found-weaknesses-common-encryption-standard-reports-say"
+},
+{
+"name": "Blaze Media",
+"url": "https://www.theblaze.com/news/pause-on-cryptography-research-ai"
 }
 ],
 "original": "https://www.ft.com/content/fee70276-92d9-4a2d-a028-aa1a07c632df",
 "outlet": "Financial Times",
-"updated": "2026-12-08T20:27:41.231705+00:00"
+"updated": "2026-12-09T05:27:32.695153+00:00"
 },
 "261208p36": {
 "first_seen": "2026-12-08T20:27:41.231705+00:00",
@@ -6524,11 +6604,39 @@
 {
 "name": "The Decoder",
 "url": "https://the-decoder.com/anthropic-bans-cryptanalysis-with-claude-as-its-own-mathematician-claims-breakthroughs-in-number-theory/"
+},
+{
+"name": "CoinDesk",
+"url": "https://www.coindesk.com/tech/2026/12/09/anthropic-s-claude-can-no-longer-be-used-to-break-widely-used-encryption"
+},
+{
+"name": "Business Standard",
+"url": "https://www.business-standard.com/technology/tech-news/anthropic-bans-its-claude-ai-from-developing-methods-to-break-cryptography-126120900120_1.html"
+},
+{
+"name": "The Hacker News",
+"url": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html"
+},
+{
+"name": "Fortune India",
+"url": "https://www.fortuneindia.com/technology/anthropic-restricts-claude-ai-models-from-developing-methods-to-break-encryption/174665"
+},
+{
+"name": "Associated Press",
+"url": "https://www.thestar.com/news/world/microsoft-president-joins-industry-calls-for-ai-safety-guardrails-and-urges-legal-limits/article_7b17bdba-85a1-5405-981d-5e38c84add3f.html"
+},
+{
+"name": "The Indian Express",
+"url": "https://indianexpress.com/article/technology/artificial-intelligence/anthropic-expands-ai-safeguards-amid-growing-concerns-over-encryption-security-10997725/"
+},
+{
+"name": "Coin Edition",
+"url": "https://coinedition.com/crypto-live-news/anthropic-bans-claude-from-developing-attacks-against-widely-used-cryptography/"
 }
 ],
 "original": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
 "outlet": "Claude",
-"updated": "2026-12-09T02:26:54.371143+00:00"
+"updated": "2026-12-09T05:27:32.695153+00:00"
 },
 "261208p37": {
 "first_seen": "2026-12-08T20:27:41.231705+00:00",
@@ -6660,11 +6768,23 @@
 {
 "name": "iClarified",
 "url": "https://www.iclarified.com/104235/canva-launches-cora-an-ai-agent-that-builds-editable-designs"
+},
+{
+"name": "SmartCompany",
+"url": "https://www.smartcompany.com.au/artificial-intelligence/canva-unveils-ai-design-agent-cora/"
+},
+{
+"name": "Startup Daily",
+"url": "https://www.startupdaily.net/topic/artificial-intelligence-machine-learning/7-ways-to-put-canvas-new-ai-assistant-cora-to-work-according-to-chatgpt/"
+},
+{
+"name": "AIM",
+"url": "https://analyticsindiamag.com/ai-news/canva-launches-cora-ai-agent-to-create-editable-designs-across-visual-suite"
 }
 ],
 "original": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
 "outlet": "TechCrunch",
-"updated": "2026-12-09T02:26:54.371143+00:00"
+"updated": "2026-12-09T05:27:32.695153+00:00"
 },
 "261208p38": {
 "first_seen": "2026-12-08T20:27:41.231705+00:00",
@@ -6696,7 +6816,7 @@
 ],
 "original": "https://www.geekwire.com/2026/overland-ai-raises-360m-to-hit-1-5b-valuation-as-it-plans-new-factory-for-autonomous-military-vehicles/",
 "outlet": "GeekWire",
-"updated": "2026-12-09T02:26:54.371143+00:00"
+"updated": "2026-12-09T05:27:32.695153+00:00"
 },
 "261208p39": {
 "first_seen": "2026-12-08T20:27:41.231705+00:00",
@@ -6780,11 +6900,19 @@
 {
 "name": "Neowin",
 "url": "https://www.neowin.net/news/music-video-network-vevo-to-shut-down-after-17-years/"
+},
+{
+"name": "Forbes",
+"url": "https://www.forbes.com/sites/oliviashalhoup/2026/12/08/what-vevo-shutting-down-means-for-the-future-of-music/"
+},
+{
+"name": "SammyGuru",
+"url": "https://sammyguru.com/vevo-shutting-down/"
 }
 ],
 "original": "https://www.musicbusinessworldwide.com/vevo-shock-video-service-to-shut-down-in-early-2027/",
 "outlet": "Music Business Worldwide",
-"updated": "2026-12-09T02:26:54.371143+00:00"
+"updated": "2026-12-09T05:27:32.695153+00:00"
 },
 "261208p4": {
 "first_seen": "2026-12-08T08:27:15.006446+00:00",
@@ -6908,7 +7036,7 @@
 ],
 "original": "https://www.theverge.com/tech/1051315/reddit-age-prediction-teen-restrictions",
 "outlet": "The Verge",
-"updated": "2026-12-09T02:26:54.371143+00:00"
+"updated": "2026-12-09T05:27:32.695153+00:00"
 },
 "261208p41": {
 "first_seen": "2026-12-08T20:27:41.231705+00:00",
@@ -6932,7 +7060,7 @@
 ],
 "original": "https://openrouter.ai/state-of-ai/2026",
 "outlet": "OpenRouter",
-"updated": "2026-12-09T02:26:54.371143+00:00"
+"updated": "2026-12-09T05:27:32.695153+00:00"
 },
 "261208p42": {
 "first_seen": "2026-12-08T20:27:41.231705+00:00",
@@ -6996,18 +7124,27 @@
 {
 "name": "Bitcoin Insider",
 "url": "https://www.bitcoininsider.org/article/labor-department-final-401k-alternative-assets-rule"
+},
+{
+"name": "Bitcoin News",
+"url": "https://news.bitcoin.com/regulation-and-legal/us-finalizes-landmark-401-k-rule-easing-barriers-to-bitcoin-investments/"
 }
 ],
 "original": "https://www.coindesk.com/policy/2026/12/08/u-s-finalizes-401-k-rule-allowing-crypto-in-retirement-plans-even-as-market-slides",
 "outlet": "CoinDesk",
-"updated": "2026-12-09T02:26:54.371143+00:00"
+"updated": "2026-12-09T05:27:32.695153+00:00"
 },
 "261208p43": {
 "first_seen": "2026-12-08T20:27:41.231705+00:00",
-"more": [],
+"more": [
+{
+"name": "Tubefilter",
+"url": "https://www.tubefilter.com/2026/12/08/neal-mohan-youtube-creator-tax-breaks/"
+}
+],
 "original": "https://variety.com/2026/tv/news/youtube-neal-mohan-creators-incentive-mrbeast-cleo-abram-1236968295/",
 "outlet": "Variety",
-"updated": "2026-12-09T02:26:54.371143+00:00"
+"updated": "2026-12-09T05:27:32.695153+00:00"
 },
 "261208p44": {
 "first_seen": "2026-12-08T20:27:41.231705+00:00",
@@ -7035,18 +7172,26 @@
 {
 "name": "Adweek",
 "url": "https://www.adweek.com/creativity/ubers-quiet-holiday-ad-puts-women-drivers-and-riders-in-the-spotlight/"
+},
+{
+"name": "Pulse 2.0",
+"url": "https://pulse2.com/mottu-reaches-1-2-billion-valuation-as-uber-invests-and-opens-a-path-to-motorcycle-rentals-for-its-couriers/"
+},
+{
+"name": "RuntimeWire",
+"url": "https://runtimewire.com/article/uber-s-brazil-recap-turns-a-year-of-ride-history-into-astrology-inspired"
 }
 ],
 "original": "https://techcrunch.com/2026/12/08/uber-backs-brazils-newest-unicorn-mottu-in-125m-deal/",
 "outlet": "TechCrunch",
-"updated": "2026-12-09T02:26:54.371143+00:00"
+"updated": "2026-12-09T05:27:32.695153+00:00"
 },
 "261208p45": {
 "first_seen": "2026-12-08T20:27:41.231705+00:00",
 "more": [],
 "original": "https://www.theinformation.com/articles/bytedance-ceo-takes-direct-control-ai-division-amid-push-catch-rivals",
 "outlet": "The Information",
-"updated": "2026-12-09T02:26:54.371143+00:00"
+"updated": "2026-12-09T05:27:32.695153+00:00"
 },
 "261208p46": {
 "first_seen": "2026-12-08T23:27:06.016830+00:00",
@@ -7098,11 +7243,19 @@
 {
 "name": "RuntimeWire",
 "url": "https://runtimewire.com/article/apple-aims-to-ship-a-robotic-homeview-with-a-moving-9-inch-screen-in-2027"
+},
+{
+"name": "TWiT.tv",
+"url": "https://twit.tv/shows/macbreak-weekly/episodes/1054?autostart=false"
+},
+{
+"name": "Android Authority",
+"url": "https://www.androidauthority.com/apple-robot-arm-smart-display-3744157/"
 }
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-08/apple-eyes-2027-launch-for-ai-powered-homeview-with-a-robotic-arm-larger-screen?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5Njc2MDk2OSwiZXhwIjoxNzk3MzY1NzY5LCJhcnRpY2xlSWQiOiJUUE9aVkpLSkg2VkEwMCIsImJjb25uZWN0SWQiOiJDNEVEQ0FFMUZBMDU0MEJFQTI0QTlGMjExQzFFOTA4MCJ9.y1EmzNMCeqNcG60ZclH2853E_rLnOGilQdK_wIR_w5M",
 "outlet": "Bloomberg",
-"updated": "2026-12-09T02:26:54.371143+00:00"
+"updated": "2026-12-09T05:27:32.695153+00:00"
 },
 "261208p47": {
 "first_seen": "2026-12-08T23:27:06.016830+00:00",
@@ -7118,14 +7271,19 @@
 ],
 "original": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
 "outlet": "TechCrunch",
-"updated": "2026-12-09T02:26:54.371143+00:00"
+"updated": "2026-12-09T05:27:32.695153+00:00"
 },
 "261208p48": {
 "first_seen": "2026-12-08T23:27:06.016830+00:00",
-"more": [],
+"more": [
+{
+"name": "RuntimeWire",
+"url": "https://runtimewire.com/article/clickhouse-in-talks-to-raise-about-500m-at-a-25b-valuation"
+}
+],
 "original": "https://www.bloomberg.com/news/articles/2026-12-08/clickhouse-in-talks-for-25-billion-value-with-goldman-led-round",
 "outlet": "Bloomberg",
-"updated": "2026-12-09T02:26:54.371143+00:00"
+"updated": "2026-12-09T05:27:32.695153+00:00"
 },
 "261208p49": {
 "first_seen": "2026-12-08T23:27:06.016830+00:00",
@@ -7149,7 +7307,7 @@
 ],
 "original": "https://www.axios.com/pro/fintech-deals/2026/12/08/obin-28m-automate-financial-workflows",
 "outlet": "Axios",
-"updated": "2026-12-09T02:26:54.371143+00:00"
+"updated": "2026-12-09T05:27:32.695153+00:00"
 },
 "261208p5": {
 "first_seen": "2026-12-08T08:27:15.006446+00:00",
@@ -7225,11 +7383,15 @@
 {
 "name": "Bitcoin Insider",
 "url": "https://www.bitcoininsider.org/article/sec-broker-dealer-crypto-custody-capital-proposal"
+},
+{
+"name": "Bitcoin News",
+"url": "https://news.bitcoin.com/regulation-and-legal/sec-proposes-sweeping-crypto-custody-rules-for-broker-dealers/"
 }
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-08/sec-proposes-tweaks-for-brokers-to-custody-more-cryptoassets",
 "outlet": "Bloomberg",
-"updated": "2026-12-09T02:26:54.371143+00:00"
+"updated": "2026-12-09T05:27:32.695153+00:00"
 },
 "261208p51": {
 "first_seen": "2026-12-08T23:27:06.016830+00:00",
@@ -7245,7 +7407,7 @@
 ],
 "original": "https://x.com/darioamodei/status/2130409054237298715",
 "outlet": "@darioamodei",
-"updated": "2026-12-09T02:26:54.371143+00:00"
+"updated": "2026-12-09T05:27:32.695153+00:00"
 },
 "261208p52": {
 "first_seen": "2026-12-08T23:27:06.016830+00:00",
@@ -7261,7 +7423,7 @@
 ],
 "original": "https://openai.com/safety-alignment/update-aware-reasoning/",
 "outlet": "OpenAI",
-"updated": "2026-12-09T02:26:54.371143+00:00"
+"updated": "2026-12-09T05:27:32.695153+00:00"
 },
 "261208p53": {
 "first_seen": "2026-12-08T23:27:06.016830+00:00",
@@ -7277,7 +7439,7 @@
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-08/crypto-casino-stake-winds-down-us-operations-amid-scrutiny?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5Njc2MTg0NCwiZXhwIjoxNzk3MzY2NjQ0LCJhcnRpY2xlSWQiOiJUUFFER0hLSkg2VjYwMCIsImJjb25uZWN0SWQiOiJGRUIzODlCNUI2ODI0RTY0QjY5MENEODE1RTBDREZGRCJ9.YHuHhDOWfZwJDvcof0tqIYE7PJPTLsn6kg66i7ZnXWc",
 "outlet": "Bloomberg",
-"updated": "2026-12-09T02:26:54.371143+00:00"
+"updated": "2026-12-09T05:27:32.695153+00:00"
 },
 "261208p54": {
 "first_seen": "2026-12-08T23:27:06.016830+00:00",
@@ -7345,7 +7507,7 @@
 ],
 "original": "https://cyberscoop.com/microsoft-december-2026-patch-tuesday-1329-vulnerabilities/",
 "outlet": "CyberScoop",
-"updated": "2026-12-09T02:26:54.371143+00:00"
+"updated": "2026-12-09T05:27:32.695153+00:00"
 },
 "261208p55": {
 "first_seen": "2026-12-08T23:27:06.016830+00:00",
@@ -7357,7 +7519,7 @@
 ],
 "original": "https://www.ft.com/content/b91adad7-1ab5-43fd-909b-de193e12491c",
 "outlet": "Financial Times",
-"updated": "2026-12-09T02:26:54.371143+00:00"
+"updated": "2026-12-09T05:27:32.695153+00:00"
 },
 "261208p56": {
 "first_seen": "2026-12-08T23:27:06.016830+00:00",
@@ -7369,7 +7531,7 @@
 ],
 "original": "http://www.forbes.com/sites/the-prompt/2026/12/08/how-a-27-year-old-sci-fi-fan-built-a-14-billion-robotics-startup/",
 "outlet": "Forbes",
-"updated": "2026-12-09T02:26:54.371143+00:00"
+"updated": "2026-12-09T05:27:32.695153+00:00"
 },
 "261208p57": {
 "first_seen": "2026-12-09T02:26:54.371143+00:00",
@@ -7381,7 +7543,7 @@
 ],
 "original": "https://www.wsj.com/business/lseg-backs-startup-reflexivity-in-push-to-bring-ai-agents-to-trading-floors-028ad93c?st=UVvmUU&reflink=desktopwebshare_permalink",
 "outlet": "Wall Street Journal",
-"updated": "2026-12-09T02:26:54.371143+00:00"
+"updated": "2026-12-09T05:27:32.695153+00:00"
 },
 "261208p58": {
 "first_seen": "2026-12-09T02:26:54.371143+00:00",
@@ -7429,11 +7591,27 @@
 {
 "name": "Windows Central",
 "url": "https://www.windowscentral.com/gaming/xbox/gta-6-is-live-with-xbox-cloud-gaming-on-samsung-tvs-no-console-required"
+},
+{
+"name": "Business Standard",
+"url": "https://www.business-standard.com/technology/tech-news/gta-6-samsung-smart-tv-xbox-cloud-gaming-how-to-play-126120900223_1.html"
+},
+{
+"name": "Digit",
+"url": "https://www.digit.in/news/gaming/dont-have-ps5-or-xbox-to-play-gta-6-samsung-tv-owners-can-access-game-without-console-here-is-how.html"
+},
+{
+"name": "SammyGuru",
+"url": "https://sammyguru.com/samsung-tvs-can-now-stream-gta-6-without-a-gaming-console/"
+},
+{
+"name": "Windows Report",
+"url": "https://windowsreport.com/dont-have-an-xbox-console-heres-how-to-play-gta-6-on-a-samsung-smart-tv/"
 }
 ],
 "original": "https://www.theverge.com/news/1052113/grand-theft-auto-6-xbox-cloud-gaming-samsung-smart-tvs?view_token=eyJhbGciOiJIUzI1NiJ9.eyJpZCI6IjRVOTMxZUxwdXMiLCJwIjoiL25ld3MvMTA1MjExMy9ncmFuZC10aGVmdC1hdXRvLTYteGJveC1jbG91ZC1nYW1pbmctc2Ftc3VuZy1zbWFydC10dnMiLCJleHAiOjE3OTcxODU3MTQsImlhdCI6MTc5Njc1MzcxNH0.IuolIIPGjLqn80apUyRDyTNI1fA1ztlndYcwsFWWKkM&utm_medium=gift-link",
 "outlet": "The Verge",
-"updated": "2026-12-09T02:26:54.371143+00:00"
+"updated": "2026-12-09T05:27:32.695153+00:00"
 },
 "261208p59": {
 "first_seen": "2026-12-09T02:26:54.371143+00:00",
@@ -7481,11 +7659,27 @@
 {
 "name": "SamMobile",
 "url": "https://www.sammobile.com/news/samsung-buying-ai-data-center-cooling-giant-modexus-usd-14-5-billion/"
+},
+{
+"name": "SiliconANGLE",
+"url": "https://siliconangle.com/2026/12/08/samsung-to-buy-data-center-cooling-tech-supplier-modexus-solutions-for-14-5b-in-its-largest-ever-acquisition/"
+},
+{
+"name": "Channel NewsAsia",
+"url": "https://www.channelnewsasia.com/business/samsung-buy-modexus-145-billion-its-biggest-bet-yet-data-centre-cooling-6642016"
+},
+{
+"name": "Pulse 2.0",
+"url": "https://pulse2.com/samsung-to-acquire-modexus-solutions-for-14-5-billion-in-cash/"
+},
+{
+"name": "The Straits Times",
+"url": "https://www.straitstimes.com/business/samsung-to-buy-cooling-systems-maker-modexus-for-us14-5-billion-in-data-centre-push"
 }
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-08/samsung-to-buy-modexus-for-14-5-billion-in-data-center-push",
 "outlet": "Bloomberg",
-"updated": "2026-12-09T02:26:54.371143+00:00"
+"updated": "2026-12-09T05:27:32.695153+00:00"
 },
 "261208p6": {
 "first_seen": "2026-12-08T08:27:15.006446+00:00",
@@ -7605,7 +7799,7 @@
 ],
 "original": "https://www.nytimes.com/2026/12/08/us/christianity-ai-humanity.html?unlocked_article_code=1.WVE.Fq22.KdtqjMVVs6Uk&smid=url-share",
 "outlet": "New York Times",
-"updated": "2026-12-09T02:26:54.371143+00:00"
+"updated": "2026-12-09T05:27:32.695153+00:00"
 },
 "261208p61": {
 "first_seen": "2026-12-09T02:26:54.371143+00:00",
@@ -7617,11 +7811,19 @@
 {
 "name": "Bitcoin Insider",
 "url": "https://www.bitcoininsider.org/article/public-companies-sell-bitcoin-treasuries-ionic-gamestop-empery"
+},
+{
+"name": "The Block",
+"url": "https://www.theblock.co/news/business/2026-12-08-gamestop-exits-bitcoin-treasury-452545"
+},
+{
+"name": "Bitcoinist.com",
+"url": "https://bitcoinist.com/gamestop-bitcoin-sale/"
 }
 ],
 "original": "https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price",
 "outlet": "CoinDesk",
-"updated": "2026-12-09T02:26:54.371143+00:00"
+"updated": "2026-12-09T05:27:32.695153+00:00"
 },
 "261208p62": {
 "first_seen": "2026-12-09T02:26:54.371143+00:00",
@@ -7637,7 +7839,7 @@
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-08/nikita-bier-x-product-boss-under-musk-unveils-new-agentic-firm?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5Njc1OTM5MSwiZXhwIjoxNzk3MzY0MTkxLCJhcnRpY2xlSWQiOiJUUFFJRE5UOU5KTTEwMCIsImJjb25uZWN0SWQiOiI5NEIyMThGOTc2MkQ0Mjk4ODMzMUI2OEYxODJGNEU1NyJ9.DZ1D3iRg5bHI0JBo_yw2tJ5nU8Oix4OvlPeI4j7_sp4",
 "outlet": "Bloomberg",
-"updated": "2026-12-09T02:26:54.371143+00:00"
+"updated": "2026-12-09T05:27:32.695153+00:00"
 },
 "261208p63": {
 "first_seen": "2026-12-09T02:26:54.371143+00:00",
@@ -7645,18 +7847,26 @@
 {
 "name": "Gizmodo",
 "url": "https://gizmodo.com/trumps-cia-is-sharing-chinese-tech-secrets-with-u-s-ai-companies-report-2000850545"
+},
+{
+"name": "Fox News",
+"url": "https://www.foxnews.com/politics/cia-sharing-top-secret-china-intel-american-ai-giants-major-policy-shift"
+},
+{
+"name": "RedState",
+"url": "https://redstate.com/kyle-becker/2026/12/08/cia-reportedly-sharing-secret-intelligence-with-americas-biggest-ai-companies-n2210280"
 }
 ],
 "original": "https://www.washingtonpost.com/national-security/2026/12/08/cia-is-sharing-secret-economic-intelligence-with-top-ai-companies-officials-say/?pwapi_token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWFzb24iOiJnaWZ0IiwibmJmIjoxNzk2NzA2MDAwLCJpc3MiOiJzdWJzY3JpcHRpb25zIiwiZXhwIjoxNzk4MDg4Mzk5LCJpYXQiOjE3OTY3MDYwMDAsImp0aSI6IjI3YzMzNmZhLTcxMjYtNDA3My1iMTU4LWY3YTMzNDA5MjQ5NiIsInVybCI6Imh0dHBzOi8vd3d3Lndhc2hpbmd0b25wb3N0LmNvbS9uYXRpb25hbC1zZWN1cml0eS8yMDI2LzEyLzA4L2NpYS1pcy1zaGFyaW5nLXNlY3JldC1lY29ub21pYy1pbnRlbGxpZ2VuY2Utd2l0aC10b3AtYWktY29tcGFuaWVzLW9mZmljaWFscy1zYXkvIn0.H62EBMKKHCP9v9Zqt5kceNLpFT3ErsWsMW8av49CLe4&itid=gfta",
 "outlet": "Washington Post",
-"updated": "2026-12-09T02:26:54.371143+00:00"
+"updated": "2026-12-09T05:27:32.695153+00:00"
 },
 "261208p64": {
 "first_seen": "2026-12-09T02:26:54.371143+00:00",
 "more": [],
 "original": "https://www.bloomberg.com/news/articles/2026-12-08/former-openai-coo-lightcap-in-talks-for-1-3-billion-value-for-new-startup",
 "outlet": "Bloomberg",
-"updated": "2026-12-09T02:26:54.371143+00:00"
+"updated": "2026-12-09T05:27:32.695153+00:00"
 },
 "261208p65": {
 "first_seen": "2026-12-09T02:26:54.371143+00:00",
@@ -7668,7 +7878,7 @@
 ],
 "original": "https://www.nytimes.com/2026/12/08/science/openai-artificial-intelligence-rogue-misalignment.html?unlocked_article_code=1.WVE.mWBG.VYuDDPL2RVMA&smid=url-share",
 "outlet": "New York Times",
-"updated": "2026-12-09T02:26:54.371143+00:00"
+"updated": "2026-12-09T05:27:32.695153+00:00"
 },
 "261208p66": {
 "first_seen": "2026-12-09T02:26:54.371143+00:00",
@@ -7680,18 +7890,29 @@
 {
 "name": "Tech Times",
 "url": "https://www.techtimes.com/articles/332349/20261208/chip-export-controls-vance-urges-congress-act-bill-renting-nvidia-chips-abroad-not-cleared.htm"
+},
+{
+"name": "Reuters",
+"url": "https://www.reuters.com/world/us-house-set-consider-defense-bill-with-new-china-chip-restrictions-2026-12-09/"
 }
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-09/new-export-controls-put-on-fast-track-after-jensen-huang-hearing",
 "outlet": "Bloomberg",
-"updated": "2026-12-09T02:26:54.371143+00:00"
+"updated": "2026-12-09T05:27:32.695153+00:00"
 },
 "261208p67": {
 "first_seen": "2026-12-09T02:26:54.371143+00:00",
 "more": [],
 "original": "https://www.bbc.com/future/article/20261204-the-ai-helping-to-hunt-down-russias-illegal-shadow-fleet",
 "outlet": "BBC",
-"updated": "2026-12-09T02:26:54.371143+00:00"
+"updated": "2026-12-09T05:27:32.695153+00:00"
+},
+"261208p68": {
+"first_seen": "2026-12-09T05:27:32.695153+00:00",
+"more": [],
+"original": "https://www.bloomberg.com/features/2026-lutnick-patent-office-overhaul/?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5Njc3NzkzOSwiZXhwIjoxNzk3MzgyNzM5LCJhcnRpY2xlSWQiOiJUUFFZR0hLSVVQVFQwMCIsImJjb25uZWN0SWQiOiJFOTUyQTVENzk3QjI0N0IzQTE4NkIyQzg2RjhDMDU5RCJ9.eEztJzA9j9tWulY7wG2diNajP8ebyyjwuZw8mEZrGIY",
+"outlet": "Bloomberg",
+"updated": "2026-12-09T05:27:32.695153+00:00"
 },
 "261208p7": {
 "first_seen": "2026-12-08T08:27:15.006446+00:00",
