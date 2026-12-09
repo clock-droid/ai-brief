@@ -3,14 +3,14 @@
  "cik": 1730168,
  "name": "Broadcom Inc.",
  "fiscal_year_end_month": 11,
- "fetched": "2026-11-28T15:44:47+00:00",
+ "fetched": "2026-12-09T23:39:37+00:00",
  "filings_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001730168&type=10-&dateb=&owner=include&count=40",
  "latest_report": {
   "form": "10-Q",
   "filed": "2026-09-10",
   "period": "2026-08-02"
  },
- "earnings_release_pending": null,
+ "earnings_release_pending": "2026-12-09",
  "metrics": {
   "revenue": {
    "label": "매출",
