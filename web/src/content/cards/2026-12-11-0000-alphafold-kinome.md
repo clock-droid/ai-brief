@@ -5,7 +5,7 @@ category: science
 sources:
   - name: "Google DeepMind — AlphaFold Kinome: Mapping the internal wiring of the cell"
     url: https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/
-    published: 2026-12-10T14:00:00+00:00
+    published: 2026-12-10T13:59:25+00:00
   - name: X (@GoogleDeepMind)
     url: https://x.com/GoogleDeepMind/status/2131026645905551768
 ---
