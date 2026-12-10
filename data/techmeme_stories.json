@@ -8023,7 +8023,7 @@
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-09/nscale-axes-1-65-billion-anyscale-deal-in-deepening-cash-crunch",
 "outlet": "Bloomberg",
-"updated": "2026-12-10T05:27:43.513293+00:00"
+"updated": "2026-12-10T08:27:05.291970+00:00"
 },
 "261209p16": {
 "first_seen": "2026-12-09T11:26:54.288868+00:00",
@@ -8447,7 +8447,7 @@
 ],
 "original": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/google-quantum-computer-mit/",
 "outlet": "Google",
-"updated": "2026-12-10T05:27:43.513293+00:00"
+"updated": "2026-12-10T08:27:05.291970+00:00"
 },
 "261209p23": {
 "first_seen": "2026-12-09T14:28:03.824752+00:00",
@@ -8679,11 +8679,19 @@
 {
 "name": "KYMA-TV",
 "url": "https://kyma.com/decision-politics/national-politics/2026/12/09/doj-indicts-chinese-executive-in-nvidia-chip-smuggling-case/"
+},
+{
+"name": "AsiaOne",
+"url": "https://www.asiaone.com/money/nvidia-slashes-huangs-salary-us1-chipmaker-details-mounting-legal-woes"
+},
+{
+"name": "Associated Press",
+"url": "https://apnews.com/article/nvidia-megaspeed-justice-department-chips-china-67fe564c3127ff479cc61f6b170ee8e5"
 }
 ],
 "original": "https://www.reuters.com/technology/megaspeed-says-chinese-businessman-shuwei-shao-has-never-been-an-employee-2026-12-09/",
 "outlet": "Reuters",
-"updated": "2026-12-10T05:27:43.513293+00:00"
+"updated": "2026-12-10T08:27:05.291970+00:00"
 },
 "261209p29": {
 "first_seen": "2026-12-09T14:28:03.824752+00:00",
@@ -8807,11 +8815,15 @@
 {
 "name": "Forbes",
 "url": "https://www.forbes.com/sites/bradtempleton/2026/12/09/rivian-announces-d2-robotaxi-for-2028--nobody-is-ever-2-years-away/"
+},
+{
+"name": "Automotive World",
+"url": "https://www.automotiveworld.com/news/rivian-point-to-point-rollout-starts-as-d2-robotaxi-debuts/"
 }
 ],
 "original": "https://www.theverge.com/transportation/1052513/rivian-d2-robotaxi-uber-r2-autonomous-suv",
 "outlet": "The Verge",
-"updated": "2026-12-10T05:27:43.513293+00:00"
+"updated": "2026-12-10T08:27:05.291970+00:00"
 },
 "261209p31": {
 "first_seen": "2026-12-09T17:27:55.443327+00:00",
@@ -8943,11 +8955,15 @@
 {
 "name": "Digital Trends",
 "url": "https://www.digitaltrends.com/computing/google-takes-on-muse-and-dots-with-gemini-minis-little-ai-coworkers-for-your-team/"
+},
+{
+"name": "AIM",
+"url": "https://analyticsindiamag.com/ai-news/google-brings-openai-and-anthropics-models-to-gemini-agent"
 }
 ],
 "original": "https://www.axios.com/2026/12/09/google-gemini-agent-openai-anthropic",
 "outlet": "Axios",
-"updated": "2026-12-10T05:27:43.513293+00:00"
+"updated": "2026-12-10T08:27:05.291970+00:00"
 },
 "261209p32": {
 "first_seen": "2026-12-09T17:27:55.443327+00:00",
@@ -9039,11 +9055,15 @@
 {
 "name": "Seoul Economic Daily",
 "url": "https://en.sedaily.com/world/2026/12/10/kodak-revives-microfilm-built-to-last-500-years"
+},
+{
+"name": "The Overspill",
+"url": "https://theoverspill.blog/2026/12/10/kodak-microfilm-safety-internet-start-up-2803/"
 }
 ],
 "original": "https://www.nytimes.com/2026/12/09/us/kodak-return-microfilm-document-storage.html?unlocked_article_code=1.WlE.52hA.Y-nex5xC91mB&smid=url-share",
 "outlet": "New York Times",
-"updated": "2026-12-10T05:27:43.513293+00:00"
+"updated": "2026-12-10T08:27:05.291970+00:00"
 },
 "261209p34": {
 "first_seen": "2026-12-09T17:27:55.443327+00:00",
@@ -9083,7 +9103,7 @@
 ],
 "original": "https://www.forbes.com/sites/innovationrx/2026/12/09/this-29-year-old-founder-is-using-ai-to-fix-the-broken-drug-development-process/",
 "outlet": "Forbes",
-"updated": "2026-12-10T05:27:43.513293+00:00"
+"updated": "2026-12-10T08:27:05.291970+00:00"
 },
 "261209p35": {
 "first_seen": "2026-12-09T17:27:55.443327+00:00",
@@ -9135,7 +9155,7 @@
 ],
 "original": "https://techcrunch.com/2026/12/09/sequoia-backed-astrocade-bets-ai-generated-games-can-hook-you-but-roblox-and-google-are-building-rivals/",
 "outlet": "TechCrunch",
-"updated": "2026-12-10T05:27:43.513293+00:00"
+"updated": "2026-12-10T08:27:05.291970+00:00"
 },
 "261209p38": {
 "first_seen": "2026-12-09T20:28:04.777009+00:00",
@@ -9147,7 +9167,7 @@
 ],
 "original": "https://fortune.com/2026/12/09/brain-co-productivity-paradox-ai-stanford-parking-pass-kleiner-perkins/",
 "outlet": "Fortune",
-"updated": "2026-12-10T05:27:43.513293+00:00"
+"updated": "2026-12-10T08:27:05.291970+00:00"
 },
 "261209p39": {
 "first_seen": "2026-12-09T20:28:04.777009+00:00",
@@ -9191,7 +9211,7 @@
 ],
 "original": "https://www.wired.com/story/polymarket-claims-its-a-media-company-and-cant-be-banned/",
 "outlet": "Wired",
-"updated": "2026-12-10T05:27:43.513293+00:00"
+"updated": "2026-12-10T08:27:05.291970+00:00"
 },
 "261209p4": {
 "first_seen": "2026-12-09T08:27:06.709531+00:00",
@@ -9243,14 +9263,14 @@
 ],
 "original": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
 "outlet": "TechCrunch",
-"updated": "2026-12-10T05:27:43.513293+00:00"
+"updated": "2026-12-10T08:27:05.291970+00:00"
 },
 "261209p41": {
 "first_seen": "2026-12-09T20:28:04.777009+00:00",
 "more": [],
 "original": "https://www.ft.com/content/3348f031-6a00-4f60-91d2-3e4abe244ac6",
 "outlet": "Financial Times",
-"updated": "2026-12-10T05:27:43.513293+00:00"
+"updated": "2026-12-10T08:27:05.291970+00:00"
 },
 "261209p42": {
 "first_seen": "2026-12-09T20:28:04.777009+00:00",
@@ -9350,7 +9370,7 @@
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-09/meta-investigated-over-curbs-on-ai-rivals-whatsapp-access",
 "outlet": "Bloomberg",
-"updated": "2026-12-10T05:27:43.513293+00:00"
+"updated": "2026-12-10T08:27:05.291970+00:00"
 },
 "261209p43": {
 "first_seen": "2026-12-09T20:28:04.777009+00:00",
@@ -9390,11 +9410,15 @@
 {
 "name": "Push Square",
 "url": "https://www.pushsquare.com/news/2026/12/chinese-mega-company-tencent-invests-another-massive-chunk-of-money-in-ubisoft"
+},
+{
+"name": "TechNode",
+"url": "https://technode.com/2026/12/10/tencent-signs-e448-million-ubisoft-investment-deal-increasing-vantage-studios-stake/"
 }
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-09/tencent-invests-448-million-into-ubisoft-for-debt-repayments",
 "outlet": "Bloomberg",
-"updated": "2026-12-10T05:27:43.513293+00:00"
+"updated": "2026-12-10T08:27:05.291970+00:00"
 },
 "261209p44": {
 "first_seen": "2026-12-09T23:27:16.532009+00:00",
@@ -9414,11 +9438,15 @@
 {
 "name": "Cointelegraph",
 "url": "https://cointelegraph.com/news/anthropics-elliptic-curve-attack-could-cost-hundreds-of-millions-to-billions"
+},
+{
+"name": "University of Michigan",
+"url": "https://web.eecs.umich.edu/~paulgrub/essay.html"
 }
 ],
 "original": "https://www.nytimes.com/2026/12/09/us/anthropic-ai-encryption-internet-security.html?unlocked_article_code=1.WlE.U8Pv.dECK0Hid2bbL&smid=url-share",
 "outlet": "New York Times",
-"updated": "2026-12-10T05:27:43.513293+00:00"
+"updated": "2026-12-10T08:27:05.291970+00:00"
 },
 "261209p45": {
 "first_seen": "2026-12-09T23:27:16.532009+00:00",
@@ -9462,11 +9490,19 @@
 {
 "name": "GSMArena.com",
 "url": "https://www.gsmarena.com/these_were_the_most_downloaded_iphone_and_ipad_apps_in_2026-news-75842.php"
+},
+{
+"name": "The Apple Post",
+"url": "https://www.theapplepost.com/2026/12/10/74593/what-actually-happens-when-you-close-all-your-iphone-apps/"
+},
+{
+"name": "Cult of Mac",
+"url": "https://www.cultofmac.com/news/popular-top-iphone-apps-games-2026"
 }
 ],
 "original": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
 "outlet": "TechCrunch",
-"updated": "2026-12-10T05:27:43.513293+00:00"
+"updated": "2026-12-10T08:27:05.291970+00:00"
 },
 "261209p46": {
 "first_seen": "2026-12-09T23:27:16.532009+00:00",
@@ -9522,7 +9558,7 @@
 ],
 "original": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
 "outlet": "CNBC",
-"updated": "2026-12-10T05:27:43.513293+00:00"
+"updated": "2026-12-10T08:27:05.291970+00:00"
 },
 "261209p47": {
 "first_seen": "2026-12-09T23:27:16.532009+00:00",
@@ -9622,11 +9658,15 @@
 {
 "name": "Gizmodo",
 "url": "https://gizmodo.com/nvidia-gives-jensen-huang-massive-largely-meaningless-pay-cut-2000851126"
+},
+{
+"name": "Forbes",
+"url": "https://www.forbes.com/sites/siladityaray/2026/12/10/nvidia-warns-it-could-lose-classified-us-government-contracts-amid-jensen-huang-scandal/"
 }
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-09/nvidia-files-latest-quarterly-report-before-final-sec-deadline",
 "outlet": "Bloomberg",
-"updated": "2026-12-10T05:27:43.513293+00:00"
+"updated": "2026-12-10T08:27:05.291970+00:00"
 },
 "261209p48": {
 "first_seen": "2026-12-09T23:27:16.532009+00:00",
@@ -9670,11 +9710,15 @@
 {
 "name": "Reuters",
 "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/nvidia-shares-rise-after-it-files-its-delayed-quarterly-report-slashes-ceo-huangs-pay/articleshow/136608004.cms"
+},
+{
+"name": "ZeroHedge News",
+"url": "https://www.zerohedge.com/markets/nvidia-files-10-q-49-minutes-spare-no-restatement-material-weaknesses-persist-export-fines"
 }
 ],
 "original": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
 "outlet": "CNBC",
-"updated": "2026-12-10T05:27:43.513293+00:00"
+"updated": "2026-12-10T08:27:05.291970+00:00"
 },
 "261209p49": {
 "first_seen": "2026-12-09T23:27:16.532009+00:00",
@@ -9838,11 +9882,35 @@
 {
 "name": "Reuters",
 "url": "https://www.huffpost.com/entry/nvidia-regulatory-filings_n_6b19fd71e4b0d91340b16203"
+},
+{
+"name": "SEC",
+"url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/0001045810/000104581026000100/nvda-20261207.htm"
+},
+{
+"name": "The Register",
+"url": "https://www.theregister.com/legal/2026/12/10/jensen-huang-kissed-189-million-goodbye-when-he-quit-as-ceo-embraced-1-salary-to-return/5315772"
+},
+{
+"name": "Coinpaper",
+"url": "https://coinpaper.com/40167/nvidia-ceo-jensen-huang-takes-1-salary-and-sec-filing-reveals-major-risks"
+},
+{
+"name": "Ukrainian National News",
+"url": "https://unn.ua/en/news/nvidia-ceo-agrees-to-a-dollar1-salary-after-scandal"
+},
+{
+"name": "AsiaOne",
+"url": "https://www.asiaone.com/world/nvidia-ceo-huangs-salary-cut-us1-year"
+},
+{
+"name": "NPR",
+"url": "https://www.npr.org/2026/12/09/nx-s1-6071012/nvidia-jensen-huang-salary"
 }
 ],
 "original": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
 "outlet": "TechCrunch",
-"updated": "2026-12-10T05:27:43.513293+00:00"
+"updated": "2026-12-10T08:27:05.291970+00:00"
 },
 "261209p5": {
 "first_seen": "2026-12-09T08:27:06.709531+00:00",
@@ -9906,11 +9974,15 @@
 {
 "name": "TheStreet",
 "url": "https://finance.yahoo.com/markets/stocks/articles/adobe-inc-q4-2026-earnings-232606904.html"
+},
+{
+"name": "Seeking Alpha",
+"url": "https://seekingalpha.com/news/4681044-adobe-targets-fy-2027-revenue-of-27_9b-28_1b-while-expecting-3-percent-ending-arr-growth"
 }
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-09/adobe-projects-sales-that-miss-expectations-on-ai-competition",
 "outlet": "Bloomberg",
-"updated": "2026-12-10T05:27:43.513293+00:00"
+"updated": "2026-12-10T08:27:05.291970+00:00"
 },
 "261209p51": {
 "first_seen": "2026-12-10T02:27:33.453416+00:00",
@@ -9930,7 +10002,7 @@
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-09/openai-is-testing-ability-for-ai-tool-to-make-outbound-calls",
 "outlet": "Bloomberg",
-"updated": "2026-12-10T05:27:43.513293+00:00"
+"updated": "2026-12-10T08:27:05.291970+00:00"
 },
 "261209p52": {
 "first_seen": "2026-12-10T02:27:33.453416+00:00",
@@ -9974,11 +10046,15 @@
 {
 "name": "CBC News",
 "url": "https://www.cbc.ca/news/canada/british-columbia/tumbler-ridge-shooting-chatlogs-9.7452743"
+},
+{
+"name": "Blockchain.News",
+"url": "https://blockchain.news/news/openai-moonshot-violence-prevention"
 }
 ],
 "original": "https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html",
 "outlet": "CNBC",
-"updated": "2026-12-10T05:27:43.513293+00:00"
+"updated": "2026-12-10T08:27:05.291970+00:00"
 },
 "261209p53": {
 "first_seen": "2026-12-10T02:27:33.453416+00:00",
@@ -10018,11 +10094,27 @@
 {
 "name": "ZeroHedge News",
 "url": "https://www.zerohedge.com/markets/bank-nvidia-fallout-begins-nscale-halts-anthropic-data-center-amid-cash-crunch"
+},
+{
+"name": "Wall Street Journal",
+"url": "https://www.wsj.com/tech/ai/nvidia-backed-nscale-pauses-anthropic-data-center-work-amid-financing-holdup-a34e049c"
+},
+{
+"name": "Australian Financial Review",
+"url": "https://www.afr.com/world/north-america/australian-run-nscale-halts-68b-data-centre-build-as-cash-runs-out-20261210-p61lg5"
+},
+{
+"name": "AIM",
+"url": "https://analyticsindiamag.com/ai-news/nscale-scales-back-work-at-45-billion-anthropic-linked-data-centre-project"
+},
+{
+"name": "RuntimeWire",
+"url": "https://runtimewire.com/article/nscale-pauses-west-virginia-data-center-build-for-anthropic-while-still-trying"
 }
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5Njg2MDA0MSwiZXhwIjoxNzk3NDY0ODQxLCJhcnRpY2xlSWQiOiJUUFNWSTVLSkg2VjQwMCIsImJjb25uZWN0SWQiOiJEQ0FGMjNFM0YyMkE0Qzk5OTM0RUMyRDEwNkM0ODc0NyJ9.gkOTadlINLKjoqZyRf-t5yqLnFPWuyKI4wQqfvCIQQ8",
 "outlet": "Bloomberg",
-"updated": "2026-12-10T05:27:43.513293+00:00"
+"updated": "2026-12-10T08:27:05.291970+00:00"
 },
 "261209p54": {
 "first_seen": "2026-12-10T02:27:33.453416+00:00",
@@ -10078,11 +10170,19 @@
 {
 "name": "Mirror",
 "url": "https://www.mirror.co.uk/news/world-news/jensen-hunag-nvidia-salary-cut-37962217"
+},
+{
+"name": "South China Morning Post",
+"url": "https://www.scmp.com/tech/big-tech/article/3377532/nvidia-cuts-jensen-huangs-salary-us1-warns-penalties-linked-taiwan-shipments"
+},
+{
+"name": "Nairametrics",
+"url": "https://nairametrics.com/2026/12/10/nvidia-cuts-jensen-huangs-salary-to-1-warns-of-fines-amid-export-probe/"
 }
 ],
 "original": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
 "outlet": "Wired",
-"updated": "2026-12-10T05:27:43.513293+00:00"
+"updated": "2026-12-10T08:27:05.291970+00:00"
 },
 "261209p55": {
 "first_seen": "2026-12-10T02:27:33.453416+00:00",
@@ -10098,7 +10198,7 @@
 ],
 "original": "https://www.businessinsider.com/magic-cuts-staff-valuation-ai-safety-2026-12",
 "outlet": "Business Insider",
-"updated": "2026-12-10T05:27:43.513293+00:00"
+"updated": "2026-12-10T08:27:05.291970+00:00"
 },
 "261209p56": {
 "first_seen": "2026-12-10T05:27:43.513293+00:00",
@@ -10134,11 +10234,15 @@
 {
 "name": "NewsMax.com",
 "url": "https://www.newsmax.com/politics/josh-hawley-ai-data-centers/2026/12/09/id/1279007/"
+},
+{
+"name": "Washington Examiner",
+"url": "https://www.washingtonexaminer.com/news/senate/4828717/josh-hawley-bill-pause-new-ai-data-centers-one-year/"
 }
 ],
 "original": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
 "outlet": "TechCrunch",
-"updated": "2026-12-10T05:27:43.513293+00:00"
+"updated": "2026-12-10T08:27:05.291970+00:00"
 },
 "261209p57": {
 "first_seen": "2026-12-10T05:27:43.513293+00:00",
@@ -10182,11 +10286,23 @@
 {
 "name": "Newser",
 "url": "https://www.newser.com/story/401402/unemployment-benefit-sites-are-down-in-multiple-states.html"
+},
+{
+"name": "Korea JoongAng Daily",
+"url": "https://www.koreajoongangdaily.com/world/ai-attacks-hit-at-least-17-us-states-unemployment-systems/13016593"
+},
+{
+"name": "Bloomberg Law",
+"url": "https://news.bloomberglaw.com/tech-and-telecom-law/cyberattacks-disrupt-17-state-unemployment-portals-ap-says"
+},
+{
+"name": "CBS News",
+"url": "https://www.cbsnews.com/news/outages-hit-multiple-state-unemployment-websites/"
 }
 ],
 "original": "https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e",
 "outlet": "Associated Press",
-"updated": "2026-12-10T05:27:43.513293+00:00"
+"updated": "2026-12-10T08:27:05.291970+00:00"
 },
 "261209p58": {
 "first_seen": "2026-12-10T05:27:43.513293+00:00",
@@ -10210,11 +10326,15 @@
 {
 "name": "iClarified",
 "url": "https://www.iclarified.com/104274/anthropic-launches-claude-explore-for-finding-and-customizing-ai-built-tools"
+},
+{
+"name": "Digital Trends",
+"url": "https://www.digitaltrends.com/computing/anthropics-new-explore-page-turns-claude-into-a-showroom-for-homemade-ai-apps/"
 }
 ],
 "original": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
 "outlet": "TechCrunch",
-"updated": "2026-12-10T05:27:43.513293+00:00"
+"updated": "2026-12-10T08:27:05.291970+00:00"
 },
 "261209p59": {
 "first_seen": "2026-12-10T05:27:43.513293+00:00",
@@ -10234,7 +10354,7 @@
 ],
 "original": "https://www.washingtonsun.com/influence/nvidia-jensen-huang-pay-securities-disclosure-report-federal-scrutiny",
 "outlet": "The Washington Sun",
-"updated": "2026-12-10T05:27:43.513293+00:00"
+"updated": "2026-12-10T08:27:05.291970+00:00"
 },
 "261209p6": {
 "first_seen": "2026-12-09T08:27:06.709531+00:00",
@@ -10314,11 +10434,15 @@
 {
 "name": "Financial Times",
 "url": "https://www.ft.com/content/e0ff2f9f-2977-4d36-90fd-362a5db70122"
+},
+{
+"name": "CNBC",
+"url": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html"
 }
 ],
 "original": "https://www.nbcnews.com/tech/security/super-micro-fired-employee-flagged-china-chip-deal-lawsuit-alleges-rcna613480",
 "outlet": "NBC News",
-"updated": "2026-12-10T05:27:43.513293+00:00"
+"updated": "2026-12-10T08:27:05.291970+00:00"
 },
 "261209p61": {
 "first_seen": "2026-12-10T05:27:43.513293+00:00",
@@ -10342,7 +10466,7 @@
 ],
 "original": "https://www.axios.com/pro/enterprise-software-deals/2026/12/09/xage-security-identity-funding",
 "outlet": "Axios",
-"updated": "2026-12-10T05:27:43.513293+00:00"
+"updated": "2026-12-10T08:27:05.291970+00:00"
 },
 "261209p62": {
 "first_seen": "2026-12-10T05:27:43.513293+00:00",
@@ -10358,11 +10482,15 @@
 {
 "name": "PYMNTS.com",
 "url": "https://www.pymnts.com/news/investment-tracker/2026/world-mechanics-raises-30-million-for-physical-ai-improvements/"
+},
+{
+"name": "World Mechanics",
+"url": "https://www.worldmechanics.ai/blog/letter-from-our-ceo/"
 }
 ],
 "original": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
 "outlet": "TechCrunch",
-"updated": "2026-12-10T05:27:43.513293+00:00"
+"updated": "2026-12-10T08:27:05.291970+00:00"
 },
 "261209p63": {
 "first_seen": "2026-12-10T05:27:43.513293+00:00",
@@ -10382,11 +10510,19 @@
 {
 "name": "Capital Brief",
 "url": "https://www.capitalbrief.com/briefing/nextdc-deeply-concerned-by-goodman-digital-realtys-push-for-199-stake-0b118d86-3f45-449c-992b-aef59b86f57b/"
+},
+{
+"name": "Dow Jones Newswires",
+"url": "https://www.morningstar.com/news/dow-jones/20261210123/australias-nextdc-open-to-takeover-as-digital-realty-goodman-build-stake-2nd-update"
+},
+{
+"name": "Telecompaper",
+"url": "https://www.telecompaper.com/news/nextdc-board-pushes-back-against-goodman-and-digital-realty-explores-rival-interest--1591452"
 }
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-09/nextdc-in-talks-with-potential-suitors-as-goodman-raises-stake",
 "outlet": "Bloomberg",
-"updated": "2026-12-10T05:27:43.513293+00:00"
+"updated": "2026-12-10T08:27:05.291970+00:00"
 },
 "261209p64": {
 "first_seen": "2026-12-10T05:27:43.513293+00:00",
@@ -10450,11 +10586,27 @@
 {
 "name": "The Record",
 "url": "https://therecord.media/microsoft-nemesiis-bug-another-patch-tuesday-record"
+},
+{
+"name": "Silicon UK",
+"url": "https://www.silicon.co.uk/cybersecurity/microsoft-iis-flaw-632636"
+},
+{
+"name": "QUE.com",
+"url": "https://que.com/2261-servers-and-counting-nemesiis-goes-mass-exploitation-as-hashicorp-suspends-its-cloud/"
+},
+{
+"name": "heise online",
+"url": "https://www.heise.de/en/news/NemesIIS-and-iis2bleed-Admins-must-patch-Microsoft-IIS-11554196.html"
+},
+{
+"name": "CyberScoop",
+"url": "https://cyberscoop.com/nemesiis-cve-2026-142748-microsoft-aspnet-vulnerability-exploited/"
 }
 ],
 "original": "https://www.cybersecuritydive.com/news/attackers-critical-microsoft-vulnerability-hours-disclosure/876837/",
 "outlet": "Cybersecurity Dive",
-"updated": "2026-12-10T05:27:43.513293+00:00"
+"updated": "2026-12-10T08:27:05.291970+00:00"
 },
 "261209p65": {
 "first_seen": "2026-12-10T05:27:43.513293+00:00",
@@ -10482,11 +10634,15 @@
 {
 "name": "Agence France-Presse",
 "url": "https://www.arabnews.com/world/openai-reveals-extent-of-chatgpts-water-electricity-consumption-3015887"
+},
+{
+"name": "AIM",
+"url": "https://analyticsindiamag.com/ai-news/openai-reveals-how-much-electricity-and-water-chatgpt-uses"
 }
 ],
 "original": "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
 "outlet": "Wired",
-"updated": "2026-12-10T05:27:43.513293+00:00"
+"updated": "2026-12-10T08:27:05.291970+00:00"
 },
 "261209p66": {
 "first_seen": "2026-12-10T05:27:43.513293+00:00",
@@ -10498,7 +10654,7 @@
 ],
 "original": "https://www.nbcnews.com/tech/tech-news/ai-toys-mattel-openai-sale-buy-rcna613479",
 "outlet": "NBC News",
-"updated": "2026-12-10T05:27:43.513293+00:00"
+"updated": "2026-12-10T08:27:05.291970+00:00"
 },
 "261209p7": {
 "first_seen": "2026-12-09T08:27:06.709531+00:00",
@@ -10594,6 +10750,125 @@
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-10/more-australian-kids-on-instagram-tiktok-after-social-media-ban",
 "outlet": "Bloomberg",
-"updated": "2026-12-10T05:27:43.513293+00:00"
+"updated": "2026-12-10T08:27:05.291970+00:00"
+},
+"261210p2": {
+"first_seen": "2026-12-10T08:27:05.291970+00:00",
+"more": [
+{
+"name": "Bloomberg",
+"url": "https://www.bloomberg.com/news/articles/2026-12-10/valor-equity-backs-drone-startup-auterion-at-1-8-billion-value"
+},
+{
+"name": "Auterion",
+"url": "https://auterion.com/auterion-raises-150-million-series-c-led-by-valor-equity-partners/"
+}
+],
+"original": "https://www.ft.com/content/90a18360-0fc9-42c8-a89f-a5a1caf53ae4",
+"outlet": "Financial Times",
+"updated": "2026-12-10T08:27:05.291970+00:00"
+},
+"261210p3": {
+"first_seen": "2026-12-10T08:27:05.291970+00:00",
+"more": [
+{
+"name": "Quillette",
+"url": "https://quillette.com/2026/12/10/the-limits-of-the-silicon-fix-nvidia-chips-china/"
+}
+],
+"original": "https://www.wsj.com/tech/chinese-tech-is-trying-to-access-nvidia-chips-in-america-to-skirt-export-controls-35d8e404?st=dsy71p&reflink=desktopwebshare_permalink",
+"outlet": "Wall Street Journal",
+"updated": "2026-12-10T08:27:05.291970+00:00"
+},
+"261210p4": {
+"first_seen": "2026-12-10T08:27:05.291970+00:00",
+"more": [
+{
+"name": "Reuters",
+"url": "https://www.reuters.com/business/retail-consumer/new-york-set-pass-amazon-delivery-worker-bill-2026-12-10/"
+},
+{
+"name": "CNBC",
+"url": "https://www.cnbc.com/2026/12/10/amazon-nyc-delivery-protection-act-vote.html"
+},
+{
+"name": "Politico",
+"url": "https://www.politico.com/news/2026/12/09/nyc-council-mamdani-amazon-bill-01202172"
+},
+{
+"name": "Wall Street Journal",
+"url": "https://www.wsj.com/us-news/showdown-between-mamdani-and-amazon-over-deliveries-coming-to-a-head-f1b339c0"
+},
+{
+"name": "New York Post",
+"url": "https://nypost.com/2026/12/09/us-news/nyc-council-amazon-near-deal-on-mamdani-backed-bill-company-warned-could-hike-deliveries-5/"
+}
+],
+"original": "https://www.nytimes.com/2026/12/09/nyregion/mamdani-amazon-delivery-bill-drivers.html?unlocked_article_code=1.W1E.F-Dh.GeUoXw8dhV5i&smid=url-share",
+"outlet": "New York Times",
+"updated": "2026-12-10T08:27:05.291970+00:00"
+},
+"261210p5": {
+"first_seen": "2026-12-10T08:27:05.291970+00:00",
+"more": [],
+"original": "https://www.ft.com/content/70a56cf2-6803-4d38-9956-6685c023752e",
+"outlet": "Financial Times",
+"updated": "2026-12-10T08:27:05.291970+00:00"
+},
+"261210p6": {
+"first_seen": "2026-12-10T08:27:05.291970+00:00",
+"more": [
+{
+"name": "DealStreetAsia",
+"url": "https://www.dealstreetasia.com/stories/bessemer-fintech-oolka-503592/"
+},
+{
+"name": "VCCircle",
+"url": "https://www.vccircle.com/bessemerleads-consumer-fintech-oolka-s-45-mn-round"
+},
+{
+"name": "Inc42",
+"url": "https://inc42.com/buzz/oolka-secures-45-mn-to-expand-ai-led-credit-and-personal-finance-services/"
+},
+{
+"name": "Moneycontrol",
+"url": "https://www.moneycontrol.com/technology/fintech-oolka-raises-45-million-in-series-b-round-led-by-bessemer-venture-partners-article-14100174.html"
+},
+{
+"name": "Times of India",
+"url": "https://timesofindia.indiatimes.com/business/india-business/fintech-startup-oolka-raises-45-mn-led-by-bessemer/articleshow/136596179.cms"
+}
+],
+"original": "https://entrackr.com/news/oolka-raises-45-mn-in-series-b-round-led-by-bessemer-12882364",
+"outlet": "Entrackr",
+"updated": "2026-12-10T08:27:05.291970+00:00"
+},
+"261210p7": {
+"first_seen": "2026-12-10T08:27:05.291970+00:00",
+"more": [
+{
+"name": "Fortune India",
+"url": "https://www.fortuneindia.com/technology/nvidia-cuts-ceo-jensen-huangs-annual-base-salary-to-1-after-reinstatement/174899"
+},
+{
+"name": "USA Today",
+"url": "https://www.usatoday.com/story/news/politics/2026/12/09/most-oppose-trump-role-huang-reinstatement-nvidia/93166270007/"
+}
+],
+"original": "https://www.ft.com/content/34a873a7-078e-4348-a54e-07b0ddb9ee31",
+"outlet": "Financial Times",
+"updated": "2026-12-10T08:27:05.291970+00:00"
+},
+"261210p8": {
+"first_seen": "2026-12-10T08:27:05.291970+00:00",
+"more": [
+{
+"name": "Unite.AI",
+"url": "https://www.unite.ai/anthropic-finds-data-filtering-reduces-rare-model-misalignment/"
+}
+],
+"original": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+"outlet": "Anthropic",
+"updated": "2026-12-10T08:27:05.291970+00:00"
 }
 }
