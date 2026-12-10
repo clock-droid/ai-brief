@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T23:28+09:00",
+ "generated_at": "2026-12-11T02:28+09:00",
  "groups": {
   "valuation": "밸류에이션",
   "index": "지수",
@@ -76,7 +76,7 @@
    "label": "S&P 500 고점 대비",
    "unit": "%",
    "value": -7.2,
-   "asof": "2026-12-08",
+   "asof": "2026-12-09",
    "refs": [
     {
      "label": "코로나 폭락",
@@ -95,7 +95,7 @@
    ],
    "extra": {
     "level_label": "S&P 500",
-    "level": 7257.08,
+    "level": 7258.07,
     "high": 7818.93,
     "high_date": "2026-10-06",
     "history_from": "2016-12-12"
@@ -161,8 +161,8 @@
    "group": "risk",
    "label": "VIX (변동성 지수)",
    "unit": "pt",
-   "value": 21.8,
-   "asof": "2026-12-08",
+   "value": 20.7,
+   "asof": "2026-12-09",
    "refs": [
     {
      "label": "1990년 이후 평균",
@@ -378,11 +378,5 @@
    "digits": 2
   }
  ],
- "failures": [
-  {
-   "key": "cape",
-   "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>",
-   "kept_previous_asof": "2026-12"
-  }
- ]
+ "failures": []
 }
