@@ -1,1135 +1,4 @@
 {
-"261207p17": {
-"first_seen": "2026-12-07T11:27:58.770365+00:00",
-"more": [],
-"original": "https://www.ft.com/content/57d4a85d-7438-4264-bef8-76f1f81ae5e5",
-"outlet": "Financial Times",
-"updated": "2026-12-07T23:26:53.535086+00:00"
-},
-"261207p18": {
-"first_seen": "2026-12-07T11:27:58.770365+00:00",
-"more": [
-{
-"name": "RuntimeWire",
-"url": "https://runtimewire.com/article/bloomberg-cuts-neocloud-spending-forecast-by-40-to-754-8b-through-2030"
-},
-{
-"name": "DatacenterDynamics",
-"url": "https://www.datacenterdynamics.com/en/news/bloomberg-intelligence-revises-neocloud-spending-forecasts-down-by-40/"
-},
-{
-"name": "Seeking Alpha",
-"url": "https://seekingalpha.com/news/4679889-neoclouds-to-spend-40-less-than-previously-forecast-through-2030-bloomberg"
-},
-{
-"name": "Yahoo Finance",
-"url": "https://finance.yahoo.com/markets/article/coreweave-nebius-and-iren-stocks-sink-as-analyst-cuts-neocloud-spending-forecast-155017936.html"
-},
-{
-"name": "TelecomTV",
-"url": "https://www.telecomtv.com/content/the-great-telco-debate/debate-three-telcos-and-neoclouds-better-together-56775/"
-},
-{
-"name": "RespawnFirst",
-"url": "https://respawnfirst.com/gpu-supply-is-finally-returns-to-balanced-but-consumer-graphics-card-prices-still-wont-return-to-normal-right-away/"
-},
-{
-"name": "Dow Jones Newswires",
-"url": "https://www.morningstar.com/news/marketwatch/2026120785/two-reasons-coreweave-and-other-neocloud-stocks-are-falling-on-monday"
-},
-{
-"name": "24/7 Wall St.",
-"url": "https://finance.yahoo.com/technology/ai/articles/nearly-every-enabling-condition-since-200303327.html"
-},
-{
-"name": "The Deep View",
-"url": "https://www.thedeepview.com/articles/the-ai-boom-is-running-into-economic-reality"
-}
-],
-"original": "https://www.bloomberg.com/news/articles/2026-12-07/ai-computing-neoclouds-set-to-spend-40-less-on-data-center-woes?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjY1NzkxNSwiZXhwIjoxNzk3MjYyNzE1LCJhcnRpY2xlSWQiOiJUUEpGVFpUOTZPU0gwMCIsImJjb25uZWN0SWQiOiI4N0Q1OTE1OEExOTY0MjhEOEYzQUVDNzcxRTQ2QkI4MSJ9.cCxwFFnyV54gQId8lMWzJVRo22dF5m4n3Vehum1wVVA",
-"outlet": "Bloomberg",
-"updated": "2026-12-08T02:27:34.469598+00:00"
-},
-"261207p19": {
-"first_seen": "2026-12-07T11:27:58.770365+00:00",
-"more": [
-{
-"name": "Techstrong.ai",
-"url": "https://techstrong.ai/articles/federal-officials-defend-nvidia-despite-bipartisan-scrutiny-over-chinese-ai-chip-smuggling/"
-},
-{
-"name": "Semafor",
-"url": "https://www.semafor.com/article/12/07/2026/us-scrutiny-of-nvidias-china-ties-is-reshaping-the-chip-trade"
-}
-],
-"original": "https://www.wsj.com/tech/ai/nvidia-should-not-be-too-big-to-fail-d8e8faea?st=QvREC2&reflink=desktopwebshare_permalink",
-"outlet": "Wall Street Journal",
-"updated": "2026-12-07T14:27:40.728685+00:00"
-},
-"261207p20": {
-"first_seen": "2026-12-07T11:27:58.770365+00:00",
-"more": [],
-"original": "https://www.ft.com/content/f2fb16c9-1f39-48ca-966e-923d6db479e1",
-"outlet": "Financial Times",
-"updated": "2026-12-08T05:27:03.933264+00:00"
-},
-"261207p21": {
-"first_seen": "2026-12-07T11:27:58.770365+00:00",
-"more": [
-{
-"name": "Tech Times",
-"url": "https://www.techtimes.com/articles/332275/20261207/nvidia-10-q-delay-quarterly-report-late-company-withdraws-reliance-pwc-controls-report.htm"
-},
-{
-"name": "CoinGape",
-"url": "https://coingape.com/nvidia-faces-q3-filing-deadline-ahead-of-jensen-huangs-classified/"
-},
-{
-"name": "Memeburn",
-"url": "https://memeburn.com/jensen-huang-testimony-nvidia/"
-},
-{
-"name": "Taipei Times",
-"url": "https://www.taipeitimes.com/News/biz/archives/2026/12/07/2003868992"
-},
-{
-"name": "Financial Times",
-"url": "https://www.ft.com/content/557f53e8-f2d7-4595-9525-d7c12f1b2d63"
-},
-{
-"name": "Semafor",
-"url": "https://www.semafor.com/article/12/07/2026/congress-is-now-nvidias-biggest-threat"
-},
-{
-"name": "ZeroHedge News",
-"url": "https://www.zerohedge.com/markets/nvidia-may-have-revise-historical-financial-statements-over-megaspeed-dealings-wsj-writes"
-},
-{
-"name": "Forbes",
-"url": "https://www.forbes.com/sites/zacharyfolk/2026/12/07/jensen-huang-loses-another-7-billion-drops-behind-bill-gates-bernard-arnault-in-forbes-rankings/"
-},
-{
-"name": "The Motley Fool",
-"url": "https://www.fool.com/investing/2026/12/07/what-is-going-on-with-nvidia-stock/"
-},
-{
-"name": "Wall Street Journal",
-"url": "https://www.wsj.com/tech/ai/nvidia-should-not-be-too-big-to-fail-d8e8faea?st=QvREC2&reflink=desktopwebshare_permalink"
-}
-],
-"original": "https://www.wsj.com/business/why-jensen-huangs-affair-is-now-an-accounting-nightmare-for-nvidia-4d1b3e27?st=3Tng9t&reflink=article_copyURL_share",
-"outlet": "Wall Street Journal",
-"updated": "2026-12-07T23:26:53.535086+00:00"
-},
-"261207p22": {
-"first_seen": "2026-12-07T11:27:58.770365+00:00",
-"more": [
-{
-"name": "Seoul Economic Daily",
-"url": "https://en.sedaily.com/world/2026/12/07/us-china-ai-gap-set-to-widen-again-on-nvidia-export-curbs"
-},
-{
-"name": "Tech in Asia",
-"url": "https://www.techinasia.com/huawei-seas-bargaining-chip"
-},
-{
-"name": "RuntimeWire",
-"url": "https://runtimewire.com/article/us-chip-curbs-will-widen-the-ai-gap-with-china-in-2027-bloomberg-intelligence"
-}
-],
-"original": "https://www.bloomberg.com/news/articles/2026-12-06/china-ai-gap-with-us-likely-to-widen-on-new-chip-curbs-bi-says",
-"outlet": "Bloomberg",
-"updated": "2026-12-07T14:27:40.728685+00:00"
-},
-"261207p23": {
-"first_seen": "2026-12-07T11:27:58.770365+00:00",
-"more": [
-{
-"name": "Fast Company",
-"url": "https://www.fastcompany.com/91653214/ai-is-helping-healthcare-strengthen-the-relationship-between-patients-and-care-teams"
-},
-{
-"name": "Truthout",
-"url": "https://truthout.org/articles/bronx-hospital-laid-off-12-nurses-to-replace-them-with-outsourced-ai-program/"
-}
-],
-"original": "https://www.ft.com/content/bbf248ce-bf89-4242-b67f-9ff09f9eb90a",
-"outlet": "Financial Times",
-"updated": "2026-12-08T02:27:34.469598+00:00"
-},
-"261207p24": {
-"first_seen": "2026-12-07T11:27:58.770365+00:00",
-"more": [],
-"original": "https://www.ft.com/content/629c6fa6-1a4b-4bce-a7bd-680f0094156a",
-"outlet": "Financial Times",
-"updated": "2026-12-08T02:27:34.469598+00:00"
-},
-"261207p25": {
-"first_seen": "2026-12-07T11:27:58.770365+00:00",
-"more": [
-{
-"name": "CNBC",
-"url": "https://www.cnbc.com/2026/12/07/blue-origin-funding-round-valuation.html"
-},
-{
-"name": "The Information",
-"url": "https://www.theinformation.com/briefings/blue-origin-closes-10-billion-funding-round-140-billion-valuation"
-},
-{
-"name": "Reuters",
-"url": "https://www.reuters.com/world/blue-origin-says-first-outside-fundraising-tops-10-billion-140-billion-valuation-2026-12-07/"
-},
-{
-"name": "Bloomberg",
-"url": "https://www.bloomberg.com/news/articles/2026-12-07/blue-origin-raises-more-than-10-billion-in-series-a-funding"
-},
-{
-"name": "Blue Origin",
-"url": "https://www.blueorigin.com/news/blue-origin-raises-more-than-10-billion-in-series-a"
-},
-{
-"name": "The Rundown AI",
-"url": "https://www.therundown.ai/news/amazon-blue-origin-120-launches-starlink"
-},
-{
-"name": "Motley Fool",
-"url": "https://www.fool.com/investing/2026/12/06/ula-and-blue-origin-grounded-can-europe-save-amazon-leo-satellite-plans/"
-},
-{
-"name": "Business Insider",
-"url": "https://www.businessinsider.com/jeff-bezos-blue-origin-raises-10-billion-elon-musk-spacex-2026-12"
-},
-{
-"name": "Silicon Republic",
-"url": "https://www.siliconrepublic.com/business/openai-nvidia-back-blue-origins-10bn-raise-at-140bn-valuation"
-},
-{
-"name": "Implicator.ai",
-"url": "https://www.implicator.ai/blue-origin-raised-10b-amazon-coatue-accel-openai-nvidia/"
-},
-{
-"name": "RuntimeWire",
-"url": "https://runtimewire.com/article/blue-origin-raises-10b-at-140b-after-26-years-of-bezos-paying-alone"
-},
-{
-"name": "The Independent",
-"url": "https://www.the-independent.com/space/blue-origin-jeff-bezos-funding-nvidia-openai-b3097964.html"
-},
-{
-"name": "GeekWire",
-"url": "https://www.geekwire.com/2026/blue-origin-raises-10b-in-its-first-outside-funding-round-with-amazon-among-the-investors/"
-},
-{
-"name": "MarketWatch",
-"url": "https://www.marketwatch.com/story/blue-origin-pulls-in-over-10-billion-from-nvidia-openai-and-others-in-bid-to-challenge-spacex-dcf6285b"
-},
-{
-"name": "Proactive",
-"url": "https://www.proactiveinvestors.com/companies/news/1103079/jeff-bezos-blue-origin-raises-more-than-10bn-in-first-external-funding-round-1103079.html"
-},
-{
-"name": "Barron's Online",
-"url": "https://www.barrons.com/articles/nvidia-amazon-openai-ai-blue-origin-stock-e2b0a1ba"
-},
-{
-"name": "Yahoo Finance",
-"url": "https://finance.yahoo.com/technology/article/blue-origin-raises-10b-at-valuation-north-of-140b-in-first-outside-funding-round-170146341.html"
-},
-{
-"name": "Inc",
-"url": "https://www.inc.com/kit-eaton/elon-musk-is-preparing-to-launch-spacexs-enormous-starship-rocket-from-a-new-u-s-state/91448133"
-},
-{
-"name": "TechCrunch",
-"url": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/"
-},
-{
-"name": "Billionaires.Africa",
-"url": "https://www.billionaires.africa/2026/12/07/american-billionaire-jeff-bezos-raises-over-10-billion-for-blue-origin-at-140-billion-valuation/"
-},
-{
-"name": "WOWTALE",
-"url": "https://en.wowtale.net/2026/12/08/236316/"
-},
-{
-"name": "Los Angeles Times",
-"url": "https://www.latimes.com/business/story/2026-12-07/jeff-bezos-blue-origin-raises-more-than-10-billion-at-valuation-above-140-billion"
-},
-{
-"name": "Axios",
-"url": "https://www.axios.com/pro/all-deals/2026/12/07/blue-origin-fundraise"
-},
-{
-"name": "Coinpaper",
-"url": "https://coinpaper.com/40050/nvidia-and-open-ai-back-jeff-bezos-140-billion-space-x-rival"
-},
-{
-"name": "SatNews",
-"url": "https://satnews.com/2026/12/07/blue-origin-raises-over-10-billion-at-140-billion-valuation/"
-},
-{
-"name": "SiliconANGLE",
-"url": "https://siliconangle.com/2026/12/07/jeff-bezos-blue-origin-raises-10b-in-first-outside-funding-round/"
-},
-{
-"name": "The Tech Portal",
-"url": "https://thetechportal.com/2026/12/08/nvidia-openai-and-amazon-back-bezos-blue-origin-in-10bn-round/"
-},
-{
-"name": "The Daily Upside",
-"url": "https://www.thedailyupside.com/industries/industrials/blue-origin-monday-new-order-in-space-as-bezos-firm-valued-at-140-billion/"
-},
-{
-"name": "Coatue",
-"url": "https://www.coatue.com/blog/perspective/our-partnership-with-blue-origin"
-}
-],
-"original": "https://www.ft.com/content/5cc089ff-ccc6-4e43-ad3d-cf637b1c13a3",
-"outlet": "Financial Times",
-"updated": "2026-12-08T08:27:15.006446+00:00"
-},
-"261207p26": {
-"first_seen": "2026-12-07T11:27:58.770365+00:00",
-"more": [
-{
-"name": "Gizchina",
-"url": "https://www.gizchina.com/gaming/gta-6-gets-an-unofficial-two-player-co-op-mod-on-ps5"
-},
-{
-"name": "Eurogamer.net",
-"url": "https://www.eurogamer.net/playstation-5-refurbished-pre-orders-sony-direct-store"
-},
-{
-"name": "TechRadar",
-"url": "https://www.techradar.com/live/news/ps5-stock-live-2026-dec-07"
-},
-{
-"name": "The Verge",
-"url": "https://www.theverge.com/games/1048488/playstation-5-restock-where-to-buy"
-},
-{
-"name": "iPhone in Canada",
-"url": "https://www.iphoneincanada.ca/2026/12/07/gta-6-is-emptying-ps5-shelves-and-pushing-pro-resale-prices-to-1600/"
-},
-{
-"name": "Push Square",
-"url": "https://www.pushsquare.com/news/2026/12/after-gta-6-ananta-reveals-enormous-open-world-in-8-minutes-of-ps5-gameplay"
-},
-{
-"name": "TechSpot",
-"url": "https://www.techspot.com/news/114826-ps5-shortage-bad-sony-taking-pre-orders-refurbished.html"
-},
-{
-"name": "The Verge",
-"url": "https://www.theverge.com/gadgets/1049862/sony-playstation-5-refurbished-preorders"
-}
-],
-"original": "https://www.nytimes.com/2026/12/05/business/ps5-gta-6-sony-buyers.html?unlocked_article_code=1.V1E.HfG1.ZsKWR00_Y3UO&smid=url-share",
-"outlet": "New York Times",
-"updated": "2026-12-08T08:27:15.006446+00:00"
-},
-"261207p27": {
-"first_seen": "2026-12-07T11:27:58.770365+00:00",
-"more": [
-{
-"name": "Koç Holding",
-"url": "https://www.prnewswire.com/news-releases/koc-holding-signs-agreement-to-acquire-a-majority-stake-in-guntner-group-302959015.html"
-},
-{
-"name": "Türkiye Today",
-"url": "https://www.turkiyetoday.com/business/turkiyes-koc-signs-17b-deal-to-acquire-germanys-guntner-in-record-overseas-deal-3233983"
-},
-{
-"name": "Unite.AI",
-"url": "https://www.unite.ai/koc-holding-signs-guntner-deal-to-expand-into-ai-data-center-cooling/"
-},
-{
-"name": "DatacenterDynamics",
-"url": "https://www.datacenterdynamics.com/en/news/ko%C3%A7-to-acquire-majority-stake-in-data-center-cooling-company-g%C3%BCntner/"
-}
-],
-"original": "https://www.bloomberg.com/news/articles/2026-12-07/koc-to-acquire-guntner-in-1-8-billion-data-center-cooling-bet",
-"outlet": "Bloomberg",
-"updated": "2026-12-08T02:27:34.469598+00:00"
-},
-"261207p28": {
-"first_seen": "2026-12-07T14:27:40.728685+00:00",
-"more": [
-{
-"name": "Digital Trends",
-"url": "https://www.digitaltrends.com/computing/ai-toys-keep-dodging-ebay-and-amazon-bans-and-google-shopping-may-still-stock-them/"
-},
-{
-"name": "RuntimeWire",
-"url": "https://runtimewire.com/article/ai-toys-are-still-for-sale-while-state-bans-wait-until-2027"
-}
-],
-"original": "https://www.nytimes.com/2026/12/06/technology/toys-ai-amazon-ebay.html",
-"outlet": "New York Times",
-"updated": "2026-12-08T02:27:34.469598+00:00"
-},
-"261207p29": {
-"first_seen": "2026-12-07T14:27:40.728685+00:00",
-"more": [],
-"original": "https://www.ft.com/content/ebdc6568-daed-4529-a297-d5a9938970ab",
-"outlet": "Financial Times",
-"updated": "2026-12-08T05:27:03.933264+00:00"
-},
-"261207p30": {
-"first_seen": "2026-12-07T14:27:40.728685+00:00",
-"more": [
-{
-"name": "FinSMEs",
-"url": "https://www.finsmes.com/2026/12/datologyai-raises-100m-in-series-b-funding.html"
-},
-{
-"name": "Pulse 2.0",
-"url": "https://pulse2.com/datologyai-raises-100-million-in-series-b-funding-at-a-1-billion-valuation/"
-},
-{
-"name": "RuntimeWire",
-"url": "https://runtimewire.com/article/datologyai-raises-100m-1b-valuation-ai-data-curation"
-},
-{
-"name": "Unite.AI",
-"url": "https://www.unite.ai/datologyai-raises-100m-series-b-at-1b-valuation-to-fund-ai-expansion/"
-},
-{
-"name": "Ventureburn",
-"url": "https://ventureburn.com/datology-raises-100-million-businesses-own-ai-data/"
-},
-{
-"name": "PYMNTS.com",
-"url": "https://www.pymnts.com/news/investment-tracker/2026/datologyai-raises-100-million-to-build-enterprise-ai-models/"
-},
-{
-"name": "DatologyAI",
-"url": "https://www.prnewswire.com/news-releases/datologyai-raises-100m-series-b-at-a-1b-valuation-to-help-every-business-build-and-own-intelligence-powered-by-its-own-data-302958381.html"
-},
-{
-"name": "WOWTALE",
-"url": "https://en.wowtale.net/2026/12/08/236322/"
-},
-{
-"name": "Datology AI",
-"url": "https://www.datologyai.com/blog/announcing-our-series-b-to-enable-every-enterprise-to-build-frontier-level-ai-from-its-own-data"
-},
-{
-"name": "SiliconANGLE",
-"url": "https://siliconangle.com/2026/12/07/datologyai-raises-100m-at-1b-valuation-to-help-enterprises-train-their-own-ai-models/"
-},
-{
-"name": "The SaaS News",
-"url": "https://www.thesaasnews.com/news/datologyai-raises-100m-series-b/"
-}
-],
-"original": "https://www.reuters.com/technology/ai-data-startup-datology-raises-100-million-1-billion-valuation-2026-12-07/",
-"outlet": "Reuters",
-"updated": "2026-12-08T08:27:15.006446+00:00"
-},
-"261207p31": {
-"first_seen": "2026-12-07T14:27:40.728685+00:00",
-"more": [
-{
-"name": "CNBC",
-"url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html"
-},
-{
-"name": "Financial Times",
-"url": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2?accessToken=zwAAAaJQlVrXkc8o4wGGsw1DttO7B8A2Ebo5sg.MEUCICqXbyMULFDplwIomBbH8orO1GuOi_W0qHgs1Ok-n4guAiEA7I36anDHB27TZxWbcvL3JPPpnK-BFjgn7_rN_6xlmxY&sharetype=gift&token=0cba3648-476f-4eb3-b263-2b0f40a919a4"
-},
-{
-"name": "US SEC",
-"url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm"
-},
-{
-"name": "Ars Technica",
-"url": "https://arstechnica.com/space/2026/12/spacex-and-tesla-abandon-merger-cant-agree-on-how-much-tesla-is-worth/"
-},
-{
-"name": "Wall Street Journal",
-"url": "https://www.wsj.com/business/spacex-tesla-stop-merger-talks-d258a995?st=GDVPmz"
-},
-{
-"name": "Axios",
-"url": "https://www.axios.com/2026/12/07/tesla-spacex-musk-merger"
-},
-{
-"name": "The Information",
-"url": "https://www.theinformation.com/briefings/spacex-tesla-call-merger-talks"
-},
-{
-"name": "The Verge",
-"url": "https://www.theverge.com/transportation/1051133/tesla-and-spacex-give-up-on-their-mega-merger"
-},
-{
-"name": "CoinDesk",
-"url": "https://www.coindesk.com/markets/2026/12/07/tesla-ends-spacex-merger-talks-after-failing-to-agree-on-valuation-hyperliquid-tsla-perp-drops-9"
-},
-{
-"name": "Semafor",
-"url": "https://www.semafor.com/article/12/07/2026/tesla-spacex-merger-collapses"
-},
-{
-"name": "Forbes",
-"url": "https://www.forbes.com/sites/siladityaray/2026/12/07/elon-musks-tesla-and-spacex-terminate-merger-talks-after-failing-to-agree-on-valuation/"
-},
-{
-"name": "New York Post",
-"url": "https://nypost.com/2026/12/07/business/tesla-and-spacex-scrap-merger-talks/"
-},
-{
-"name": "Yahoo Finance",
-"url": "https://finance.yahoo.com/technology/article/winners-and-losers-of-the-failed-tesla-spacex-merger-133447771.html"
-},
-{
-"name": "New York Times",
-"url": "https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html"
-},
-{
-"name": "CNN",
-"url": "http://www.cnn.com/2026/12/07/business/tesla-and-spacex-merger"
-},
-{
-"name": "Nairametrics",
-"url": "https://nairametrics.com/2026/12/07/billionaire-elon-musks-tesla-spacex-end-merger-talks-over-valuation-disagreement/"
-},
-{
-"name": "Newser",
-"url": "https://www.newser.com/story/401204/tesla-spacex-call-off-talks-in-surprise-move.html"
-},
-{
-"name": "Reuters",
-"url": "https://asia.nikkei.com/business/aerospace-defense-industries/tesla-spacex-call-off-merger-talks-over-valuation-deadlock"
-},
-{
-"name": "Coinpedia Fintech News",
-"url": "https://coinpedia.org/crypto-live-news/tesla-and-spacex-end-merger-talks-over-valuation-disagreement/"
-},
-{
-"name": "ZeroHedge News",
-"url": "https://www.zerohedge.com/markets/unable-reach-agreement-tesla-terminates-spacex-mega-merger-talks-over-valuation"
-},
-{
-"name": "abc7NY",
-"url": "https://abc7ny.com/story/spacex-tesla-end-merger-discussions-says-sec-filing/20127810/"
-},
-{
-"name": "Forbes Middle East",
-"url": "https://www.forbesmiddleeast.com/innovation/artificial-intelligence-machine-learning/elon-musks-tesla-and-spacex-terminate-merger-talks-after-failing-to-agree-on-valuation"
-},
-{
-"name": "CBS News",
-"url": "https://finance.yahoo.com/markets/stocks/articles/tesla-spacex-call-off-merger-122633674.html"
-},
-{
-"name": "Fox Business",
-"url": "https://www.foxbusiness.com/markets/tesla-spacex-end-talks-combine-companies-over-core-disagreement"
-},
-{
-"name": "TechCrunch",
-"url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/"
-},
-{
-"name": "The Verge",
-"url": "https://www.theverge.com/transportation/1051196/tesla-spacex-merger-ends-elon-musk-conflict"
-},
-{
-"name": "Axios",
-"url": "https://www.axios.com/2026/12/07/spacex-tesla-merger"
-},
-{
-"name": "Reuters",
-"url": "https://www.reuters.com/business/media-telecom/tesla-spacex-end-merger-talks-2026-12-07/"
-},
-{
-"name": "Morningstar",
-"url": "https://www.morningstar.com/stocks/tesla-spacex-merger-talks-end-companies-unable-agree-valuation"
-},
-{
-"name": "Futurism",
-"url": "https://futurism.com/advanced-transport/spacex-tesla-merger-fall-apart"
-},
-{
-"name": "CBS News",
-"url": "https://www.cbsnews.com/sanfrancisco/news/tesla-spacex-call-off-merger-discussions/"
-},
-{
-"name": "The Daily Caller",
-"url": "https://dailycaller.com/2026/12/07/eelon-musk-monopoly-cant-come-to-fruition-for-now-spacex-tesla-xai"
-},
-{
-"name": "TheTruthAboutCars",
-"url": "https://www.thetruthaboutcars.com/cars/news-blog/spacex-tesla-merger-collapses-over-valuation-dispute-45137350"
-},
-{
-"name": "CleanTechnica",
-"url": "https://cleantechnica.com/2026/12/07/tesla-spacex-merger-sec-filing-final-maybe/"
-},
-{
-"name": "The Daily Wire",
-"url": "https://www.dailywire.com/news/spacex-and-tesla-call-off-the-largest-merger-ever"
-},
-{
-"name": "The Crypto Basic",
-"url": "https://thecryptobasic.com/2026/12/07/tesla-stock-falls-nearly-9-as-spacex-merger-talks-end-ahead-of-ev-makers-stake-lockup-expiry/"
-},
-{
-"name": "Reality Tea",
-"url": "https://www.realitytea.com/2026/12/07/elon-musk-tesla-spacex-5-trillion-merger-falls-apart/"
-},
-{
-"name": "The Coin Republic",
-"url": "https://www.thecoinrepublic.com/2026/12/07/spcx-stock-price-rises-as-spacex-tesla-merger-talk-ends-heres-all/"
-},
-{
-"name": "TESLARATI",
-"url": "https://www.teslarati.com/tesla-spacex-tsla-spcx-call-off-merger-talks-officially/"
-},
-{
-"name": "Washington Examiner",
-"url": "https://www.washingtonexaminer.com/news/business/4824681/tesla-spacex-halt-talks-biggest-merger-corporate-history/"
-},
-{
-"name": "New York Times",
-"url": "https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html?unlocked_article_code=1.WFE.xZ8W.z58h1e38kT60"
-},
-{
-"name": "Capital Brief",
-"url": "https://www.capitalbrief.com/newsletter/tesla-spacex-end-talks-on-mega-merger-7eb626c1-c347-44b6-adf7-36d06b8cd52f/"
-},
-{
-"name": "Techstrong IT",
-"url": "https://techstrong.it/ai/tesla-spacex-call-off-merger-talks-over-valuation-impasse/"
-},
-{
-"name": "Daring Fireball",
-"url": "https://daringfireball.net/linked/2026/12/07/tesla-spacex-called-off"
-},
-{
-"name": "Seeking Alpha",
-"url": "https://seekingalpha.com/article/4975496-merger-or-not-tesla-is-misunderstood"
-},
-{
-"name": "The American Bazaar",
-"url": "https://americanbazaaronline.com/2026/12/07/spacex-and-tesla-end-merger-talks-over-valuation-dispute-494006/"
-},
-{
-"name": "Digital Trends",
-"url": "https://www.digitaltrends.com/cars/tesla-and-spacex-end-merger-talks-after-failing-to-agree-on-terms-leaving-musks-empire-separate/"
-},
-{
-"name": "Washington Post",
-"url": "https://www.washingtonpost.com/business/2026/12/07/tesla-spacex-end-merger-talks-after-failing-agree-valuation-terms/"
-},
-{
-"name": "SiliconANGLE",
-"url": "https://siliconangle.com/2026/12/07/spacex-tesla-end-merger-talks-after-price-disagreements/"
-},
-{
-"name": "Yahoo Finance",
-"url": "https://finance.yahoo.com/markets/article/tesla-stock-sees-record-176b-wipeout-as-spacex-merger-talks-collapse-213853748.html"
-},
-{
-"name": "SatNews",
-"url": "https://satnews.com/2026/12/07/spacex-and-tesla-end-merger-talks-after-valuation-disagreement/"
-},
-{
-"name": "InsideEVs",
-"url": "https://insideevs.com/news/817998/tesla-spacex-merger-dead-sec/"
-},
-{
-"name": "Times of India",
-"url": "https://timesofindia.indiatimes.com/business/international-business/spacex-tesla-call-off-merger-talks-after-valuation-clash/articleshow/136545250.cms"
-},
-{
-"name": "One America News Network",
-"url": "https://www.oann.com/newsroom/spacex-and-tesla-call-off-merger-talks-over-valuation-dispute/"
-},
-{
-"name": "Pulse 2.0",
-"url": "https://pulse2.com/tesla-and-spacex-end-merger-talks-after-failing-to-agree-on-valuation-and-other-terms/"
-},
-{
-"name": "Fast Company",
-"url": "https://www.fastcompany.com/91654253/tesla-stock-falls-spacex-merger-called-off-what-happened"
-},
-{
-"name": "Automotive World",
-"url": "https://www.automotiveworld.com/analysis/tesla-spacex-merger-talks-cancelled-over-valuation-issues/"
-},
-{
-"name": "Capital Brief",
-"url": "https://www.capitalbrief.com/article/even-elon-musks-compliant-boards-couldnt-agree-on-musk-inc-b67b6311-b9f2-46cd-8ec7-d55e87d6d611/"
-},
-{
-"name": "New York Times",
-"url": "https://www.nytimes.com/2026/12/08/opinion/musk-tesla-spacex-merger.html"
-},
-{
-"name": "American Greatness",
-"url": "https://amgreatness.com/2026/12/08/tesla-and-spacex-call-off-trillion-dollar-merger-after-valuation-standoff/"
-},
-{
-"name": "Tech in Asia",
-"url": "https://www.techinasia.com/news/tesla-spacex-merger-talks-valuation-differences"
-},
-{
-"name": "Business Insider",
-"url": "https://www.businessinsider.com/tesla-spacex-merger-talks-fail-elon-musk-share-price-2026-12"
-}
-],
-"original": "https://www.bloomberg.com/news/articles/2026-12-07/tesla-ends-talks-to-combine-with-spacex-unable-to-agree-terms",
-"outlet": "Bloomberg",
-"updated": "2026-12-08T14:27:05.554193+00:00"
-},
-"261207p32": {
-"first_seen": "2026-12-07T14:27:40.728685+00:00",
-"more": [
-{
-"name": "MediaNews4U",
-"url": "https://www.medianews4u.com/wpp-media-upgrades-2026-global-ad-growth-forecast-to-11-from-june-estimate-of-8-9/"
-},
-{
-"name": "Storyboard18",
-"url": "https://www.storyboard18.com/advertising/global-ad-growth-forecast-raised-to-11-in-2026-india-market-set-to-expand-11-1-wpp-media-ws-lo-116223.htm"
-},
-{
-"name": "Communicate Online",
-"url": "https://communicateonline.me/insights/global-advertising-growth-to-hit-11-in-2026-as-ai-social-media-fuel-spending-report/"
-},
-{
-"name": "AdExchanger",
-"url": "https://www.adexchanger.com/agencies/wpp-strap-in-for-radical-uncertainty-and-a-decline-in-ad-revenue-growth/"
-},
-{
-"name": "The Media Leader UK",
-"url": "https://uk.themedialeader.com/social-video-to-overtake-tv-amid-radical-uncertainty-in-global-ad-market/"
-},
-{
-"name": "Marketing Dive",
-"url": "https://www.marketingdive.com/news/ad-growth-for-2026-gets-an-upgrade-but-resilience-will-be-tested/876558/"
-},
-{
-"name": "The Neuron",
-"url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-8-2026/"
-}
-],
-"original": "https://www.wsj.com/cmo-today/ai-helps-spur-ad-growth-to-higher-than-expected-11-in-2026-new-forecast-says-293f3998?st=HLT5qp&reflink=desktopwebshare_permalink",
-"outlet": "Wall Street Journal",
-"updated": "2026-12-08T02:27:34.469598+00:00"
-},
-"261207p33": {
-"first_seen": "2026-12-07T14:27:40.728685+00:00",
-"more": [
-{
-"name": "DigiTimes",
-"url": "https://www.digitimes.com/news/a20261207VL204.html"
-}
-],
-"original": "https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html?unlocked_article_code=1.WFE.6aXr.DdMidT3O2bVm&smid=url-share",
-"outlet": "New York Times",
-"updated": "2026-12-08T05:27:03.933264+00:00"
-},
-"261207p34": {
-"first_seen": "2026-12-07T14:27:40.728685+00:00",
-"more": [
-{
-"name": "RuntimeWire",
-"url": "https://runtimewire.com/article/higgsfield-nears-15-billion-valuation-series-b-extension"
-},
-{
-"name": "RuntimeWire",
-"url": "https://runtimewire.com/article/higgsfield-happy-wan-45-second-video-edit-extend"
-}
-],
-"original": "https://www.bloomberg.com/news/articles/2026-12-07/ai-video-startup-higgsfield-nears-15-billion-valuation",
-"outlet": "Bloomberg",
-"updated": "2026-12-08T05:27:03.933264+00:00"
-},
-"261207p35": {
-"first_seen": "2026-12-07T14:27:40.728685+00:00",
-"more": [
-{
-"name": "The Information",
-"url": "https://www.theinformation.com/briefings/ny-times-co-buy-letterboxd-film-site-330-million"
-},
-{
-"name": "The Verge",
-"url": "https://www.theverge.com/entertainment/1051175/new-york-times-letterboxd-acquisition"
-},
-{
-"name": "Business Wire",
-"url": "https://www.businesswire.com/news/home/20261207043687/en/The-New-York-Times-Company-to-Acquire-Letterboxd"
-},
-{
-"name": "Reuters",
-"url": "https://www.reuters.com/world/asia-pacific/new-york-times-buy-film-community-platform-letterboxd-330-million-2026-12-07/"
-},
-{
-"name": "Marin Independent Journal",
-"url": "https://www.marinij.com/2026/12/07/new-york-times-letterboxd/"
-},
-{
-"name": "IndieWire",
-"url": "https://www.indiewire.com/news/breaking-news/letterboxd-free-to-use-standalone-platform-new-york-times-1235233654/"
-},
-{
-"name": "Deadline",
-"url": "https://deadline.com/2026/12/new-york-times-to-acquire-letterboxd-in-cash-deal-1237242463/"
-},
-{
-"name": "TheWrap",
-"url": "https://www.thewrap.com/media-platforms/journalism/new-york-times-letterboxd-acquisition-330-million/"
-},
-{
-"name": "Letterboxd",
-"url": "https://letterboxd.com/journal/further-adventures/"
-},
-{
-"name": "The Hollywood Reporter",
-"url": "https://www.hollywoodreporter.com/business/business-news/letterboxd-bought-by-new-york-times-for-330-million-1236770598/"
-},
-{
-"name": "Mercury News",
-"url": "https://www.mercurynews.com/2026/12/07/new-york-times-letterboxd/"
-},
-{
-"name": "TechCrunch",
-"url": "https://techcrunch.com/2026/12/07/the-new-york-times-is-acquiring-letterboxd-for-330m/"
-},
-{
-"name": "Aftermath",
-"url": "https://aftermath.site/new-york-times-letterboxd/"
-},
-{
-"name": "CNET",
-"url": "https://www.cnet.com/news/social-media/the-new-york-times-acquiring-letterboxd-film-app/"
-},
-{
-"name": "E! Online",
-"url": "https://www.eonline.com/news/1438662/nyt-buys-letterboxd-for-s330-million-what-movie-fans-should-know"
-},
-{
-"name": "Associated Press",
-"url": "https://apnews.com/article/letterboxd-ny-times-wordle-wirecutter-2e39573561269aaf9b0bc0f4a25d74a1"
-},
-{
-"name": "The Guardian",
-"url": "https://www.theguardian.com/media/2026/dec/07/letterboxd-new-york-times-acquisition"
-},
-{
-"name": "Reuters",
-"url": "https://www.nbcnews.com/business/media/new-york-company-acquire-letterboxd-rcna613269"
-},
-{
-"name": "Washington Examiner",
-"url": "https://www.washingtonexaminer.com/news/business/4824671/new-york-times-acquires-letterboxd-film-app/"
-},
-{
-"name": "Proactive",
-"url": "https://www.proactiveinvestors.com/companies/news/1103073/new-york-times-to-buy-film-fan-platform-letterboxd-for-330-million-1103073.html"
-},
-{
-"name": "Forbes",
-"url": "https://www.forbes.com/sites/conormurray/2026/12/07/new-york-times-buying-letterboxd-in-deal-worth-330-million/"
-},
-{
-"name": "Wall Street Journal",
-"url": "https://www.wsj.com/business/media/new-york-times-signs-330-million-deal-to-buy-letterboxd-8cf5fce7"
-},
-{
-"name": "Polygon.com",
-"url": "https://www.polygon.com/new-york-times-buys-letterboxd-movie-platform/"
-},
-{
-"name": "CNBC",
-"url": "https://www.cnbc.com/2026/12/07/new-york-times-letterboxd-acquisition.html"
-},
-{
-"name": "Bloomberg",
-"url": "https://www.bloomberg.com/news/articles/2026-12-07/new-york-times-to-buy-film-site-letterboxd-for-330-million"
-},
-{
-"name": "RuntimeWire",
-"url": "https://runtimewire.com/article/new-york-times-buys-letterboxd-for-330m-to-add-film-to-its-lifestyle-portfolio"
-},
-{
-"name": "The New York Times Company",
-"url": "https://www.nytco.com/press/letterboxd/"
-},
-{
-"name": "BetaKit",
-"url": "https://betakit.com/tiny-to-more-than-double-its-investment-with-330-million-usd-letterboxd-sale-to-new-york-times/"
-},
-{
-"name": "Axios",
-"url": "https://www.axios.com/2026/12/07/new-york-times-nyt-acquires-letterboxd"
-},
-{
-"name": "TBPN",
-"url": "https://tbpn.substack.com/p/teslaspacex-merger-called-off-nyt"
-},
-{
-"name": "Gizmodo",
-"url": "https://gizmodo.com/the-new-york-times-says-its-acquiring-letterboxd-for-330-million-2000849652"
-},
-{
-"name": "Fortune",
-"url": "https://fortune.com/2026/12/07/new-york-times-letterboxd-330-million-tiny-founders/"
-},
-{
-"name": "New York Post",
-"url": "https://nypost.com/2026/12/07/media/ny-times-to-buy-letterboxd-movie-review-site-for-330-million/"
-},
-{
-"name": "TheWrap",
-"url": "https://www.thewrap.com/media-platforms/journalism/new-york-times-letterboxd-community-growth-analysis/"
-},
-{
-"name": "Pulse 2.0",
-"url": "https://pulse2.com/the-new-york-times-company-to-acquire-letterboxd-for-330-million/"
-},
-{
-"name": "Newser",
-"url": "https://www.newser.com/story/401226/new-york-times-snaps-up-social-platform-letterboxd.html"
-},
-{
-"name": "Yahoo Finance",
-"url": "https://finance.yahoo.com/markets/stocks/article/new-york-times-says-letterboxd-will-remain-free-after-splurging-330-million-for-the-film-site-171136822.html"
-},
-{
-"name": "Inc",
-"url": "https://www.inc.com/lucia-auerbach/letterboxd-stay-free-330-million-dollar-sale-new-owner-other-plans/91447907"
-},
-{
-"name": "The Hill",
-"url": "https://thehill.com/media/6263498-nytimes-acquires-letterboxd-330m/"
-},
-{
-"name": "Washington Post",
-"url": "https://www.washingtonpost.com/business/2026/12/07/new-york-times-will-buy-film-website-letterboxd-330-million/"
-},
-{
-"name": "The Economist",
-"url": "http://www.economist.com/culture/2026/12/07/letterboxd-has-transformed-how-people-watch-movies"
-},
-{
-"name": "Business Insider",
-"url": "https://www.businessinsider.com/why-new-york-times-can-afford-pay-330-million-letterboxd-2026-12"
-},
-{
-"name": "9to5Mac",
-"url": "https://9to5mac.com/2026/12/07/the-new-york-times-is-buying-letterboxd-for-330-million/"
-},
-{
-"name": "Fast Company",
-"url": "https://www.fastcompany.com/91654459/new-york-times-letterboxd-acquisition"
-},
-{
-"name": "CNET",
-"url": "https://www.cnet.com/news/social-media/new-york-times-letterboxd-film-app-deal/"
-},
-{
-"name": "The A.V. Club",
-"url": "https://www.avclub.com/the-new-york-times-company-buys-letterboxd"
-},
-{
-"name": "Puck",
-"url": "https://puck.news/media/2026/12/the-real-math-behind-the-new-york-timess-letterboxd-deal"
-},
-{
-"name": "What's Trending",
-"url": "https://whatstrending.com/new-york-times-to-buy-letterboxd-for-330-million-as-ads-not-paywalls-drive-the-deal/"
-},
-{
-"name": "WeRSM",
-"url": "https://wersm.com/new-york-times-buying-letterboxd-330-million/"
-},
-{
-"name": "Hindustan Times",
-"url": "https://www.hindustantimes.com/business/new-york-times-acquires-letterboxd-a-film-review-app-with-35-million-members-for-usd-330-million-101796696786382.html"
-}
-],
-"original": "https://www.nytimes.com/2026/12/07/business/new-york-times-letterboxd-330-million.html?unlocked_article_code=1.WFE.8HXK.I3NajP_B64dN&smid=url-share",
-"outlet": "New York Times",
-"updated": "2026-12-08T08:27:15.006446+00:00"
-},
-"261207p36": {
-"first_seen": "2026-12-07T14:27:40.728685+00:00",
-"more": [
-{
-"name": "Game World Observer",
-"url": "https://gameworldobserver.com/2026/12/07/cd-projekt-red-is-open-to-acquiring-other-companies-but-does-not-plan-to-sell-itself"
-},
-{
-"name": "ScreenRant",
-"url": "https://screenrant.com/witcher-4-game-awards-reveal-december-10/"
-},
-{
-"name": "GamingBolt",
-"url": "https://gamingbolt.com/the-witcher-4-isnt-the-next-gta-6-but-it-still-has-its-work-cut-out"
-}
-],
-"original": "https://www.reuters.com/technology/cd-projekt-red-plans-boost-developer-workforce-over-1300-by-end-2027-2026-12-07/",
-"outlet": "Reuters",
-"updated": "2026-12-08T08:27:15.006446+00:00"
-},
-"261207p37": {
-"first_seen": "2026-12-07T14:27:40.728685+00:00",
-"more": [
-{
-"name": "Seeking Alpha",
-"url": "https://seekingalpha.com/news/4679939-coreweave-files-to-offer-7m-shares-and-93m-warrants"
-},
-{
-"name": "The Information",
-"url": "https://www.theinformation.com/briefings/coreweave-sells-3-7-billion-equity-collects-1-5-billion-added-customer-prepayments-lock-2027-funding-needs"
-},
-{
-"name": "Barron's Online",
-"url": "https://www.barrons.com/articles/coreweave-stock-price-jane-street-553c0d6b"
-},
-{
-"name": "Disruption Banking",
-"url": "https://www.disruptionbanking.com/2026/12/07/why-is-jane-street-putting-another-3-billion-into-coreweave/"
-},
-{
-"name": "Proactive",
-"url": "https://www.proactiveinvestors.com/companies/news/1103070/coreweave-prices-3-billion-share-and-warrant-offering-at-25-premium-1103070.html"
-},
-{
-"name": "FinancialContent",
-"url": "https://www.financialcontent.com/article/bizwire-2026-12-7-coreweave-advances-financing-strategy-to-fund-existing-backlog-through-2027"
-},
-{
-"name": "ZeroHedge News",
-"url": "https://www.zerohedge.com/markets/coreweave-slides-after-3-billion-rescue-financing-jane-street-25-premium-really-discount"
-},
-{
-"name": "Reuters",
-"url": "https://www.reuters.com/legal/transactional/coreweave-prices-3-billion-equity-offering-fund-backlog-through-2027-2026-12-07/"
-},
-{
-"name": "Wall Street Journal",
-"url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026/card/coreweave-bonds-jump-on-equity-raise-plan-stock-drops-fQsBu0Pg7bppTwOEVhxz"
-},
-{
-"name": "Wall Street Journal",
-"url": "https://www.wsj.com/business/coreweave-seeks-nearly-3-billion-in-stock-and-warrant-offering-1d888b41"
-},
-{
-"name": "Unite.AI",
-"url": "https://www.unite.ai/coreweave-prices-3b-equity-offering-to-fund-ai-backlog-through-2027/"
-},
-{
-"name": "Pulse 2.0",
-"url": "https://pulse2.com/coreweave-announces-more-than-9-5-billion-in-financing-to-fund-backlog-through-2027/"
-},
-{
-"name": "CoinDesk",
-"url": "https://www.coindesk.com/tech/2026/12/07/live-news-bitcoin-recovers-from-weekend-rout-as-tech-futures-slip"
-},
-{
-"name": "CoreWeave",
-"url": "https://coreweave.com/news/coreweave-advances-financing-strategy-to-fund-existing-backlog-through-2027"
-},
-{
-"name": "Dow Jones Newswires",
-"url": "https://www.morningstar.com/news/marketwatch/2026120785/two-reasons-coreweave-and-other-neocloud-stocks-are-falling-on-monday"
-},
-{
-"name": "RuntimeWire",
-"url": "https://runtimewire.com/article/coreweave-pays-for-its-3b-jane-street-lifeline-with-warrants-on-the-recovery"
-}
-],
-"original": "https://www.bloomberg.com/news/articles/2026-12-07/jane-street-invests-an-additional-3-billion-in-coreweave",
-"outlet": "Bloomberg",
-"updated": "2026-12-08T08:27:15.006446+00:00"
-},
-"261207p38": {
-"first_seen": "2026-12-07T14:27:40.728685+00:00",
-"more": [
-{
-"name": "The Verge",
-"url": "https://www.theverge.com/tech/1051170/wing-doordash-drone-delivery-expansion-2027-cities"
-},
-{
-"name": "Axios",
-"url": "https://www.axios.com/2026/12/07/doordash-drone-delivery-houston-cincinnati-detroit-kansas-city-orlando-phoenix-and-philadelphia"
-},
-{
-"name": "Kansas City Business Journal",
-"url": "https://www.bizjournals.com/kansascity/news/2026/12/07/doordash-wing-drone-delivery-comes-to-kansas-city.html?page=all"
-},
-{
-"name": "Inc.com",
-"url": "https://www.inc.com/peter-economy/amazons-delivery-drones-are-driving-neighbors-crazy-and-now-one-has-crashed-into-a-house/91447060"
-},
-{
-"name": "RuntimeWire",
-"url": "https://runtimewire.com/article/wing-and-doordash-take-drone-delivery-to-four-more-cities-in-2027"
-},
-{
-"name": "CNBC",
-"url": "https://www.cnbc.com/2026/12/07/stocks-moving-the-most-today-live-updates.html"
-},
-{
-"name": "404 Media",
-"url": "https://www.404media.co/do-you-hear-what-i-hear/"
-},
-{
-"name": "Reuters",
-"url": "https://www.reuters.com/business/alphabet-drone-unit-wing-doordash-expand-partnership-faster-deliveries-2026-12-07/"
-},
-{
-"name": "Cincinnati Business Journal",
-"url": "https://www.bizjournals.com/cincinnati/news/2026/12/07/doordash-wing-drone-food-delivery-new-cities-2027.html?page=all"
-},
-{
-"name": "DroneXL",
-"url": "https://dronexl.co/2026/12/07/wing-doordash-drone-delivery-seven-cities-detroit-kansas-city-2027/"
-},
-{
-"name": "PYMNTS.com",
-"url": "https://www.pymnts.com/news/delivery/2026/doordash-expands-drone-delivery-partnership-with-wing/"
-},
-{
-"name": "TechCrunch",
-"url": "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/"
-},
-{
-"name": "DoorDash",
-"url": "https://about.doordash.com/en-us/news/doordash-and-wing-expand-in-2027"
-},
-{
-"name": "Barron's Online",
-"url": "https://www.barrons.com/articles/doordash-alphabet-wing-uber-eats-0f15755f"
-},
-{
-"name": "Phoenix Business Journal",
-"url": "https://www.bizjournals.com/phoenix/news/2026/12/07/doordash-launching-drone-delivery-in-valley.html?page=all"
-},
-{
-"name": "Philadelphia Business Journal",
-"url": "https://www.bizjournals.com/philadelphia/news/2026/12/07/doordash-wing-drone-delivery-philadelphia.html?page=all"
-},
-{
-"name": "WCPO 9 Cincinnati",
-"url": "https://www.wcpo.com/news/local-news/hamilton-county/cincinnati/doordash-to-bring-drone-food-deliveries-to-cincinnati-in-2027-heres-how-it-works"
-}
-],
-"original": "https://www.wsj.com/business/alphabets-wing-drone-delivery-service-expands-partnership-with-doordash-d2bdc1b3?st=wgTeNe&reflink=desktopwebshare_permalink",
-"outlet": "Wall Street Journal",
-"updated": "2026-12-08T08:27:15.006446+00:00"
-},
-"261207p39": {
-"first_seen": "2026-12-07T14:27:40.728685+00:00",
-"more": [],
-"original": "https://x.com/esrtweet/status/2129681978777600207",
-"outlet": "@esrtweet",
-"updated": "2026-12-07T20:27:47.183162+00:00"
-},
 "261207p40": {
 "first_seen": "2026-12-07T17:28:26.249866+00:00",
 "more": [
@@ -8890,11 +7759,35 @@
 {
 "name": "CNBC",
 "url": "https://www.cnbc.com/2026/12/10/assassins-creed-maker-ubisoft.html"
+},
+{
+"name": "Game World Observer",
+"url": "https://gameworldobserver.com/2026/12/10/tencent-will-invest-nearly-half-a-billion-euros-more-in-ubisoft"
+},
+{
+"name": "GamesIndustry.biz",
+"url": "https://www.gamesindustry.biz/tencent-invests-additional-448m-in-ubisoft-of-which-350m-is-in-subsidiary-vantage-studios"
+},
+{
+"name": "Rock, Paper, Shotgun",
+"url": "https://www.rockpapershotgun.com/tencent-throw-ubisoft-another-448-million-in-return-for-more-control-over-assassins-creed-far-cry-and-rainbow-six-subsidiary-vantage-studios"
+},
+{
+"name": "GamingBolt",
+"url": "https://gamingbolt.com/tencents-newest-investment-into-ubisoft-gives-it-32-53-percent-ownership-of-vantage-studios"
+},
+{
+"name": "Kotaku",
+"url": "https://kotaku.com/ubisoft-debt-bailout-tencent-vantage-studio-assassins-creed-far-cry-2001007015"
+},
+{
+"name": "Reuters",
+"url": "https://www.dealstreetasia.com/stories/tencent-commits-to-refinance-ubisoft-503617/"
 }
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-09/tencent-invests-448-million-into-ubisoft-for-debt-repayments",
 "outlet": "Bloomberg",
-"updated": "2026-12-10T11:27:21.687240+00:00"
+"updated": "2026-12-10T14:27:46.967956+00:00"
 },
 "261209p44": {
 "first_seen": "2026-12-09T23:27:16.532009+00:00",
@@ -8930,7 +7823,7 @@
 ],
 "original": "https://www.nytimes.com/2026/12/09/us/anthropic-ai-encryption-internet-security.html?unlocked_article_code=1.WlE.U8Pv.dECK0Hid2bbL&smid=url-share",
 "outlet": "New York Times",
-"updated": "2026-12-10T11:27:21.687240+00:00"
+"updated": "2026-12-10T14:27:46.967956+00:00"
 },
 "261209p45": {
 "first_seen": "2026-12-09T23:27:16.532009+00:00",
@@ -9042,7 +7935,7 @@
 ],
 "original": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
 "outlet": "CNBC",
-"updated": "2026-12-10T11:27:21.687240+00:00"
+"updated": "2026-12-10T14:27:46.967956+00:00"
 },
 "261209p47": {
 "first_seen": "2026-12-09T23:27:16.532009+00:00",
@@ -9158,11 +8051,31 @@
 {
 "name": "Associated Press",
 "url": "https://www.irishnews.com/news/world/nvidia-says-it-may-owe-large-fines-related-to-taiwan-deliveries-YSYDLG23XJO2BH72QC6XKL3ZXE/"
+},
+{
+"name": "Axios",
+"url": "https://www.axios.com/2026/12/10/nvidia-10q-numbers-stock"
+},
+{
+"name": "BBC",
+"url": "https://www.bbc.com/news/articles/cw62pd2vdv0go"
+},
+{
+"name": "Nairametrics",
+"url": "https://nairametrics.com/2026/12/10/nvidia-cuts-jensen-huangs-salary-to-1-warns-of-fines-amid-export-probe/"
+},
+{
+"name": "Morningstar",
+"url": "https://www.morningstar.com/stocks/nvidia-10-q-filing-overcomes-one-many-steps-needed-resolve-companys-turmoil"
+},
+{
+"name": "Seoul Economic Daily",
+"url": "https://en.sedaily.com/world/2026/12/10/nvidia-warns-of-hefty-fines-as-jensen-huang-scandal-spreads"
 }
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-09/nvidia-files-latest-quarterly-report-before-final-sec-deadline",
 "outlet": "Bloomberg",
-"updated": "2026-12-10T11:27:21.687240+00:00"
+"updated": "2026-12-10T14:27:46.967956+00:00"
 },
 "261209p48": {
 "first_seen": "2026-12-09T23:27:16.532009+00:00",
@@ -9222,11 +8135,19 @@
 {
 "name": "New York Post",
 "url": "https://nypost.com/2026/12/09/business/nvidia-files-delayed-10-q-report-in-nick-of-time-jensen-huang-takes-1-annual-salary/"
+},
+{
+"name": "Washington Examiner",
+"url": "https://www.washingtonexaminer.com/policy/technology/4829388/nvidia-slashes-jensen-huang-salary-forgoing-cash-bonuses-forfeited-awards-unvested/"
+},
+{
+"name": "Coin Edition",
+"url": "https://coinedition.com/nvidia-discloses-internal-control-failures-lawsuits-and-government-probes/"
 }
 ],
 "original": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
 "outlet": "CNBC",
-"updated": "2026-12-10T11:27:21.687240+00:00"
+"updated": "2026-12-10T14:27:46.967956+00:00"
 },
 "261209p49": {
 "first_seen": "2026-12-09T23:27:16.532009+00:00",
@@ -9422,11 +8343,27 @@
 {
 "name": "Forbes",
 "url": "https://www.forbes.com/sites/siladityaray/2026/12/10/jensen-huangs-scandal-costs-him-up-to-189-million-in-nvidia-stock-awards-and-cuts-his-salary-to-1/"
+},
+{
+"name": "JusttheNews.com",
+"url": "https://justthenews.com/government/security/nvidia-cuts-jensen-huangs-salary-1-sec-filings-disclosed"
+},
+{
+"name": "24/7 Wall St.",
+"url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-ceo-jensen-huang-salary-122848375.html"
+},
+{
+"name": "Mediaite",
+"url": "https://www.mediaite.com/media/tech/billionaire-jensen-huang-takes-massive-pay-cut-in-nvidia-return/"
+},
+{
+"name": "Gizmodo",
+"url": "https://gizmodo.com/nvidia-gives-jensen-huang-massive-largely-meaningless-pay-cut-2000851126"
 }
 ],
 "original": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
 "outlet": "TechCrunch",
-"updated": "2026-12-10T11:27:21.687240+00:00"
+"updated": "2026-12-10T14:27:46.967956+00:00"
 },
 "261209p5": {
 "first_seen": "2026-12-09T08:27:06.709531+00:00",
@@ -9506,11 +8443,15 @@
 {
 "name": "Proactive",
 "url": "https://www.proactiveinvestors.com/companies/news/1103275/adobe-forecast-disappoints-despite-strong-q4-results-1103275.html"
+},
+{
+"name": "The Crypto Basic",
+"url": "https://thecryptobasic.com/2026/12/10/adobe-stock-slides-as-2027-revenue-outlook-misses-estimates-despite-520-million-boost-from-extra-fiscal-week/"
 }
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-09/adobe-projects-sales-that-miss-expectations-on-ai-competition",
 "outlet": "Bloomberg",
-"updated": "2026-12-10T11:27:21.687240+00:00"
+"updated": "2026-12-10T14:27:46.967956+00:00"
 },
 "261209p51": {
 "first_seen": "2026-12-10T02:27:33.453416+00:00",
@@ -9534,7 +8475,7 @@
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-09/openai-is-testing-ability-for-ai-tool-to-make-outbound-calls",
 "outlet": "Bloomberg",
-"updated": "2026-12-10T11:27:21.687240+00:00"
+"updated": "2026-12-10T14:27:46.967956+00:00"
 },
 "261209p52": {
 "first_seen": "2026-12-10T02:27:33.453416+00:00",
@@ -9586,11 +8527,15 @@
 {
 "name": "Pixel Envy",
 "url": "https://pxlnv.com/linklog/openai-tumbler-ridge/"
+},
+{
+"name": "PCMag",
+"url": "https://www.pcmag.com/news/chatgpt-now-steps-in-when-users-are-fixated-on-violence"
 }
 ],
 "original": "https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html",
 "outlet": "CNBC",
-"updated": "2026-12-10T11:27:21.687240+00:00"
+"updated": "2026-12-10T14:27:46.967956+00:00"
 },
 "261209p53": {
 "first_seen": "2026-12-10T02:27:33.453416+00:00",
@@ -9662,11 +8607,23 @@
 {
 "name": "Wall Street Journal",
 "url": "https://www.wsj.com/livecoverage/stock-market-cpi-report-inflation-12-10-2026"
+},
+{
+"name": "Wccftech",
+"url": "https://wccftech.com/elon-musk-sees-little-hope-for-neoclouds-when-even-meta-is-struggling-to-raise-debt-with-niagara-falls-level-of-cash-from-ads/"
+},
+{
+"name": "The Standard",
+"url": "https://www.standard.co.uk/business/business-news/nick-clegg-liberal-democrat-sheryl-sandberg-west-virginia-b1308517.html"
+},
+{
+"name": "24/7 Wall St.",
+"url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-composite-today-inflation-ai-132832327.html"
 }
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5Njg2MDA0MSwiZXhwIjoxNzk3NDY0ODQxLCJhcnRpY2xlSWQiOiJUUFNWSTVLSkg2VjQwMCIsImJjb25uZWN0SWQiOiJEQ0FGMjNFM0YyMkE0Qzk5OTM0RUMyRDEwNkM0ODc0NyJ9.gkOTadlINLKjoqZyRf-t5yqLnFPWuyKI4wQqfvCIQQ8",
 "outlet": "Bloomberg",
-"updated": "2026-12-10T11:27:21.687240+00:00"
+"updated": "2026-12-10T14:27:46.967956+00:00"
 },
 "261209p54": {
 "first_seen": "2026-12-10T02:27:33.453416+00:00",
@@ -9754,11 +8711,19 @@
 {
 "name": "Forbes Middle East",
 "url": "https://www.forbesmiddleeast.com/innovation/technology/nvidia-faces-wednesday-deadline-to-file-delayed-q3-report"
+},
+{
+"name": "Reuters",
+"url": "https://www.reuters.com/world/asia-pacific/taiwan-says-it-is-contact-with-nvidia-over-review-deliveries-2026-12-10/"
+},
+{
+"name": "Implicator.ai",
+"url": "https://www.implicator.ai/nvidia-taiwan-deliveries-export-fines/"
 }
 ],
 "original": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
 "outlet": "Wired",
-"updated": "2026-12-10T11:27:21.687240+00:00"
+"updated": "2026-12-10T14:27:46.967956+00:00"
 },
 "261209p55": {
 "first_seen": "2026-12-10T02:27:33.453416+00:00",
@@ -9774,11 +8739,15 @@
 {
 "name": "Eric Steinberger",
 "url": "https://www.ericsteinberger.org/alignment-pivot"
+},
+{
+"name": "Implicator.ai",
+"url": "https://www.implicator.ai/ai-startup-magic-says-laid-off-about-third-staff-turned-down/"
 }
 ],
 "original": "https://www.businessinsider.com/magic-cuts-staff-valuation-ai-safety-2026-12",
 "outlet": "Business Insider",
-"updated": "2026-12-10T11:27:21.687240+00:00"
+"updated": "2026-12-10T14:27:46.967956+00:00"
 },
 "261209p56": {
 "first_seen": "2026-12-10T05:27:43.513293+00:00",
@@ -9834,7 +8803,7 @@
 ],
 "original": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
 "outlet": "TechCrunch",
-"updated": "2026-12-10T11:27:21.687240+00:00"
+"updated": "2026-12-10T14:27:46.967956+00:00"
 },
 "261209p57": {
 "first_seen": "2026-12-10T05:27:43.513293+00:00",
@@ -9910,11 +8879,31 @@
 {
 "name": "WTOP News",
 "url": "https://wtop.com/national/2026/12/cyberattacks-hit-at-least-17-states-unemployment-systems-prompting-7-to-take-portals-offline-ap-source-says/"
+},
+{
+"name": "NBC News",
+"url": "https://www.nbcnews.com/business/business-news/unemployment-insurance-websites-several-states-suspected-cyberattack-rcna613867"
+},
+{
+"name": "WPXI-TV",
+"url": "https://www.wpxi.com/news/trending/ai-attacks-hit-unemployment-systems-least-17-states-some-take-systems-offline/ODTAWF5N75B6XP6LNHJLHPNCMU/"
+},
+{
+"name": "QUE.com",
+"url": "https://que.com/ai-hit-17-states-unemployment-systems-this-week-and-the-bill-for-the-ai-boom-came-due-all-at-once/"
+},
+{
+"name": "ZeroHedge News",
+"url": "https://www.zerohedge.com/ai/ai-attacks-hit-unemployment-systems-17-states-claims-dead-people-spike"
+},
+{
+"name": "BleepingComputer",
+"url": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/"
 }
 ],
 "original": "https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e",
 "outlet": "Associated Press",
-"updated": "2026-12-10T11:27:21.687240+00:00"
+"updated": "2026-12-10T14:27:46.967956+00:00"
 },
 "261209p58": {
 "first_seen": "2026-12-10T05:27:43.513293+00:00",
@@ -9942,11 +8931,23 @@
 {
 "name": "Digital Trends",
 "url": "https://www.digitaltrends.com/computing/anthropics-new-explore-page-turns-claude-into-a-showroom-for-homemade-ai-apps/"
+},
+{
+"name": "TestingCatalog AI News",
+"url": "https://www.testingcatalog.com/claude-launches-explore-for-sharing-and-remixing-artifacts/"
+},
+{
+"name": "Shelly Palmer",
+"url": "https://shellypalmer.com/2026/12/how-many-versions-of-the-same-tool-does-your-company-have/"
+},
+{
+"name": "iThinkDifferent",
+"url": "https://www.ithinkdiff.com/claude-explore-shared-artifacts-teams/"
 }
 ],
 "original": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
 "outlet": "TechCrunch",
-"updated": "2026-12-10T11:27:21.687240+00:00"
+"updated": "2026-12-10T14:27:46.967956+00:00"
 },
 "261209p59": {
 "first_seen": "2026-12-10T05:27:43.513293+00:00",
@@ -9986,11 +8987,19 @@
 {
 "name": "RTHK",
 "url": "https://news.rthk.hk/rthk/en/component/k2/1880971-20261210.htm?spTabChangeable=0"
+},
+{
+"name": "NBC News",
+"url": "https://www.nbcnews.com/data-graphics/timeline-trumps-investment-accounts-traded-millions-nvidia-stocks-rcna611094"
+},
+{
+"name": "CNBC",
+"url": "https://www.cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html"
 }
 ],
 "original": "https://www.washingtonsun.com/influence/nvidia-jensen-huang-pay-securities-disclosure-report-federal-scrutiny",
 "outlet": "The Washington Sun",
-"updated": "2026-12-10T11:27:21.687240+00:00"
+"updated": "2026-12-10T14:27:46.967956+00:00"
 },
 "261209p6": {
 "first_seen": "2026-12-09T08:27:06.709531+00:00",
@@ -10078,11 +9087,15 @@
 {
 "name": "Channel NewsAsia",
 "url": "https://www.channelnewsasia.com/commentary/nvidia-jensen-huang-senate-hearing-company-future-6650181"
+},
+{
+"name": "Tom's Hardware",
+"url": "https://www.tomshardware.com/tech-industry/policy/nvidia-smuggling-whistleblower-claims-they-were-fired-by-supermicro-a-month-after-raising-export-control-concerns-former-sales-director-was-fired-because-of-subpar-performance-company-claims"
 }
 ],
 "original": "https://www.nbcnews.com/tech/security/super-micro-fired-employee-flagged-china-chip-deal-lawsuit-alleges-rcna613480",
 "outlet": "NBC News",
-"updated": "2026-12-10T11:27:21.687240+00:00"
+"updated": "2026-12-10T14:27:46.967956+00:00"
 },
 "261209p61": {
 "first_seen": "2026-12-10T05:27:43.513293+00:00",
@@ -10126,11 +9139,19 @@
 {
 "name": "World Mechanics",
 "url": "https://www.worldmechanics.ai/blog/letter-from-our-ceo/"
+},
+{
+"name": "Ventureburn",
+"url": "https://ventureburn.com/latentworlds-raises-31m-physical-ai-data-infrastructure/"
+},
+{
+"name": "WOWTALE",
+"url": "https://en.wowtale.net/2026/12/10/236354/"
 }
 ],
 "original": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
 "outlet": "TechCrunch",
-"updated": "2026-12-10T11:27:21.687240+00:00"
+"updated": "2026-12-10T14:27:46.967956+00:00"
 },
 "261209p63": {
 "first_seen": "2026-12-10T05:27:43.513293+00:00",
@@ -10162,7 +9183,7 @@
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-09/nextdc-in-talks-with-potential-suitors-as-goodman-raises-stake",
 "outlet": "Bloomberg",
-"updated": "2026-12-10T11:27:21.687240+00:00"
+"updated": "2026-12-10T14:27:46.967956+00:00"
 },
 "261209p64": {
 "first_seen": "2026-12-10T05:27:43.513293+00:00",
@@ -10242,11 +9263,31 @@
 {
 "name": "CyberScoop",
 "url": "https://cyberscoop.com/nemesiis-cve-2026-142748-microsoft-aspnet-vulnerability-exploited/"
+},
+{
+"name": "Help Net Security",
+"url": "https://www.helpnetsecurity.com/2026/12/10/nemesiis-cve-2026-142748-exploitation/"
+},
+{
+"name": "Infosecurity",
+"url": "https://www.infosecurity-magazine.com/news/ncsc-warning-critical-nemesiis/"
+},
+{
+"name": "LazyAdmin",
+"url": "https://lazyadmin.nl/it/nemesiis-and-iis2bleed-how-to-check-and-secure-your-iis-servers/"
+},
+{
+"name": "The Elec",
+"url": "https://www.thelec.net/news/articleView.html?idxno=16352"
+},
+{
+"name": "eSecurity Planet",
+"url": "https://www.esecurityplanet.com/vulnerabilities/news-microsoft-nemesiis-iis-patch-priority/"
 }
 ],
 "original": "https://www.cybersecuritydive.com/news/attackers-critical-microsoft-vulnerability-hours-disclosure/876837/",
 "outlet": "Cybersecurity Dive",
-"updated": "2026-12-10T11:27:21.687240+00:00"
+"updated": "2026-12-10T14:27:46.967956+00:00"
 },
 "261209p65": {
 "first_seen": "2026-12-10T05:27:43.513293+00:00",
@@ -10286,11 +9327,27 @@
 {
 "name": "Digit",
 "url": "https://www.digit.in/news/general/openai-reveals-how-much-water-and-electricity-chatgpt-uses-to-answer-your-queries.html"
+},
+{
+"name": "DatacenterDynamics",
+"url": "https://www.datacenterdynamics.com/en/news/openai-average-chatgpt-query-consumes-29-watt-hours-of-electricity-and-091-milliliters-of-water/"
+},
+{
+"name": "RTÉ",
+"url": "https://www.rte.ie/news/business/2026/1210/1602408-openai-chatgpt-ai/"
+},
+{
+"name": "Windows Report",
+"url": "https://windowsreport.com/openai-reveals-how-much-electricity-and-water-chatgpt-uses-per-query/"
+},
+{
+"name": "The Neuron",
+"url": "https://www.theneuron.ai/newsletter/openai-added-a-24-hour-chatgpt-timeout/"
 }
 ],
 "original": "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
 "outlet": "Wired",
-"updated": "2026-12-10T11:27:21.687240+00:00"
+"updated": "2026-12-10T14:27:46.967956+00:00"
 },
 "261209p66": {
 "first_seen": "2026-12-10T05:27:43.513293+00:00",
@@ -10306,7 +9363,7 @@
 ],
 "original": "https://www.nbcnews.com/tech/tech-news/ai-toys-mattel-openai-sale-buy-rcna613479",
 "outlet": "NBC News",
-"updated": "2026-12-10T11:27:21.687240+00:00"
+"updated": "2026-12-10T14:27:46.967956+00:00"
 },
 "261209p7": {
 "first_seen": "2026-12-09T08:27:06.709531+00:00",
@@ -10398,11 +9455,23 @@
 {
 "name": "iTnews",
 "url": "https://www.itnews.com.au/news/australia-hits-tiktok-with-first-fine-over-social-media-ban-631012"
+},
+{
+"name": "MediaNama",
+"url": "https://www.medianama.com/2026/12/223-australia-tiktok-under-16-social-media-ban/"
+},
+{
+"name": "Telegraph",
+"url": "https://www.telegraph.co.uk/business/2026/12/10/more-children-using-tiktok-before-australia-social-ban/"
+},
+{
+"name": "The Independent",
+"url": "https://www.the-independent.com/tech/australia-social-media-ban-uk-b3100181.html"
 }
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-10/more-australian-kids-on-instagram-tiktok-after-social-media-ban",
 "outlet": "Bloomberg",
-"updated": "2026-12-10T11:27:21.687240+00:00"
+"updated": "2026-12-10T14:27:46.967956+00:00"
 },
 "261210p10": {
 "first_seen": "2026-12-10T11:27:21.687240+00:00",
@@ -10430,11 +9499,15 @@
 {
 "name": "ZeroHedge News",
 "url": "https://www.zerohedge.com/markets/nvidia-files-10-q-49-minutes-spare-no-restatement-material-weaknesses-persist-export-fines"
+},
+{
+"name": "Barron's Online",
+"url": "https://www.barrons.com/articles/nvidia-stock-trading-today-10q-24a40de6"
 }
 ],
 "original": "https://www.ft.com/content/041d7b36-cafd-47fc-a019-d8868226479c",
 "outlet": "Financial Times",
-"updated": "2026-12-10T11:27:21.687240+00:00"
+"updated": "2026-12-10T14:27:46.967956+00:00"
 },
 "261210p11": {
 "first_seen": "2026-12-10T11:27:21.687240+00:00",
@@ -10446,25 +9519,45 @@
 {
 "name": "Newsweek",
 "url": "https://www.newsweek.com/elon-musks-74b-data-center-plans-clear-major-hurdles-in-texas-arizona-12811252"
+},
+{
+"name": "Tom's Hardware",
+"url": "https://www.tomshardware.com/tech-industry/data-centers/spacex-wins-vote-for-controversial-usd50-billion-6-gigawatt-colossus-3-ai-data-center-in-arizona-despite-huge-public-opposition-residents-boo-approval-after-nearly-10-hour-hearing-which-saw-concerns-raised-over-water-power-and-wildlife"
+},
+{
+"name": "FOX 10 Phoenix",
+"url": "https://www.fox10phoenix.com/news/arizona-spacex-ai-data-center-zoning-approved-50b-project"
+},
+{
+"name": "KASW-TV",
+"url": "https://www.azfamily.com/2026/12/10/cochise-county-commission-votes-7-2-advance-50b-spacex-data-center-project/"
+},
+{
+"name": "AIM",
+"url": "https://analyticsindiamag.com/ai-news/spacex-gets-first-major-nod-for-50-billion-arizona-data-centre"
+},
+{
+"name": "Reuters",
+"url": "https://finance.yahoo.com/technology/ai/articles/spacex-says-arizona-county-approves-074609938.html"
 }
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-10/spacex-clears-key-hurdle-toward-50-billion-arizona-data-center",
 "outlet": "Bloomberg",
-"updated": "2026-12-10T11:27:21.687240+00:00"
+"updated": "2026-12-10T14:27:46.967956+00:00"
 },
 "261210p12": {
 "first_seen": "2026-12-10T11:27:21.687240+00:00",
 "more": [],
 "original": "https://www.nytimes.com/2026/12/09/special-series/boris-cherny-future-claude.html?unlocked_article_code=1.W1E.PQtk.0CkaEPBAS0k2&smid=re-share",
 "outlet": "New York Times",
-"updated": "2026-12-10T11:27:21.687240+00:00"
+"updated": "2026-12-10T14:27:46.967956+00:00"
 },
 "261210p13": {
 "first_seen": "2026-12-10T11:27:21.687240+00:00",
 "more": [],
 "original": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
 "outlet": "The Verge",
-"updated": "2026-12-10T11:27:21.687240+00:00"
+"updated": "2026-12-10T14:27:46.967956+00:00"
 },
 "261210p14": {
 "first_seen": "2026-12-10T11:27:21.687240+00:00",
@@ -10492,11 +9585,151 @@
 {
 "name": "ABC News",
 "url": "https://abcnews.com/Politics/nvidia-ceo-jensen-huang-returning-house-classified-hearing/story?id=138757435"
+},
+{
+"name": "Bloomberg",
+"url": "https://www.bloomberg.com/news/newsletters/2026-12-10/nvidia-s-jensen-huang-to-face-closed-door-hearing-on-china-espionage-concerns"
+},
+{
+"name": "Bloomberg Law",
+"url": "https://news.bloomberglaw.com/tech-and-telecom-law/nvidias-huang-to-be-pressed-by-congress-on-chinese-spying-risks"
+},
+{
+"name": "The Guardian",
+"url": "https://www.theguardian.com/us-news/live/2026/dec/10/nvidia-jensen-huang-intelligence-committee-hearing-senate-mega-bill-trump-fbi-latest-news-updates"
+},
+{
+"name": "USA Today",
+"url": "https://www.usatoday.com/story/news/politics/2026/12/10/jensen-huang-house-intelligence-hearing/93167876007/"
+},
+{
+"name": "Yahoo Finance",
+"url": "https://finance.yahoo.com/markets/article/huangs-third-appearance-before-lawmakers-thursday-will-be-different-from-the-first-two-why-its-classified-125342612.html"
+},
+{
+"name": "PC Gamer",
+"url": "https://www.pcgamer.com/hardware/nvidia-reveals-it-has-cut-ceo-jensen-huangs-salary-to-usd1-and-warns-of-potential-risk-of-export-fines-in-its-sec-filings/"
+},
+{
+"name": "CBS News",
+"url": "https://www.cbsnews.com/news/nvidia-jensen-huang-house-intelligence-committee-classified-hearing/"
+},
+{
+"name": "Irish Examiner",
+"url": "https://www.irishexaminer.com/world/arid-41948836.html"
+},
+{
+"name": "The Washington Sun",
+"url": "https://www.washingtonsun.com/congress/jensen-huang-house-intel-classified-briefing"
+},
+{
+"name": "Semafor",
+"url": "https://www.semafor.com/article/12/10/2026/huang-heads-to-house-intel-committee-for-classified-hearing"
+},
+{
+"name": "KESQ",
+"url": "https://live-kesq.pantheonsite.io/news/national-politics/cnn-us-politics/2026/12/10/trump-keeping-close-tabs-on-reaction-to-huang-as-ceo-returns-to-capitol-hill-for-another-hearing/"
 }
 ],
 "original": "https://www.nytimes.com/2026/12/10/technology/jensen-huang-house-intelligence-committee-hearing.html?unlocked_article_code=1.W1E.xfB_.owtVIL6PfuGk&smid=url-share",
 "outlet": "New York Times",
-"updated": "2026-12-10T11:27:21.687240+00:00"
+"updated": "2026-12-10T14:27:46.967956+00:00"
+},
+"261210p15": {
+"first_seen": "2026-12-10T14:27:46.967956+00:00",
+"more": [
+{
+"name": "University of Michigan",
+"url": "https://web.eecs.umich.edu/~paulgrub/essay.html"
+}
+],
+"original": "https://soghoian.net/blog/internet-needs-new-locks/",
+"outlet": "Christopher Soghoian",
+"updated": "2026-12-10T14:27:46.967956+00:00"
+},
+"261210p16": {
+"first_seen": "2026-12-10T14:27:46.967956+00:00",
+"more": [
+{
+"name": "MacRumors",
+"url": "https://www.macrumors.com/2026/12/10/amazon-planning-devices-powered-by-alexa/"
+},
+{
+"name": "9to5Mac",
+"url": "https://9to5mac.com/2026/12/10/amazon-hints-at-a-possible-alexa-smartphone-after-earlier-rumors/"
+}
+],
+"original": "https://www.bloomberg.com/news/articles/2026-12-10/amazon-plans-slew-of-mobile-devices-for-alexa-agent-starting-in-2027?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjkxMTE3MywiZXhwIjoxNzk3NTE1OTczLCJhcnRpY2xlSWQiOiJUUFJJVDhOM04wQkwwMCIsImJjb25uZWN0SWQiOiJDNEVEQ0FFMUZBMDU0MEJFQTI0QTlGMjExQzFFOTA4MCJ9.VVfd_U4eHSYvfBCRJX6YfIIJRy33Ceoih8NbDKBtTWo",
+"outlet": "Bloomberg",
+"updated": "2026-12-10T14:27:46.967956+00:00"
+},
+"261210p17": {
+"first_seen": "2026-12-10T14:27:46.967956+00:00",
+"more": [
+{
+"name": "Financial Express",
+"url": "https://www.financialexpress.com/life/technology/shinyhunters-fbi-breach-100000-affected-security-clearance-records-exposed-what-we-know/4406608/"
+},
+{
+"name": "Associated Press",
+"url": "https://apnews.com/article/fbi-patel-raskin-hacks-judges-white-house-31d4928946ef330d921821cd1aee542a"
+},
+{
+"name": "Reuters",
+"url": "https://www.reuters.com/legal/government/shinyhunters-fbi-hack-hit-more-than-100000-people-including-judges-white-house-2026-12-10/"
+},
+{
+"name": "CBS News",
+"url": "https://www.cbsnews.com/news/rep-raskin-accuses-fbi-kash-patel-cover-up-cyberattack/"
+},
+{
+"name": "Mediaite",
+"url": "https://www.mediaite.com/politics/counterintelligence-disaster-more-than-100k-hit-in-whopping-shinyhunters-fbi-hack-including-judges-white-house-staff-and-more/"
+},
+{
+"name": "NBC News",
+"url": "https://www.nbcnews.com/politics/justice-department/key-democrat-demands-answers-kash-patels-handling-fbi-database-breache-rcna613746"
+},
+{
+"name": "HuffPost",
+"url": "https://www.huffpost.com/entry/democrats-say-kash-patel-directed-agents-not-to-put-anything-in-writing-about-fbi-hack_n_6b1a0673e4b0d91340b1643b"
+},
+{
+"name": "MS NOW",
+"url": "https://www.ms.now/news/kash-patel-accused-by-top-democrat-of-attempting-to-cover-up-fbi-cyber-breach"
+}
+],
+"original": "https://www.nytimes.com/2026/12/10/us/politics/fbi-hack-shinyhunters-data.html?unlocked_article_code=1.W1E.iEkX.7wymly9v7jbn&smid=nytcore-ios-share",
+"outlet": "New York Times",
+"updated": "2026-12-10T14:27:46.967956+00:00"
+},
+"261210p18": {
+"first_seen": "2026-12-10T14:27:46.967956+00:00",
+"more": [
+{
+"name": "The San Francisco Standard",
+"url": "https://sfstandard.com/2026/12/10/anthropic-openai-san-francisco-housing-fund/"
+},
+{
+"name": "San Francisco Chronicle",
+"url": "https://www.sfchronicle.com/realestate/article/openai-anthropic-sf-housing-fund-22573318.php"
+}
+],
+"original": "https://www.wsj.com/us-news/after-fueling-a-rent-surge-ai-giants-put-200-million-toward-san-francisco-housing-08155b61?st=NMUzQF&reflink=desktopwebshare_permalink",
+"outlet": "Wall Street Journal",
+"updated": "2026-12-10T14:27:46.967956+00:00"
+},
+"261210p19": {
+"first_seen": "2026-12-10T14:27:46.967956+00:00",
+"more": [
+{
+"name": "Ventureburn",
+"url": "https://ventureburn.com/valkai-raises-250m-ai-drug-development/"
+}
+],
+"original": "https://fortune.com/2026/12/10/exclusive-tacit-labs-lands-48-million-series-a-led-by-a16z-and-sequoia/",
+"outlet": "Fortune",
+"updated": "2026-12-10T14:27:46.967956+00:00"
 },
 "261210p2": {
 "first_seen": "2026-12-10T08:27:05.291970+00:00",
@@ -10512,11 +9745,193 @@
 {
 "name": "Tech.eu",
 "url": "https://tech.eu/2026/12/10/auterion-raises-150m-series-c-to-tackle-vendor-lock-in-in-autonomous-defence-systems/"
+},
+{
+"name": "DroneXL",
+"url": "https://dronexl.co/2026/12/10/auterion-150m-series-c-1-75b-valuation-100000-drones/"
+},
+{
+"name": "The SaaS News",
+"url": "https://www.thesaasnews.com/news/auterion-raises-150m-series-c/"
+},
+{
+"name": "Resilience Media",
+"url": "https://resiliencemedia.co/auterion-the-android-of-drone-systems-confirms-a-raise-of-150m-on-a-1-75b-valuation/"
 }
 ],
 "original": "https://www.ft.com/content/90a18360-0fc9-42c8-a89f-a5a1caf53ae4",
 "outlet": "Financial Times",
-"updated": "2026-12-10T11:27:21.687240+00:00"
+"updated": "2026-12-10T14:27:46.967956+00:00"
+},
+"261210p20": {
+"first_seen": "2026-12-10T14:27:46.967956+00:00",
+"more": [
+{
+"name": "Tech.eu",
+"url": "https://tech.eu/2026/12/10/conduct-raises-100m-at-135bn-valuation-to-accelerate-enterprise-it-transformation/"
+},
+{
+"name": "Unite.AI",
+"url": "https://www.unite.ai/conduct-raises-100m-series-b-at-1-35b-valuation-to-add-staff/"
+},
+{
+"name": "QUE.com",
+"url": "https://que.com/conduct-hits-a-1-35-billion-valuation-by-mapping-what-ai-coding-tools-miss-as-zainar-raises-190-million-for-physical-ai-and-gojiberrys-sales-agent-reaches-5-million-in-revenue/"
+}
+],
+"original": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+"outlet": "TechCrunch",
+"updated": "2026-12-10T14:27:46.967956+00:00"
+},
+"261210p21": {
+"first_seen": "2026-12-10T14:27:46.967956+00:00",
+"more": [
+{
+"name": "Tech.eu",
+"url": "https://tech.eu/2026/12/10/robotics-europes-10-most-funded-companies-in-h1-2026/"
+},
+{
+"name": "The Decoder",
+"url": "https://the-decoder.com/ai-image-and-video-startup-black-forest-labs-moves-into-manufacturing-robots-by-acquiring-mimic-robotics/"
+},
+{
+"name": "Sifted",
+"url": "https://sifted.eu/articles/black-forest-labs-acquires-eth-spinout-mimic-robotics-to-bolster-its-physical-ai-bet/"
+}
+],
+"original": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
+"outlet": "Wired",
+"updated": "2026-12-10T14:27:46.967956+00:00"
+},
+"261210p22": {
+"first_seen": "2026-12-10T14:27:46.967956+00:00",
+"more": [
+{
+"name": "NBC Bay Area",
+"url": "https://www.nbcbayarea.com/news/national-international/time-person-of-the-year-2026-dario-amodei-anthropic-ceo/4189495/"
+},
+{
+"name": "Yahoo Finance",
+"url": "https://finance.yahoo.com/markets/article/times-person-of-the-year-dario-amodei-manages-stress-by-feeding-chickens-and-talking-to-his-horse-134817991.html"
+},
+{
+"name": "WPXI-TV",
+"url": "https://www.wpxi.com/news/trending/time-person-year-who-is-anthropic-ceo-dario-amodei/ODYT3IOMOFDQRFL5RDNLDONSGE/"
+}
+],
+"original": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/",
+"outlet": "Time",
+"updated": "2026-12-10T14:27:46.967956+00:00"
+},
+"261210p23": {
+"first_seen": "2026-12-10T14:27:46.967956+00:00",
+"more": [],
+"original": "https://www.bloomberg.com/news/articles/2026-12-10/nvidia-chip-prices-jump-30-in-china-black-market-after-us-curbs",
+"outlet": "Bloomberg",
+"updated": "2026-12-10T14:27:46.967956+00:00"
+},
+"261210p24": {
+"first_seen": "2026-12-10T14:27:46.967956+00:00",
+"more": [],
+"original": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+"outlet": "Cloudflare",
+"updated": "2026-12-10T14:27:46.967956+00:00"
+},
+"261210p25": {
+"first_seen": "2026-12-10T14:27:46.967956+00:00",
+"more": [
+{
+"name": "CNN",
+"url": "http://www.cnn.com/2026/12/10/tech/googles-ai-smart-glasses"
+},
+{
+"name": "Bloomberg",
+"url": "https://www.bloomberg.com/news/features/2026-12-10/google-smart-glasses-review-worthy-ray-ban-meta-rival-but-still-controversial"
+},
+{
+"name": "CNET",
+"url": "https://www.cnet.com/tech/google-samsung-gemini-smart-glasses-hands-on/"
+},
+{
+"name": "The Verge",
+"url": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on"
+},
+{
+"name": "9to5Google",
+"url": "https://9to5google.com/2026/12/10/android-xr-audio-glasses-review/"
+},
+{
+"name": "Fast Company",
+"url": "https://www.fastcompany.com/91655874/i-tried-googles-new-ai-glasses-meta-has-some-serious-competition"
+},
+{
+"name": "Wired",
+"url": "https://www.wired.com/review/warby-parker-and-gentle-monster-intelligent-eyewear-samsung-google/"
+},
+{
+"name": "Tom's Guide",
+"url": "https://www.tomsguide.com/computing/smart-glasses/google-intelligent-eyewear-review"
+},
+{
+"name": "The Deep View",
+"url": "https://www.thedeepview.com/articles/google-s-ai-glasses-refine-meta-s-winning-formula"
+},
+{
+"name": "Google",
+"url": "https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/"
+}
+],
+"original": "https://www.engadget.com/2341637/google-intelligent-eyewear-review/",
+"outlet": "Engadget",
+"updated": "2026-12-10T14:27:46.967956+00:00"
+},
+"261210p26": {
+"first_seen": "2026-12-10T14:27:46.967956+00:00",
+"more": [
+{
+"name": "European Council",
+"url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/single-currency-package-council-and-parliament-secure-agreement-on-digital-euro-and-cash-safeguards/"
+},
+{
+"name": "Decrypt",
+"url": "https://decrypt.co/384930/eu-strikes-deal-to-create-digital-euro-ban-no-cash-signs"
+},
+{
+"name": "RTÉ",
+"url": "https://www.rte.ie/news/business/2026/1210/1602402-digital-euro/"
+},
+{
+"name": "Silicon Republic",
+"url": "https://www.siliconrepublic.com/business/digital-euro-deal-secured-in-last-leg-of-irish-eu-presidency"
+},
+{
+"name": "Euro Weekly News",
+"url": "https://euroweeklynews.com/2026/12/10/eu-agrees-historic-digital-euro-deal-what-it-means-for-brits-in-spain/"
+},
+{
+"name": "crypto.news",
+"url": "https://crypto.news/eu-digital-euro-agreement-offline-payments/"
+},
+{
+"name": "Cointelegraph",
+"url": "https://cointelegraph.com/news/eu-council-parliament-reach-deal-digital-euro-rules"
+},
+{
+"name": "Deutsche Welle",
+"url": "https://www.dw.com/en/eu-reaches-key-agreement-on-digital-euro/a-80187046"
+},
+{
+"name": "TheJournal.ie",
+"url": "https://www.thejournal.ie/eu-digital-euro-deal-7253944-Dec2026/"
+},
+{
+"name": "CoinDesk",
+"url": "https://www.coindesk.com/policy/2026/12/10/eu-announces-digital-euro-deal-laying-groundwork-for-future-offline-payments"
+}
+],
+"original": "https://www.bloomberg.com/news/articles/2026-12-10/european-lawmakers-reach-key-breakthrough-on-the-digital-euro",
+"outlet": "Bloomberg",
+"updated": "2026-12-10T14:27:46.967956+00:00"
 },
 "261210p3": {
 "first_seen": "2026-12-10T08:27:05.291970+00:00",
@@ -10524,11 +9939,15 @@
 {
 "name": "Quillette",
 "url": "https://quillette.com/2026/12/10/the-limits-of-the-silicon-fix-nvidia-chips-china/"
+},
+{
+"name": "South China Morning Post",
+"url": "https://www.scmp.com/tech/policy/article/3377526/southeast-asias-data-centre-boom-hits-wall-amid-us-curbs-chinas-chip-access-sources"
 }
 ],
 "original": "https://www.wsj.com/tech/chinese-tech-is-trying-to-access-nvidia-chips-in-america-to-skirt-export-controls-35d8e404?st=dsy71p&reflink=desktopwebshare_permalink",
 "outlet": "Wall Street Journal",
-"updated": "2026-12-10T11:27:21.687240+00:00"
+"updated": "2026-12-10T14:27:46.967956+00:00"
 },
 "261210p4": {
 "first_seen": "2026-12-10T08:27:05.291970+00:00",
@@ -10560,18 +9979,27 @@
 {
 "name": "The City Reporter",
 "url": "https://www.thecityreporter.nyc/2026/12/10/mamdani-menin-delivery-protection-act-amazon/"
+},
+{
+"name": "Wall Street Journal",
+"url": "https://www.wsj.com/logistics-report/new-york-advances-bill-to-regulate-amazon-deliveries-20992346"
 }
 ],
 "original": "https://www.nytimes.com/2026/12/09/nyregion/mamdani-amazon-delivery-bill-drivers.html?unlocked_article_code=1.W1E.F-Dh.GeUoXw8dhV5i&smid=url-share",
 "outlet": "New York Times",
-"updated": "2026-12-10T11:27:21.687240+00:00"
+"updated": "2026-12-10T14:27:46.967956+00:00"
 },
 "261210p5": {
 "first_seen": "2026-12-10T08:27:05.291970+00:00",
-"more": [],
+"more": [
+{
+"name": "CNBC",
+"url": "https://www.cnbc.com/2026/12/10/eu-ban-ai-algorithm-firing-workers.html"
+}
+],
 "original": "https://www.ft.com/content/70a56cf2-6803-4d38-9956-6685c023752e",
 "outlet": "Financial Times",
-"updated": "2026-12-10T11:27:21.687240+00:00"
+"updated": "2026-12-10T14:27:46.967956+00:00"
 },
 "261210p6": {
 "first_seen": "2026-12-10T08:27:05.291970+00:00",
@@ -10599,7 +10027,7 @@
 ],
 "original": "https://entrackr.com/news/oolka-raises-45-mn-in-series-b-round-led-by-bessemer-12882364",
 "outlet": "Entrackr",
-"updated": "2026-12-10T11:27:21.687240+00:00"
+"updated": "2026-12-10T14:27:46.967956+00:00"
 },
 "261210p7": {
 "first_seen": "2026-12-10T08:27:05.291970+00:00",
@@ -10627,17 +10055,42 @@
 {
 "name": "Unite.AI",
 "url": "https://www.unite.ai/anthropic-finds-data-filtering-reduces-rare-model-misalignment/"
+},
+{
+"name": "Wccftech",
+"url": "https://wccftech.com/anthropics-unreleased-ai-model-tries-to-hide-its-thoughts-from-researchers-using-a-secret-language-raising-fresh-ai-safety-concerns/"
+},
+{
+"name": "Simon Willison's Weblog",
+"url": "https://simonwillison.net/2026/Dec/10/claude-model-4/"
 }
 ],
 "original": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
 "outlet": "Anthropic",
-"updated": "2026-12-10T11:27:21.687240+00:00"
+"updated": "2026-12-10T14:27:46.967956+00:00"
 },
 "261210p9": {
 "first_seen": "2026-12-10T11:27:21.687240+00:00",
-"more": [],
+"more": [
+{
+"name": "Bloomberg",
+"url": "https://www.bloomberg.com/news/articles/2026-12-10/deepseek-plans-ipo-at-250-billion-valuation-reuters-reports"
+},
+{
+"name": "Cointelegraph",
+"url": "https://cointelegraph.com/news/deepseek-ipo-250-billion-february-filing"
+},
+{
+"name": "Fast Company",
+"url": "https://www.fastcompany.com/91656171/deepseek-stock-listing-ipo-date-near-ai-startup-eyes-2027-report"
+},
+{
+"name": "Unite.AI",
+"url": "https://www.unite.ai/accelerated-review-could-enable-deepseeks-mid-2027-star-market-debut/"
+}
+],
 "original": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
 "outlet": "Reuters",
-"updated": "2026-12-10T11:27:21.687240+00:00"
+"updated": "2026-12-10T14:27:46.967956+00:00"
 }
 }
