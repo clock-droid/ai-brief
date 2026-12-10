@@ -3,14 +3,14 @@
  "cik": 796343,
  "name": "ADOBE INC.",
  "fiscal_year_end_month": 11,
- "fetched": "2026-12-02T23:32:58+00:00",
+ "fetched": "2026-12-10T02:39:28+00:00",
  "filings_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000796343&type=10-&dateb=&owner=include&count=40",
  "latest_report": {
   "form": "10-Q",
   "filed": "2026-09-22",
   "period": "2026-08-28"
  },
- "earnings_release_pending": null,
+ "earnings_release_pending": "2026-12-09",
  "metrics": {
   "revenue": {
    "label": "매출",
