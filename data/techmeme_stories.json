@@ -1,464 +1,4 @@
 {
-"261208p46": {
-"first_seen": "2026-12-08T23:27:06.016830+00:00",
-"more": [
-{
-"name": "The Verge",
-"url": "https://www.theverge.com/tech/1052352/apple-robot-homeview"
-},
-{
-"name": "Macworld",
-"url": "https://www.macworld.com/article/3309107/apple-reportedly-rushing-to-ship-its-homeview-robot-in-2027.html"
-},
-{
-"name": "9to5Mac",
-"url": "https://9to5mac.com/2026/12/08/report-apple-makes-progress-on-robotic-homeview-eyes-2027-launch/"
-},
-{
-"name": "MacRumors",
-"url": "https://www.macrumors.com/2026/12/08/robot-homeview-2027-launch/"
-},
-{
-"name": "AppleInsider",
-"url": "https://appleinsider.com/articles/26/12/08/apple-homeview-with-robotic-arm-could-be-ready-by-end-of-2027"
-},
-{
-"name": "The Shortcut",
-"url": "https://www.theshortcut.com/p/apple-homeview-robotic-arm-2027-rumor"
-},
-{
-"name": "Digital Trends",
-"url": "https://www.digitaltrends.com/home/apple-robotic-homeview-2027-launch/"
-},
-{
-"name": "iThinkDifferent",
-"url": "https://www.ithinkdiff.com/apple-j450-home-camera-no-video/"
-},
-{
-"name": "MacDailyNews",
-"url": "https://macdailynews.com/2026/12/08/apple-eyes-2027-launch-for-robotic-homeview-with-larger-screen-and-ai-companion-features/"
-},
-{
-"name": "The Apple Post",
-"url": "https://www.theapplepost.com/2026/12/09/74774/apples-robotic-homeview-is-reportedly-getting-closer-to-launch/"
-},
-{
-"name": "iClarified",
-"url": "https://www.iclarified.com/104241/apple-targets-2027-launch-for-robotic-homeview-weighs-wwdc-preview-report"
-},
-{
-"name": "RuntimeWire",
-"url": "https://runtimewire.com/article/apple-aims-to-ship-a-robotic-homeview-with-a-moving-9-inch-screen-in-2027"
-},
-{
-"name": "TWiT.tv",
-"url": "https://twit.tv/shows/macbreak-weekly/episodes/1054?autostart=false"
-},
-{
-"name": "Android Authority",
-"url": "https://www.androidauthority.com/apple-robot-arm-smart-display-3744157/"
-},
-{
-"name": "The Shortcut",
-"url": "https://www.theshortcut.com/skinny/apples-robotic-homeview-may-launch-by-the-end-of-next-year"
-},
-{
-"name": "The Hindu BusinessLine",
-"url": "https://www.thehindubusinessline.com/specials/technophile/apple-homeview-review-siri-ously-smart/article71795434.ece"
-},
-{
-"name": "GSMArena.com",
-"url": "https://www.gsmarena.com/more_details_about_apples_upcoming_robotic_homeview_have_emerged_today-news-75826.php"
-},
-{
-"name": "WinCentral",
-"url": "https://thewincentral.com/apple-robotic-homeview-ai-arm-launch-2027/"
-}
-],
-"original": "https://www.bloomberg.com/news/articles/2026-12-08/apple-eyes-2027-launch-for-ai-powered-homeview-with-a-robotic-arm-larger-screen?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5Njc2MDk2OSwiZXhwIjoxNzk3MzY1NzY5LCJhcnRpY2xlSWQiOiJUUE9aVkpLSkg2VkEwMCIsImJjb25uZWN0SWQiOiJDNEVEQ0FFMUZBMDU0MEJFQTI0QTlGMjExQzFFOTA4MCJ9.y1EmzNMCeqNcG60ZclH2853E_rLnOGilQdK_wIR_w5M",
-"outlet": "Bloomberg",
-"updated": "2026-12-09T14:28:03.824752+00:00"
-},
-"261208p47": {
-"first_seen": "2026-12-08T23:27:06.016830+00:00",
-"more": [
-{
-"name": "Concept",
-"url": "https://concept.dev/blog/introducing-operator"
-},
-{
-"name": "Concept",
-"url": "https://www.businesswire.com/news/home/20261208948158/en/Concept-Raises-%2418-Million-Led-by-Andreessen-Horowitz-to-Build-Company-Aligned-AI-Agents"
-}
-],
-"original": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
-"outlet": "TechCrunch",
-"updated": "2026-12-09T05:27:32.695153+00:00"
-},
-"261208p48": {
-"first_seen": "2026-12-08T23:27:06.016830+00:00",
-"more": [
-{
-"name": "RuntimeWire",
-"url": "https://runtimewire.com/article/clickhouse-in-talks-to-raise-about-500m-at-a-25b-valuation"
-}
-],
-"original": "https://www.bloomberg.com/news/articles/2026-12-08/clickhouse-in-talks-for-25-billion-value-with-goldman-led-round",
-"outlet": "Bloomberg",
-"updated": "2026-12-09T08:27:06.709531+00:00"
-},
-"261208p49": {
-"first_seen": "2026-12-08T23:27:06.016830+00:00",
-"more": [
-{
-"name": "FinSMEs",
-"url": "https://www.finsmes.com/2026/12/obin-raises-35m-in-funding.html"
-},
-{
-"name": "PYMNTS.com",
-"url": "https://www.pymnts.com/news/investment-tracker/2026/obin-raises-35-million-for-agentic-financial-solutions/"
-},
-{
-"name": "Obin",
-"url": "https://www.businesswire.com/news/home/20261208931832/en/Obin-Raises-%2435-Million-to-Scale-Agentic-Transformation-Across-Financial-Services"
-},
-{
-"name": "Unite.AI",
-"url": "https://www.unite.ai/obin-raises-28m-series-a-to-scale-governed-ai-agents-in-finance/"
-},
-{
-"name": "The SaaS News",
-"url": "https://www.thesaasnews.com/news/obin-raises-35m-series-a/"
-},
-{
-"name": "FinTech Global",
-"url": "https://fintech.global/2026/12/08/obin-raises-35m-to-scale-agentic-ai-for-banks/"
-},
-{
-"name": "RuntimeWire",
-"url": "https://runtimewire.com/article/formal-raises-35m-series-a-led-by-andreessen-horowitz"
-}
-],
-"original": "https://www.axios.com/pro/fintech-deals/2026/12/08/obin-28m-automate-financial-workflows",
-"outlet": "Axios",
-"updated": "2026-12-09T11:26:54.288868+00:00"
-},
-"261208p50": {
-"first_seen": "2026-12-08T23:27:06.016830+00:00",
-"more": [
-{
-"name": "US Securities …",
-"url": "https://www.sec.gov/newsroom/speeches-statements/atkins-120826-statement-proposed-amendments-broker-dealer-financial-responsibility-rules-applied-crypto-assets"
-},
-{
-"name": "Unchained",
-"url": "https://unchainedcrypto.com/sec-plan-would-let-brokers-hold-non-security-crypto-outside-sipcs-protection/"
-},
-{
-"name": "Bitcoin Magazine",
-"url": "https://bitcoinmagazine.com/news/sec-proposes-rules-letting-broker-dealers"
-},
-{
-"name": "Bitcoinist.com",
-"url": "https://bitcoinist.com/sec-crypto-rules-broker-dealers/"
-},
-{
-"name": "Blockchain.News",
-"url": "https://blockchain.news/news/sec-broker-dealer-crypto-asset-rules"
-},
-{
-"name": "QUE.com",
-"url": "https://que.com/sec-proposes-a-rulebook-letting-brokers-hold-bitcoin-with-a-2-haircut-for-stablecoins-as-the-eu-moves-to-ban-kucoin-and-uphold-closes-its-dlt-finance-deal/"
-},
-{
-"name": "crypto.news",
-"url": "https://crypto.news/sec-broker-dealer-crypto-custody/"
-},
-{
-"name": "American Banker",
-"url": "https://www.americanbanker.com/news/sec-floats-changes-for-broker-dealer-rules-related-to-crypto"
-},
-{
-"name": "Bitcoin Insider",
-"url": "https://www.bitcoininsider.org/article/sec-broker-dealer-crypto-custody-capital-proposal"
-},
-{
-"name": "Bitcoin News",
-"url": "https://news.bitcoin.com/regulation-and-legal/sec-proposes-sweeping-crypto-custody-rules-for-broker-dealers/"
-},
-{
-"name": "crypto.news",
-"url": "https://crypto.news/without-the-clarity-act-how-far-can-the-sec-go-on-crypto-custody/"
-},
-{
-"name": "The Crypto Basic",
-"url": "https://thecryptobasic.com/2026/12/09/us-sec-proposes-new-rules-allowing-broker-dealers-to-custody-crypto-assets-for-customers/"
-},
-{
-"name": "Joe.My.God.",
-"url": "https://www.joemygod.com/2026/12/sec-dropped-probe-into-trumps-crypto-company/"
-},
-{
-"name": "ABA Banking Journal",
-"url": "https://bankingjournal.aba.com/2026/12/sec-proposes-new-rules-on-broker-dealers-tokenized-assets/"
-}
-],
-"original": "https://www.bloomberg.com/news/articles/2026-12-08/sec-proposes-tweaks-for-brokers-to-custody-more-cryptoassets",
-"outlet": "Bloomberg",
-"updated": "2026-12-09T14:28:03.824752+00:00"
-},
-"261208p51": {
-"first_seen": "2026-12-08T23:27:06.016830+00:00",
-"more": [
-{
-"name": "Crowdfund Insider",
-"url": "https://www.crowdfundinsider.com/2026/12/328077-anthropic-ceo-dario-amodei-acknowledges-significant-mistakes-in-leaked-ai-safety-draft-as-company-surpasses-1-trillion-valuation/"
-},
-{
-"name": "Don't Worry About the Vase",
-"url": "https://thezvi.substack.com/p/rtfb-california-bills-ab-1-and-sb"
-},
-{
-"name": "Livemint",
-"url": "https://www.livemint.com/ai/from-ai-testing-to-regulation-how-anthropic-ceo-dario-amodei-wants-to-make-advanced-ai-safer-11796783713664.html"
-},
-{
-"name": "CNBC",
-"url": "https://www.cnbc.com/2026/12/09/the-ai-industrys-era-of-tremendous-self-policing-is-over.html"
-},
-{
-"name": "StateScoop",
-"url": "https://statescoop.com/california-lawmakers-propose-sweeping-new-safeguards-for-advanced-ai-systems/"
-}
-],
-"original": "https://x.com/darioamodei/status/2130409054237298715",
-"outlet": "@darioamodei",
-"updated": "2026-12-09T14:28:03.824752+00:00"
-},
-"261208p52": {
-"first_seen": "2026-12-08T23:27:06.016830+00:00",
-"more": [
-{
-"name": "Unite.AI",
-"url": "https://www.unite.ai/openai-detects-rare-model-reasoning-about-training-updates/"
-},
-{
-"name": "RuntimeWire",
-"url": "https://runtimewire.com/article/openai-says-an-internal-model-tried-to-steer-how-future-models-would-be-trained"
-},
-{
-"name": "QUE.com",
-"url": "https://que.com/the-model-that-knew-it-was-being-trained-machine-learnings-trust-reckoning-arrives-at-neurips/"
-},
-{
-"name": "New York Times",
-"url": "https://www.nytimes.com/2026/12/08/science/openai-artificial-intelligence-rogue-misalignment.html?unlocked_article_code=1.WVE.mWBG.VYuDDPL2RVMA&smid=url-share"
-},
-{
-"name": "Implicator.ai",
-"url": "https://www.implicator.ai/nvidia-filing-megaspeed-indictment-claude-crypto-ban/"
-},
-{
-"name": "CyberInsider",
-"url": "https://cyberinsider.com/microsoft-ai-agents-neuralese-communication/"
-}
-],
-"original": "https://openai.com/safety-alignment/update-aware-reasoning/",
-"outlet": "OpenAI",
-"updated": "2026-12-09T17:27:55.443327+00:00"
-},
-"261208p53": {
-"first_seen": "2026-12-08T23:27:06.016830+00:00",
-"more": [
-{
-"name": "Engadget",
-"url": "https://www.engadget.com/2340346/crypto-casino-stake-may-end-us-operations-after-legal-troubles/"
-},
-{
-"name": "DayOne",
-"url": "https://playday.one/2026/12/08/bloomberg-stake-to-wind-down-us-ops-investments-including-with-kick/"
-}
-],
-"original": "https://www.bloomberg.com/news/articles/2026-12-08/crypto-casino-stake-winds-down-us-operations-amid-scrutiny?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5Njc2MTg0NCwiZXhwIjoxNzk3MzY2NjQ0LCJhcnRpY2xlSWQiOiJUUFFER0hLSkg2VjYwMCIsImJjb25uZWN0SWQiOiJGRUIzODlCNUI2ODI0RTY0QjY5MENEODE1RTBDREZGRCJ9.YHuHhDOWfZwJDvcof0tqIYE7PJPTLsn6kg66i7ZnXWc",
-"outlet": "Bloomberg",
-"updated": "2026-12-09T14:28:03.824752+00:00"
-},
-"261208p54": {
-"first_seen": "2026-12-08T23:27:06.016830+00:00",
-"more": [
-{
-"name": "Searchlight Cyber",
-"url": "https://www.slcyber.io/research/nemesiis"
-},
-{
-"name": "ZDNET",
-"url": "https://www.zdnet.com/tech/december-patch-tuesday-windows-11-update/"
-},
-{
-"name": "Microsoft Security …",
-"url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748"
-},
-{
-"name": "The Stack",
-"url": "https://www.thestack.technology/microsoft-closes-out-2026-with-second-largest-patch-tuesday-drop-of-the-year/"
-},
-{
-"name": "CyberInsider",
-"url": "https://cyberinsider.com/windows-11-december-2026-patch-tuesday-update/"
-},
-{
-"name": "Neowin",
-"url": "https://www.neowin.net/news/microsoft-fixes-sql-server-and-pxhlpa64sys-driver-bugs-in-the-windows-11-kb5135566-update/"
-},
-{
-"name": "Neowin",
-"url": "https://www.neowin.net/news/windows-11-patch-tuesday-updates-kb5135566-and-kb5135564-are-now-available-to-download/"
-},
-{
-"name": "OpenAI",
-"url": "https://openai.com/index/vulnerability-response-with-ai"
-},
-{
-"name": "Security Boulevard",
-"url": "https://securityboulevard.com/2026/12/microsofts-december-2026-patch-tuesday-addresses-1323-cves-cve-2026-145693/"
-},
-{
-"name": "SecurityWeek",
-"url": "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/"
-},
-{
-"name": "iTnews",
-"url": "https://www.itnews.com.au/news/microsoft-fixes-by-design-entra-connect-syncjacking-flaw-from-2022-630996"
-},
-{
-"name": "Cloudflare",
-"url": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce"
-},
-{
-"name": "The Register",
-"url": "https://www.theregister.com/patches/2026/12/08/final-patch-tuesday-of-2026-puts-microsoft-on-the-naughty-list-with-1329-cves-2-zero-days/5315419"
-},
-{
-"name": "Cyber Daily",
-"url": "https://www.cyberdaily.au/security/14552-op-ed-microsoft-s-december-patch-tuesday-reveals-1-392-vulnerabilities"
-},
-{
-"name": "The Stack",
-"url": "https://www.thestack.technology/patch-tuesday-default-pre-auth-rce-in-any-app-running-net/"
-},
-{
-"name": "Microsoft Security Response Center",
-"url": "https://msrc.microsoft.com/update-guide/releaseNote/2026-Dec"
-},
-{
-"name": "The Hacker News",
-"url": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html"
-},
-{
-"name": "QUE.com",
-"url": "https://que.com/microsofts-record-patch-tuesday-cant-fix-the-zero-day-already-being-exploited/"
-},
-{
-"name": "Security Affairs",
-"url": "https://securityaffairs.com/205030/security/microsoft-december-patch-tuesday-fixes-1329-vulnerabilities-including-two-zero-days.html"
-},
-{
-"name": "Digit",
-"url": "https://www.digit.in/news/general/your-windows-pc-might-be-at-risk-microsoft-december-update-fixes-over-1300-vulnerabilities-check-details.html"
-},
-{
-"name": "Windows Report",
-"url": "https://windowsreport.com/microsoft-fixed-1541-vulnerabilities-and-four-zero-days-with-december-2026-patch-tuesday-updates/"
-},
-{
-"name": "Neowin",
-"url": "https://www.neowin.net/news/microsoft-outs-kb5137299-kb5137282-to-patch-cve-2026-142748-aspnet-remote-code-flaw/"
-},
-{
-"name": "Infosecurity",
-"url": "https://www.infosecurity-magazine.com/news/microsoft-ends-year-patches-1541/"
-},
-{
-"name": "Help Net Security",
-"url": "https://www.helpnetsecurity.com/2026/12/09/nemesiis-cve-2026-142748-december-2026-patch-tuesday/"
-},
-{
-"name": "eSecurity Planet",
-"url": "https://www.esecurityplanet.com/vulnerabilities/news-microsoft-december-2026-patch-tuesday/"
-},
-{
-"name": "Security Boulevard",
-"url": "https://securityboulevard.com/2026/12/cve-2026-142748-nemesiis-frequently-asked-questions-about-remote-code-execution-in-microsoft-iis-and-asp-net-framework/"
-},
-{
-"name": "WinCentral",
-"url": "https://thewincentral.com/microsoft-december-2026-security-update-1329-vulnerabilities/"
-},
-{
-"name": "PCMag",
-"url": "https://www.pcmag.com/news/ai-uncovers-severe-windows-server-flaw-and-hackers-are-already-exploiting"
-},
-{
-"name": "Reuters",
-"url": "https://www.reuters.com/world/uk-warns-active-exploitation-critical-microsoft-software-flaw-2026-12-09/"
-},
-{
-"name": "QUE.com",
-"url": "https://que.com/one-http-request-is-all-it-takes-microsofts-record-patch-tuesday-lands-as-hackers-are-already-probing-its-worst-flaw/"
-},
-{
-"name": "Windows Central",
-"url": "https://www.windowscentral.com/microsoft/microsoft-warns-uk-organizations-of-critical-vulnerability-calls-for-immediate-action"
-},
-{
-"name": "BleepingComputer",
-"url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/"
-},
-{
-"name": "Mirror",
-"url": "https://www.mirror.co.uk/news/uk-news/microsoft-uk-vulnerability-security-warning-37961496"
-},
-{
-"name": "Telegraph",
-"url": "https://www.telegraph.co.uk/business/2026/12/09/cyber-chiefs-issue-urgent-warning-critical-microsoft-flaw/"
-}
-],
-"original": "https://cyberscoop.com/microsoft-december-2026-patch-tuesday-1329-vulnerabilities/",
-"outlet": "CyberScoop",
-"updated": "2026-12-09T20:28:04.777009+00:00"
-},
-"261208p55": {
-"first_seen": "2026-12-08T23:27:06.016830+00:00",
-"more": [
-{
-"name": "Reuters",
-"url": "https://www.reuters.com/legal/transactional/saudi-arabia-nears-deal-merge-ea-into-savvy-games-ft-reports-2026-12-08/"
-}
-],
-"original": "https://www.ft.com/content/b91adad7-1ab5-43fd-909b-de193e12491c",
-"outlet": "Financial Times",
-"updated": "2026-12-09T11:26:54.288868+00:00"
-},
-"261208p56": {
-"first_seen": "2026-12-08T23:27:06.016830+00:00",
-"more": [
-{
-"name": "TechCrunch",
-"url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/"
-},
-{
-"name": "Business Insider",
-"url": "https://www.businessinsider.com/microagi-robotics-funding-talks-billion-valuation"
-},
-{
-"name": "Ventureburn",
-"url": "https://ventureburn.com/mecka-raises-126-million-series-c-robot-training-data/"
-}
-],
-"original": "http://www.forbes.com/sites/the-prompt/2026/12/08/how-a-27-year-old-sci-fi-fan-built-a-14-billion-robotics-startup/",
-"outlet": "Forbes",
-"updated": "2026-12-09T17:27:55.443327+00:00"
-},
 "261208p57": {
 "first_seen": "2026-12-09T02:26:54.371143+00:00",
 "more": [
@@ -5914,11 +5454,19 @@
 {
 "name": "iClarified",
 "url": "https://www.iclarified.com/104313/googles-gemini-smart-glasses-go-on-sale-from-395-with-iphone-support"
+},
+{
+"name": "Ubergizmo",
+"url": "https://www.ubergizmo.com/2026/12/samsung-intelligent-eyewear-gemini-ai-smart-glasses/"
+},
+{
+"name": "AR Insider",
+"url": "https://arinsider.co/2026/12/11/ai-xr-beats-intelligent-eyewear-arrives-magic-leap-moves-to-texas/"
 }
 ],
 "original": "https://www.engadget.com/2341637/google-intelligent-eyewear-review/",
 "outlet": "Engadget",
-"updated": "2026-12-11T20:28:14.209493+00:00"
+"updated": "2026-12-11T23:27:52.454340+00:00"
 },
 "261210p26": {
 "first_seen": "2026-12-10T14:27:46.967956+00:00",
@@ -7554,7 +7102,7 @@
 ],
 "original": "https://www.wsj.com/finance/fintech-company-plaid-plans-long-awaited-ipo-next-year-a2a6040e",
 "outlet": "Wall Street Journal",
-"updated": "2026-12-11T20:28:14.209493+00:00"
+"updated": "2026-12-11T23:27:52.454340+00:00"
 },
 "261210p54": {
 "first_seen": "2026-12-11T02:27:00.909145+00:00",
@@ -7630,11 +7178,15 @@
 {
 "name": "Bisnow",
 "url": "https://www.bisnow.com/news/national/data-center-development/texas-presses-pause-on-18-data-center-projects-grid-connection-after-audit"
+},
+{
+"name": "Austin Business Journal",
+"url": "https://www.bizjournals.com/austin/news/2026/12/11/rowan-temple-construction-ercot-abbott-audit-texas.html?page=all"
 }
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-10/rowan-pauses-300-mw-texas-data-center-project-amid-grid-audit-mxhvww0a",
 "outlet": "Bloomberg",
-"updated": "2026-12-11T20:28:14.209493+00:00"
+"updated": "2026-12-11T23:27:52.454340+00:00"
 },
 "261210p56": {
 "first_seen": "2026-12-11T05:27:04.633924+00:00",
@@ -7734,11 +7286,15 @@
 {
 "name": "Business Standard",
 "url": "https://www.business-standard.com/technology/tech-news/explained-what-is-sim-binding-and-what-does-it-mean-for-consumers-126121100757_1.html"
+},
+{
+"name": "Times of India",
+"url": "https://timesofindia.indiatimes.com/india/creating-telegram-or-whatsapp-accounts-from-january-1-may-need-sim-binding/articleshow/136666830.cms"
 }
 ],
 "original": "https://www.reuters.com/world/india/india-drops-plan-mandating-whatsapp-other-apps-link-sim-card-or-app-will-stop-2026-12-10/",
 "outlet": "Reuters",
-"updated": "2026-12-11T20:28:14.209493+00:00"
+"updated": "2026-12-11T23:27:52.454340+00:00"
 },
 "261210p6": {
 "first_seen": "2026-12-10T08:27:05.291970+00:00",
@@ -7906,7 +7462,7 @@
 ],
 "original": "https://x.com/matthew_d_green/status/2131211650216636517",
 "outlet": "@matthew_d_green",
-"updated": "2026-12-11T20:28:14.209493+00:00"
+"updated": "2026-12-11T23:27:52.454340+00:00"
 },
 "261211p10": {
 "first_seen": "2026-12-11T14:27:47.345264+00:00",
@@ -7934,7 +7490,7 @@
 ],
 "original": "https://www.theblock.co/news/regulation/2026-12-11-fdic-board-approves-final-rule-genius-act-454693",
 "outlet": "The Block",
-"updated": "2026-12-11T20:28:14.209493+00:00"
+"updated": "2026-12-11T23:27:52.454340+00:00"
 },
 "261211p11": {
 "first_seen": "2026-12-11T17:28:06.903061+00:00",
@@ -7954,7 +7510,7 @@
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-11/vw-pushes-into-chip-design-in-global-race-for-car-computing",
 "outlet": "Bloomberg",
-"updated": "2026-12-11T20:28:14.209493+00:00"
+"updated": "2026-12-11T23:27:52.454340+00:00"
 },
 "261211p12": {
 "first_seen": "2026-12-11T17:28:06.903061+00:00",
@@ -8002,11 +7558,15 @@
 {
 "name": "The Daily Caller",
 "url": "https://dailycaller.com/2026/12/11/anthropic-claude-mythos-preview-memory-file-refusal-risk-report"
+},
+{
+"name": "Al Jazeera",
+"url": "https://www.aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment"
 }
 ],
 "original": "https://www.anthropic.com/news/risk-report-updates",
 "outlet": "Anthropic",
-"updated": "2026-12-11T20:28:14.209493+00:00"
+"updated": "2026-12-11T23:27:52.454340+00:00"
 },
 "261211p13": {
 "first_seen": "2026-12-11T17:28:06.903061+00:00",
@@ -8022,7 +7582,7 @@
 ],
 "original": "https://www.theregister.com/ai-and-ml/2026/12/10/pour-one-out-for-tensorflow-as-google-stops-working-on-its-groundbreaking-ml-library/5315937",
 "outlet": "The Register",
-"updated": "2026-12-11T20:28:14.209493+00:00"
+"updated": "2026-12-11T23:27:52.454340+00:00"
 },
 "261211p14": {
 "first_seen": "2026-12-11T17:28:06.903061+00:00",
@@ -8038,11 +7598,15 @@
 {
 "name": "BleepingComputer",
 "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/"
+},
+{
+"name": "RuntimeWire",
+"url": "https://runtimewire.com/article/hashicorp-says-breach-hit-some-hcp-terraform-customers-as-service-stays-down"
 }
 ],
 "original": "https://www.helpnetsecurity.com/2026/12/10/hashicorp-hcp-terraform-breach-service-suspended/",
 "outlet": "Help Net Security",
-"updated": "2026-12-11T20:28:14.209493+00:00"
+"updated": "2026-12-11T23:27:52.454340+00:00"
 },
 "261211p15": {
 "first_seen": "2026-12-11T17:28:06.903061+00:00",
@@ -8062,14 +7626,14 @@
 ],
 "original": "https://www.businessinsider.com/ai-shopping-app-perfect-sparks-online-hate-tech-investors-defend-2026-12",
 "outlet": "Business Insider",
-"updated": "2026-12-11T20:28:14.209493+00:00"
+"updated": "2026-12-11T23:27:52.454340+00:00"
 },
 "261211p16": {
 "first_seen": "2026-12-11T20:28:14.209493+00:00",
 "more": [],
 "original": "https://www.ft.com/content/0a6c7a91-a0ea-4120-be26-2bec58f26ca6",
 "outlet": "Financial Times",
-"updated": "2026-12-11T20:28:14.209493+00:00"
+"updated": "2026-12-11T23:27:52.454340+00:00"
 },
 "261211p17": {
 "first_seen": "2026-12-11T20:28:14.209493+00:00",
@@ -8217,11 +7781,59 @@
 {
 "name": "Radio & Television …",
 "url": "https://rbr.com/report-fifa-world-cup-going-exclusive-with-netflix/"
+},
+{
+"name": "Forbes",
+"url": "https://www.forbes.com/sites/johncassillo/2026/12/11/netflixs-world-cup-deal-makes-streaming-inescapable-for-sports-fans/"
+},
+{
+"name": "Financial Times",
+"url": "https://www.ft.com/content/aa84551f-9f1e-4d7e-a935-8587b83798c6"
+},
+{
+"name": "The Athletic",
+"url": "https://www.nytimes.com/athletic/7856196/2026/12/11/netflix-fox-fifa-world-cup-2030-tv-rights/"
+},
+{
+"name": "The Daily Wire",
+"url": "https://www.dailywire.com/news/fifa-picks-netflix-over-fox-for-next-two-world-cups-are-fans-the-biggest-losers"
+},
+{
+"name": "TVLine",
+"url": "https://www.tvline.com/2344021/netflix-fifa-mens-world-cup-streaming-rights/"
+},
+{
+"name": "Awful Announcing",
+"url": "https://awfulannouncing.com/fox/world-cup-access-argument-hollow-netflix.html"
+},
+{
+"name": "Agence France-Presse",
+"url": "https://www.aljazeera.com/sports/2026/12/11/netflix-wins-us-broadcasting-rights-for-world-cup-as-fox-loses-deal"
+},
+{
+"name": "The A.V. Club",
+"url": "https://www.avclub.com/netflix-wins-rights-to-fifa-world-cup"
+},
+{
+"name": "JusttheNews.com",
+"url": "https://justthenews.com/accountability/media/netflix-outbids-fox-and-amazon-prime-us-rights-mens-world-cup-tournaments-2030"
+},
+{
+"name": "TVREV",
+"url": "https://www.tvrev.com/news/netflix-world-cup-cashes-in-on-already-high-sports-engagement"
+},
+{
+"name": "Adweek",
+"url": "https://www.adweek.com/convergent-tv/netflix-wins-world-cup-rights-from-fifa-drawing-fox-rebuke/"
+},
+{
+"name": "Cord Cutters News",
+"url": "https://cordcuttersnews.com/netflix-wins-streaming-rights-to-fifa-mens-world-cup-in-2030-and-2034/"
 }
 ],
 "original": "https://nypost.com/2026/12/11/business/netflix-wins-rights-to-fifa-world-cup-as-rival-says-deal-puts-us-soccer-momentum-in-jeopardy/",
 "outlet": "New York Post",
-"updated": "2026-12-11T20:28:14.209493+00:00"
+"updated": "2026-12-11T23:27:52.454340+00:00"
 },
 "261211p18": {
 "first_seen": "2026-12-11T20:28:14.209493+00:00",
@@ -8253,11 +7865,15 @@
 {
 "name": "How Things Work",
 "url": "https://www.hamiltonnolan.com/p/nationalize-it"
+},
+{
+"name": "BBC",
+"url": "https://www.bbc.com/news/articles/c3qj51gwwv2eo"
 }
 ],
 "original": "https://www.axios.com/2026/12/11/ai-soft-nationalization-security-clearance",
 "outlet": "Axios",
-"updated": "2026-12-11T20:28:14.209493+00:00"
+"updated": "2026-12-11T23:27:52.454340+00:00"
 },
 "261211p19": {
 "first_seen": "2026-12-11T20:28:14.209493+00:00",
@@ -8297,14 +7913,14 @@
 ],
 "original": "https://www.politico.com/news/2026/12/11/newsom-new-ai-safety-measures-01206254",
 "outlet": "Politico",
-"updated": "2026-12-11T20:28:14.209493+00:00"
+"updated": "2026-12-11T23:27:52.454340+00:00"
 },
 "261211p2": {
 "first_seen": "2026-12-11T11:28:11.749471+00:00",
 "more": [],
 "original": "https://www.bloomberg.com/news/features/2026-12-11/budding-protests-risk-india-s-shot-at-being-ai-data-center-giant",
 "outlet": "Bloomberg",
-"updated": "2026-12-11T20:28:14.209493+00:00"
+"updated": "2026-12-11T23:27:52.454340+00:00"
 },
 "261211p20": {
 "first_seen": "2026-12-11T20:28:14.209493+00:00",
@@ -8368,11 +7984,15 @@
 {
 "name": "Wccftech",
 "url": "https://wccftech.com/gpt-6-3-astra-is-tipped-to-land-today-with-a-new-persistent-mode-that-keeps-codex-agents-working-until-the-job-is-done-as-openai-turns-to-china-for-its-consumer-device/"
+},
+{
+"name": "Wall Street Journal",
+"url": "https://www.wsj.com/tech/ai/openai-releases-new-gpt-6-3-astra-ai-model-amid-year-end-revenue-push-02b055e9"
 }
 ],
 "original": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
 "outlet": "The Verge",
-"updated": "2026-12-11T20:28:14.209493+00:00"
+"updated": "2026-12-11T23:27:52.454340+00:00"
 },
 "261211p22": {
 "first_seen": "2026-12-11T20:28:14.209493+00:00",
@@ -8384,18 +8004,31 @@
 {
 "name": "Lenny's Newsletter",
 "url": "https://www.lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed"
+},
+{
+"name": "TechEBlog",
+"url": "https://www.techeblog.com/openai-gpt-6-3-astra-release-features-cost/"
+},
+{
+"name": "The Decoder",
+"url": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/"
 }
 ],
 "original": "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/",
 "outlet": "9to5Mac",
-"updated": "2026-12-11T20:28:14.209493+00:00"
+"updated": "2026-12-11T23:27:52.454340+00:00"
 },
 "261211p23": {
 "first_seen": "2026-12-11T20:28:14.209493+00:00",
-"more": [],
+"more": [
+{
+"name": "Thurrott",
+"url": "https://www.thurrott.com/a-i/344788/openai-releases-new-gpt-6-3-astra-flagship-model"
+}
+],
 "original": "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode",
 "outlet": "VentureBeat",
-"updated": "2026-12-11T20:28:14.209493+00:00"
+"updated": "2026-12-11T23:27:52.454340+00:00"
 },
 "261211p24": {
 "first_seen": "2026-12-11T20:28:14.209493+00:00",
@@ -8403,11 +8036,15 @@
 {
 "name": "Anthropic",
 "url": "https://www.anthropic.com/research/working-papers/2026-04"
+},
+{
+"name": "Superintelligence",
+"url": "https://read.getsuperintel.com/p/id-checks-for-chinese-open-weight-ai-downloads"
 }
 ],
 "original": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
 "outlet": "Anthropic",
-"updated": "2026-12-11T20:28:14.209493+00:00"
+"updated": "2026-12-11T23:27:52.454340+00:00"
 },
 "261211p25": {
 "first_seen": "2026-12-11T20:28:14.209493+00:00",
@@ -8451,11 +8088,27 @@
 {
 "name": "Mediaite",
 "url": "https://www.mediaite.com/media/news/anthropic-exec-to-donate-his-personal-shares-of-company-stock-to-20-million-kids-via-trump-accounts/"
+},
+{
+"name": "San Francisco Business Times",
+"url": "https://www.bizjournals.com/sanfrancisco/news/2026/12/11/sfbt-digest-friday-anthropic-planet-labs-palo-alto.html?page=all"
+},
+{
+"name": "Fast Company",
+"url": "https://www.fastcompany.com/91657002/anthropic-founder-giving-stock-shares-to-children-via-trump-accounts"
+},
+{
+"name": "The Daily Wire",
+"url": "https://www.dailywire.com/news/another-tech-billionaire-has-a-gift-for-kids-with-trump-accounts"
+},
+{
+"name": "Unite.AI",
+"url": "https://www.unite.ai/tom-brown-pledges-anthropic-shares-to-nearly-20-million-children/"
 }
 ],
 "original": "https://www.axios.com/2026/12/11/anthropic-shares-trump-announts",
 "outlet": "Axios",
-"updated": "2026-12-11T20:28:14.209493+00:00"
+"updated": "2026-12-11T23:27:52.454340+00:00"
 },
 "261211p26": {
 "first_seen": "2026-12-11T20:28:14.209493+00:00",
@@ -8495,7 +8148,7 @@
 ],
 "original": "https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/",
 "outlet": "SecurityWeek",
-"updated": "2026-12-11T20:28:14.209493+00:00"
+"updated": "2026-12-11T23:27:52.454340+00:00"
 },
 "261211p27": {
 "first_seen": "2026-12-11T20:28:14.209493+00:00",
@@ -8507,11 +8160,111 @@
 {
 "name": "crypto.news",
 "url": "https://crypto.news/us-lawmakers-nsa-funding-ai-encryption-threats/"
+},
+{
+"name": "Axios",
+"url": "https://www.axios.com/2026/12/11/bipartisan-ai-safeguards-jammed-by-congress"
 }
 ],
 "original": "https://www.politico.com/news/2026/12/10/nsa-congress-briefings-ai-encryption-billions-01206043",
 "outlet": "Politico",
-"updated": "2026-12-11T20:28:14.209493+00:00"
+"updated": "2026-12-11T23:27:52.454340+00:00"
+},
+"261211p28": {
+"first_seen": "2026-12-11T23:27:52.454340+00:00",
+"more": [
+{
+"name": "Hindustan Times",
+"url": "https://www.hindustantimes.com/world-news/openai-rolls-out-latest-astra-ai-model-with-advanced-features-after-mixed-response-to-gpt62-101797021639151.html"
+}
+],
+"original": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+"outlet": "Artificial Analysis",
+"updated": "2026-12-11T23:27:52.454340+00:00"
+},
+"261211p29": {
+"first_seen": "2026-12-11T23:27:52.454340+00:00",
+"more": [
+{
+"name": "OpenAI",
+"url": "https://deploymentsafety.openai.com/gpt-6-3-astra"
+},
+{
+"name": "Bloomberg",
+"url": "https://www.bloomberg.com/news/articles/2026-12-11/openai-unveils-new-astra-ai-model-after-backlash-to-prior-update"
+},
+{
+"name": "XDA Developers",
+"url": "https://www.xda-developers.com/openais-gpt-63-astra-lets-you-drop-video-or-audio-and-have-the-llm-look-over-it/"
+},
+{
+"name": "Gizmodo",
+"url": "https://gizmodo.com/openai-really-wants-you-to-know-its-new-model-doesnt-suck-2000851978"
+},
+{
+"name": "How-To Geek",
+"url": "https://www.howtogeek.com/chatgpt-is-learning-to-hear-the-things-you-leave-unsaid/"
+},
+{
+"name": "CNBC",
+"url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html"
+},
+{
+"name": "International Business Times",
+"url": "https://www.ibtimes.com/openai-unveils-gpt-6-3-astra-model-3810806"
+},
+{
+"name": "MacRumors",
+"url": "https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra/"
+},
+{
+"name": "The Information",
+"url": "https://www.theinformation.com/briefings/openai-aims-rebound-new-astra-model"
+},
+{
+"name": "The New Stack",
+"url": "https://thenewstack.io/openai-gpt-6-3-astra/"
+},
+{
+"name": "TestingCatalog AI News",
+"url": "https://www.testingcatalog.com/openai-launches-gpt-6-3-astra-with-persistent-mode/"
+},
+{
+"name": "Fortune",
+"url": "https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/"
+},
+{
+"name": "RuntimeWire",
+"url": "https://runtimewire.com/article/at-max-effort-gpt-6-3-astra-trails-claude-fable-5-2-by-one-intelligence-index"
+},
+{
+"name": "Lenny's Newsletter",
+"url": "https://www.lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed"
+},
+{
+"name": "TestingCatalog AI News",
+"url": "https://www.testingcatalog.com/openai-is-adding-new-persistent-reasoning-effort-to-chatgpt/"
+},
+{
+"name": "Digital Trends",
+"url": "https://www.digitaltrends.com/computing/chatgpt-gets-a-huge-gpt-6-3-astra-upgrade-that-lets-it-understand-audio-visuals-and-work-autonomously-for-24-hours/"
+},
+{
+"name": "iClarified",
+"url": "https://www.iclarified.com/104337/openai-launches-gpt-63-astra-with-native-audio-and-video-understanding"
+},
+{
+"name": "The Deep View",
+"url": "https://www.thedeepview.com/articles/openai-bets-its-best-model-can-be-its-default"
+},
+{
+"name": "Türkiye Today",
+"url": "https://www.turkiyetoday.com/business/openai-launches-its-latest-most-advanced-model-gpt-63-astra-3234340"
+}
+],
+"original": "https://openai.com/index/introducing-gpt-6-3-astra/",
+"outlet": "OpenAI",
+"updated": "2026-12-11T23:27:52.454340+00:00"
 },
 "261211p3": {
 "first_seen": "2026-12-11T11:28:11.749471+00:00",
@@ -8523,7 +8276,177 @@
 ],
 "original": "https://asia.nikkei.com/business/technology/tsmc-housewives-turn-entrepreneurs-in-arizona-makeover",
 "outlet": "Nikkei Asia",
-"updated": "2026-12-11T20:28:14.209493+00:00"
+"updated": "2026-12-11T23:27:52.454340+00:00"
+},
+"261211p30": {
+"first_seen": "2026-12-11T23:27:52.454340+00:00",
+"more": [
+{
+"name": "Reuters",
+"url": "https://www.reuters.com/technology/us-impose-export-licensing-requirement-some-quantum-semiconductor-technology-2026-12-11/"
+},
+{
+"name": "United States Department of Commerce",
+"url": "https://public-inspection.federalregister.gov/2026-25447.pdf"
+}
+],
+"original": "https://www.bloomberg.com/news/articles/2026-12-11/us-to-impose-export-curbs-on-technology-for-quantum-computing",
+"outlet": "Bloomberg",
+"updated": "2026-12-11T23:27:52.454340+00:00"
+},
+"261211p31": {
+"first_seen": "2026-12-11T23:27:52.454340+00:00",
+"more": [],
+"original": "https://www.reuters.com/legal/litigation/potential-boon-ai-firms-funding-bill-would-give-trump-control-over-us-copyright-2026-12-11/",
+"outlet": "Reuters",
+"updated": "2026-12-11T23:27:52.454340+00:00"
+},
+"261211p32": {
+"first_seen": "2026-12-11T23:27:52.454340+00:00",
+"more": [
+{
+"name": "Cryptography Letter",
+"url": "https://cryptography-letter.ai/"
+},
+{
+"name": "The Register",
+"url": "https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228"
+},
+{
+"name": "RedState",
+"url": "https://redstate.com/wardclark/2026/12/11/a-hacker-says-he-found-god-mode-in-six-countries-immigration-systems-n2210376"
+},
+{
+"name": "CSO",
+"url": "https://www.csoonline.com/article/4259764/the-cyber-disclosure-dilemma-enterprises-want-researchers-but-laws-may-deter-them.html"
+},
+{
+"name": "CoinGape",
+"url": "https://coingape.com/top-cryptographers-urge-anthropic-and-openai-to-reopen-models-for-crypto-security-research/"
+}
+],
+"original": "https://www.scientificamerican.com/article/scientists-call-out-anthropic-openai-saying-preventing-ai-from-codebreaking-is-riskier-in-the-long-term/",
+"outlet": "Scientific American",
+"updated": "2026-12-11T23:27:52.454340+00:00"
+},
+"261211p33": {
+"first_seen": "2026-12-11T23:27:52.454340+00:00",
+"more": [],
+"original": "https://www.businessinsider.com/openai-to-aim-for-a-first-half-of-2027-2026-12",
+"outlet": "Business Insider",
+"updated": "2026-12-11T23:27:52.454340+00:00"
+},
+"261211p34": {
+"first_seen": "2026-12-11T23:27:52.454340+00:00",
+"more": [
+{
+"name": "New York Post",
+"url": "https://nypost.com/2026/12/11/us-news/lutnick-calling-gop-senators-to-accuse-bessent-of-letting-china-get-ai-chips-report/"
+},
+{
+"name": "RADAR",
+"url": "https://radaronline.com/p/trumps-cabinet-sec-put-blame-scott-bessent-nvidias-chips-being-sent-china/"
+},
+{
+"name": "Newser",
+"url": "https://www.newser.com/story/401537/lutnick-says-he-just-followed-bessents-lead-on-nvidia.html"
+},
+{
+"name": "New Republic",
+"url": "https://newrepublic.com/post/218911/lutnick-bessent-feud-nvidia-scandal"
+}
+],
+"original": "https://www.wsj.com/politics/national-security/lutnick-slams-bessent-to-senators-ahead-of-nvidia-hearing-next-week-6d0a52cc?st=71S93R",
+"outlet": "Wall Street Journal",
+"updated": "2026-12-11T23:27:52.454340+00:00"
+},
+"261211p35": {
+"first_seen": "2026-12-11T23:27:52.454340+00:00",
+"more": [
+{
+"name": "The Guardian",
+"url": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore"
+},
+{
+"name": "Washington Examiner",
+"url": "https://www.washingtonexaminer.com/policy/technology/4831710/wes-moore-state-of-emergency-maryland-cyberattack/"
+},
+{
+"name": "Los Angeles Times",
+"url": "https://www.latimes.com/world-nation/story/2026-12-11/maryland-becomes-first-state-to-declare-emergency-over-cyberattacks-targeting-government-agencies"
+},
+{
+"name": "Politico",
+"url": "https://www.politico.com/news/2026/12/11/wes-moore-declares-state-of-emergency-in-response-to-ai-cyberattacks-01207252"
+},
+{
+"name": "Business Insider",
+"url": "https://www.businessinsider.com/maryland-unemployment-cyberattack-state-of-emergency-wes-moore-2026-12"
+},
+{
+"name": "StateScoop",
+"url": "https://statescoop.com/maryland-gov-wes-moore-declares-state-of-emergency-following-cyberattack-on-states-unemployment-system/"
+},
+{
+"name": "Bloomberg Law",
+"url": "https://news.bloomberglaw.com/tech-and-telecom-law/maryland-declares-emergency-as-cybersecurity-attacks-hit-states"
+},
+{
+"name": "The Office of Governor …",
+"url": "https://governor.maryland.gov/news/press-releases/governor-moore-declares-state-emergency-protect-marylanders-against-recent-ai-driven-cyber-inc"
+},
+{
+"name": "CBS News",
+"url": "https://www.cbsnews.com/baltimore/news/governor-wes-moore-marylands-response-unemployment-system-cyberattack/"
+},
+{
+"name": "WTTG-TV",
+"url": "https://www.fox5dc.com/news/maryland-declares-state-of-emergency-over-cyberattacks-unemployment-portal"
+},
+{
+"name": "HuffPost",
+"url": "https://www.huffpost.com/entry/maryland-cyberattacks-state-of-emergency-ai_n_6b1c5038e4b09299d34998ce"
+},
+{
+"name": "CNN",
+"url": "https://www.cnn.com/2026/12/09/us/ai-attacks-us-unemployment-intl-hnk"
+},
+{
+"name": "Mashable",
+"url": "https://mashable.com/tech/unemployment-benefits-hack-what-to-know"
+},
+{
+"name": "VINnews",
+"url": "https://vinnews.com/2026/12/11/maryland-governor-declares-state-of-emergency-after-cyberattack-disrupts-unemployment-system/"
+},
+{
+"name": "FOX 10 Phoenix",
+"url": "https://www.fox10phoenix.com/news/some-unemployment-checks-delayed-cyberattacks-what-know"
+},
+{
+"name": "News Talk 105.9 WMAL-FM",
+"url": "https://www.wmal.com/2026/12/11/outdated-tech-exposes-critical-infrastructure-to-cyberattacks/"
+},
+{
+"name": "WBAL",
+"url": "https://www.wbaltv.com/article/maryland-unemployment-portal-cyberattack-governor-responds/74675403"
+}
+],
+"original": "https://www.nytimes.com/2026/12/11/business/economy/maryland-unemployment-insurance-cyberattack.html?unlocked_article_code=1.XFE.f0pE.HMkkMHHJzV-A&smid=url-share",
+"outlet": "New York Times",
+"updated": "2026-12-11T23:27:52.454340+00:00"
+},
+"261211p36": {
+"first_seen": "2026-12-11T23:27:52.454340+00:00",
+"more": [
+{
+"name": "Hoover Institution",
+"url": "https://hoover-s3-website.s3.us-west-2.amazonaws.com/s3fs-public/research/docs/Charting%20a%20Course%20through%20the%20Storm_Hoover.pdf"
+}
+],
+"original": "https://www.politico.com/news/2026/12/11/white-house-weighs-ai-safety-01207240",
+"outlet": "Politico",
+"updated": "2026-12-11T23:27:52.454340+00:00"
 },
 "261211p4": {
 "first_seen": "2026-12-11T11:28:11.749471+00:00",
@@ -8559,7 +8482,7 @@
 ],
 "original": "https://www.reuters.com/world/china/openai-sets-up-first-mainland-china-subsidiary-2026-12-11/",
 "outlet": "Reuters",
-"updated": "2026-12-11T20:28:14.209493+00:00"
+"updated": "2026-12-11T23:27:52.454340+00:00"
 },
 "261211p5": {
 "first_seen": "2026-12-11T11:28:11.749471+00:00",
@@ -8767,18 +8690,46 @@
 {
 "name": "Biometric Update",
 "url": "https://www.biometricupdate.com/202612/nigeria-confirms-border-system-breach-as-uk-investigates-passport-data-exposure"
+},
+{
+"name": "CNN",
+"url": "https://www.cnn.com/2026/12/11/world/harry-meghan-passports-cyber-security-intl-hnk"
+},
+{
+"name": "Foreign Policy",
+"url": "https://foreignpolicy.com/2026/12/11/cyberattacks-hacker-zveare-security-immigration-data-breach-nigeria-uk/"
+},
+{
+"name": "Hindustan Times",
+"url": "https://www.hindustantimes.com/world-news/bill-gates-sam-altman-meghan-markle-prince-harry-world-leaders-passport-data-exposed-in-major-security-breach-across-6-countries-report-101796962439627.html"
+},
+{
+"name": "One America News Network",
+"url": "https://www.oann.com/newsroom/hacker-allegedly-accesses-passports-and-visas-of-millions-including-royals-politicians-celebrities/"
+},
+{
+"name": "Capital Brief",
+"url": "https://www.capitalbrief.com/newsletter/albanese-takes-cyber-fight-to-ai-bosses-c2055c23-c919-4612-a5e9-7c6cc4053d6a/"
+},
+{
+"name": "Telegraph",
+"url": "https://www.telegraph.co.uk/news/2026/12/10/hackers-post-harry-and-meghans-passport-online/"
+},
+{
+"name": "WTOP News",
+"url": "https://wtop.com/national/2026/12/a-hacker-exposed-vips-passports-by-probing-weaknesses-in-an-immigration-database/"
 }
 ],
 "original": "https://www.reuters.com/legal/litigation/immigration-system-flaws-expose-passport-data-royals-business-leaders-researcher-2026-12-11/",
 "outlet": "Reuters",
-"updated": "2026-12-11T20:28:14.209493+00:00"
+"updated": "2026-12-11T23:27:52.454340+00:00"
 },
 "261211p6": {
 "first_seen": "2026-12-11T11:28:11.749471+00:00",
 "more": [],
 "original": "https://www.calcalistech.com/ctechnews/article/ankmtuatz",
 "outlet": "CTech",
-"updated": "2026-12-11T20:28:14.209493+00:00"
+"updated": "2026-12-11T23:27:52.454340+00:00"
 },
 "261211p7": {
 "first_seen": "2026-12-11T14:27:47.345264+00:00",
@@ -8810,7 +8761,7 @@
 ],
 "original": "https://www.nytimes.com/2026/12/11/world/asia/australia-ai-cyberattacks.html",
 "outlet": "New York Times",
-"updated": "2026-12-11T20:28:14.209493+00:00"
+"updated": "2026-12-11T23:27:52.454340+00:00"
 },
 "261211p8": {
 "first_seen": "2026-12-11T14:27:47.345264+00:00",
@@ -8834,11 +8785,27 @@
 {
 "name": "dot.LA",
 "url": "https://dot.la/amca-karman-industries-funding-rounds-2678697505.html"
+},
+{
+"name": "Los Angeles Business Journal",
+"url": "https://www.bizjournals.com/losangeles/news/2026/12/11/thermal-cooling-startup-karman-industries-raises.html?page=all"
+},
+{
+"name": "Axios",
+"url": "https://www.axios.com/pro/climate-deals/2026/12/11/rocket-ev-tech-ai-boom"
+},
+{
+"name": "WOWTALE",
+"url": "https://en.wowtale.net/2026/12/12/236379/"
+},
+{
+"name": "The American Bazaar",
+"url": "https://americanbazaaronline.com/2026/12/11/heat-pump-startup-karman-industries-raises-320-million-as-it-pivots-to-data-center-cooling-494427/"
 }
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-11/jane-street-backs-data-center-cooling-firm-karman-industries-in-new-round",
 "outlet": "Bloomberg",
-"updated": "2026-12-11T20:28:14.209493+00:00"
+"updated": "2026-12-11T23:27:52.454340+00:00"
 },
 "261211p9": {
 "first_seen": "2026-12-11T14:27:47.345264+00:00",
@@ -8854,6 +8821,6 @@
 ],
 "original": "https://www.reuters.com/business/autos-transportation/europeans-split-teslas-self-driving-tech-eu-vote-nears-2026-12-11/",
 "outlet": "Reuters",
-"updated": "2026-12-11T20:28:14.209493+00:00"
+"updated": "2026-12-11T23:27:52.454340+00:00"
 }
 }

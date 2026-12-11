@@ -12658,3 +12658,133 @@
 {"url": "https://www.bloomberg.com/news/articles/2026-12-11/iea-cuts-estimates-for-global-oil-supply-on-mideast-russia-wars", "reason": "IEA 월보 헤드라인, 무료 원문 미확인·급변 아님", "at": "2026-12-12T06:00:00+09:00"}
 {"url": "https://www.bloomberg.com/news/articles/2026-12-11/iea-sees-russian-refining-at-decades-low-after-ukrainian-attacks", "reason": "IEA 월보 세부, 단신", "at": "2026-12-12T06:00:00+09:00"}
 {"url": "https://www.wsj.com/cio-journal/ibm-offers-investors-a-business-case-for-quantum-computing-6202f9ee?mod=rss_markets_main", "reason": "IBM 양자 사업 설명, 큰 사건 아님", "at": "2026-12-12T06:00:00+09:00"}
+{"url": "https://x.com/rohit3a/status/2131487814206493130", "reason": "출시 모델 사용자 시연 영상, 이미 다룸 (2026-12-12-0600-gpt-6-3-astra-launch)", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://podcasts.apple.com/us/podcast/is-washington-about-to-nationalize-ai/id1355212895", "reason": "팟캐스트 설명뿐, 같은 주제 이미 다룸 (2026-12-12-0600-axios-soft-nationalization)", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://www.youtube.com/watch?v=OXd7UdlDeTA", "reason": "영화 리뷰 영상, AI 소식 아님", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://x.com/synthwavedd/status/2131461394977702382", "reason": "애저 배포 관측 트윗, 이미 다룸 (2026-12-12-0600-gpt-6-3-astra-launch) — 출시 확정 뒤라 새 사실 없음", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://podcasts.apple.com/us/podcast/astra-6-3-launch-instinct-vs-meta-jared-sleepers-2027/id1772360235", "reason": "팟캐스트 설명뿐, 아스트라 출시 이미 다룸 (2026-12-12-0600-gpt-6-3-astra-launch)", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://podcasts.apple.com/us/podcast/an-ai-pause-is-becoming-a-real-possibility/id1680633614", "reason": "팟캐스트 진행자 해설, 설명만 있고 새 사실 확인 불가", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://podcasts.apple.com/us/podcast/ai-stocks-are-cracking-which-companies-will-survive/id306106212", "reason": "투자 팟캐스트 일반론, 설명뿐", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://podcasts.apple.com/us/podcast/toobin-it-meta-glasses-in-the-wild/id593120919", "reason": "일반 테크 팟캐스트 에피소드, 설명만 있고 AI 새 사실 없음", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://podcasts.apple.com/us/podcast/toobin-it-meta-glasses-in-the-wild/id1493298174", "reason": "일반 테크 팟캐스트 에피소드, 설명만 있고 AI 새 사실 없음", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://podcasts.apple.com/us/podcast/intelligent-machines-900-toobin-it/id79018355", "reason": "일반 테크 팟캐스트 에피소드, 설명만 있고 AI 새 사실 없음", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://podcasts.apple.com/us/podcast/hands-on-ai-turns-ai-confusion-into-ai-confidence/id593120919", "reason": "일반 테크 팟캐스트 에피소드, 설명만 있고 AI 새 사실 없음", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://podcasts.apple.com/us/podcast/you-might-also-like-so-get-this/id6807922106", "reason": "일반 테크 팟캐스트 에피소드, 설명만 있고 AI 새 사실 없음", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://podcasts.apple.com/us/podcast/windows-weekly-1013-the-monkey-punches-you/id79018355", "reason": "일반 테크 팟캐스트 에피소드, 설명만 있고 AI 새 사실 없음", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://x.com/TheMoustafa_/status/2131471102853722370", "reason": "출시 모델 사용자 영상 분석 시연, 사소함", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://x.com/Dimillian/status/2131468152685121921", "reason": "출시 모델 시연 트윗, 이미 다룸 (2026-12-12-0600-gpt-6-3-astra-launch)", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://www.youtube.com/watch?v=b9NRLrqNS8E", "reason": "여권 정보 노출 보안 사건, AI와 무관", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://www.youtube.com/watch?v=zREr4olB5y4", "reason": "여권 정보 노출 보안 사건, AI와 무관", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://www.youtube.com/watch?v=YgD6iXgtqsU", "reason": "일화성 인터뷰(오큘러스·엔비디아 인수 일화), 영상 설명만으로 새 사실 확인 불가", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://podcasts.apple.com/us/podcast/closing-bell-fed-hikes-ai-trade-stress-and-market/id1612281974", "reason": "시황 팟캐스트, 설명뿐", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://podcasts.apple.com/us/podcast/stocks-slide-on-fed-cpi-and-ai-data-center-worries/id1612281974", "reason": "시황 팟캐스트, 설명뿐", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://news.hada.io/topic?id=38830&utm_source=geeknews&utm_medium=rss&utm_campaign=news", "reason": "소규모 추론 서비스 출시 단신, 사소함", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://news.hada.io/topic?id=38828&utm_source=geeknews&utm_medium=rss&utm_campaign=news", "reason": "보안 연구자 사망 소식, AI와 무관", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://www.techmeme.com/261211/p25#a261211p25", "reason": "이미 다룸 (2026-12-12-0300-tom-brown-trump-accounts)", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://x.com/edleonklinger/status/2131413222485893468", "reason": "이미 다룸 (2026-12-12-0300-tom-brown-trump-accounts)", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://x.com/realjeremycarl/status/2131438574872764816", "reason": "이미 다룸 (2026-12-12-0300-tom-brown-trump-accounts)", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://x.com/nikesharora/status/2131428582467731770", "reason": "이미 다룸 (2026-12-12-0300-tom-brown-trump-accounts)", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://x.com/gavinsbaker/status/2131437322080071765", "reason": "이미 다룸 (2026-12-12-0300-tom-brown-trump-accounts)", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://podcasts.apple.com/us/podcast/ai-capex-risk-fed-fears-and-netflixs-world-cup-bet/id1524487980", "reason": "시황 팟캐스트, 설명뿐", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://www.youtube.com/watch?v=RgXOg5SzkWM", "reason": "회사 소개 영상, 홍보성", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://www.youtube.com/watch?v=PI8OL46nnhw", "reason": "오락 영상, AI 소식 아님", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://www.youtube.com/watch?v=O4P1aeY58ao", "reason": "오락성 AI 대화 영상, 소식 아님", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://www.youtube.com/watch?v=WDbXXGOeQu0", "reason": "짧은 쇼츠 영상, 사소함", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://www.youtube.com/watch?v=udNj8ZVGWgo", "reason": "유튜버 반응 영상, 이미 다룸 (2026-12-12-0600-gpt-6-3-astra-launch)", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://podcasts.apple.com/us/podcast/jack-mallers-ai-could-make-bitcoin-the-worlds-safest-money/id1482455669", "reason": "비트코인 진영 의견, AI 연결 약하고 설명뿐", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://podcasts.apple.com/us/podcast/december-11-2026-homeview-software-update-new-features/id1331816080", "reason": "애플 소프트웨어 업데이트 단신, AI 무관", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://www.youtube.com/watch?v=ilHoNGiESPk", "reason": "경영 일반론 영상, 새 사실 없음", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://www.youtube.com/watch?v=Afjg2MpTJ8Q", "reason": "오락성 AI 인터뷰 영상, 소식 아님", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://news.hada.io/topic?id=38831&utm_source=geeknews&utm_medium=rss&utm_campaign=news", "reason": "HN 기능 요청 글, AI 무관", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://x.com/andrewcurran_/status/2131199518591070592", "reason": "이미 다룸 (2026-12-11-1200-anthropic-risk-update-model-7-summary)", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://x.com/joshelman/status/2131193006640583130", "reason": "에이전트 앱 안드로이드 확장 단신, 사소함", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://x.com/liadyosef/status/2131147155565867221", "reason": "에이전트 앱 안드로이드 확장 단신, 사소함", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://podcasts.apple.com/us/podcast/alignment-reverse-alignment-and-other-chaotic-evils/id1690426042", "reason": "비평 팟캐스트 의견, 설명뿐", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://www.aitimes.com/news/articleView.html?idxno=218362", "reason": "여권·비자 정보 노출 보안 사건, AI와 무관", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://www.aitimes.com/news/articleView.html?idxno=218354", "reason": "원 발표(앤트로픽 블로그) 12월 9일, 48시간 초과", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://www.aitimes.com/news/articleView.html?idxno=218359", "reason": "기업용 기능 추가 단신, 사소함", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://www.aitimes.com/news/articleView.html?idxno=218353", "reason": "국내 업계 게시판 단신, 사소함", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://news.hada.io/topic?id=38792&utm_source=geeknews&utm_medium=rss&utm_campaign=news", "reason": "개인 실험 글, 사소함", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://podcasts.apple.com/us/podcast/a-plan-to-stop-ai-from-automating-our-decline-gina/id470624027", "reason": "팟캐스트 설명만, 발언 확인 불가", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://podcasts.apple.com/us/podcast/jos%C3%A9-valim-on-the-elixir-type-system/id120906714", "reason": "프로그래밍 언어 팟캐스트, AI 무관", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://podcasts.apple.com/us/podcast/rl-fundamentally-rewards-deceptive-ai-models-eric-steinberger/id1891088763", "reason": "팟캐스트 설명만, 발언 확인 불가", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://podcasts.apple.com/us/podcast/dow-tanks-1-587-points-aoc-drops-2028-bid-netanyahu/id1526697745", "reason": "정치·시황 팟캐스트, AI 무관", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://podcasts.apple.com/us/podcast/why-ai-coding-agents-break-on-enterprise-code-neeraj/id1891088763", "reason": "팟캐스트 설명만, 발언 확인 불가", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://x.com/teortaxestex/status/2131472025965224023", "reason": "이미 다룸 (2026-12-12-0600-anthropic-acceleration-2028)", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://x.com/goodside/status/2131439402308043190", "reason": "이미 다룸 (2026-12-12-0600-anthropic-acceleration-2028)", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://x.com/deedydas/status/2131405474407043568", "reason": "이미 다룸 (2026-12-12-0600-anthropic-acceleration-2028)", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://x.com/scaling01/status/2131188177478001111", "reason": "이미 다룸 (2026-12-12-0600-anthropic-acceleration-2028)", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://x.com/kimmonismus/status/2131273938474766754", "reason": "이미 다룸 (2026-12-12-0600-anthropic-acceleration-2028)", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://x.com/ananth7e/status/2131163282098868597", "reason": "이미 다룸 (2026-12-12-0600-anthropic-acceleration-2028)", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://x.com/hosseeb/status/2131511524653175232", "reason": "이미 다룸 (2026-12-12-0600-gpt-6-3-astra-summary) — AA 지수 2위·비용 4분의 1 이미 포함", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://x.com/artificialanlys/status/2131467789378683090", "reason": "이미 다룸 (2026-12-12-0600-gpt-6-3-astra-summary) — AA 지수 2위·비용 4분의 1 이미 포함", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://x.com/artificialanlys/status/2131467801877692555", "reason": "이미 다룸 (2026-12-12-0600-gpt-6-3-astra-summary) — AA 지수 2위·비용 4분의 1 이미 포함", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://x.com/artificialanlys/status/2131467792155312418", "reason": "이미 다룸 (2026-12-12-0600-gpt-6-3-astra-summary) — AA 지수 2위·비용 4분의 1 이미 포함", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://x.com/artificialanlys/status/2131467795707900163", "reason": "이미 다룸 (2026-12-12-0600-gpt-6-3-astra-summary) — AA 지수 2위·비용 4분의 1 이미 포함", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://www.techmeme.com/261211/p28#a261211p28", "reason": "이미 다룸 (2026-12-12-0600-gpt-6-3-astra-summary) — AA 지수 2위·비용 4분의 1 이미 포함", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://news.hada.io/topic?id=38829&utm_source=geeknews&utm_medium=rss&utm_campaign=news", "reason": "이란 스타링크 군사 이용 보도, AI·경제 연결 없음 (이전 글 2026-11-29-0712-iran-starlink-wapo)", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://x.com/julien_c/status/2131505381851476207", "reason": "이미 다룸 (2026-12-12-0300-tensorflow-maintenance-mode)", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://x.com/_nathancalvin/status/2131496135516623346", "reason": "이미 다룸 (2026-12-12-0600-newsom-rsi-shutoff-eo)", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://x.com/ghadfield/status/2131489991758934283", "reason": "이미 다룸 (2026-12-12-0600-newsom-rsi-shutoff-eo)", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://x.com/varien/status/2131466827633225929", "reason": "이미 다룸 (2026-12-12-0600-newsom-rsi-shutoff-eo)", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://x.com/cagovernor/status/2131419959721107825", "reason": "이미 다룸 (2026-12-12-0600-newsom-rsi-shutoff-eo)", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://x.com/cagovernor/status/2131419957644931140", "reason": "이미 다룸 (2026-12-12-0600-newsom-rsi-shutoff-eo)", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://www.aitimes.com/news/articleView.html?idxno=218338", "reason": "이미 다룸 (2026-12-12-0600-anthropic-acceleration-2028) — 한국 기사 정리", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://news.hada.io/topic?id=38826&utm_source=geeknews&utm_medium=rss&utm_campaign=news", "reason": "이미 다룸 (2026-12-12-0900-cryptographers-letter-labs)", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449286", "reason": "국내 증시 전망 기사, 큰 사건 아님", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://www.wsj.com/finance/stocks/u-s-stocks-mixed-as-major-indexes-slide-for-the-week-430c7b4f?mod=rss_markets_main", "reason": "주간 시황 단신", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://www.marketwatch.com/story/19-stocks-that-were-up-at-least-5-as-the-s-p-500-sank-this-week-db4f894e?mod=mw_rss_topstories", "reason": "주간 시황 단신", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://www.bloomberg.com/news/videos/2026-12-11/netflix-jumps-on-world-cup-rights-deal-closing-bell-video", "reason": "넷플릭스 월드컵 중계권 주가 반응, 시황 단신", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://www.marketwatch.com/story/netflixs-world-cup-deal-shows-its-getting-serious-about-sports-but-analysts-question-the-payoff-7070ba76?mod=mw_rss_topstories", "reason": "넷플릭스 월드컵 중계권 주가 반응, 시황 단신", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://www.bloomberg.com/news/videos/2026-12-11/inside-nike-s-basketball-strategy-with-karie-conner-video", "reason": "나이키 전략 인터뷰, 큰 사건 아님", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://www.marketwatch.com/story/the-5-most-traded-s-p-500-stocks-during-overnight-hours-since-23-5-trading-began-8f11cc07?mod=mw_rss_topstories", "reason": "야간 거래 종목 순위 기사, 사소함", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://www.bloomberg.com/news/videos/2026-12-11/inside-trump-s-white-house-as-covid-19-took-hold-video", "reason": "코로나 당시 백악관 회고, 시장 소식 아님", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://www.bloomberg.com/news/articles/2026-12-11/sec-moves-to-overhaul-short-seller-securities-lending-reporting", "reason": "SEC 공매도 보고 개편, 무료 원문 미확인·큰 사건 아님", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories", "reason": "국채 금리 시황 기사", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://www.wsj.com/finance/stocks/stocks-stabilize-after-big-drop-3bda7056?mod=rss_markets_main", "reason": "증시 시황 단신", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://www.bloomberg.com/news/videos/2026-12-11/must-read-coffee-table-books-video", "reason": "책 추천 기사, 무관", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://www.bloomberg.com/news/videos/2026-12-11/sahm-fed-can-t-wait-for-inflation-to-fix-itself-video", "reason": "샴 인터뷰 영상 제목뿐, 발언 확인 불가", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://www.bloomberg.com/news/articles/2026-12-11/wall-street-s-great-money-machine-cracks-as-fed-turns-the-screws", "reason": "월가 머니마켓 해설, 유료 원문 미확인", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://www.bloomberg.com/news/videos/2026-12-11/india-s-modi-arrives-in-toronto-to-seek-canada-deals-video", "reason": "모디 캐나다 방문, 무역 협상 단신", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://www.bloomberg.com/news/articles/2026-12-11/fintech-with-venezuelan-oil-stakes-is-in-ipo-talks-with-banks", "reason": "핀테크 상장 협의 단신, 사소함", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://www.bloomberg.com/news/videos/2026-12-11/i-am-short-a-lot-of-pe-companies-jim-chanos-video", "reason": "차노스 영상 제목뿐, 발언 확인 불가", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://www.bloomberg.com/news/articles/2026-12-11/diameter-redwood-among-quick-winners-of-legoland-operator-trade", "reason": "레고랜드 거래 단신, 사소함", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://www.bloomberg.com/news/articles/2026-12-11/european-gas-set-for-fourth-weekly-drop-as-lng-flows-near-record", "reason": "유럽 가스 가격 단신", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://www.bloomberg.com/news/articles/2026-12-11/european-stocks-fall-most-in-three-weeks-on-mounting-ai-fears", "reason": "유럽 증시 시황 단신", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449238", "reason": "국내 제도 위원회 단신", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://www.bloomberg.com/news/articles/2026-12-11/ukraine-loan-revives-debate-to-unlock-eu-s-sovereign-bond-status", "reason": "EU 채권 지위 단신", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449229", "reason": "자산운용사 인사", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://www.bloomberg.com/news/articles/2026-12-11/reliance-to-pay-india-govt-1-77b-to-settle-kg-basin-case", "reason": "릴라이언스 분쟁 합의 단신", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://www.ft.com/content/4ffb332a-f9d1-4ef2-8b46-84a0a8b070be?syn-25a6b1a6=1", "reason": "FT 칼럼 제목뿐, 원문 미확인", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://www.ft.com/content/c81fc290-73fb-4b20-8d41-1a7c19c4710e", "reason": "FT 칼럼 제목뿐, 원문 미확인", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449212", "reason": "국내 증권사 인수 단신, 큰 사건 아님", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449211", "reason": "국내 증권사 제휴 단신", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://www.wsj.com/finance/currencies/bitcoin-below-47-000-as-fed-rate-hike-sends-risk-assets-tumbling-282c01e9?mod=rss_markets_main", "reason": "비트코인 시황 단신", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449237", "reason": "국내 제재 단신", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449222", "reason": "운용사 의견 단신", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://www.bloomberg.com/news/videos/2026-12-11/chanel-ceo-is-focused-on-decades-not-quarterly-earnings-video", "reason": "샤넬 CEO 인터뷰, 이전 글과 무관하고 큰 사건 아님", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://www.bloomberg.com/news/videos/2026-12-11/tesla-merger-deal-made-no-sense-for-spacex-chanos-video", "reason": "차노스 논평 영상 제목뿐, 새 사실 없음 (이전 글 2026-12-01-0300-spacex-tesla-board-ties)", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://x.com/OpenAI/status/2131478217202823298", "reason": "이미 다룸 (2026-12-12-0600-gpt-6-3-astra-launch) — 출시 시연·반응, 새 사실 없음", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://x.com/chojondocho/status/2131510998058274979", "reason": "이미 다룸 (2026-12-12-0600-gpt-6-3-astra-launch) — 출시 시연·반응, 새 사실 없음", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://x.com/chojondocho/status/2131511546887241913", "reason": "이미 다룸 (2026-12-12-0600-gpt-6-3-astra-launch) — 출시 시연·반응, 새 사실 없음", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://podcasts.apple.com/us/podcast/openai-launches-gpt-6-3-astra-instinct-expands-beyond/id1772360235", "reason": "이미 다룸 (2026-12-12-0600-gpt-6-3-astra-launch) — 출시 시연·반응, 새 사실 없음", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/", "reason": "이미 다룸 (2026-12-12-0600-gpt-6-3-astra-launch) — 출시 시연·반응, 새 사실 없음", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://x.com/sama/status/2131470192236515461", "reason": "이미 다룸 (2026-12-12-0600-gpt-6-3-astra-launch) — 출시 시연·반응, 새 사실 없음", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://x.com/_simonsmith/status/2131513958058041353", "reason": "이미 다룸 (2026-12-12-0600-gpt-6-3-astra-launch) — 출시 시연·반응, 새 사실 없음", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://x.com/steve_yegge/status/2131511958709121048", "reason": "이미 다룸 (2026-12-12-0600-gpt-6-3-astra-launch) — 출시 시연·반응, 새 사실 없음", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://www.techmeme.com/261211/p29#a261211p29", "reason": "이미 다룸 (2026-12-12-0600-gpt-6-3-astra-launch) — 출시 시연·반응, 새 사실 없음", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://www.youtube.com/watch?v=TcFllBLc8F0", "reason": "이미 다룸 (2026-12-12-0600-gpt-6-3-astra-launch) — 출시 시연·반응, 새 사실 없음", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://x.com/sama/status/2131507140171030579", "reason": "이미 다룸 (2026-12-12-0600-gpt-6-3-astra-launch) — 출시 시연·반응, 새 사실 없음", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://x.com/0x00B1/status/2131492760255369600", "reason": "이미 다룸 (2026-12-12-0600-gpt-6-3-astra-launch) — 출시 시연·반응, 새 사실 없음", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://x.com/davis7/status/2131482130106773628", "reason": "이미 다룸 (2026-12-12-0600-gpt-6-3-astra-launch) — 출시 시연·반응, 새 사실 없음", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://x.com/davis7/status/2131482131755131341", "reason": "이미 다룸 (2026-12-12-0600-gpt-6-3-astra-launch) — 출시 시연·반응, 새 사실 없음", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://x.com/ChatGPT/status/2131482018211140040", "reason": "이미 다룸 (2026-12-12-0600-gpt-6-3-astra-launch) — 출시 시연·반응, 새 사실 없음", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://x.com/ChatGPT/status/2131484928181407932", "reason": "이미 다룸 (2026-12-12-0600-gpt-6-3-astra-launch) — 출시 시연·반응, 새 사실 없음", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://x.com/nickbaumann_/status/2131481862354723192", "reason": "이미 다룸 (2026-12-12-0600-gpt-6-3-astra-launch) — 출시 시연·반응, 새 사실 없음", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://x.com/OpenAI/status/2131466959531442389", "reason": "이미 다룸 (2026-12-12-0600-gpt-6-3-astra-launch) — 출시 시연·반응, 새 사실 없음", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://x.com/ChatGPT/status/2131484877002555572", "reason": "이미 다룸 (2026-12-12-0600-gpt-6-3-astra-launch) — 출시 시연·반응, 새 사실 없음", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://x.com/OpenAIDevs/status/2131467777986945381", "reason": "이미 다룸 (2026-12-12-0600-gpt-6-3-astra-launch) — 출시 시연·반응, 새 사실 없음", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://x.com/kdnbmb/status/2131493724316213388", "reason": "이미 다룸 (2026-12-12-0600-gpt-6-3-astra-launch) — 출시 시연·반응, 새 사실 없음", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://www.aitimes.com/news/articleView.html?idxno=218363", "reason": "이미 다룸 (2026-12-12-0600-gpt-6-3-astra-launch) — 출시 시연·반응, 새 사실 없음", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://x.com/chetaslua/status/2131480885203710069", "reason": "이미 다룸 (2026-12-12-0600-gpt-6-3-astra-launch) — 출시 시연·반응, 새 사실 없음", "at": "2026-12-12T09:00:00+09:00"}
+{"url": "https://x.com/thsottiaux/status/2131494304573215049", "reason": "이미 다룸 (2026-12-12-0600-gpt-6-3-astra-launch) — 출시 시연·반응, 새 사실 없음", "at": "2026-12-12T09:00:00+09:00"}
