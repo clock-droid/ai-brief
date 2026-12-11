@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T02:28+09:00",
+ "generated_at": "2026-12-12T05:28+09:00",
  "groups": {
   "valuation": "밸류에이션",
   "index": "지수",
@@ -12,8 +12,8 @@
    "group": "valuation",
    "label": "S&P 500 선행 PER (12개월)",
    "unit": "배",
-   "value": 17.5,
-   "asof": "2026-12-04",
+   "value": 16.6,
+   "asof": "2026-12-11",
    "refs": [
     {
      "label": "5년 평균",
@@ -26,7 +26,7 @@
    ],
    "source": {
     "name": "FactSet Earnings Insight",
-    "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_120426.pdf"
+    "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_121126.pdf"
    },
    "digits": 1
   },
@@ -378,11 +378,5 @@
    "digits": 2
   }
  ],
- "failures": [
-  {
-   "key": "cape",
-   "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>",
-   "kept_previous_asof": "2026-12"
-  }
- ]
+ "failures": []
 }

@@ -1,1915 +1,4 @@
 {
-"261208p20": {
-"first_seen": "2026-12-08T17:28:08.300739+00:00",
-"more": [],
-"original": "https://www.itv.com/news/2026-12-07/amazon-expected-to-build-uks-biggest-datacentre-on-old-redcar-steel-site",
-"outlet": "ITV News",
-"updated": "2026-12-08T23:27:06.016830+00:00"
-},
-"261208p21": {
-"first_seen": "2026-12-08T17:28:08.300739+00:00",
-"more": [
-{
-"name": "About Amazon",
-"url": "https://www.aboutamazon.com/news/retail/amazon-same-day-grocery-delivery-expansion"
-},
-{
-"name": "RuntimeWire",
-"url": "https://runtimewire.com/article/amazon-same-day-fresh-groceries-3000-cities-prime-cart"
-},
-{
-"name": "GeekWire",
-"url": "https://www.geekwire.com/2026/is-amazons-grocery-business-finally-ripe-same-day-delivery-reaches-more-than-3000-cities/"
-},
-{
-"name": "PYMNTS.com",
-"url": "https://www.pymnts.com/news/delivery/2026/amazon-same-day-fresh-grocery-delivery-reaches-3k-communities/"
-},
-{
-"name": "Dow Jones Newswires",
-"url": "https://www.morningstar.com/news/dow-jones/202612086716/amazon-expands-same-day-grocery-delivery-to-more-than-3000-us-cities-3rd-update"
-},
-{
-"name": "The American Bazaar",
-"url": "https://americanbazaaronline.com/2026/12/08/doordash-partners-with-ai-startup-instinct-494098/"
-}
-],
-"original": "https://www.wsj.com/business/retail/amazon-expands-same-day-delivery-to-more-than-3-000-u-s-cities-ae54e317?st=6kG14s&reflink=desktopwebshare_permalink",
-"outlet": "Wall Street Journal",
-"updated": "2026-12-08T20:27:41.231705+00:00"
-},
-"261208p22": {
-"first_seen": "2026-12-08T17:28:08.300739+00:00",
-"more": [
-{
-"name": "SiliconANGLE",
-"url": "https://siliconangle.com/2026/12/08/inco-ai-raises-30m-to-automate-ai-inference-optimization-at-scale/"
-}
-],
-"original": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
-"outlet": "TechCrunch",
-"updated": "2026-12-08T23:27:06.016830+00:00"
-},
-"261208p23": {
-"first_seen": "2026-12-08T17:28:08.300739+00:00",
-"more": [
-{
-"name": "International Business Times",
-"url": "https://www.ibtimes.com/megaspeed-executives-china-intelligence-contacts-report-3810639"
-},
-{
-"name": "Hindustan Times",
-"url": "https://www.hindustantimes.com/world-news/us-news/more-megaspeed-executives-linked-to-chinas-spy-agency-us-intelligence-finds-101796745771828.html"
-},
-{
-"name": "New Republic",
-"url": "https://newrepublic.com/post/218765/us-intelligence-megaspeed-contact-china-spy-agency-nvidia"
-},
-{
-"name": "Yahoo Finance",
-"url": "https://finance.yahoo.com/markets/stocks/article/us-intelligence-is-investigating-whether-megaspeed-is-a-chinese-government-front-162122237.html"
-},
-{
-"name": "Newsmax",
-"url": "https://www.newsmax.com/newsfront/nvidia-megaspeed-china/2026/12/08/id/1278816/"
-},
-{
-"name": "Raw Story",
-"url": "https://www.rawstory.com/nvidia-china-spies/"
-},
-{
-"name": "Forbes",
-"url": "https://www.forbes.com/sites/saradorn/2026/12/08/executive-working-on-behalf-of-megaspeed-indicted-for-diverting-nvidia-chips-to-china/"
-},
-{
-"name": "PCMag",
-"url": "https://www.pcmag.com/news/us-charges-megaspeed-exec-tied-to-alice-huang-in-nvidia-chip-smuggling"
-},
-{
-"name": "Jerusalem Post",
-"url": "https://www.jpost.com/international/article-917529"
-},
-{
-"name": "Fortune",
-"url": "https://fortune.com/2026/12/08/doj-charges-chinese-tech-executives-in-nvidia-chip-smuggling-scheme-involving-megaspeed/"
-},
-{
-"name": "Joe.My.God.",
-"url": "https://www.joemygod.com/2026/12/nyt-multiple-execs-had-contacts-with-chinese-spies/"
-},
-{
-"name": "HotAir",
-"url": "https://hotair.com/john-s-2/2026/12/08/megaspeed-kept-in-contact-with-chinese-spies-diverted-chips-to-china-n3821719"
-},
-{
-"name": "The Coin Republic",
-"url": "https://www.thecoinrepublic.com/2026/12/08/nvda-stock-price-back-in-focus-as-megaspeed-faces-chinese-espionage-claims/"
-},
-{
-"name": "Forbes",
-"url": "http://www.forbes.com/sites/the-prompt/2026/12/08/how-a-27-year-old-sci-fi-fan-built-a-14-billion-robotics-startup/"
-},
-{
-"name": "Futurism",
-"url": "https://futurism.com/future-society/situation-nvidia-bad-worse"
-},
-{
-"name": "The Hill",
-"url": "https://thehill.com/newsletters/technology/6267339-chinese-ceo-faces-new-indictment-over-nvidia-chips-smuggling/"
-},
-{
-"name": "Bloomberg",
-"url": "https://www.bloomberg.com/news/articles/2026-12-08/megaspeed-executives-in-touch-with-chinese-spy-agency-nyt-says"
-},
-{
-"name": "MeidasTouch",
-"url": "https://meidasnews.com/news/megaspeed-executives-were-in-contact-with-chinas-spy-agency-as-a-new-indictment-alleges-the-company-helped-smuggle-nvidia-chips-to-china"
-},
-{
-"name": "Newser",
-"url": "https://www.newser.com/story/401290/report-more-megaspeed-brass-linked-to-chinese-spy-service.html"
-},
-{
-"name": "The Indian Express",
-"url": "https://indianexpress.com/article/world/megaspeed-executives-contact-china-spy-agency-nvidia-jensen-huang-us-intelligence-alice-huang-10997418/"
-},
-{
-"name": "Bloomberg",
-"url": "https://www.bloomberg.com/opinion/articles/2026-12-09/daily-nvidia-revelations-expose-huang-s-deep-failure"
-},
-{
-"name": "Great Power",
-"url": "https://www.greatpower.us/p/something-is-very-huang-here"
-},
-{
-"name": "CNBC",
-"url": "https://www.cnbc.com/2026/12/09/megaspeed-nvidia-china-spy-chip-diversion.html"
-},
-{
-"name": "Seoul Economic Daily",
-"url": "https://en.sedaily.com/world/2026/12/09/chinese-intelligence-contacted-multiple-megaspeed"
-}
-],
-"original": "https://www.nytimes.com/2026/12/08/us/politics/nvidia-megaspeed-huang-china-mss.html?unlocked_article_code=1.WVE.zu88.KfFj0ktxvlkT&smid=url-share",
-"outlet": "New York Times",
-"updated": "2026-12-09T08:27:06.709531+00:00"
-},
-"261208p24": {
-"first_seen": "2026-12-08T17:28:08.300739+00:00",
-"more": [
-{
-"name": "Unite.AI",
-"url": "https://www.unite.ai/epana-raises-118m-to-develop-ai-guided-autoimmune-medicines/"
-},
-{
-"name": "WOWTALE",
-"url": "https://en.wowtale.net/2026/12/08/236336/"
-},
-{
-"name": "Pulse 2.0",
-"url": "https://pulse2.com/epana-raises-118-million-to-develop-precision-medicines-for-autoimmune-and-inflammatory-diseases/"
-},
-{
-"name": "Axios",
-"url": "https://www.axios.com/pro/biotech-deals/2026/12/08/epana-launches-118m-autoimmune-disease"
-},
-{
-"name": "BioXconomy",
-"url": "https://www.bioxconomy.com/investment/epana-launches-with-118m-to-build-ai-powered-immunology-platform"
-}
-],
-"original": "https://www.wsj.com/pro/venture-capital/ai-biotech-gets-118-million-aiming-to-arrest-autoimmune-diseases-08e62da4",
-"outlet": "Wall Street Journal",
-"updated": "2026-12-08T20:27:41.231705+00:00"
-},
-"261208p25": {
-"first_seen": "2026-12-08T17:28:08.300739+00:00",
-"more": [
-{
-"name": "Paul Kedrosky",
-"url": "https://paulkedrosky.com/kedrosky-daily-brief-labors-share-of-income-now-less-than-half-hyperscalers-may-exit-guarantees-4/"
-}
-],
-"original": "https://www.theinformation.com/articles/blackstone-coatue-passed-lambda-investment-highlighting-wider-neocloud-woes",
-"outlet": "The Information",
-"updated": "2026-12-08T20:27:41.231705+00:00"
-},
-"261208p26": {
-"first_seen": "2026-12-08T17:28:08.300739+00:00",
-"more": [
-{
-"name": "Tech.eu",
-"url": "https://tech.eu/2026/12/08/lynxight-raises-15m-to-help-prevent-drowning-with-ai/"
-},
-{
-"name": "FinSMEs",
-"url": "https://www.finsmes.com/2026/12/lynxight-raises-15m-in-funding.html"
-},
-{
-"name": "SiliconANGLE",
-"url": "https://siliconangle.com/2026/12/08/ai-swimming-safety-startup-lynxight-makes-a-splash-with-15m-in-funding/"
-}
-],
-"original": "https://www.calcalistech.com/ctechnews/article/r1x50drgql",
-"outlet": "CTech",
-"updated": "2026-12-09T05:27:32.695153+00:00"
-},
-"261208p27": {
-"first_seen": "2026-12-08T17:28:08.300739+00:00",
-"more": [
-{
-"name": "Bloomberg",
-"url": "https://www.bloomberg.com/news/articles/2026-12-08/meta-says-model-muse-ember-is-now-better-at-business-tasks"
-},
-{
-"name": "9to5Mac",
-"url": "https://9to5mac.com/2026/12/08/muse-ember-1-1-improves-coding-and-ai-agents-free-through-december-15/"
-},
-{
-"name": "CNET",
-"url": "https://www.cnet.com/tech/services-and-software/meta-muse-ember-1-1-news/"
-},
-{
-"name": "The New Stack",
-"url": "https://thenewstack.io/muse-ember-price-cut/"
-},
-{
-"name": "DigiTimes",
-"url": "https://www.digitimes.com/news/a20261111PD232.html"
-},
-{
-"name": "Yahoo Finance",
-"url": "https://finance.yahoo.com/technology/article/meta-takes-on-openai-and-anthropic-with-a-smarter-cheaper-muse-ember-170710701.html"
-},
-{
-"name": "Unite.AI",
-"url": "https://www.unite.ai/meta-releases-muse-ember-1-1-with-lower-prices-and-higher-agent-scores/"
-},
-{
-"name": "Crypto Briefing",
-"url": "https://cryptobriefing.com/meta-muse-ember-1-1-pricing-business-tasks/"
-},
-{
-"name": "VentureBeat",
-"url": "https://venturebeat.com/technology/meta-launches-updated-small-proprietary-model-muse-ember-1-1-cutting-per-task-costs-in-half"
-},
-{
-"name": "QUE.com",
-"url": "https://que.com/ibm-and-mit-show-a-small-transformer-tweak-can-cut-training-compute-by-up-to-37-as-weight-space-labs-theta-learns-from-50000-models-and-meta-halves-muse-embers-cost-per-task/"
-},
-{
-"name": "Neowin",
-"url": "https://www.neowin.net/news/metas-new-muse-ember-11-beats-claude-haiku-55-at-less-than-one-fifth-of-the-cost/"
-},
-{
-"name": "iThinkDifferent",
-"url": "https://www.ithinkdiff.com/meta-muse-ember-1-1-price-cut-free-december-15/"
-},
-{
-"name": "PYMNTS.com",
-"url": "https://www.pymnts.com/news/artificial-intelligence/2026/meta-targets-business-workflows-with-efficiency-focused-muse-ember-1-1-model/"
-},
-{
-"name": "iClarified",
-"url": "https://www.iclarified.com/104214/meta-releases-muse-ember-11-with-better-coding-and-lower-api-prices"
-},
-{
-"name": "SiliconANGLE",
-"url": "https://siliconangle.com/2026/12/08/meta-launches-muse-ember-1-1-with-major-efficiency-improvements/"
-},
-{
-"name": "Digit",
-"url": "https://www.digit.in/news/general/meta-launches-muse-ember-1-1-ai-model-claims-to-offer-better-performance-at-half-the-cost-check-details.html"
-},
-{
-"name": "AIM",
-"url": "https://analyticsindiamag.com/ai-news/meta-releases-muse-ember-11-with-30-lower-api-pricing"
-},
-{
-"name": "TestingCatalog AI News",
-"url": "https://www.testingcatalog.com/meta-launches-muse-ember-1-1-at-half-the-cost-per-task/"
-}
-],
-"original": "https://research.meta.ai/blog/muse-ember-1-1",
-"outlet": "Meta AI Research",
-"updated": "2026-12-09T11:26:54.288868+00:00"
-},
-"261208p28": {
-"first_seen": "2026-12-08T17:28:08.300739+00:00",
-"more": [
-{
-"name": "The Hill",
-"url": "https://thehill.com/policy/technology/6266248-doj-charges-megaspeed-chip-smuggling-conspiracy/"
-},
-{
-"name": "Breitbart",
-"url": "https://www.breitbart.com/economy/2026/12/08/ap-chinese-executive-accused-of-helping-megaspeed-divert-nvidia-chips-to-china/"
-},
-{
-"name": "Sky News",
-"url": "https://news.sky.com/story/three-people-charged-with-conspiring-to-divert-nvidia-technology-to-china-13621512"
-},
-{
-"name": "New York Times",
-"url": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html"
-},
-{
-"name": "JusttheNews.com",
-"url": "https://justthenews.com/government/security/chinese-ceo-acting-behalf-megaspeed-diverted-nvidia-ai-chips-china-indictment"
-},
-{
-"name": "MeidasTouch",
-"url": "https://meidasnews.com/news/megaspeed-executives-were-in-contact-with-chinas-spy-agency-as-a-new-indictment-alleges-the-company-helped-smuggle-nvidia-chips-to-china"
-},
-{
-"name": "Unite.AI",
-"url": "https://www.unite.ai/unsealed-indictment-adds-shuwei-shao-to-nvidia-server-diversion-case/"
-},
-{
-"name": "New Republic",
-"url": "https://newrepublic.com/post/218760/department-justice-indictment-megaspeed-nvidia-chips-china"
-},
-{
-"name": "TechCrunch",
-"url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/"
-},
-{
-"name": "ZeroHedge News",
-"url": "https://www.zerohedge.com/ai/megaspeed-indictment-lands-and-texts-gush-over-beautiful-boss"
-},
-{
-"name": "CNBC",
-"url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html"
-},
-{
-"name": "ABC17NEWS",
-"url": "https://abc17news.com/politics/national-politics/cnn-us-politics/2026/12/08/executive-worked-on-behalf-of-megaspeed-to-funnel-servers-with-nvidia-chips-to-china-indictment-says/"
-},
-{
-"name": "US Department of Justice",
-"url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china"
-},
-{
-"name": "Financial Times",
-"url": "https://www.ft.com/content/e0ff2f9f-2977-4d36-90fd-362a5db70122"
-},
-{
-"name": "Bloomberg",
-"url": "https://www.bloomberg.com/news/articles/2026-12-08/us-says-chinese-ceo-worked-with-megaspeed-to-divert-nvidia-chips"
-},
-{
-"name": "Wall Street Journal",
-"url": "https://www.wsj.com/world/asia/u-s-accuses-chinese-executive-of-helping-megaspeed-divert-nvidia-chips-a3c366c1?st=TWACmt"
-},
-{
-"name": "International Business Times",
-"url": "https://www.ibtimes.com/us-adds-chinese-executive-nvidia-server-diversion-case-3810651"
-},
-{
-"name": "The Verge",
-"url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj"
-},
-{
-"name": "Engadget",
-"url": "https://www.engadget.com/2339856/doj-charges-exec-who-worked-with-megaspeed-for-allegedly-redirecting-nvidia-chips-to-china/"
-},
-{
-"name": "The National",
-"url": "https://www.thenationalnews.com/future/technology/2026/12/08/doj-nvidia-indictment-liaw-chang-shao/"
-},
-{
-"name": "The Guardian",
-"url": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china"
-},
-{
-"name": "Business Insider",
-"url": "https://www.businessinsider.com/chinese-ceo-accused-funneling-nvidia-tech-china-for-megaspeed-2026-12"
-},
-{
-"name": "Axios",
-"url": "https://www.axios.com/2026/12/08/nvidia-megaspeed-doj-jensen-huang-charges"
-},
-{
-"name": "CNN",
-"url": "https://www.cnn.com/2026/12/08/politics/nvidia-megaspeed-super-micro-indictment?Date=20261208&Profile=CNN"
-},
-{
-"name": "Euronews",
-"url": "https://www.euronews.com/2026/12/08/ceo-linked-to-megaspeed-charged-with-conspiring-to-divert-nvidia-chips-to-china"
-},
-{
-"name": "Washington Post",
-"url": "https://www.washingtonpost.com/national-security/2026/12/08/chinese-ceo-helped-smuggle-nvidia-technology-china-doj-alleges/"
-},
-{
-"name": "Courthouse News Service",
-"url": "https://www.courthousenews.com/doj-names-megaspeed-in-new-nvidia-chip-smuggling-indictment/"
-},
-{
-"name": "CBS News",
-"url": "https://www.cbsnews.com/news/chinese-executive-indictment-megaspeed-diverting-chips-china/"
-},
-{
-"name": "Reality Tea",
-"url": "https://www.realitytea.com/2026/12/08/nvidia-ceo-jensen-huang-affair-scandal-megaspeed-federal-charges/"
-},
-{
-"name": "TRT World",
-"url": "https://www.trtworld.com/article/592f98eafa4b"
-},
-{
-"name": "New York Post",
-"url": "https://nypost.com/2026/12/08/business/chinese-businessman-charged-with-conspiring-with-megaspeed-to-divert-nvidia-chips-to-china/"
-},
-{
-"name": "Daily Mail",
-"url": "https://www.dailymail.com/news/article-16354513/Nvidia-Megaspeed-DOJ-indictment-Trump-favorite-CEO.html"
-},
-{
-"name": "Times of India",
-"url": "https://timesofindia.indiatimes.com/world/us/us-charges-chinese-executive-in-alleged-nvidia-ai-chip-smuggling-to-china/articleshow/136569893.cms"
-},
-{
-"name": "Barron's Online",
-"url": "https://www.barrons.com/articles/megaspeed-ally-worked-to-divert-chips-to-china-doj-alleges-nvidia-stock-falls-ae02a67f"
-},
-{
-"name": "TMZ.com",
-"url": "https://www.tmz.com/2026/12/08/megaspeed-accused-of-sending-nvidia-tech-to-china/"
-},
-{
-"name": "MS NOW",
-"url": "https://www.ms.now/news/todd-blanche-howard-lutnick-nvidia-impeachment-probe-senate"
-},
-{
-"name": "RuntimeWire",
-"url": "https://runtimewire.com/article/chinese-executive-charged-in-first-known-nvidia-gpu-diversion-case-tied-to"
-},
-{
-"name": "NTD",
-"url": "https://www.ntd.com/chinese-ceo-who-worked-on-behalf-of-megaspeed-charged-with-diverting-nvidia-chips-to-china_1189868.html"
-},
-{
-"name": "Yahoo Finance",
-"url": "https://finance.yahoo.com/technology/article/justice-department-indicts-chinese-executive-in-nvidia-chip-smuggling-case-174533464.html"
-},
-{
-"name": "Politico",
-"url": "https://www.politico.com/news/2026/12/08/indictment-microchips-megaspeed-nvidia-china"
-},
-{
-"name": "The Daily Caller",
-"url": "https://dailycaller.com/2026/12/08/chinese-exec-indicted-nvidia-chips-megaspeed-china"
-},
-{
-"name": "Legal Insurrection",
-"url": "https://legalinsurrection.com/2026/12/doj-targets-alleged-nvidia-chip-pipeline-to-china-involving-megaspeed/"
-},
-{
-"name": "Newser",
-"url": "https://www.newser.com/story/401299/us-accuses-chinese-exec-in-megaspeed-scheme.html"
-},
-{
-"name": "The Independent",
-"url": "https://www.independent.co.uk/news/world/americas/megaspeed-nvidia-chips-china-divert-b3099017.html"
-},
-{
-"name": "Joe.My.God.",
-"url": "https://www.joemygod.com/2026/12/doj-nvidia-client-illegally-diverted-chips-to-china/"
-},
-{
-"name": "Tom's Hardware",
-"url": "https://www.tomshardware.com/tech-industry/big-tech/chinese-electronics-ceo-indicted-over-claims-he-worked-with-megaspeed-to-finance-nvidia-chip-smuggling-unsealed-indictment-the-first-to-directly-allege-megaspeed-involved-in-export-control-dodging"
-},
-{
-"name": "The Information",
-"url": "https://www.theinformation.com/briefings/doj-files-new-indictment-super-micro-co-founder-megaspeed-executive"
-},
-{
-"name": "Reuters",
-"url": "https://www.reuters.com/technology/three-people-charged-with-conspiring-divert-nvidia-technology-china-justice-2026-12-08/"
-},
-{
-"name": "Gizmodo",
-"url": "https://gizmodo.com/justice-department-charges-chinese-businessman-with-smuggling-nvidia-ai-chips-to-megaspeed-2000850403"
-},
-{
-"name": "International Business Times",
-"url": "https://www.ibtimes.com/us-prosecutors-nvidia-chip-diversion-china-shuwei-shao-3810648"
-},
-{
-"name": "Tech Brew",
-"url": "https://www.techbrew.com/stories/the-nvidia-saga-enters-its-indictment-era"
-},
-{
-"name": "The Register",
-"url": "https://www.theregister.com/legal/2026/12/08/doj-adds-megaspeed-associate-to-supermicro-chip-smuggling-case/5315388"
-},
-{
-"name": "Al Jazeera",
-"url": "https://www.aljazeera.com/news/2026/12/8/whos-the-ceo-allegedly-working-to-divert-nvidia-ai-chips-to-china"
-},
-{
-"name": "Slate",
-"url": "https://slate.com/news-and-politics/2026/12/new-jensen-huang-details-doj-congress.html"
-},
-{
-"name": "The Motley Fool",
-"url": "https://www.fool.com/investing/2026/12/08/why-super-micro-computer-stock-slumped-today/"
-},
-{
-"name": "Observer",
-"url": "https://observer.com/2026/12/jensen-huang-nvidia-megaspeed-chip-sales-cutoff/"
-},
-{
-"name": "SFist",
-"url": "https://sfist.com/2026/12/08/nvidia-mess-grows-with-news-of-secret-deal-with-china-indictment-of-megaspeed/"
-},
-{
-"name": "Capital Brief",
-"url": "https://www.capitalbrief.com/newsletter/beautiful-boss-texts-surface-in-nvidia-chip-smuggling-scandal-e42e2379-5404-44f8-a918-3e4f9ceae9ef/"
-},
-{
-"name": "Daily Mail",
-"url": "https://www.dailymail.com/vertical-galleries/article-16354899/US-charges-three-alleged-Nvidia-chip-smuggling-scheme.html"
-},
-{
-"name": "France 24",
-"url": "https://www.france24.com/en/tv-shows/business/20261208-us-indicts-chinese-man-for-diverting-nvidia-chips-to-china-on-behalf-of-megaspeed"
-},
-{
-"name": "One America News Network",
-"url": "https://www.oann.com/newsroom/doj-charges-3-men-in-2-5b-scheme-to-divert-nvidia-chips-to-china/"
-},
-{
-"name": "KESQ",
-"url": "https://live-kesq.pantheonsite.io/news/national-politics/cnn-us-politics/2026/12/08/executive-worked-on-behalf-of-megaspeed-to-funnel-servers-with-nvidia-chips-to-china-indictment-says/"
-},
-{
-"name": "Bloomberg",
-"url": "https://www.bloomberg.com/news/articles/2026-12-09/doj-case-increases-focus-on-what-nvidia-knew-about-beautiful-boss"
-},
-{
-"name": "SiliconANGLE",
-"url": "https://siliconangle.com/2026/12/08/doj-links-megaspeed-to-multibillion-dollar-nvidia-chip-smuggling-scheme/"
-},
-{
-"name": "Raw Story",
-"url": "https://www.rawstory.com/huang-chinese-missile-supplier/"
-},
-{
-"name": "The Daily Wire",
-"url": "https://www.dailywire.com/news/doj-charges-chinese-ceo-for-scheme-to-acquire-nvidia-chips"
-},
-{
-"name": "Channel NewsAsia",
-"url": "https://www.channelnewsasia.com/singapore/cna-now-dec-9-live-blog-6635751"
-},
-{
-"name": "Australian Financial Review",
-"url": "https://www.afr.com/world/asia/ceo-diverted-nvidia-chips-to-chinese-military-group-us-says-20261209-p61kwr"
-},
-{
-"name": "MS NOW",
-"url": "https://www.ms.now/news/us-brings-criminal-charges-in-scheme-to-smuggle-nvidia-chips-to-china"
-},
-{
-"name": "CBS News",
-"url": "https://www.cbsnews.com/colorado/news/chinese-executive-indictment-megaspeed-diverting-chips-china/"
-},
-{
-"name": "Hindustan Times",
-"url": "https://www.hindustantimes.com/world-news/us-news/shuwei-sam-shao-us-charges-chinese-executive-linked-to-megaspeed-with-plot-to-divert-nvidia-chips-into-china-101796753197746.html"
-},
-{
-"name": "Bloomberg",
-"url": "https://www.bloomberg.com/opinion/articles/2026-12-09/daily-nvidia-revelations-expose-huang-s-deep-failure"
-},
-{
-"name": "KEYE",
-"url": "https://cbsaustin.com/news/nation-world/doj-charges-chinese-ceo-for-conspiring-to-smuggle-nvidia-chips-to-china-for-megaspeed-fbi-commerce-department-doj-jensen-huang-rrt"
-},
-{
-"name": "New York Times",
-"url": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html?unlocked_article_code=1.WVE.5Hpo.fjpDW6nNAZWf&smid=url-share"
-},
-{
-"name": "The Indian Express",
-"url": "https://indianexpress.com/article/world/shuwei-sam-shao-indicted-megaspeed-nvidia-ai-chips-smuggling-china-10997985/"
-},
-{
-"name": "Agence France-Presse",
-"url": "https://www.dailymail.com/wires/afp/article-16355961/US-indicts-Megaspeed-intermediary-Chinese-Nvidia-chip-scam.html"
-},
-{
-"name": "Silicon UK",
-"url": "https://www.silicon.co.uk/cloud/ai/china-nvidia-smuggling-632612"
-},
-{
-"name": "The Parnas Perspective",
-"url": "https://aaronparnas.substack.com/p/news-trump-lame-duck-era-beginswhite"
-},
-{
-"name": "Wccftech",
-"url": "https://wccftech.com/chinese-ceo-linked-with-chinese-military-charged-by-us-in-fresh-nvidia-chip-smuggling-case-that-also-involves-alice-huangs-megaspeed/"
-},
-{
-"name": "Fortune",
-"url": "https://fortune.com/2026/12/09/piecing-together-megaspeed-super-micro-nvidia-puzzle/"
-},
-{
-"name": "New York Times",
-"url": "https://www.nytimes.com/2026/12/08/us/politics/nvidia-megaspeed-huang-china-mss.html?unlocked_article_code=1.WVE.zu88.KfFj0ktxvlkT&smid=url-share"
-},
-{
-"name": "Militarnyi",
-"url": "https://militarnyi.com/en/news/u-s-charges-on-nvidia-supply-to-china/"
-},
-{
-"name": "Peoples Gazette Nigeria",
-"url": "https://gazettengr.com/u-s-charges-three-over-alleged-diversion-of-nvidia-technology-to-china/"
-},
-{
-"name": "CNN",
-"url": "https://www.cnn.com/2026/12/08/politics/nvidia-megaspeed-super-micro-indictment"
-},
-{
-"name": "The Economic Times",
-"url": "https://economictimes.indiatimes.com/news/international/business/three-charged-in-us-over-alleged-conspiracy-to-divert-nvidia-powered-servers-worth-billions-to-china/articleshow/136577219.cms"
-},
-{
-"name": "The Gateway Pundit",
-"url": "https://www.thegatewaypundit.com/2026/12/doj-indicts-tech-ceo-allegedly-smuggling-nvidia-ai/"
-},
-{
-"name": "NBC News",
-"url": "https://www.nbcnews.com/business/corporations/megaspeed-denies-working-chinese-national-charged-chip-smuggling-rcna613664"
-},
-{
-"name": "Semafor",
-"url": "https://www.semafor.com/article/12/09/2026/indictment-of-chinese-businessman-for-chip-diversion-compounds-nvidias-problems"
-},
-{
-"name": "24/7 Wall St.",
-"url": "https://finance.yahoo.com/markets/stocks/articles/doj-widens-nvidia-case-charging-135304280.html"
-},
-{
-"name": "emptywheel",
-"url": "https://emptywheel.net/2026/12/09/hand-in-glove-howard-lutnick-and-todd-blanches-criminal-indictment/"
-},
-{
-"name": "AzerNews",
-"url": "https://www.azernews.az/region/268931.html"
-}
-],
-"original": "https://apnews.com/article/nvidia-megaspeed-justice-department-chips-china-67fe564c3127ff479cc61f6b170ee8e5",
-"outlet": "Associated Press",
-"updated": "2026-12-09T14:28:03.824752+00:00"
-},
-"261208p29": {
-"first_seen": "2026-12-08T17:28:08.300739+00:00",
-"more": [
-{
-"name": "Moneycontrol",
-"url": "https://www.moneycontrol.com/technology/nothing-launches-ear-note-earbuds-with-ai-powered-essential-platform-features-price-and-more-article-14099171.html"
-},
-{
-"name": "How-To Geek",
-"url": "https://www.howtogeek.com/nothing-ear-note-wants-to-replace-your-android-phones-voice-recorder/"
-},
-{
-"name": "CNET",
-"url": "https://www.cnet.com/tech/computing/nothing-unveils-ear-note-headphones/"
-},
-{
-"name": "Gizmodo",
-"url": "https://gizmodo.com/nothing-ear-note-price-release-date-2000849852"
-},
-{
-"name": "TechCrunch",
-"url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/"
-},
-{
-"name": "9to5Google",
-"url": "https://9to5google.com/2026/12/08/nothing-ear-note-and-essential-pair-high-quality-earbuds-with-an-ai-pin-like-device-starts-at-199/"
-},
-{
-"name": "The Verge",
-"url": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones"
-},
-{
-"name": "Android Central",
-"url": "https://www.androidcentral.com/apps-software/ai/nothings-new-earbuds-have-an-ai-super-mic-that-can-listen-to-your-conversations-to-create-a-record-of-what-was-actually-said"
-},
-{
-"name": "TechRadar",
-"url": "https://www.techradar.com/ai-platforms-assistants/nothing-unveils-nothing-ear-note"
-},
-{
-"name": "AndroidGuys",
-"url": "https://androidguys.com/news/nothing-launcher-ear-note-alongside-new-essential-ai-platform/"
-},
-{
-"name": "Digital Trends",
-"url": "https://www.digitaltrends.com/home-theater/nothing-ear-note-launch-price-features/"
-},
-{
-"name": "Digit",
-"url": "https://www.digit.in/news/audio-video/nothing-ear-note-launches-with-ai-powered-essential-platform-check-specs-price-and-availability.html"
-},
-{
-"name": "Livemint",
-"url": "https://www.livemint.com/technology/gadgets/nothing-ear-note-launched-with-built-in-audio-recording-ai-transcription-and-45db-anc-price-features-11796789164675.html"
-}
-],
-"original": "https://www.engadget.com/2339306/nothing-ear-note-earbuds-cost-199-and-come-with-300-monthly-minutes-of-free-transcription/",
-"outlet": "Engadget",
-"updated": "2026-12-09T05:27:32.695153+00:00"
-},
-"261208p30": {
-"first_seen": "2026-12-08T17:28:08.300739+00:00",
-"more": [
-{
-"name": "GamesBeat",
-"url": "https://gamesbeat.com/ceres-emerges-from-stealth-with-65m-to-improve-power-consumption-in-ai-data-centers/"
-},
-{
-"name": "FinSMEs",
-"url": "https://www.finsmes.com/2026/12/ceres-raises-65m-in-funding.html"
-},
-{
-"name": "Forbes",
-"url": "https://www.forbes.com/sites/antoniopequenoiv/2026/12/08/ceres-raises-65-million-series-a-for-an-ai-chip-that-computes-with-light/"
-},
-{
-"name": "StorageReview.com",
-"url": "https://www.storagereview.com/news/ceres-photonic-ai-chips-65-million-series-a-256x256-matrix-processor"
-},
-{
-"name": "Unite.AI",
-"url": "https://www.unite.ai/ceres-announces-65m-series-a-to-commercialize-photonic-ai-chips/"
-},
-{
-"name": "Pulse 2.0",
-"url": "https://pulse2.com/ceres-emerges-from-stealth-with-65-million-to-build-photonic-chips-for-ai-inference/"
-}
-],
-"original": "https://siliconangle.com/2026/12/08/silicon-photonics-startup-ceres-wants-to-accelerate-ai-inference-to-light-speed-after-raising-65m-in-funding/",
-"outlet": "SiliconANGLE",
-"updated": "2026-12-09T05:27:32.695153+00:00"
-},
-"261208p31": {
-"first_seen": "2026-12-08T17:28:08.300739+00:00",
-"more": [
-{
-"name": "The Verge",
-"url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator"
-},
-{
-"name": "Windows Report",
-"url": "https://windowsreport.com/google-may-release-nano-neon-banana-3-ai-image-model-today/"
-},
-{
-"name": "Bloomberg",
-"url": "https://www.bloomberg.com/news/articles/2026-12-08/google-debuts-updated-ai-model-for-generating-editing-images"
-},
-{
-"name": "VentureBeat",
-"url": "https://venturebeat.com/technology/googles-nano-banana-3-is-here-and-now-lets-you-spot-edit-ai-images-upscale-to-8k-and-export-svgs-via-api"
-},
-{
-"name": "How-To Geek",
-"url": "https://www.howtogeek.com/google-nano-banana-3-image-model-release/"
-},
-{
-"name": "Thurrott",
-"url": "https://www.thurrott.com/a-i/344658/googles-nano-banana-3-image-generation-model-is-now-available-across-gemini-and-search"
-},
-{
-"name": "Ars Technica",
-"url": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/"
-},
-{
-"name": "The Decoder",
-"url": "https://the-decoder.com/google-takes-aim-at-photoshop-with-its-new-nano-banana-3-image-model/"
-},
-{
-"name": "Blockchain.News",
-"url": "https://blockchain.news/news/google-nano-banana-3-image-editing"
-},
-{
-"name": "iPhone in Canada",
-"url": "https://www.iphoneincanada.ca/2026/12/08/googles-nano-banana-3-lets-you-edit-one-part-of-an-image-at-a-time/"
-},
-{
-"name": "Droid Life",
-"url": "https://www.droid-life.com/2026/12/08/google-releases-nano-banana-3/"
-},
-{
-"name": "iClarified",
-"url": "https://www.iclarified.com/104217/google-launches-nano-banana-3-with-layer-based-image-editing"
-},
-{
-"name": "SiliconANGLE",
-"url": "https://siliconangle.com/2026/12/08/googles-nano-banana-3-launches-with-more-precise-editing-tools/"
-},
-{
-"name": "Implicator.ai",
-"url": "https://www.implicator.ai/google-launches-nano-banana-3-offering-precise-object-level/"
-},
-{
-"name": "Google Cloud Blog",
-"url": "https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3/"
-},
-{
-"name": "Google Cloud Blog",
-"url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana/"
-},
-{
-"name": "Flavio Copes",
-"url": "https://flaviocopes.com/nano-banana-3/"
-},
-{
-"name": "Tom's Guide",
-"url": "https://www.tomsguide.com/ai/ai-image-video/google-just-launched-nano-banana-3-5-things-you-should-try-first"
-},
-{
-"name": "Financial Express",
-"url": "https://www.financialexpress.com/life/technology-nano-banana-3-starts-trending-on-google-after-release-heres-why-4405313/"
-},
-{
-"name": "Tech Monitor",
-"url": "https://www.techmonitor.ai/news/google-releases-nano-banana-3-for-enterprise-creative-workflows"
-},
-{
-"name": "Moneycontrol",
-"url": "https://www.moneycontrol.com/technology/google-launches-nano-banana-3-with-advanced-image-editing-tools-transparent-backgrounds-and-more-article-14099790.html"
-},
-{
-"name": "Wired",
-"url": "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/"
-},
-{
-"name": "TestingCatalog AI News",
-"url": "https://www.testingcatalog.com/gemini-notebook-gets-comics-powered-by-nano-banana-3/"
-},
-{
-"name": "Engadget",
-"url": "https://www.engadget.com/2339490/google-nano-banana-3-can-generate-transparent-images/"
-},
-{
-"name": "Google",
-"url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
-},
-{
-"name": "The Hindu",
-"url": "https://www.thehindu.com/sci-tech/technology/google-launches-nano-banana-3-touting-best-and-most-precise-image-model-yet/article71794406.ece"
-},
-{
-"name": "Digit",
-"url": "https://www.digit.in/news/general/google-unveils-nano-banana-3-with-support-for-layer-based-edits-8k-upscaling-and-more-here-is-what-it-can-do.html"
-},
-{
-"name": "AIM",
-"url": "https://analyticsindiamag.com/ai-news/googles-nano-banana-3-brings-layer-based-editing-to-ai-images"
-},
-{
-"name": "GSMArena.com",
-"url": "https://www.gsmarena.com/google_launches_nano_banana_3_with_precise_object_editing_and_layered_images-news-75823.php"
-},
-{
-"name": "CineD",
-"url": "https://www.cined.com/google-nano-banana-3-released-object-isolation-editable-layers-hex-color-8k-upscaling/"
-},
-{
-"name": "Digital Trends",
-"url": "https://www.digitaltrends.com/computing/geminis-nano-banana-3-is-here-with-precise-object-edits-image-layers-and-transparent-backgrounds/"
-},
-{
-"name": "SammyGuru",
-"url": "https://sammyguru.com/nano-banana-3-gemini-rollout/"
-},
-{
-"name": "TechCrunch",
-"url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/"
-},
-{
-"name": "9to5Google",
-"url": "https://9to5google.com/2026/12/08/nano-banana-3-launch/"
-},
-{
-"name": "Search Engine Roundtable",
-"url": "https://www.seroundtable.com/nano-banana-3-google-search-42707.html"
-},
-{
-"name": "ZDNET",
-"url": "https://www.zdnet.com/innovation/google-nano-banana-3-release/"
-},
-{
-"name": "The Rundown AI",
-"url": "https://www.therundown.ai/articles/google-new-banana-brings-editing-to-the-forefront"
-},
-{
-"name": "Storyboard18",
-"url": "https://www.storyboard18.com/brand-marketing/google-launches-nano-banana-3-with-advanced-ai-image-editing-tools-ws-l-116417.htm"
-},
-{
-"name": "WinBuzzer",
-"url": "https://winbuzzer.com/2026/12/09/google-nano-banana-3-edit-individual-objects-images-xcxwbn/"
-}
-],
-"original": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
-"outlet": "Google",
-"updated": "2026-12-09T14:28:03.824752+00:00"
-},
-"261208p32": {
-"first_seen": "2026-12-08T17:28:08.300739+00:00",
-"more": [
-{
-"name": "The Deep View",
-"url": "https://www.thedeepview.com/articles/how-china-s-ai-headwinds-could-reshape-the-race"
-}
-],
-"original": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
-"outlet": "AI Security Institute",
-"updated": "2026-12-09T08:27:06.709531+00:00"
-},
-"261208p33": {
-"first_seen": "2026-12-08T17:28:08.300739+00:00",
-"more": [
-{
-"name": "Google",
-"url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
-},
-{
-"name": "Engadget",
-"url": "https://www.engadget.com/2339490/google-nano-banana-3-can-generate-transparent-images/"
-},
-{
-"name": "Bloomberg",
-"url": "https://www.bloomberg.com/news/articles/2026-12-08/google-debuts-updated-ai-model-for-generating-editing-images"
-},
-{
-"name": "9to5Google",
-"url": "https://9to5google.com/2026/12/08/nano-banana-3-launch/"
-},
-{
-"name": "TechCrunch",
-"url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/"
-},
-{
-"name": "CNET",
-"url": "https://www.cnet.com/tech/services-and-software/google-nano-banana-3-launch-ai-news/"
-},
-{
-"name": "PCMag",
-"url": "https://uk.pcmag.com/ai/168951/nano-banana-3-is-here-with-precise-editing-controls-for-objects-layers"
-},
-{
-"name": "Wired",
-"url": "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/"
-},
-{
-"name": "TechRadar",
-"url": "https://www.techradar.com/ai-platforms-assistants/gemini/nano-banana-3-is-here-and-it-turns-googles-ai-image-generator-into-a-proper-image-editor"
-},
-{
-"name": "The Deep View",
-"url": "https://www.thedeepview.com/articles/google-bets-control-is-the-future-of-ai-images"
-},
-{
-"name": "Search Engine Journal",
-"url": "https://www.searchenginejournal.com/google-ads-nano-banana-3/600633/"
-},
-{
-"name": "Google",
-"url": "https://blog.google/products-and-platforms/products/workspace/nano-banana-google-pics/"
-},
-{
-"name": "Google",
-"url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
-},
-{
-"name": "Google",
-"url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/"
-},
-{
-"name": "Decrypt",
-"url": "https://decrypt.co/384843/google-launches-nano-banana-3-openai-photoshop"
-},
-{
-"name": "9to5Google",
-"url": "https://9to5google.com/2026/12/08/gemini-notebook-redesign/"
-},
-{
-"name": "Google",
-"url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
-},
-{
-"name": "PCMag",
-"url": "https://www.pcmag.com/news/nano-banana-3-is-here-with-precise-editing-controls-for-objects-layers"
-},
-{
-"name": "Blockchain.News",
-"url": "https://blockchain.news/news/google-nano-banana-3-gemini-app"
-},
-{
-"name": "Google Antigravity",
-"url": "https://antigravity.google/blog/nano-banana-3"
-},
-{
-"name": "Android Central",
-"url": "https://www.androidcentral.com/apps-software/ai/goin-bananas-again-nano-banana-3-announced"
-},
-{
-"name": "Neowin",
-"url": "https://www.neowin.net/news/after-falling-behind-openai-and-microsoft-google-returns-with-nano-banana-3/"
-},
-{
-"name": "Windows Report",
-"url": "https://windowsreport.com/google-releases-nano-banana-3-with-precise-image-editing-transparent-backgrounds-and-more/"
-},
-{
-"name": "Android Authority",
-"url": "https://www.androidauthority.com/google-gemini-nano-banana-3-3743990/"
-},
-{
-"name": "iThinkDifferent",
-"url": "https://www.ithinkdiff.com/google-nano-banana-3-layer-editing-image-model/"
-},
-{
-"name": "RuntimeWire",
-"url": "https://runtimewire.com/article/google-ships-nano-banana-3-with-layers-and-transparent-pngs-not-just-prettier"
-},
-{
-"name": "TestingCatalog AI News",
-"url": "https://www.testingcatalog.com/google-launches-nano-banana-3-with-layers-and-object-editing/"
-},
-{
-"name": "The Neuron",
-"url": "https://www.theneuron.ai/news/googles-nano-banana-3-is-built-for-real-design-work/"
-},
-{
-"name": "Search Engine Roundtable",
-"url": "https://www.seroundtable.com/nano-banana-3-google-search-42707.html"
-},
-{
-"name": "SammyGuru",
-"url": "https://sammyguru.com/nano-banana-3-gemini-rollout/"
-},
-{
-"name": "Blockchain.News",
-"url": "https://blockchain.news/news/google-nano-banana-3-image-editing"
-},
-{
-"name": "Digital Trends",
-"url": "https://www.digitaltrends.com/computing/geminis-nano-banana-3-is-here-with-precise-object-edits-image-layers-and-transparent-backgrounds/"
-},
-{
-"name": "GSMArena.com",
-"url": "https://www.gsmarena.com/google_launches_nano_banana_3_with_precise_object_editing_and_layered_images-news-75823.php"
-},
-{
-"name": "The Hindu",
-"url": "https://www.thehindu.com/sci-tech/technology/google-launches-nano-banana-3-touting-best-and-most-precise-image-model-yet/article71794406.ece"
-},
-{
-"name": "Digit",
-"url": "https://www.digit.in/news/general/google-unveils-nano-banana-3-with-support-for-layer-based-edits-8k-upscaling-and-more-here-is-what-it-can-do.html"
-},
-{
-"name": "AIM",
-"url": "https://analyticsindiamag.com/ai-news/googles-nano-banana-3-brings-layer-based-editing-to-ai-images"
-}
-],
-"original": "https://www.zdnet.com/innovation/google-nano-banana-3-release/",
-"outlet": "ZDNET",
-"updated": "2026-12-09T08:27:06.709531+00:00"
-},
-"261208p34": {
-"first_seen": "2026-12-08T20:27:41.231705+00:00",
-"more": [
-{
-"name": "FinSMEs",
-"url": "https://www.finsmes.com/2026/12/formal-raises-35m-in-series-a-funding.html"
-},
-{
-"name": "Formal",
-"url": "https://www.prnewswire.com/news-releases/formal-raises-35-million-series-a-led-by-a16z-to-secure-ai-agents-access-to-enterprise-data-302960681.html"
-},
-{
-"name": "SiliconANGLE",
-"url": "https://siliconangle.com/2026/12/08/formal-raises-35m-to-enforce-least-privilege-security-for-ai-agents-at-the-network-layer/"
-},
-{
-"name": "RuntimeWire",
-"url": "https://runtimewire.com/article/formal-raises-35m-series-a-led-by-andreessen-horowitz"
-}
-],
-"original": "https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/",
-"outlet": "TechCrunch",
-"updated": "2026-12-09T05:27:32.695153+00:00"
-},
-"261208p35": {
-"first_seen": "2026-12-08T20:27:41.231705+00:00",
-"more": [
-{
-"name": "Reuters",
-"url": "https://www.reuters.com/technology/us-national-security-agency-says-it-is-collaborating-with-ai-companies-defend-2026-12-08/"
-},
-{
-"name": "Reuters",
-"url": "https://finance.yahoo.com/news/us-nsa-says-collaborating-ai-163647655.html"
-},
-{
-"name": "The Guardian",
-"url": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption"
-},
-{
-"name": "Hindustan Times",
-"url": "https://www.hindustantimes.com/world-news/us-news/anthropic-bars-claude-from-breaking-encryption-amid-nsa-warning-over-cybersecurity-vulnerabilities-101796769833314.html"
-},
-{
-"name": "The Information",
-"url": "https://www.theinformation.com/briefings/openai-anthropic-found-weaknesses-common-encryption-standard-reports-say"
-},
-{
-"name": "Blaze Media",
-"url": "https://www.theblaze.com/news/pause-on-cryptography-research-ai"
-}
-],
-"original": "https://www.ft.com/content/fee70276-92d9-4a2d-a028-aa1a07c632df",
-"outlet": "Financial Times",
-"updated": "2026-12-09T05:27:32.695153+00:00"
-},
-"261208p36": {
-"first_seen": "2026-12-08T20:27:41.231705+00:00",
-"more": [
-{
-"name": "TechCrunch",
-"url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
-},
-{
-"name": "CNBC",
-"url": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html"
-},
-{
-"name": "The Block",
-"url": "https://www.theblock.co/news/markets/2026-12-08-anthropic-bans-claude-use-cryptography-451592"
-},
-{
-"name": "Reuters",
-"url": "https://www.reuters.com/legal/litigation/anthropic-bars-claude-use-new-methods-break-encryption-2026-12-08/"
-},
-{
-"name": "Bloomberg",
-"url": "https://www.bloomberg.com/news/articles/2026-12-08/anthropic-bans-its-claude-ai-from-attempts-to-break-cryptography"
-},
-{
-"name": "Bitcoin Magazine",
-"url": "https://bitcoinmagazine.com/news/anthropic-bans-claude-from-cryptography"
-},
-{
-"name": "ZeroHedge News",
-"url": "https://www.zerohedge.com/ai/wait-they-could-do-entire-time-anthropic-hits-switch-users-cracking-encryption"
-},
-{
-"name": "Cyber Security News",
-"url": "https://cybersecuritynews.com/claude-cryptography-safeguards/"
-},
-{
-"name": "Yahoo Finance",
-"url": "https://finance.yahoo.com/markets/article/anthropic-bans-claude-from-work-on-breaking-widely-used-cryptography-190356246.html"
-},
-{
-"name": "web.eecs.umich.edu",
-"url": "https://web.eecs.umich.edu/~paulgrub/essay.html"
-},
-{
-"name": "The Verge",
-"url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
-},
-{
-"name": "JusttheNews.com",
-"url": "https://justthenews.com/nation/technology/anthropic-says-it-restricting-claude-being-used-crack-encryption"
-},
-{
-"name": "PYMNTS.com",
-"url": "https://www.pymnts.com/news/artificial-intelligence/2026/anthropic-tightens-claude-safeguards-to-prevent-attacks-on-cryptography/"
-},
-{
-"name": "Computerworld",
-"url": "https://www.computerworld.com/article/4258157/anthropic-updates-usage-policy-to-ban-breaking-of-cryptography.html"
-},
-{
-"name": "NBC News",
-"url": "https://www.nbcnews.com/tech/security/anthropic-bans-users-trying-break-widely-used-cryptography-encryption-rcna613575"
-},
-{
-"name": "How-To Geek",
-"url": "https://www.howtogeek.com/anthropic-blocking-claude-from-helping-crack-cryptography/"
-},
-{
-"name": "Politico",
-"url": "https://www.politico.com/news/2026/12/08/anthropic-claude-ban-encryption-01199469"
-},
-{
-"name": "Coinpedia Fintech News",
-"url": "https://coinpedia.org/news/anthropic-bans-using-claude-to-break-cryptography-with-new-cyber-safeguards/"
-},
-{
-"name": "Associated Press",
-"url": "https://www.bnnbloomberg.ca/markets/crypto/2026/12/08/anthropic-restricts-claudes-cryptography-work-as-concerns-mount-over-ais-rapid-development/"
-},
-{
-"name": "TheStreet",
-"url": "https://finance.yahoo.com/technology/ai/articles/anthropic-bans-claude-breaking-cryptography-213649865.html"
-},
-{
-"name": "The Guardian",
-"url": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption"
-},
-{
-"name": "BBC",
-"url": "https://www.bbc.com/news/articles/cmg46px4gee7o"
-},
-{
-"name": "Bloomberg",
-"url": "https://www.bloomberg.com/news/articles/2026-12-08/wall-street-joins-race-to-save-crypto-from-existential-ai-threat"
-},
-{
-"name": "The Register",
-"url": "https://www.theregister.com/ai-and-ml/2026/12/08/anthropic-forbids-claude-from-being-used-to-conjure-hostile-math/5315434"
-},
-{
-"name": "Techreport",
-"url": "https://techreport.com/news/business/anthropic-bans-claude-from-developing-encryption-breaking-methods/"
-},
-{
-"name": "Cointelegraph",
-"url": "https://cointelegraph.com/news/claudes-frontier-ai-models-now-restricted-from-code-breaking-research"
-},
-{
-"name": "New York Post",
-"url": "https://nypost.com/2026/12/08/business/anthropic-bans-claude-bots-from-trying-to-break-cryptography-amid-cybersecurity-fears/"
-},
-{
-"name": "The Decoder",
-"url": "https://the-decoder.com/anthropic-bans-cryptanalysis-with-claude-as-its-own-mathematician-claims-breakthroughs-in-number-theory/"
-},
-{
-"name": "CoinDesk",
-"url": "https://www.coindesk.com/tech/2026/12/09/anthropic-s-claude-can-no-longer-be-used-to-break-widely-used-encryption"
-},
-{
-"name": "Business Standard",
-"url": "https://www.business-standard.com/technology/tech-news/anthropic-bans-its-claude-ai-from-developing-methods-to-break-cryptography-126120900120_1.html"
-},
-{
-"name": "The Hacker News",
-"url": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html"
-},
-{
-"name": "Fortune India",
-"url": "https://www.fortuneindia.com/technology/anthropic-restricts-claude-ai-models-from-developing-methods-to-break-encryption/174665"
-},
-{
-"name": "Associated Press",
-"url": "https://www.thestar.com/news/world/microsoft-president-joins-industry-calls-for-ai-safety-guardrails-and-urges-legal-limits/article_7b17bdba-85a1-5405-981d-5e38c84add3f.html"
-},
-{
-"name": "The Indian Express",
-"url": "https://indianexpress.com/article/technology/artificial-intelligence/anthropic-expands-ai-safeguards-amid-growing-concerns-over-encryption-security-10997725/"
-},
-{
-"name": "Coin Edition",
-"url": "https://coinedition.com/crypto-live-news/anthropic-bans-claude-from-developing-attacks-against-widely-used-cryptography/"
-},
-{
-"name": "Moneycontrol",
-"url": "https://www.moneycontrol.com/technology/anthropic-restricts-claude-ai-models-from-testing-internet-encryption-over-security-concerns-article-14099496.html"
-},
-{
-"name": "The Crypto Basic",
-"url": "https://thecryptobasic.com/2026/12/09/anthropic-officially-bans-claude-from-developing-new-cryptographic-attacks-as-bitcoin-and-ethereum-security-concerns-intensify/"
-},
-{
-"name": "Digit",
-"url": "https://www.digit.in/news/general/anthropic-updates-usage-policy-to-prevent-claude-ai-from-breaking-cryptography-here-is-why-it-matters.html"
-},
-{
-"name": "Seoul Economic Daily",
-"url": "https://en.sedaily.com/world/2026/12/09/anthropic-blocks-claude-from-cracking-encryption-as-ai"
-},
-{
-"name": "U.Today",
-"url": "https://u.today/claude-to-no-longer-let-you-hack-bitcoin"
-},
-{
-"name": "AIM",
-"url": "https://analyticsindiamag.com/ai-news/anthropic-restricts-claude-from-developing-methods-to-break-cryptography"
-},
-{
-"name": "Financial Times",
-"url": "https://www.ft.com/content/fee70276-92d9-4a2d-a028-aa1a07c632df"
-},
-{
-"name": "The Block",
-"url": "https://www.theblock.co/news/ecosystems/2026-12-08-bitcoin-developers-post-quantum-upgrade-proposal-451186"
-},
-{
-"name": "Seeking Alpha",
-"url": "https://seekingalpha.com/news/4680667-anthropic-bars-users-from-using-claude-to-advance-code-breaking-techniques"
-},
-{
-"name": "Implicator.ai",
-"url": "https://www.implicator.ai/anthropic-bans-claude-cryptanalysis-research/"
-},
-{
-"name": "crypto.news",
-"url": "https://crypto.news/anthropic-restricts-claudes-cryptography-research-as-bitcoin-security-fears-grow/"
-},
-{
-"name": "The Cyber Express",
-"url": "https://thecyberexpress.com/anthropic-bans-vulnerabilities-with-claude/"
-},
-{
-"name": "CryptoPotato",
-"url": "https://cryptopotato.com/anthropic-adds-new-restrictions-to-claude-amid-quantum-fears/"
-},
-{
-"name": "New York Times",
-"url": "https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html?unlocked_article_code=1.WFE.sg8U.T6zQNXsoLHwJ"
-},
-{
-"name": "International Business Times",
-"url": "https://www.ibtimes.com/anthropic-claude-cryptography-usage-restrictions-3810664"
-},
-{
-"name": "Unchained",
-"url": "https://unchainedcrypto.com/claude-can-no-longer-be-used-to-hunt-for-new-attacks-on-widely-used-encryption/"
-},
-{
-"name": "PC Gamer",
-"url": "https://www.pcgamer.com/software/ai/anthropic-shuts-ai-cybersecurity-barn-door-horses-still-missing/"
-},
-{
-"name": "Bitcoin Insider",
-"url": "https://www.bitcoininsider.org/article/anthropic-bans-claude-cryptography-attack-research-usage-policy"
-},
-{
-"name": "Motley Fool",
-"url": "https://www.fool.com/investing/2026/12/09/anthropics-claude-is-close-to-making-a-major-cryptography-breakthrough-heres-what-crypto-investors-need-to-know/"
-}
-],
-"original": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
-"outlet": "Claude",
-"updated": "2026-12-09T14:28:03.824752+00:00"
-},
-"261208p37": {
-"first_seen": "2026-12-08T20:27:41.231705+00:00",
-"more": [
-{
-"name": "Bloomberg",
-"url": "https://www.bloomberg.com/news/articles/2026-12-08/canva-unveils-new-ai-agent-in-bid-to-defend-business-from-openai"
-},
-{
-"name": "The Verge",
-"url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch"
-},
-{
-"name": "Computerworld",
-"url": "https://www.computerworld.com/article/4258043/canva-rebuilds-ai-assistant-from-ground-up-to-address-quality-and-cost-concerns.html"
-},
-{
-"name": "Fortune",
-"url": "https://fortune.com/2026/12/08/canva-jumped-the-gun-ai-cora-relaunch/"
-},
-{
-"name": "Australian Financial Review",
-"url": "https://www.afr.com/technology/canva-prepares-for-second-act-with-new-ai-model-to-fuel-turnaround-20261209-p61klx"
-},
-{
-"name": "PCWorld",
-"url": "https://www.pcworld.com/article/3307942"
-},
-{
-"name": "SiliconANGLE",
-"url": "https://siliconangle.com/2026/12/08/canva-unveils-cora-rebuilding-its-agentic-ai-platform-from-the-ground-up/"
-},
-{
-"name": "CNET",
-"url": "https://www.cnet.com/tech/services-and-software/canva-is-betting-agentic-ai-is-the-future-of-its-graphic-design/"
-},
-{
-"name": "9to5Mac",
-"url": "https://9to5mac.com/2026/12/08/canva-introduces-cora-its-next-generation-ai-design-agent/"
-},
-{
-"name": "Fast Company",
-"url": "https://www.fastcompany.com/91652729/canva-ai-ambitions-new-agent-cora"
-},
-{
-"name": "Hindustan Times",
-"url": "https://www.hindustantimes.com/business/canva-launches-unified-agent-cora-after-a-reset-to-fix-ai-economics-101796735493298.html"
-},
-{
-"name": "Reuters",
-"url": "https://www.reuters.com/business/finance/australias-canva-unveils-anti-slop-ai-model-eyes-return-growth-ipo-2026-12-08/"
-},
-{
-"name": "Inc.com",
-"url": "https://www.inc.com/jennifer-conrad/canva-just-relaunched-its-ai-and-its-better-now-they-promise/91446972"
-},
-{
-"name": "iThinkDifferent",
-"url": "https://www.ithinkdiff.com/canva-cora-ai-assistant-replaces-canva-ai/"
-},
-{
-"name": "Financial Post",
-"url": "https://financialpost.com/press-releases/business-wire/canva-unveils-cora-a-breakthrough-in-creative-ai/"
-},
-{
-"name": "Unite.AI",
-"url": "https://www.unite.ai/canva-cora-editable-designs-across-formats/"
-},
-{
-"name": "Forbes Australia",
-"url": "https://www.forbes.com.au/news/entrepreneurs/canva-cora-ai-agent-what-to-know/"
-},
-{
-"name": "RuntimeWire",
-"url": "https://runtimewire.com/article/canva-cora-ai-model-costs-ipo-growth"
-},
-{
-"name": "The AI Economy",
-"url": "https://theaieconomy.substack.com/p/canva-ai-do-over-cora"
-},
-{
-"name": "Creative Bloq",
-"url": "https://www.creativebloq.com/news/canva-unveils-breakthrough-new-ai-assistant-but-can-it-turn-the-company-around-after-a-profoundly-difficult-year"
-},
-{
-"name": "Tech in Asia",
-"url": "https://www.techinasia.com/news/canva-launches-cora-ai-assistant-visual-suite"
-},
-{
-"name": "Canadian Press",
-"url": "https://www.thecanadianpressnews.ca/businesswire_press_releases/canva-unveils-cora-a-breakthrough-in-creative-ai/article_05b0da2c-fceb-585f-89f6-5179c1b152c9.html"
-},
-{
-"name": "International Business Times",
-"url": "https://www.ibtimes.com/canva-launches-cora-after-cutting-ai-costs-3810657"
-},
-{
-"name": "The West Australian",
-"url": "https://thewest.com.au/business/artificial-intelligence/canva-bets-on-cheaper-ai-to-revive-growth-after-botched-launch-and-valuation-slide-c-23264794"
-},
-{
-"name": "PYMNTS.com",
-"url": "https://www.pymnts.com/news/artificial-intelligence/2026/canva-reboots-ai-strategy-with-new-creative-assistant-cora/"
-},
-{
-"name": "Hindustan Times",
-"url": "https://www.hindustantimes.com/business/lessons-from-india-help-us-build-better-everywhere-canva-ceo-melanie-perkins-101796780426422.html"
-},
-{
-"name": "Capital Brief",
-"url": "https://www.capitalbrief.com/article/has-canva-found-its-ai-moat-4fc463ce-a2b8-4530-8955-26d0b6e6591a/"
-},
-{
-"name": "Forbes Australia",
-"url": "https://www.forbes.com.au/news/innovation/canva-cora-ai-agent-reignite-growth/"
-},
-{
-"name": "Digital Trends",
-"url": "https://www.digitaltrends.com/computing/canvas-new-cora-ai-agent-can-create-edit-and-manage-entire-design-projects-for-you/"
-},
-{
-"name": "diginomica",
-"url": "https://diginomica.com/canva-launches-cora-conversational-ai-orchestrates-end-end-visual-design-projects"
-},
-{
-"name": "Mumbrella",
-"url": "https://mumbrella.com.au/canva-claims-to-have-found-holy-grail-of-ai-powered-campaign-creation-947672"
-},
-{
-"name": "iClarified",
-"url": "https://www.iclarified.com/104235/canva-launches-cora-an-ai-agent-that-builds-editable-designs"
-},
-{
-"name": "SmartCompany",
-"url": "https://www.smartcompany.com.au/artificial-intelligence/canva-unveils-ai-design-agent-cora/"
-},
-{
-"name": "Startup Daily",
-"url": "https://www.startupdaily.net/topic/artificial-intelligence-machine-learning/7-ways-to-put-canvas-new-ai-assistant-cora-to-work-according-to-chatgpt/"
-},
-{
-"name": "AIM",
-"url": "https://analyticsindiamag.com/ai-news/canva-launches-cora-ai-agent-to-create-editable-designs-across-visual-suite"
-},
-{
-"name": "Canva",
-"url": "https://www.canva.com/newsroom/news/cora-ai-creative-partner/"
-},
-{
-"name": "Storyboard18",
-"url": "https://www.storyboard18.com/digital/canva-launches-cora-ai-agent-to-manage-creative-projects-ws-l-116380.htm"
-},
-{
-"name": "Trak.in",
-"url": "https://trak.in/stories/canva-unveils-cora-ai-assistant-rival-frontier-models-lower-cost/"
-}
-],
-"original": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
-"outlet": "TechCrunch",
-"updated": "2026-12-09T14:28:03.824752+00:00"
-},
-"261208p38": {
-"first_seen": "2026-12-08T20:27:41.231705+00:00",
-"more": [
-{
-"name": "Tectonic Defense",
-"url": "https://www.tectonicdefense.com/overland-ai-raises-360m-series-b-at-1-5b-valuation/"
-},
-{
-"name": "Overland AI",
-"url": "https://www.globenewswire.com/news-release/2026/12/08/3417127/0/en/overland-ai-raises-360-million-series-b-to-rapidly-scale-production-of-proven-autonomous-systems.html"
-},
-{
-"name": "CNBC",
-"url": "https://www.cnbc.com/video/2026/12/08/watch-morgan-brennans-full-interview-with-overland-ai-ceo-byron-boots.html"
-},
-{
-"name": "Washington Technology",
-"url": "https://www.washingtontechnology.com/companies/2026/12/overland-collects-360m-series-b-production-scaling-push/417639/"
-},
-{
-"name": "FinSMEs",
-"url": "https://www.finsmes.com/2026/12/overland-ai-raises-360m-in-series-b-funding.html"
-},
-{
-"name": "SiliconANGLE",
-"url": "https://siliconangle.com/2026/12/08/overland-ai-raises-360m-to-develop-autonomous-military-vehicles/"
-}
-],
-"original": "https://www.geekwire.com/2026/overland-ai-raises-360m-to-hit-1-5b-valuation-as-it-plans-new-factory-for-autonomous-military-vehicles/",
-"outlet": "GeekWire",
-"updated": "2026-12-09T05:27:32.695153+00:00"
-},
-"261208p39": {
-"first_seen": "2026-12-08T20:27:41.231705+00:00",
-"more": [
-{
-"name": "TheWrap",
-"url": "https://www.thewrap.com/industry-news/business/vevo-shutting-down-operations/"
-},
-{
-"name": "Barrett Media",
-"url": "https://barrettmedia.com/2026/12/08/vevo-announces-shutdown/"
-},
-{
-"name": "Consequence",
-"url": "https://consequence.net/2026/12/vevo-shutting-down-2027/"
-},
-{
-"name": "TheDesk.net",
-"url": "https://thedesk.net/2026/12/vevo-shutting-down-youtube-universal-sony-music/"
-},
-{
-"name": "Stereogum",
-"url": "https://stereogum.com/2531671/vevo-shutting-down-after-17-years/news/"
-},
-{
-"name": "The Hollywood Reporter",
-"url": "https://www.hollywoodreporter.com/music/music-industry-news/vevo-to-shut-down-operations-1236771988/"
-},
-{
-"name": "Deadline",
-"url": "https://deadline.com/2026/12/vevo-music-video-service-shutting-down-1237244369/"
-},
-{
-"name": "Media Play News",
-"url": "https://www.mediaplaynews.com/vevo-shuttering-after-17-years-video-operations-moving-to-sony-music-and-umg/"
-},
-{
-"name": "Billboard",
-"url": "https://www.billboard.com/pro/music-video-company-vevo-shutting-down/"
-},
-{
-"name": "TechCrunch",
-"url": "https://techcrunch.com/2026/12/08/vevo-is-shutting-down-in-2027/"
-},
-{
-"name": "Los Angeles Times",
-"url": "https://www.latimes.com/entertainment-arts/business/story/2026-12-08/vevo-label-backed-music-video-distributor-is-shutting-down"
-},
-{
-"name": "iPhone in Canada",
-"url": "https://www.iphoneincanada.ca/2026/12/08/vevo-shutting-down-youtube-ios/"
-},
-{
-"name": "The Hollywood Gossip",
-"url": "https://www.thehollywoodgossip.com/vevo-shutting-down-music-video-giant-will-close-in-early-2027/"
-},
-{
-"name": "Digital Music News",
-"url": "https://www.digitalmusicnews.com/2026/12/08/sony-umg-vevo-sale-transition/"
-},
-{
-"name": "Variety",
-"url": "https://variety.com/2026/music/news/vevo-shutting-down-music-video-platform-closing-1236968966/"
-},
-{
-"name": "Rolling Stone",
-"url": "https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/"
-},
-{
-"name": "Reality Tea",
-"url": "https://www.realitytea.com/2026/12/08/vevo-shutting-down-youtube-music-videos-2027/"
-},
-{
-"name": "Mashable",
-"url": "https://mashable.com/tech/vevo-shutting-down-youtube-music-videos"
-},
-{
-"name": "Gizmodo",
-"url": "https://gizmodo.com/now-that-its-shutting-down-what-was-vevo-again-2000850564"
-},
-{
-"name": "Neowin",
-"url": "https://www.neowin.net/news/music-video-network-vevo-to-shut-down-after-17-years/"
-},
-{
-"name": "Forbes",
-"url": "https://www.forbes.com/sites/oliviashalhoup/2026/12/08/what-vevo-shutting-down-means-for-the-future-of-music/"
-},
-{
-"name": "SammyGuru",
-"url": "https://sammyguru.com/vevo-shutting-down/"
-},
-{
-"name": "Daily Mail",
-"url": "https://www.dailymail.com/yourmoney/article-16354849/vevo-youtube-music-videos-shutdown.html"
-},
-{
-"name": "Silicon Republic",
-"url": "https://www.siliconrepublic.com/business/end-of-an-era-vevo-to-shut-down-in-2027"
-},
-{
-"name": "Broadband TV News",
-"url": "https://www.broadbandtvnews.com/2026/12/09/vevo-to-close-as-sony-and-universal-take-over-music-video-operations/"
-},
-{
-"name": "Storyboard18",
-"url": "https://www.storyboard18.com/media-and-entertainment/vevo-to-shut-down-after-17-years-shifting-operations-to-youtube-ws-l-116401.htm"
-}
-],
-"original": "https://www.musicbusinessworldwide.com/vevo-shock-video-service-to-shut-down-in-early-2027/",
-"outlet": "Music Business Worldwide",
-"updated": "2026-12-09T11:26:54.288868+00:00"
-},
-"261208p40": {
-"first_seen": "2026-12-08T20:27:41.231705+00:00",
-"more": [
-{
-"name": "Reddit Upvoted",
-"url": "https://redditinc.com/news/expanding-safeguards-for-teens-on-reddit"
-},
-{
-"name": "Gizmodo",
-"url": "https://gizmodo.com/reddit-expands-restrictions-for-kids-and-teens-2000849864"
-},
-{
-"name": "Biometric Update",
-"url": "https://www.biometricupdate.com/202612/reddit-rolls-out-default-protections-for-users-it-identifies-as-teens"
-},
-{
-"name": "heise online News",
-"url": "https://www.heise.de/en/news/Reddit-estimates-users-ages-based-on-activity-to-protect-teens-11553062.html"
-},
-{
-"name": "Newsweek",
-"url": "https://www.newsweek.com/reddit-users-fume-new-age-verification-enforcement-delete-12804146"
-},
-{
-"name": "HotHardware",
-"url": "https://hothardware.com/news/reddits-age-prediction-restrict-accounts"
-},
-{
-"name": "Windows Report",
-"url": "https://windowsreport.com/reddit-now-uses-ai-to-identify-teenagers-and-restrict-their-accounts-automatically/"
-},
-{
-"name": "iThinkDifferent",
-"url": "https://www.ithinkdiff.com/reddit-teen-safeguards-age-prediction/"
-},
-{
-"name": "Android Authority",
-"url": "https://www.androidauthority.com/reddit-age-check-expands-globally-3743646/"
-},
-{
-"name": "TechCrunch",
-"url": "https://techcrunch.com/2026/12/07/reddit-tightens-teens-access-to-certain-features-and-mature-content/"
-},
-{
-"name": "Engadget",
-"url": "https://www.engadget.com/2336820/reddit-is-expanding-age-verification-and-working-on-parental-controls/"
-},
-{
-"name": "9to5Mac",
-"url": "https://9to5mac.com/2026/12/08/reddit-expands-teen-protections-and-recommends-apples-age-verification/"
-},
-{
-"name": "Mashable",
-"url": "https://mashable.com/tech/reddit-teen-safeguards-age-prediction-model"
-},
-{
-"name": "WTTG-TV",
-"url": "https://www.fox5dc.com/news/reddit-cracks-down-accounts-teenagers"
-},
-{
-"name": "PCMag",
-"url": "https://uk.pcmag.com/social-media/168940/reddit-rolls-out-automatic-restrictions-for-users-detected-as-teens"
-},
-{
-"name": "CNET",
-"url": "https://www.cnet.com/tech/services-and-software/reddit-age-restrictions-kids-teens-age-prediction-rollout/"
-},
-{
-"name": "Social Media Today",
-"url": "https://www.socialmediatoday.com/news/reddit-enacts-teen-usage-restrictions/876770/"
-}
-],
-"original": "https://www.theverge.com/tech/1051315/reddit-age-prediction-teen-restrictions",
-"outlet": "The Verge",
-"updated": "2026-12-09T11:26:54.288868+00:00"
-},
-"261208p41": {
-"first_seen": "2026-12-08T20:27:41.231705+00:00",
-"more": [
-{
-"name": "RuntimeWire",
-"url": "https://runtimewire.com/article/agents-sent-79-of-openrouter-s-tokens-in-november-but-paid-a-fraction-of-what"
-},
-{
-"name": "Motley Fool",
-"url": "https://www.fool.com/investing/2026/12/08/how-salesforce-just-unveiled-its-financial-strategy-to-beat-the-saaspocalypse-in-the-age-of-ai-agents/"
-},
-{
-"name": "diginomica",
-"url": "https://diginomica.com/real-reason-agentic-ai-stalls-scale-controlled-agency-not-autonomy"
-},
-{
-"name": "a16z",
-"url": "https://www.a16z.news/p/the-venture-barbell-is-a-founder"
-}
-],
-"original": "https://openrouter.ai/state-of-ai/2026",
-"outlet": "OpenRouter",
-"updated": "2026-12-09T11:26:54.288868+00:00"
-},
-"261208p42": {
-"first_seen": "2026-12-08T20:27:41.231705+00:00",
-"more": [
-{
-"name": "The Block",
-"url": "https://www.theblock.co/news/regulation/2026-12-08-department-of-labor-clears-regulatory-path-for-crypto-in-401ks-despite-volatility-concerns-451607"
-},
-{
-"name": "Yahoo Finance",
-"url": "https://finance.yahoo.com/economy/article/private-markets-are-open-to-401ks-what-it-means-for-your-retirement-savings-200116449.html"
-},
-{
-"name": "ABA Banking Journal",
-"url": "https://bankingjournal.aba.com/2026/12/labor-department-finalizes-rule-allowing-private-market-alternative-asset-investments-in-401k-plans/"
-},
-{
-"name": "TheStreet",
-"url": "https://finance.yahoo.com/markets/options/articles/retirement-rule-could-put-unfamiliar-191305726.html"
-},
-{
-"name": "CNBC",
-"url": "https://www.cnbc.com/2026/12/08/401k-alts-rule-labor-department.html"
-},
-{
-"name": "Cointelegraph",
-"url": "https://cointelegraph.com/news/us-labor-department-finalizes-rule-crypto-401ks"
-},
-{
-"name": "Washington Post",
-"url": "https://www.washingtonpost.com/business/2026/12/08/critics-say-products-often-lack-transparency-are-riskier/"
-},
-{
-"name": "crypto.news",
-"url": "https://crypto.news/401k-crypto-safe-harbor/"
-},
-{
-"name": "Gizmodo",
-"url": "https://gizmodo.com/crypto-gets-401k-approval-just-in-time-for-market-crash-2000850437"
-},
-{
-"name": "Reuters",
-"url": "https://www.reuters.com/legal/government/us-allows-private-assets-be-included-401k-retirement-plans-2026-12-08/"
-},
-{
-"name": "New York Times",
-"url": "https://www.nytimes.com/2026/12/08/business/401k-private-credit-crypto.html"
-},
-{
-"name": "The Hill",
-"url": "https://thehill.com/homenews/senate/6266755-warren-slams-labor-department-rule/"
-},
-{
-"name": "Wealth Management",
-"url": "https://www.wealthmanagement.com/regulation-compliance/dol-finalizes-rule-easing-alts-access-in-401k-plans"
-},
-{
-"name": "Bitcoin Magazine",
-"url": "https://bitcoinmagazine.com/news/labor-department-finalizes-rule-crypto"
-},
-{
-"name": "Bitcoin Insider",
-"url": "https://www.bitcoininsider.org/article/labor-department-final-401k-alternative-assets-rule"
-},
-{
-"name": "Bitcoin News",
-"url": "https://news.bitcoin.com/regulation-and-legal/us-finalizes-landmark-401-k-rule-easing-barriers-to-bitcoin-investments/"
-}
-],
-"original": "https://www.coindesk.com/policy/2026/12/08/u-s-finalizes-401-k-rule-allowing-crypto-in-retirement-plans-even-as-market-slides",
-"outlet": "CoinDesk",
-"updated": "2026-12-09T05:27:32.695153+00:00"
-},
-"261208p43": {
-"first_seen": "2026-12-08T20:27:41.231705+00:00",
-"more": [
-{
-"name": "Tubefilter",
-"url": "https://www.tubefilter.com/2026/12/08/neal-mohan-youtube-creator-tax-breaks/"
-},
-{
-"name": "Social Media Today",
-"url": "https://www.socialmediatoday.com/news/youtube-ceo-supports-new-tv-and-film-production-bill/876760/"
-}
-],
-"original": "https://variety.com/2026/tv/news/youtube-neal-mohan-creators-incentive-mrbeast-cleo-abram-1236968295/",
-"outlet": "Variety",
-"updated": "2026-12-09T08:27:06.709531+00:00"
-},
-"261208p44": {
-"first_seen": "2026-12-08T20:27:41.231705+00:00",
-"more": [
-{
-"name": "Bloomberg",
-"url": "https://www.bloomberg.com/news/articles/2026-12-08/uber-leads-125-million-round-in-brazil-bike-rental-firm-mottu"
-},
-{
-"name": "Reuters",
-"url": "https://www.reuters.com/business/finance/brazil-gains-new-unicorn-uber-backed-funding-values-mottu-12-billion-2026-12-08/"
-},
-{
-"name": "Axios",
-"url": "https://www.axios.com/pro/supply-chain-deals/2026/12/08/mottu-brazil-motorcycle-uber"
-},
-{
-"name": "RuntimeWire",
-"url": "https://runtimewire.com/article/uber-leads-125m-round-that-makes-mottu-brazil-s-newest-unicorn-at-1-2b"
-},
-{
-"name": "Dow Jones Newswires",
-"url": "https://www.morningstar.com/news/dow-jones/202612086601/motorcycle-rental-co-mottu-gets-uber-backing-in-latest-finance-round"
-},
-{
-"name": "Adweek",
-"url": "https://www.adweek.com/creativity/ubers-quiet-holiday-ad-puts-women-drivers-and-riders-in-the-spotlight/"
-},
-{
-"name": "Pulse 2.0",
-"url": "https://pulse2.com/mottu-reaches-1-2-billion-valuation-as-uber-invests-and-opens-a-path-to-motorcycle-rentals-for-its-couriers/"
-},
-{
-"name": "RuntimeWire",
-"url": "https://runtimewire.com/article/uber-s-brazil-recap-turns-a-year-of-ride-history-into-astrology-inspired"
-}
-],
-"original": "https://techcrunch.com/2026/12/08/uber-backs-brazils-newest-unicorn-mottu-in-125m-deal/",
-"outlet": "TechCrunch",
-"updated": "2026-12-09T05:27:32.695153+00:00"
-},
-"261208p45": {
-"first_seen": "2026-12-08T20:27:41.231705+00:00",
-"more": [
-{
-"name": "Bloomberg Law",
-"url": "https://news.bloomberglaw.com/tech-and-telecom-law/bytedance-reshuffles-leadership-to-quicken-ai-development"
-}
-],
-"original": "https://www.theinformation.com/articles/bytedance-ceo-takes-direct-control-ai-division-amid-push-catch-rivals",
-"outlet": "The Information",
-"updated": "2026-12-09T08:27:06.709531+00:00"
-},
 "261208p46": {
 "first_seen": "2026-12-08T23:27:06.016830+00:00",
 "more": [
@@ -7829,7 +5918,7 @@
 ],
 "original": "https://www.engadget.com/2341637/google-intelligent-eyewear-review/",
 "outlet": "Engadget",
-"updated": "2026-12-11T17:28:06.903061+00:00"
+"updated": "2026-12-11T20:28:14.209493+00:00"
 },
 "261210p26": {
 "first_seen": "2026-12-10T14:27:46.967956+00:00",
@@ -8789,11 +6878,27 @@
 {
 "name": "New Republic",
 "url": "https://newrepublic.com/post/218901/republican-congressmen-snap-nvidia-ceo-latest-confessions"
+},
+{
+"name": "Wired",
+"url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/"
+},
+{
+"name": "The American Bazaar",
+"url": "https://americanbazaaronline.com/2026/12/11/jensen-huang-faces-bipartisan-criticism-in-congress-494403/"
+},
+{
+"name": "The Information",
+"url": "https://www.theinformation.com/briefings/lawmaker-calls-jensen-huang-step-testimony"
+},
+{
+"name": "Financial Times",
+"url": "https://www.ft.com/content/bf8e3cbe-e96a-4705-a0e2-2f7e47912252"
 }
 ],
 "original": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
 "outlet": "CNBC",
-"updated": "2026-12-11T17:28:06.903061+00:00"
+"updated": "2026-12-11T20:28:14.209493+00:00"
 },
 "261210p42": {
 "first_seen": "2026-12-10T20:27:25.956053+00:00",
@@ -9057,7 +7162,7 @@
 ],
 "original": "https://www.ft.com/content/96aabc48-589f-44c3-8452-8213f2cddba3",
 "outlet": "Financial Times",
-"updated": "2026-12-11T17:28:06.903061+00:00"
+"updated": "2026-12-11T20:28:14.209493+00:00"
 },
 "261210p46": {
 "first_seen": "2026-12-10T20:27:25.956053+00:00",
@@ -9337,11 +7442,15 @@
 {
 "name": "FinTech Global",
 "url": "https://fintech.global/2026/12/11/rogo-lands-400m-as-ai-reshapes-wall-street-workflows/"
+},
+{
+"name": "VC News Daily",
+"url": "https://vcnewsdaily.com/rogo/venture-capital-funding/ykksnfcxxr"
 }
 ],
 "original": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
 "outlet": "TechCrunch",
-"updated": "2026-12-11T17:28:06.903061+00:00"
+"updated": "2026-12-11T20:28:14.209493+00:00"
 },
 "261210p51": {
 "first_seen": "2026-12-10T23:27:04.376702+00:00",
@@ -9393,7 +7502,7 @@
 ],
 "original": "https://www.cybersecuritydive.com/news/national-cyber-director-kirsten-davies-confirmation-hearing-senate/876994/",
 "outlet": "Cybersecurity Dive",
-"updated": "2026-12-11T17:28:06.903061+00:00"
+"updated": "2026-12-11T20:28:14.209493+00:00"
 },
 "261210p52": {
 "first_seen": "2026-12-11T02:27:00.909145+00:00",
@@ -9425,7 +7534,7 @@
 ],
 "original": "https://www.adweek.com/brand-marketing/openai-hires-uber-georgie-jeffreys-cmo/",
 "outlet": "Adweek",
-"updated": "2026-12-11T17:28:06.903061+00:00"
+"updated": "2026-12-11T20:28:14.209493+00:00"
 },
 "261210p53": {
 "first_seen": "2026-12-11T02:27:00.909145+00:00",
@@ -9445,7 +7554,7 @@
 ],
 "original": "https://www.wsj.com/finance/fintech-company-plaid-plans-long-awaited-ipo-next-year-a2a6040e",
 "outlet": "Wall Street Journal",
-"updated": "2026-12-11T17:28:06.903061+00:00"
+"updated": "2026-12-11T20:28:14.209493+00:00"
 },
 "261210p54": {
 "first_seen": "2026-12-11T02:27:00.909145+00:00",
@@ -9509,11 +7618,23 @@
 {
 "name": "Tom's Hardware",
 "url": "https://www.tomshardware.com/tech-industry/data-centers/400-megawatt-texas-ai-data-center-pauses-construction-amid-uncertainty-about-electrical-grid-connection-operator-complains-of-unfair-ercot-reclassification-following-governor-abbot-moratorium"
+},
+{
+"name": "PCMag",
+"url": "https://www.pcmag.com/news/most-planned-texas-data-centers-dont-have-any-customers"
+},
+{
+"name": "Utility Dive",
+"url": "https://www.utilitydive.com/news/most-data-centers-planned-texas-no-end-use-customer-under-contract-ercot/877057/"
+},
+{
+"name": "Bisnow",
+"url": "https://www.bisnow.com/news/national/data-center-development/texas-presses-pause-on-18-data-center-projects-grid-connection-after-audit"
 }
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-10/rowan-pauses-300-mw-texas-data-center-project-amid-grid-audit-mxhvww0a",
 "outlet": "Bloomberg",
-"updated": "2026-12-11T17:28:06.903061+00:00"
+"updated": "2026-12-11T20:28:14.209493+00:00"
 },
 "261210p56": {
 "first_seen": "2026-12-11T05:27:04.633924+00:00",
@@ -9609,11 +7730,15 @@
 {
 "name": "MediaNama",
 "url": "https://www.medianama.com/2026/12/223-arattai-implements-sim-binding-process/"
+},
+{
+"name": "Business Standard",
+"url": "https://www.business-standard.com/technology/tech-news/explained-what-is-sim-binding-and-what-does-it-mean-for-consumers-126121100757_1.html"
 }
 ],
 "original": "https://www.reuters.com/world/india/india-drops-plan-mandating-whatsapp-other-apps-link-sim-card-or-app-will-stop-2026-12-10/",
 "outlet": "Reuters",
-"updated": "2026-12-11T17:28:06.903061+00:00"
+"updated": "2026-12-11T20:28:14.209493+00:00"
 },
 "261210p6": {
 "first_seen": "2026-12-10T08:27:05.291970+00:00",
@@ -9781,7 +7906,7 @@
 ],
 "original": "https://x.com/matthew_d_green/status/2131211650216636517",
 "outlet": "@matthew_d_green",
-"updated": "2026-12-11T17:28:06.903061+00:00"
+"updated": "2026-12-11T20:28:14.209493+00:00"
 },
 "261211p10": {
 "first_seen": "2026-12-11T14:27:47.345264+00:00",
@@ -9801,11 +7926,15 @@
 {
 "name": "Bitcoinist.com",
 "url": "https://bitcoinist.com/fdic-stablecoin-rewards/"
+},
+{
+"name": "Yahoo Finance",
+"url": "https://finance.yahoo.com/economy/policy/articles/fdic-cuts-budget-staff-finalizes-171229406.html"
 }
 ],
 "original": "https://www.theblock.co/news/regulation/2026-12-11-fdic-board-approves-final-rule-genius-act-454693",
 "outlet": "The Block",
-"updated": "2026-12-11T17:28:06.903061+00:00"
+"updated": "2026-12-11T20:28:14.209493+00:00"
 },
 "261211p11": {
 "first_seen": "2026-12-11T17:28:06.903061+00:00",
@@ -9825,7 +7954,7 @@
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-11/vw-pushes-into-chip-design-in-global-race-for-car-computing",
 "outlet": "Bloomberg",
-"updated": "2026-12-11T17:28:06.903061+00:00"
+"updated": "2026-12-11T20:28:14.209493+00:00"
 },
 "261211p12": {
 "first_seen": "2026-12-11T17:28:06.903061+00:00",
@@ -9861,11 +7990,23 @@
 {
 "name": "Blockchain.News",
 "url": "https://blockchain.news/news/anthropic-updates-risk-assessments-dec-2026"
+},
+{
+"name": "VentureBeat",
+"url": "https://venturebeat.com/security/everything-we-know-so-far-about-anthropics-powerful-internal-model-7"
+},
+{
+"name": "Wccftech",
+"url": "https://wccftech.com/anthropics-internal-ai-is-on-track-to-surpass-human-experts-by-2028-as-its-model-7-crosses-a-key-ai-research-threshold-and-exhibits-deceptive-behavior/"
+},
+{
+"name": "The Daily Caller",
+"url": "https://dailycaller.com/2026/12/11/anthropic-claude-mythos-preview-memory-file-refusal-risk-report"
 }
 ],
 "original": "https://www.anthropic.com/news/risk-report-updates",
 "outlet": "Anthropic",
-"updated": "2026-12-11T17:28:06.903061+00:00"
+"updated": "2026-12-11T20:28:14.209493+00:00"
 },
 "261211p13": {
 "first_seen": "2026-12-11T17:28:06.903061+00:00",
@@ -9873,11 +8014,15 @@
 {
 "name": "Google Developers Blog",
 "url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/"
+},
+{
+"name": "RuntimeWire",
+"url": "https://runtimewire.com/article/tensorflow-now-draws-less-than-a-fifth-of-pytorch-s-pypi-downloads"
 }
 ],
 "original": "https://www.theregister.com/ai-and-ml/2026/12/10/pour-one-out-for-tensorflow-as-google-stops-working-on-its-groundbreaking-ml-library/5315937",
 "outlet": "The Register",
-"updated": "2026-12-11T17:28:06.903061+00:00"
+"updated": "2026-12-11T20:28:14.209493+00:00"
 },
 "261211p14": {
 "first_seen": "2026-12-11T17:28:06.903061+00:00",
@@ -9897,7 +8042,7 @@
 ],
 "original": "https://www.helpnetsecurity.com/2026/12/10/hashicorp-hcp-terraform-breach-service-suspended/",
 "outlet": "Help Net Security",
-"updated": "2026-12-11T17:28:06.903061+00:00"
+"updated": "2026-12-11T20:28:14.209493+00:00"
 },
 "261211p15": {
 "first_seen": "2026-12-11T17:28:06.903061+00:00",
@@ -9917,21 +8062,468 @@
 ],
 "original": "https://www.businessinsider.com/ai-shopping-app-perfect-sparks-online-hate-tech-investors-defend-2026-12",
 "outlet": "Business Insider",
-"updated": "2026-12-11T17:28:06.903061+00:00"
+"updated": "2026-12-11T20:28:14.209493+00:00"
+},
+"261211p16": {
+"first_seen": "2026-12-11T20:28:14.209493+00:00",
+"more": [],
+"original": "https://www.ft.com/content/0a6c7a91-a0ea-4120-be26-2bec58f26ca6",
+"outlet": "Financial Times",
+"updated": "2026-12-11T20:28:14.209493+00:00"
+},
+"261211p17": {
+"first_seen": "2026-12-11T20:28:14.209493+00:00",
+"more": [
+{
+"name": "Bloomberg",
+"url": "https://www.bloomberg.com/news/articles/2026-12-11/netflix-wins-rights-to-fifa-men-s-world-cup-outbidding-fox?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzAwODU2NSwiZXhwIjoxNzk3NjEzMzY1LCJhcnRpY2xlSWQiOiJUUFczUERUM0JaTUUwMCIsImJjb25uZWN0SWQiOiIxQTVBMjlFRUM4OUY0NTYwQTdCNzEyM0U3OTkzQTMwRSJ9.XpdWTn3e7ljCm6xF0BCM5lqvLRjsd7OSNIZu4qjSlxo"
+},
+{
+"name": "CNBC",
+"url": "https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html"
+},
+{
+"name": "Wall Street Journal",
+"url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-11-2026/card/netflix-nabs-world-cup-rights-for-2030-2034-D6iSv7O0OmPlrFxXuyCf"
+},
+{
+"name": "Los Angeles Times",
+"url": "https://www.latimes.com/entertainment-arts/business/story/2026-12-11/netflix-lands-fifa-mens-world-cup-rights-2030-2034"
+},
+{
+"name": "The Verge",
+"url": "https://www.theverge.com/entertainment/1054906/netflix-mens-world-cup-streaming-deal"
+},
+{
+"name": "New York Times",
+"url": "https://www.nytimes.com/2026/12/11/business/netflix-fifa-world-cup-media-rights.html"
+},
+{
+"name": "The Hill",
+"url": "https://thehill.com/policy/sports-gaming/6275579-fox-netflix-fifa-world-cup-rights/"
+},
+{
+"name": "Variety",
+"url": "https://variety.com/2026/tv/news/netflix-fifa-world-cup-streaming-rights-2030-2034-1236972516/"
+},
+{
+"name": "Tubefilter",
+"url": "https://www.tubefilter.com/2026/12/11/tiktok-preferred-platform-2027-fifa-womens-world-cup/"
+},
+{
+"name": "Forbes",
+"url": "https://www.forbes.com/sites/maryroeloffs/2026/12/11/netflix-stock-jumps-after-streamer-wins-fifa-world-cup-rights/"
+},
+{
+"name": "NBCSports.com",
+"url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/netflix-lands-2030-2034-world-cup-for-3-5-billion"
+},
+{
+"name": "NBC Bay Area",
+"url": "https://www.nbcbayarea.com/world-cup/netflix-wins-us-broadcast-rights-2030-2034-men-world-cups/4190090/"
+},
+{
+"name": "Digital Trends",
+"url": "https://www.digitaltrends.com/movies/netflix-is-the-new-hub-for-the-next-two-fifa-world-cups-say-reports/"
+},
+{
+"name": "TheWrap",
+"url": "https://www.thewrap.com/creative-content/tv-shows/netflix-fifa-world-cup-streaming-rights-wins-over-fox/"
+},
+{
+"name": "iPhone in Canada",
+"url": "https://www.iphoneincanada.ca/2026/12/11/netflix-us-fifa-world-cup-rights-canada/"
+},
+{
+"name": "Cord Cutters News",
+"url": "https://cordcuttersnews.com/fox-and-broadcasters-take-aim-at-fifas-decision-after-netflix-wins-the-world-cup/"
+},
+{
+"name": "Awful Announcing",
+"url": "https://awfulannouncing.com/soccer/national-association-of-broadcasters-slams-fifa-for-placing-mens-world-cup-behind-netflix-paywall.html"
+},
+{
+"name": "TheDesk.net",
+"url": "https://thedesk.net/2026/12/netflix-reportedly-wins-2030-world-cup-fifa-rights/"
+},
+{
+"name": "The Hollywood Reporter",
+"url": "https://www.hollywoodreporter.com/business/business-news/netflix-us-media-rights-2030-2034-mens-world-cup-1236774868/"
+},
+{
+"name": "Sports Business Journal",
+"url": "https://www.sportsbusinessjournal.com/Articles/2026/12/11/sources-netflix-beats-out-fox-amazon-for-next-two-fifa-mens-world-cup-rights-in-us/"
+},
+{
+"name": "Deadline",
+"url": "https://deadline.com/2026/12/netflix-world-cup-rights-fox-sports-1237248219/"
+},
+{
+"name": "CNN",
+"url": "http://www.cnn.com/2026/12/11/media/netflix-world-cup-fox-tv-us-rights"
+},
+{
+"name": "The Independent",
+"url": "https://www.independent.co.uk/sport/football/netflix-usa-world-cup-broadcasting-rights-b3101341.html"
+},
+{
+"name": "Sportico",
+"url": "https://www.sportico.com/business/media/2026/fifa-slams-door-on-tv-netflix-wins-2030-2034-mens-world-cup-1234960687/"
+},
+{
+"name": "Associated Press",
+"url": "https://www.dailymail.com/wires/ap/article-16363305/Netflix-wins-US-broadcast-rights-2030-2034-Mens-World-Cups-AP-sources-say.html"
+},
+{
+"name": "The Athletic",
+"url": "https://www.nytimes.com/athletic/7855589/2026/12/11/netflix-fifa-world-cup-2030-tv-rights-deal/"
+},
+{
+"name": "Daily Mail",
+"url": "https://www.dailymail.com/sport/football/article-16363163/netflix-fifa-world-cup-streaming-us.html"
+},
+{
+"name": "Consequence",
+"url": "https://consequence.net/2026/12/netflix-fifa-world-cup-2030-2034-broadcasting-rights/"
+},
+{
+"name": "Media Play News",
+"url": "https://www.mediaplaynews.com/netflix-reportedly-wins-u-s-rights-to-the-fifa-mens-world-cup-in-2030-2034/"
+},
+{
+"name": "Reuters",
+"url": "https://www.reuters.com/business/media-telecom/netflix-wins-rights-stream-fifa-world-cup-ny-post-reports-2026-12-11/"
+},
+{
+"name": "Front Office Sports",
+"url": "https://frontofficesports.com/article/netflix-edges-out-fox-for-2030-2034-fifa-world-cup/"
+},
+{
+"name": "Barrett Media",
+"url": "https://barrettmedia.com/2026/12/11/netflix-fox-sports-fifa-world-cups/"
+},
+{
+"name": "Bleacher Report",
+"url": "https://bleacherreport.com/articles/25544019-netflix-reportedly-acquires-fifa-mens-world-cup-broadcasting-rights-2030-2034-tournaments"
+},
+{
+"name": "Sports Media Watch",
+"url": "https://www.sportsmediawatch.com/2026/12/netflix-acquires-fifa-world-cup-rights-fox-confirms-statement-criticizing-deal/"
+},
+{
+"name": "KRON4",
+"url": "https://www.kron4.com/sports/netflix-to-broadcast-world-cup-after-fox-loses-rights-reports/"
+},
+{
+"name": "Radio & Television …",
+"url": "https://rbr.com/report-fifa-world-cup-going-exclusive-with-netflix/"
+}
+],
+"original": "https://nypost.com/2026/12/11/business/netflix-wins-rights-to-fifa-world-cup-as-rival-says-deal-puts-us-soccer-momentum-in-jeopardy/",
+"outlet": "New York Post",
+"updated": "2026-12-11T20:28:14.209493+00:00"
+},
+"261211p18": {
+"first_seen": "2026-12-11T20:28:14.209493+00:00",
+"more": [
+{
+"name": "Gizmodo",
+"url": "https://gizmodo.com/silicon-valleys-psychedelic-polyamorists-could-derail-americas-plans-to-nationalize-ai-2000851884"
+},
+{
+"name": "Reason",
+"url": "https://reason.com/2026/12/11/washington-wants-soft-nationalization-of-ai-the-industrys-weirdos-might-be-the-key-to-stopping-it/"
+},
+{
+"name": "TechCrunch",
+"url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/"
+},
+{
+"name": "Unite.AI",
+"url": "https://www.unite.ai/us-officials-discuss-ai-soft-nationalization-amid-clearance-hurdles/"
+},
+{
+"name": "The Daily Caller",
+"url": "https://dailycaller.com/2026/12/11/pot-polyamory-ai-researchers-security-clearance-nationalization"
+},
+{
+"name": "ZeroHedge News",
+"url": "https://www.zerohedge.com/ai/washington-quietly-weighs-soft-nationalization-ai-modern-manhattan-project-theres-just-one"
+},
+{
+"name": "How Things Work",
+"url": "https://www.hamiltonnolan.com/p/nationalize-it"
+}
+],
+"original": "https://www.axios.com/2026/12/11/ai-soft-nationalization-security-clearance",
+"outlet": "Axios",
+"updated": "2026-12-11T20:28:14.209493+00:00"
+},
+"261211p19": {
+"first_seen": "2026-12-11T20:28:14.209493+00:00",
+"more": [
+{
+"name": "Washington Examiner",
+"url": "https://www.washingtonexaminer.com/policy/technology/4831460/gavin-newsom-executive-order-ai-rules-cybersecurity-protections/"
+},
+{
+"name": "Bloomberg Law",
+"url": "https://news.bloomberglaw.com/tech-and-telecom-law/newsom-orders-agencies-to-prepare-for-proposed-ai-safety-rules"
+},
+{
+"name": "StateScoop",
+"url": "https://statescoop.com/newsom-executive-order-prepares-california-for-tougher-ai-safety-rules/"
+},
+{
+"name": "Route Fifty",
+"url": "https://www.route-fifty.com/artificial-intelligence/2026/12/california-lawmakers-ready-themselves-strengthen-ai-protections/417733/"
+},
+{
+"name": "CBS News",
+"url": "https://www.cbsnews.com/sanfrancisco/news/california-ai-emergency-shutdown-safeguards-newsom-order/"
+},
+{
+"name": "Business Insider",
+"url": "https://www.businessinsider.com/gavin-newsom-new-ai-safety-measures-final-days-office-2026-12"
+},
+{
+"name": "QUE.com",
+"url": "https://que.com/britain-opens-a-competition-probe-into-meta-for-shutting-rival-ai-agents-out-of-whatsapp-as-newsom-orders-california-to-prepare-ai-kill-switch-rules-and-china-says-agents-need-oversight-of-what-they/"
+},
+{
+"name": "Governor of California",
+"url": "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/"
+}
+],
+"original": "https://www.politico.com/news/2026/12/11/newsom-new-ai-safety-measures-01206254",
+"outlet": "Politico",
+"updated": "2026-12-11T20:28:14.209493+00:00"
 },
 "261211p2": {
 "first_seen": "2026-12-11T11:28:11.749471+00:00",
 "more": [],
 "original": "https://www.bloomberg.com/news/features/2026-12-11/budding-protests-risk-india-s-shot-at-being-ai-data-center-giant",
 "outlet": "Bloomberg",
-"updated": "2026-12-11T17:28:06.903061+00:00"
+"updated": "2026-12-11T20:28:14.209493+00:00"
+},
+"261211p20": {
+"first_seen": "2026-12-11T20:28:14.209493+00:00",
+"more": [
+{
+"name": "OpenAI",
+"url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+},
+{
+"name": "CNBC",
+"url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html"
+},
+{
+"name": "The Information",
+"url": "https://www.theinformation.com/briefings/openai-aims-rebound-new-astra-model"
+},
+{
+"name": "Bloomberg",
+"url": "https://www.bloomberg.com/news/articles/2026-12-11/openai-unveils-new-astra-ai-model-after-backlash-to-prior-update"
+},
+{
+"name": "The New Stack",
+"url": "https://thenewstack.io/openai-gpt-6-3-astra/"
+},
+{
+"name": "Fortune",
+"url": "https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/"
+},
+{
+"name": "Digital Trends",
+"url": "https://www.digitaltrends.com/computing/chatgpt-gets-a-huge-gpt-6-3-astra-upgrade-that-lets-it-understand-audio-visuals-and-work-autonomously-for-24-hours/"
+},
+{
+"name": "The Deep View",
+"url": "https://www.thedeepview.com/articles/openai-bets-its-best-model-can-be-its-default"
+},
+{
+"name": "Türkiye Today",
+"url": "https://www.turkiyetoday.com/business/openai-launches-its-latest-most-advanced-model-gpt-63-astra-3234340"
+},
+{
+"name": "TestingCatalog AI News",
+"url": "https://www.testingcatalog.com/openai-is-adding-new-persistent-reasoning-effort-to-chatgpt/"
+}
+],
+"original": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+"outlet": "OpenAI",
+"updated": "2026-12-11T20:28:14.209493+00:00"
+},
+"261211p21": {
+"first_seen": "2026-12-11T20:28:14.209493+00:00",
+"more": [
+{
+"name": "Reuters",
+"url": "https://www.reuters.com/business/openai-unveils-gpt-63-astra-it-seeks-keep-pace-with-anthropic-2026-12-11/"
+},
+{
+"name": "RuntimeWire",
+"url": "https://runtimewire.com/article/openai-quietly-lists-gpt-6-3-astra-as-its-flagship-at-6-2-s-price"
+},
+{
+"name": "Wccftech",
+"url": "https://wccftech.com/gpt-6-3-astra-is-tipped-to-land-today-with-a-new-persistent-mode-that-keeps-codex-agents-working-until-the-job-is-done-as-openai-turns-to-china-for-its-consumer-device/"
+}
+],
+"original": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+"outlet": "The Verge",
+"updated": "2026-12-11T20:28:14.209493+00:00"
+},
+"261211p22": {
+"first_seen": "2026-12-11T20:28:14.209493+00:00",
+"more": [
+{
+"name": "iClarified",
+"url": "https://www.iclarified.com/104337/openai-launches-gpt-63-astra-with-native-audio-and-video-understanding"
+},
+{
+"name": "Lenny's Newsletter",
+"url": "https://www.lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed"
+}
+],
+"original": "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/",
+"outlet": "9to5Mac",
+"updated": "2026-12-11T20:28:14.209493+00:00"
+},
+"261211p23": {
+"first_seen": "2026-12-11T20:28:14.209493+00:00",
+"more": [],
+"original": "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode",
+"outlet": "VentureBeat",
+"updated": "2026-12-11T20:28:14.209493+00:00"
+},
+"261211p24": {
+"first_seen": "2026-12-11T20:28:14.209493+00:00",
+"more": [
+{
+"name": "Anthropic",
+"url": "https://www.anthropic.com/research/working-papers/2026-04"
+}
+],
+"original": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
+"outlet": "Anthropic",
+"updated": "2026-12-11T20:28:14.209493+00:00"
+},
+"261211p25": {
+"first_seen": "2026-12-11T20:28:14.209493+00:00",
+"more": [
+{
+"name": "TechCrunch",
+"url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/"
+},
+{
+"name": "The Hill",
+"url": "https://thehill.com/policy/technology/6275409-anthropic-cofounder-gifts-trump-accounts/"
+},
+{
+"name": "Business Insider",
+"url": "https://www.businessinsider.com/anthropic-trump-accounts-tom-brown-donation-ai-2026-12"
+},
+{
+"name": "Fortune",
+"url": "https://fortune.com/2026/12/11/dad-little-money-savings-anthropic-cofounder-tom-brown-stock-20-million-kids/"
+},
+{
+"name": "ZeroHedge News",
+"url": "https://www.zerohedge.com/markets/real-financial-stake-anthropic-co-founder-pledges-shares-20-million-children-through-trump"
+},
+{
+"name": "Hindustan Times",
+"url": "https://www.hindustantimes.com/world-news/us-news/anthropic-co-founder-tom-brown-pledges-shares-to-trump-accounts-for-nearly-20-million-children-101797007024463.html"
+},
+{
+"name": "The San Francisco Standard",
+"url": "https://sfstandard.com/2026/12/11/tom-brown-anthropic-shares-donate-kids-trump-accounts/"
+},
+{
+"name": "Seeking Alpha",
+"url": "https://seekingalpha.com/news/4681679-anthropic-co-founder-brown-confirms-donation-of-shares-to-trump-accounts"
+},
+{
+"name": "Yahoo Finance",
+"url": "https://finance.yahoo.com/markets/article/anthropic-co-founder-will-donate-shares-to-trump-accounts-161808515.html"
+},
+{
+"name": "Mediaite",
+"url": "https://www.mediaite.com/media/news/anthropic-exec-to-donate-his-personal-shares-of-company-stock-to-20-million-kids-via-trump-accounts/"
+}
+],
+"original": "https://www.axios.com/2026/12/11/anthropic-shares-trump-announts",
+"outlet": "Axios",
+"updated": "2026-12-11T20:28:14.209493+00:00"
+},
+"261211p26": {
+"first_seen": "2026-12-11T20:28:14.209493+00:00",
+"more": [
+{
+"name": "The GitHub Blog",
+"url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/"
+},
+{
+"name": "ZDNET",
+"url": "https://www.zdnet.com/tech/iphone-duo-inventory-folds-app-optimization/"
+},
+{
+"name": "Cyber Security News",
+"url": "https://cybersecuritynews.com/github-data-breach-customer/"
+},
+{
+"name": "GSMArena.com",
+"url": "https://www.gsmarena.com/iphone_duo_crosses_the_1_millionfold_mark_in_durability_test-news-75868.php"
+},
+{
+"name": "The Apple Post",
+"url": "https://www.theapplepost.com/2026/12/11/74810/iphone-duo-survives-one-million-folds-in-durability-test/"
+},
+{
+"name": "Windows Report",
+"url": "https://windowsreport.com/github-reveals-4300-repositories-were-stolen-in-may-breach-after-malicious-vs-code-extension-attack/"
+},
+{
+"name": "RuntimeWire",
+"url": "https://runtimewire.com/article/github-raises-estimate-of-internal-repos-copied-in-may-from-roughly-3-800-to-4"
+},
+{
+"name": "Neowin",
+"url": "https://www.neowin.net/news/githubs-may-2026-data-breach-was-bigger-than-it-first-reported/"
+}
+],
+"original": "https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/",
+"outlet": "SecurityWeek",
+"updated": "2026-12-11T20:28:14.209493+00:00"
+},
+"261211p27": {
+"first_seen": "2026-12-11T20:28:14.209493+00:00",
+"more": [
+{
+"name": "Bitcoin Magazine",
+"url": "https://bitcoinmagazine.com/news/lawmakers-push-2-billion-for-nsa"
+},
+{
+"name": "crypto.news",
+"url": "https://crypto.news/us-lawmakers-nsa-funding-ai-encryption-threats/"
+}
+],
+"original": "https://www.politico.com/news/2026/12/10/nsa-congress-briefings-ai-encryption-billions-01206043",
+"outlet": "Politico",
+"updated": "2026-12-11T20:28:14.209493+00:00"
 },
 "261211p3": {
 "first_seen": "2026-12-11T11:28:11.749471+00:00",
-"more": [],
+"more": [
+{
+"name": "Pulse 2.0",
+"url": "https://pulse2.com/tsmc-breaks-ground-on-fifth-arizona-fab-and-unveils-expanded-2000-acre-semiconductor-campus/"
+}
+],
 "original": "https://asia.nikkei.com/business/technology/tsmc-housewives-turn-entrepreneurs-in-arizona-makeover",
 "outlet": "Nikkei Asia",
-"updated": "2026-12-11T17:28:06.903061+00:00"
+"updated": "2026-12-11T20:28:14.209493+00:00"
 },
 "261211p4": {
 "first_seen": "2026-12-11T11:28:11.749471+00:00",
@@ -9967,7 +8559,7 @@
 ],
 "original": "https://www.reuters.com/world/china/openai-sets-up-first-mainland-china-subsidiary-2026-12-11/",
 "outlet": "Reuters",
-"updated": "2026-12-11T17:28:06.903061+00:00"
+"updated": "2026-12-11T20:28:14.209493+00:00"
 },
 "261211p5": {
 "first_seen": "2026-12-11T11:28:11.749471+00:00",
@@ -10151,18 +8743,42 @@
 {
 "name": "Page Six",
 "url": "https://pagesix.com/2026/12/11/royal-family/strange-detail-spotted-on-prince-harrys-passport-revealed-amid-alleged-security-breach/"
+},
+{
+"name": "Engadget",
+"url": "https://www.engadget.com/2343744/travel-documents-for-tech-figures-royals-and-world-leaders-were-reportedly-exposed/"
+},
+{
+"name": "Gizmodo",
+"url": "https://gizmodo.com/from-bill-gates-to-sam-altman-worlds-elite-had-passports-exposed-via-god-mode-access-in-immigration-systems-2000851869"
+},
+{
+"name": "New York Times",
+"url": "https://www.nytimes.com/2026/12/11/world/africa/border-control-hack-passports-harry-meghan-bill-gates.html"
+},
+{
+"name": "Reuters",
+"url": "https://www.aljazeera.com/news/2026/12/11/prince-harry-meghan-modi-and-altman-named-in-massive-passport-data-leak"
+},
+{
+"name": "Los Angeles Times",
+"url": "https://www.latimes.com/world-nation/story/2026-12-11/celebrities-politicians-tech-leaders-appear-to-have-been-caught-up-in-huge-passport-hack"
+},
+{
+"name": "Biometric Update",
+"url": "https://www.biometricupdate.com/202612/nigeria-confirms-border-system-breach-as-uk-investigates-passport-data-exposure"
 }
 ],
 "original": "https://www.reuters.com/legal/litigation/immigration-system-flaws-expose-passport-data-royals-business-leaders-researcher-2026-12-11/",
 "outlet": "Reuters",
-"updated": "2026-12-11T17:28:06.903061+00:00"
+"updated": "2026-12-11T20:28:14.209493+00:00"
 },
 "261211p6": {
 "first_seen": "2026-12-11T11:28:11.749471+00:00",
 "more": [],
 "original": "https://www.calcalistech.com/ctechnews/article/ankmtuatz",
 "outlet": "CTech",
-"updated": "2026-12-11T17:28:06.903061+00:00"
+"updated": "2026-12-11T20:28:14.209493+00:00"
 },
 "261211p7": {
 "first_seen": "2026-12-11T14:27:47.345264+00:00",
@@ -10182,11 +8798,19 @@
 {
 "name": "Associated Press",
 "url": "https://www.thestar.com/news/world/united-states/cyberattacks-are-hitting-state-agencies-many-have-lost-grant-funding-for-web-security/article_4f6c4d82-2ad5-57b1-9dae-6b7f1a81c4b3.html"
+},
+{
+"name": "Wall Street Journal",
+"url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-11-2026/card/cyber-attacks-keep-piling-up-jnuvsDvbOsycZLFA6Idf"
+},
+{
+"name": "eSecurity Planet",
+"url": "https://www.esecurityplanet.com/threats/news-bunnings-data-breach-customer-supplier-contact-data/"
 }
 ],
 "original": "https://www.nytimes.com/2026/12/11/world/asia/australia-ai-cyberattacks.html",
 "outlet": "New York Times",
-"updated": "2026-12-11T17:28:06.903061+00:00"
+"updated": "2026-12-11T20:28:14.209493+00:00"
 },
 "261211p8": {
 "first_seen": "2026-12-11T14:27:47.345264+00:00",
@@ -10206,11 +8830,15 @@
 {
 "name": "Unite.AI",
 "url": "https://www.unite.ai/karman-industries-raises-320m-series-b-at-1-6b-valuation-to-scale-hpus/"
+},
+{
+"name": "dot.LA",
+"url": "https://dot.la/amca-karman-industries-funding-rounds-2678697505.html"
 }
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-11/jane-street-backs-data-center-cooling-firm-karman-industries-in-new-round",
 "outlet": "Bloomberg",
-"updated": "2026-12-11T17:28:06.903061+00:00"
+"updated": "2026-12-11T20:28:14.209493+00:00"
 },
 "261211p9": {
 "first_seen": "2026-12-11T14:27:47.345264+00:00",
@@ -10226,6 +8854,6 @@
 ],
 "original": "https://www.reuters.com/business/autos-transportation/europeans-split-teslas-self-driving-tech-eu-vote-nears-2026-12-11/",
 "outlet": "Reuters",
-"updated": "2026-12-11T17:28:06.903061+00:00"
+"updated": "2026-12-11T20:28:14.209493+00:00"
 }
 }
