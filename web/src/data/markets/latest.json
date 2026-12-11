@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T08:27+09:00",
+ "generated_at": "2026-12-11T11:27+09:00",
  "groups": {
   "valuation": "밸류에이션",
   "index": "지수",
@@ -378,5 +378,11 @@
    "digits": 2
   }
  ],
- "failures": []
+ "failures": [
+  {
+   "key": "cape",
+   "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>",
+   "kept_previous_asof": "2026-12"
+  }
+ ]
 }

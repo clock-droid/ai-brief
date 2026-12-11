@@ -12026,3 +12026,84 @@
 {"url": "https://www.bloomberg.com/news/videos/2026-12-10/huang-departs-capitol-hill-after-house-panel-interview-video", "reason": "황 의회 출석 퇴장 장면 — 이미 다룸 (2026-12-11-0600-huang-intel-hearing-ownership)", "at": "2026-12-11T08:45:00+09:00"}
 {"url": "https://www.bloomberg.com/news/videos/2026-12-10/nvidia-s-huang-voices-regret-for-poor-judgment-video", "reason": "황 '판단 잘못' 인정 — 이미 다룸 (2026-12-11-0600-huang-intel-hearing-ownership)", "at": "2026-12-11T08:45:00+09:00"}
 {"url": "https://openai.com/index/reconstructing-molecular-structures-with-ai", "reason": "바이오 설계 — 이 실행 마지막에 시도, 안전 필터로 끊기면 다시 시도하지 않음", "at": "2026-12-11T09:02:00+09:00"}
+{"url": "https://x.com/JakeABoggs/status/2131164835052388554", "reason": "개인 집계 주장(LLM 체스 전문가 수준) — 측정 방법·원자료를 확인할 공개 원문·보도를 찾지 못함", "at": "2026-12-11T11:45+09:00"}
+{"url": "https://x.com/andrewcurran_/status/2131112958617100530", "reason": "액시오스 애슐리 골드 기사 원문·법안 내용 확인 못함, 커런 트윗은 해설 — 확인 불가", "at": "2026-12-11T11:45+09:00"}
+{"url": "https://www.defenseone.com/business/2026/12/we-call-shots-spacex-cant-limit-pentagons-service-space-command-nom-says/417725/", "reason": "우주사령관 지명자의 스페이스X 군 서비스 발언 — AI·경제 연결 약한 국방 단신", "at": "2026-12-11T11:45+09:00"}
+{"url": "https://www.techmeme.com/261210/p54#a261210p54", "reason": "이미 다룸 (2026-12-11-1200-google-engineer-klingner-resigns)", "at": "2026-12-11T11:45+09:00"}
+{"url": "https://x.com/fournesmaxime/status/2131131403630707009", "reason": "이미 다룸 (2026-12-11-1200-google-engineer-klingner-resigns) — 반응 트윗", "at": "2026-12-11T11:45+09:00"}
+{"url": "https://x.com/jeffschmeff/status/2131039389648310384", "reason": "이미 다룸 (2026-12-11-1200-google-engineer-klingner-resigns) — 같은 사직 스레드", "at": "2026-12-11T11:45+09:00"}
+{"url": "https://x.com/miu21590/status/2131096952401961276", "reason": "작성자·소속 불명 계정의 에이전트 실험 스레드 — 맥락·원 실험 확인 불가", "at": "2026-12-11T11:45+09:00"}
+{"url": "https://quantumcomputingreport.com/ionq-and-honeywell-aerospace-expand-quantum-inertial-navigation-partnership-for-gps-denied-aviation-and-defense-missions/", "reason": "양자 관성항법 제휴 확대 — 업계 제휴 단신, AI 연결 없음", "at": "2026-12-11T11:45+09:00"}
+{"url": "https://quantumcomputingreport.com/tennessee-awards-43-million-through-qubit-program-to-expand-statewide-quantum-networking-and-computing-infrastructure/", "reason": "테네시주 4300만 달러 양자 지원 — 주 단위 소규모 예산, AI 연결 없음", "at": "2026-12-11T11:45+09:00"}
+{"url": "https://quantumcomputingreport.com/psiquantum-and-globalfoundries-expand-silicon-photonics-partnership-under-360-million-program-through-2029/", "reason": "사이퀀텀·글로벌파운드리스 제휴 연장 — 기존 프로그램 내 업계 제휴, frontier 기준(인체·승인·기록·대형투자) 미달", "at": "2026-12-11T11:45+09:00"}
+{"url": "https://www.platformer.news/australia-teen-social-media-ban-report/", "reason": "호주 청소년 SNS 금지 평가 — AI 무관", "at": "2026-12-11T11:45+09:00"}
+{"url": "https://www.thelec.kr/news/articleView.html?idxno=66698", "reason": "이미 다룸 (2026-12-11-1200-kakao-kanana-2-o)", "at": "2026-12-11T11:45+09:00"}
+{"url": "https://www.thelec.kr/news/articleView.html?idxno=66697", "reason": "시높시스 공정 시뮬레이션 도구 신제품 — 제품 홍보성, AI 요소 불분명", "at": "2026-12-11T11:45+09:00"}
+{"url": "https://www.therobotreport.com/how-hai-robotics-doubled-its-contracted-robots-in-three-months/", "reason": "하이로보틱스 계약 로봇 증가 사례 기사 — 회사 홍보성", "at": "2026-12-11T11:45+09:00"}
+{"url": "https://www.techmeme.com/261210/p52#a261210p52", "reason": "이미 다룸 (2026-12-11-1200-openai-cmo-georgie-jeffreys)", "at": "2026-12-11T11:45+09:00"}
+{"url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/", "reason": "sqlite-utils 마이그레이션 기능 — AI 무관 개발 도구", "at": "2026-12-11T11:45+09:00"}
+{"url": "https://simonwillison.net/2026/Dec/10/sqlite-utils/", "reason": "sqlite-utils 4.3 릴리스 — AI 무관 개발 도구", "at": "2026-12-11T11:45+09:00"}
+{"url": "https://www.canarymedia.com/articles/geothermal/framingham-massachusetts-geothermal-heating-cooling-network-expansion", "reason": "지열 난방망 확장 — AI·경제 연결 없음", "at": "2026-12-11T11:45+09:00"}
+{"url": "https://podcasts.apple.com/us/podcast/ai-just-changed-the-seo-game-for-small-businesses/id1701165010", "reason": "소상공인 SEO 팟캐스트 — 홍보성·사소함", "at": "2026-12-11T11:45+09:00"}
+{"url": "https://www.wsj.com/opinion/will-china-slow-down-ai-if-america-does-not-a-chance-dc34f539?mod=rss_Technology", "reason": "WSJ 독자 투고(일반 독자 편지) — 의견뿐, 당사자 아님", "at": "2026-12-11T11:45+09:00"}
+{"url": "https://www.cell.com/cell/fulltext/S0092-8674(26)01399-1?rss=yes", "reason": "원문 403·보도 없음 — 초록 한 줄 외 결과·규모 확인 불가", "at": "2026-12-11T11:45+09:00"}
+{"url": "https://www.youtube.com/watch?v=2JThQ9PPw7s", "reason": "ChatGPT Space 사용법 튜토리얼 영상 — 홍보성", "at": "2026-12-11T11:45+09:00"}
+{"url": "https://news.hada.io/topic?id=38774&utm_source=geeknews&utm_medium=rss&utm_campaign=news", "reason": "CLI-Anything — 흔한 에이전트 보조 도구 모음", "at": "2026-12-11T11:45+09:00"}
+{"url": "https://www.aitimes.com/news/articleView.html?idxno=218092", "reason": "AI 에이전트 품질 가이드 서평 칼럼 — 홍보성", "at": "2026-12-11T11:45+09:00"}
+{"url": "https://www.thelec.kr/news/articleView.html?idxno=66686", "reason": "이미 다룸 (2026-12-10-0900-nvidia-10q-huang-1-dollar)", "at": "2026-12-11T11:45+09:00"}
+{"url": "https://news.hada.io/topic?id=38775&utm_source=geeknews&utm_medium=rss&utm_campaign=news", "reason": "에반게리온풍 UI 컴포넌트 — AI 무관", "at": "2026-12-11T11:45+09:00"}
+{"url": "https://www.thelec.kr/news/articleView.html?idxno=66676", "reason": "코오롱인더 전자재료 매각 — AI 무관 업계 거래", "at": "2026-12-11T11:45+09:00"}
+{"url": "https://www.thelec.kr/news/articleView.html?idxno=66671", "reason": "캠시스 횡령 거래정지 — AI 무관", "at": "2026-12-11T11:45+09:00"}
+{"url": "https://www.thelec.kr/news/articleView.html?idxno=66696", "reason": "협회 행사 개최 — 행사 안내", "at": "2026-12-11T11:45+09:00"}
+{"url": "https://www.thelec.kr/news/articleView.html?idxno=66690", "reason": "옵토닉스 기술대상 수상 — 사소함", "at": "2026-12-11T11:45+09:00"}
+{"url": "https://www.thelec.kr/news/articleView.html?idxno=66691", "reason": "KAI·LIG 신호정보 수출 협력 — AI 무관 방산 단신", "at": "2026-12-11T11:45+09:00"}
+{"url": "https://www.thelec.kr/news/articleView.html?idxno=66689", "reason": "한화에어로 K9 시뮬레이터 수출 — AI 무관 방산 단신", "at": "2026-12-11T11:45+09:00"}
+{"url": "https://www.thelec.kr/news/articleView.html?idxno=66688", "reason": "한화오션 FSRU 수주 — AI 무관", "at": "2026-12-11T11:45+09:00"}
+{"url": "https://www.thelec.kr/news/articleView.html?idxno=66684", "reason": "국내 방산 4사 성장 집계 — AI 무관", "at": "2026-12-11T11:45+09:00"}
+{"url": "https://www.thelec.kr/news/articleView.html?idxno=66668", "reason": "파두 전 대표 재판 중 창업 — AI 무관", "at": "2026-12-11T11:45+09:00"}
+{"url": "https://podcasts.apple.com/us/podcast/muse-charm-hands-on-and-voices-from-the-vista-honors-gala/id1309267346", "reason": "뮤즈 참 체험·행사 현장 팟캐스트 — 사소함", "at": "2026-12-11T11:45+09:00"}
+{"url": "https://podcasts.apple.com/us/podcast/why-the-internet-feels-like-its-falling-apart-w-tim-maughan/id1507621076", "reason": "인터넷 문화 대담 — AI 중심 아님, 핵심 인물 아님", "at": "2026-12-11T11:45+09:00"}
+{"url": "https://x.com/econoar/status/2130780848966574186", "reason": "이미 다룸 (2026-12-10-2100-nvidia-grand-jury-subpoena) — 반응 트윗", "at": "2026-12-11T11:45+09:00"}
+{"url": "https://x.com/cgasparino/status/2130809210808180886", "reason": "이미 다룸 (2026-12-10-2100-nvidia-grand-jury-subpoena) — 반응 트윗", "at": "2026-12-11T11:45+09:00"}
+{"url": "https://x.com/edzitron/status/2130818638089433163", "reason": "이미 다룸 (2026-12-10-2100-nvidia-grand-jury-subpoena) — 반응 트윗", "at": "2026-12-11T11:45+09:00"}
+{"url": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/", "reason": "마이크로소프트 NeurIPS 발표 목록 소개 — 홍보성 모음 글", "at": "2026-12-11T11:45+09:00"}
+{"url": "https://x.com/AnthropicAI/status/2131186019987063040", "reason": "이미 다룸 (2026-12-11-1200-anthropic-model-7-rd-threshold)", "at": "2026-12-11T11:45+09:00"}
+{"url": "https://x.com/amir/status/2131184850510188737", "reason": "이미 다룸 (2026-12-11-0600-huang-intel-hearing-ownership) — 임대 전환 해설 트윗, 새 사실 없음", "at": "2026-12-11T11:45+09:00"}
+{"url": "https://x.com/_pheebini/status/2131188121383698719", "reason": "이미 다룸 (2026-12-11-0600-huang-intel-hearing-ownership) — 같은 발언 해설", "at": "2026-12-11T11:45+09:00"}
+{"url": "https://www.nasaspaceflight.com/2026/12/relativity-second-cape-pad-terran-r-expanded-amazon-leo/", "reason": "이미 다룸 (2026-12-11-0300-amazon-relativity-70-launches) — 두 번째 발사대 포함", "at": "2026-12-11T11:45+09:00"}
+{"url": "https://www.defenseone.com/threats/2026/12/cyber-command-defense-hackers/417726/", "reason": "이미 다룸 (2026-12-11-1200-cyber-command-ai-hack)", "at": "2026-12-11T11:45+09:00"}
+{"url": "https://x.com/ddimolfetta/status/2131176659457880501", "reason": "이미 다룸 (2026-12-11-1200-cyber-command-ai-hack) — 기자 트윗", "at": "2026-12-11T11:45+09:00"}
+{"url": "https://x.com/nathanleamerdc/status/2131068179292021016", "reason": "사이버사령부 묶음 반응 트윗 — 이미 다룸 (2026-12-11-1200-cyber-command-ai-hack)", "at": "2026-12-11T11:45+09:00"}
+{"url": "https://x.com/ericwallerstein/status/2131085304354459978", "reason": "사이버사령부 묶음 반응 트윗 — 이미 다룸 (2026-12-11-1200-cyber-command-ai-hack)", "at": "2026-12-11T11:45+09:00"}
+{"url": "https://x.com/yodelagarza/status/2131070333147054333", "reason": "사이버사령부 묶음 반응 트윗 — 이미 다룸 (2026-12-11-1200-cyber-command-ai-hack)", "at": "2026-12-11T11:45+09:00"}
+{"url": "https://x.com/alexeheath/status/2131177141652054120", "reason": "이미 다룸 (2026-12-11-0900-instinct-app-rcs-whatsapp) — 안드로이드·자체 앱 포함", "at": "2026-12-11T11:45+09:00"}
+{"url": "https://x.com/business/status/2131170862938063264", "reason": "이미 다룸 (2026-12-11-0900-instinct-app-rcs-whatsapp)", "at": "2026-12-11T11:45+09:00"}
+{"url": "https://x.com/buildwithmaya/status/2131170236212650342", "reason": "이미 다룸 (2026-12-11-0900-instinct-app-rcs-whatsapp) — 반응", "at": "2026-12-11T11:45+09:00"}
+{"url": "https://x.com/firesidealpha/status/2131123718038647248", "reason": "이미 다룸 (2026-12-11-0900-instinct-app-rcs-whatsapp) — 반응", "at": "2026-12-11T11:45+09:00"}
+{"url": "https://www.techmeme.com/261210/p50#a261210p50", "reason": "이미 다룸 (2026-12-11-0900-rogo-400m-series-e)", "at": "2026-12-11T11:45+09:00"}
+{"url": "https://x.com/amitisinvesting/status/2131106073985855745", "reason": "이미 다룸 (2026-12-11-0600-nscale-capital-talks-wv-sale)", "at": "2026-12-11T11:45+09:00"}
+{"url": "https://x.com/lyalindotcom/status/2130813603691307169", "reason": "이미 다룸 (2026-12-10-0900-google-ultra-coding-agents)", "at": "2026-12-11T11:45+09:00"}
+{"url": "https://x.com/chi_t_williams/status/2131131875108466828", "reason": "이미 다룸 (2026-12-11-0000-time-poy-dario-amodei)", "at": "2026-12-11T11:45+09:00"}
+{"url": "https://x.com/andrewjb_/status/2131095999347368138", "reason": "이미 다룸 (2026-12-11-0600-claude-duet-ga)", "at": "2026-12-11T11:45+09:00"}
+{"url": "https://x.com/pablostanley/status/2131097323573027209", "reason": "이미 다룸 (2026-12-11-0600-claude-duet-ga)", "at": "2026-12-11T11:45+09:00"}
+{"url": "https://x.com/mweinbach/status/2131048407666171930", "reason": "이미 다룸 (2026-12-11-0000-google-intelligent-eyewear-review)", "at": "2026-12-11T11:45+09:00"}
+{"url": "https://x.com/ljkawa/status/2131015171246014837", "reason": "이미 다룸 (2026-12-10-1200-nscale-monarch-pause)", "at": "2026-12-11T11:45+09:00"}
+{"url": "https://x.com/financelancelot/status/2131000485901467698", "reason": "이미 다룸 (2026-12-10-1200-nscale-monarch-pause)", "at": "2026-12-11T11:45+09:00"}
+{"url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449131", "reason": "이미 다룸 (2026-12-11-1200-kospi-sidecar-cpi-ai)", "at": "2026-12-11T11:45+09:00"}
+{"url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449117", "reason": "이미 다룸 (2026-12-11-1200-kospi-sidecar-cpi-ai)", "at": "2026-12-11T11:45+09:00"}
+{"url": "https://www.wsj.com/finance/stocks/nikkei-falls-3-3-dragged-by-chip-related-stocks-c1877d56?mod=rss_markets_main", "reason": "닛케이 3.3% 하락 — 같은 美 물가발 아시아 급락, 코스피 카드(2026-12-11-1200-kospi-sidecar-cpi-ai)로 대신함, 원문 유료", "at": "2026-12-11T11:45+09:00"}
+{"url": "https://www.bloomberg.com/news/articles/2026-12-11/japan-stocks-skid-as-fed-rate-outlook-dents-high-growth-ai-trade", "reason": "일본 증시 AI주 하락 — 같은 흐름, 코스피 카드로 대신함, 원문 유료", "at": "2026-12-11T11:45+09:00"}
+{"url": "https://www.bloomberg.com/news/articles/2026-12-11/australia-lowers-bond-issuance-plan-as-yields-remain-elevated", "reason": "호주 국채 발행 계획 축소 — 큰 사건 기준 미달", "at": "2026-12-11T11:45+09:00"}
+{"url": "https://www.bloomberg.com/news/articles/2026-12-11/texas-buys-500-million-of-gold-bars-with-rainy-day-fund", "reason": "텍사스 금괴 5억 달러 매입 — 사소함", "at": "2026-12-11T11:45+09:00"}
+{"url": "https://www.wsj.com/finance/commodities-futures/gold-falls-on-further-rate-hike-expectations-898b57cd?mod=rss_markets_main", "reason": "금값 하락 — 장중 등락 단신", "at": "2026-12-11T11:45+09:00"}
+{"url": "https://www.bloomberg.com/news/articles/2026-12-10/gold-holds-decline-as-stubborn-us-inflation-fuels-rate-hike-bets", "reason": "금값 하락 — 장중 등락 단신", "at": "2026-12-11T11:45+09:00"}
+{"url": "https://www.bloomberg.com/news/articles/2026-12-11/australia-s-bonds-extend-rally-as-stock-slump-spurs-haven-demand", "reason": "호주 국채 강세 — 시황 단신", "at": "2026-12-11T11:45+09:00"}
+{"url": "https://www.bloomberg.com/news/articles/2026-12-11/gulf-oil-exports-to-rise-despite-tanker-attacks-goldman-says", "reason": "골드만 걸프 원유 수출 전망 — 증권사 전망, 원문 유료", "at": "2026-12-11T11:45+09:00"}
+{"url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449129", "reason": "AI 에이전트 네카오 위협 — 증권가 시황 해설", "at": "2026-12-11T11:45+09:00"}
+{"url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449128", "reason": "월가 앤트로픽 매수 추천 — 증권사 투자의견·목표가성(2-1 하지 않음)", "at": "2026-12-11T11:45+09:00"}
+{"url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449130", "reason": "크레디트 시장 연말 강세 — 시황 단신", "at": "2026-12-11T11:45+09:00"}
+{"url": "https://www.bloomberg.com/news/articles/2026-12-11/ingenia-shares-plunge-after-second-suitor-withdraws-takeover-bid", "reason": "호주 잉제니아 인수 무산 — 소형 개별 종목", "at": "2026-12-11T11:45+09:00"}
+{"url": "https://www.marketwatch.com/story/gamestops-stock-drops-13-after-the-company-floats-more-than-double-its-share-count-430e37df?mod=mw_rss_topstories", "reason": "게임스톱 주식 수 확대 제안 — 개별 종목 등락", "at": "2026-12-11T11:45+09:00"}
+{"url": "https://www.bloomberg.com/news/articles/2026-12-11/japan-pharma-shares-seen-rallying-on-new-drugs-pricing-hopes", "reason": "일본 제약주 전망 — 출처 없는 시황 전망", "at": "2026-12-11T11:45+09:00"}
+{"url": "https://www.bloomberg.com/news/articles/2026-12-11/tokyo-woman-s-university-targets-50-in-alternative-assets", "reason": "대학 기금 대체자산 목표 — 사소함", "at": "2026-12-11T11:45+09:00"}
+{"url": "https://www.marketwatch.com/story/costco-says-its-using-tariff-refunds-to-cut-prices-on-steaks-and-coffee-but-the-benefits-could-be-running-out-9269682d?mod=mw_rss_topstories", "reason": "코스트코 관세 환급 가격 인하 — 소매 단신", "at": "2026-12-11T11:45+09:00"}
