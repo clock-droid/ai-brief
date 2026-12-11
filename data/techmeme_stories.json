@@ -7353,11 +7353,19 @@
 {
 "name": "New York Post",
 "url": "https://nypost.com/2026/12/10/tech/shinyhunters-stole-data-on-over-100k-people-in-fbi-hack-including-white-house-staff-us-rep-says/"
+},
+{
+"name": "The Register",
+"url": "https://www.theregister.com/security/2026/12/11/shinyhunters-fbi-data-raid-affected-100000-people-congressman-reveals/5316143"
+},
+{
+"name": "NBC News",
+"url": "https://www.nbcnews.com/politics/national-security/new-cyber-incidents-targeted-defense-department-systems-sources-say-rcna613881"
 }
 ],
 "original": "https://www.nytimes.com/2026/12/10/us/politics/fbi-hack-shinyhunters-data.html?unlocked_article_code=1.W1E.iEkX.7wymly9v7jbn&smid=nytcore-ios-share",
 "outlet": "New York Times",
-"updated": "2026-12-11T14:27:47.345264+00:00"
+"updated": "2026-12-11T17:28:06.903061+00:00"
 },
 "261210p18": {
 "first_seen": "2026-12-10T14:27:46.967956+00:00",
@@ -7821,7 +7829,7 @@
 ],
 "original": "https://www.engadget.com/2341637/google-intelligent-eyewear-review/",
 "outlet": "Engadget",
-"updated": "2026-12-11T14:27:47.345264+00:00"
+"updated": "2026-12-11T17:28:06.903061+00:00"
 },
 "261210p26": {
 "first_seen": "2026-12-10T14:27:46.967956+00:00",
@@ -8457,11 +8465,35 @@
 {
 "name": "Air Force TImes",
 "url": "https://www.airforcetimes.com/news/your-air-force/2026/12/10/us-air-force-restricts-software-delivery-platform-after-discovering-chinese-code-sources-say/"
+},
+{
+"name": "Nextgov/FCW",
+"url": "https://www.nextgov.com/cybersecurity/2026/12/cyber-command-other-defense-department-systems-targeted-foreign-hackers-people-familiar-say/417722/"
+},
+{
+"name": "The Daily Caller",
+"url": "https://dailycaller.com/2026/12/11/chinese-tech-giants-code-found-inside-us-military-software"
+},
+{
+"name": "Silicon UK",
+"url": "https://www.silicon.co.uk/cloud/ai/us-dod-hack-632667"
+},
+{
+"name": "Digital Trends",
+"url": "https://www.digitaltrends.com/computing/the-us-militarys-cyber-defenders-just-got-hacked-its-software-work-is-offline-too/"
+},
+{
+"name": "Daily Kos",
+"url": "https://www.dailykos.com/stories/2026/12/10/800140403/news/trump-team-getting-hacked/"
+},
+{
+"name": "Gizmodo",
+"url": "https://gizmodo.com/us-cyber-command-reportedly-hacked-on-its-own-cyberturf-2000851610"
 }
 ],
 "original": "https://www.reuters.com/technology/air-force-locks-down-software-delivery-platform-after-discovery-of-chinese-code-2026-12-10/",
 "outlet": "Reuters",
-"updated": "2026-12-11T14:27:47.345264+00:00"
+"updated": "2026-12-11T17:28:06.903061+00:00"
 },
 "261210p4": {
 "first_seen": "2026-12-10T08:27:05.291970+00:00",
@@ -8629,11 +8661,19 @@
 {
 "name": "Mercury News",
 "url": "https://www.mercurynews.com/2026/12/11/michael-hiltzik-jensen-huangs-rotten-performance-before-congress-could-launch-a-historic-run-of-lawmaking-on-ai/"
+},
+{
+"name": "The Register",
+"url": "https://www.theregister.com/systems/2026/12/11/nvidia-wont-sell-gpus-to-regional-cloud-providers-will-ship-entire-systems-it-owns-instead/5315995"
+},
+{
+"name": "The Information",
+"url": "https://www.theinformation.com/briefings/lawmaker-calls-jensen-huang-step-testimony"
 }
 ],
 "original": "https://www.ft.com/content/bf8e3cbe-e96a-4705-a0e2-2f7e47912252",
 "outlet": "Financial Times",
-"updated": "2026-12-11T14:27:47.345264+00:00"
+"updated": "2026-12-11T17:28:06.903061+00:00"
 },
 "261210p41": {
 "first_seen": "2026-12-10T20:27:25.956053+00:00",
@@ -8733,11 +8773,27 @@
 {
 "name": "ABC News",
 "url": "https://abcnews.com/Business/wireStory/nvidia-ceo-jensen-huangs-apology-calm-roiling-anger-138812144"
+},
+{
+"name": "TechCrunch",
+"url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/"
+},
+{
+"name": "Wall Street Journal",
+"url": "https://www.wsj.com/politics/national-security/capitol-hill-now-has-trump-administration-in-its-sights-over-nvidia-97833ac0"
+},
+{
+"name": "France 24",
+"url": "https://www.france24.com/en/video/20261211-nvidia-ceo-jensen-huang-s-apology-does-little-to-calm-lawmakers-anger"
+},
+{
+"name": "New Republic",
+"url": "https://newrepublic.com/post/218901/republican-congressmen-snap-nvidia-ceo-latest-confessions"
 }
 ],
 "original": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
 "outlet": "CNBC",
-"updated": "2026-12-11T14:27:47.345264+00:00"
+"updated": "2026-12-11T17:28:06.903061+00:00"
 },
 "261210p42": {
 "first_seen": "2026-12-10T20:27:25.956053+00:00",
@@ -8813,11 +8869,15 @@
 {
 "name": "Telecompaper",
 "url": "https://www.telecompaper.com/news/anthropic-launches-claude-duet-ai-work-agent-in-more-than-150-countries--1591572"
+},
+{
+"name": "The Rundown AI",
+"url": "https://www.therundown.ai/news/claude-duet-global-rollout"
 }
 ],
 "original": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
 "outlet": "Claude",
-"updated": "2026-12-11T14:27:47.345264+00:00"
+"updated": "2026-12-11T17:28:06.903061+00:00"
 },
 "261210p43": {
 "first_seen": "2026-12-10T20:27:25.956053+00:00",
@@ -8849,11 +8909,19 @@
 {
 "name": "The Paypers",
 "url": "https://thepaypers.com/fintech/news/affirm-secures-fdic-approval-for-nevada-chartered-affirm-bank"
+},
+{
+"name": "PYMNTS.com",
+"url": "https://www.pymnts.com/legal/2026/fdic-stablecoin-rule-clarifies-the-scope-of-deposit-insurance/"
+},
+{
+"name": "Benzinga",
+"url": "https://finance.yahoo.com/economy/policy/articles/elizabeth-warren-asks-whether-trump-154507942.html"
 }
 ],
 "original": "https://www.cnbc.com/2026/12/10/affirm-fdic-bank-approval.html",
 "outlet": "CNBC",
-"updated": "2026-12-11T14:27:47.345264+00:00"
+"updated": "2026-12-11T17:28:06.903061+00:00"
 },
 "261210p44": {
 "first_seen": "2026-12-10T20:27:25.956053+00:00",
@@ -8885,7 +8953,7 @@
 ],
 "original": "https://www.theinformation.com/articles/nadella-backs-startup-competes-microsofts-agent-controls",
 "outlet": "The Information",
-"updated": "2026-12-11T14:27:47.345264+00:00"
+"updated": "2026-12-11T17:28:06.903061+00:00"
 },
 "261210p45": {
 "first_seen": "2026-12-10T20:27:25.956053+00:00",
@@ -8969,11 +9037,27 @@
 {
 "name": "Bloomberg",
 "url": "https://www.bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5Njg2MDA0MSwiZXhwIjoxNzk3NDY0ODQxLCJhcnRpY2xlSWQiOiJUUFNWSTVLSkg2VjQwMCIsImJjb25uZWN0SWQiOiJEQ0FGMjNFM0YyMkE0Qzk5OTM0RUMyRDEwNkM0ODc0NyJ9.gkOTadlINLKjoqZyRf-t5yqLnFPWuyKI4wQqfvCIQQ8"
+},
+{
+"name": "The Crypto Basic",
+"url": "https://thecryptobasic.com/2026/12/11/dell-stock-extends-losses-as-nscale-funding-woes-put-2-54-billion-in-lease-payments-in-focus/"
+},
+{
+"name": "The Motley Fool",
+"url": "https://www.fool.com/investing/2026/12/11/nvidia-backed-data-center-player-nscale-pauses-construction-due-to-financing-issues/"
+},
+{
+"name": "Seoul Economic Daily",
+"url": "https://en.sedaily.com/world/2026/12/11/nvidia-backed-nscale-weighs-sale-of-prime-data-center-site"
+},
+{
+"name": "Tech Times",
+"url": "https://www.techtimes.com/articles/332498/20261211/nscale-pauses-anthropic-data-center-build-reported-exit-clause-hinges-financing-close.htm"
 }
 ],
 "original": "https://www.ft.com/content/96aabc48-589f-44c3-8452-8213f2cddba3",
 "outlet": "Financial Times",
-"updated": "2026-12-11T14:27:47.345264+00:00"
+"updated": "2026-12-11T17:28:06.903061+00:00"
 },
 "261210p46": {
 "first_seen": "2026-12-10T20:27:25.956053+00:00",
@@ -9005,7 +9089,7 @@
 ],
 "original": "https://www.axios.com/pro/enterprise-software-deals/2026/12/10/zainar-physical-ai-funding",
 "outlet": "Axios",
-"updated": "2026-12-11T14:27:47.345264+00:00"
+"updated": "2026-12-11T17:28:06.903061+00:00"
 },
 "261210p47": {
 "first_seen": "2026-12-10T23:27:04.376702+00:00",
@@ -9105,11 +9189,15 @@
 {
 "name": "The Apple Post",
 "url": "https://www.theapplepost.com/2026/12/11/74803/apple-homeview-finally-lets-you-remove-apps-from-its-home-screen/"
+},
+{
+"name": "RuntimeWire",
+"url": "https://runtimewire.com/article/homeview-users-tap-to-talk-to-third-party-ai-apps-because-the-apps-have-no-wake"
 }
 ],
 "original": "https://9to5mac.com/2026/12/10/homeview-adds-chatgpt-claude-gemini-more-with-new-update/",
 "outlet": "9to5Mac",
-"updated": "2026-12-11T14:27:47.345264+00:00"
+"updated": "2026-12-11T17:28:06.903061+00:00"
 },
 "261210p48": {
 "first_seen": "2026-12-10T23:27:04.376702+00:00",
@@ -9129,7 +9217,7 @@
 ],
 "original": "https://www.cnbc.com/2026/12/10/nasdaq-cboe-tokenized-securities.html",
 "outlet": "CNBC",
-"updated": "2026-12-11T14:27:47.345264+00:00"
+"updated": "2026-12-11T17:28:06.903061+00:00"
 },
 "261210p49": {
 "first_seen": "2026-12-10T23:27:04.376702+00:00",
@@ -9193,7 +9281,7 @@
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-10/popular-ai-agent-instinct-expands-from-imessage-to-android-and-own-app",
 "outlet": "Bloomberg",
-"updated": "2026-12-11T14:27:47.345264+00:00"
+"updated": "2026-12-11T17:28:06.903061+00:00"
 },
 "261210p5": {
 "first_seen": "2026-12-10T08:27:05.291970+00:00",
@@ -9253,7 +9341,7 @@
 ],
 "original": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
 "outlet": "TechCrunch",
-"updated": "2026-12-11T14:27:47.345264+00:00"
+"updated": "2026-12-11T17:28:06.903061+00:00"
 },
 "261210p51": {
 "first_seen": "2026-12-10T23:27:04.376702+00:00",
@@ -9305,7 +9393,7 @@
 ],
 "original": "https://www.cybersecuritydive.com/news/national-cyber-director-kirsten-davies-confirmation-hearing-senate/876994/",
 "outlet": "Cybersecurity Dive",
-"updated": "2026-12-11T14:27:47.345264+00:00"
+"updated": "2026-12-11T17:28:06.903061+00:00"
 },
 "261210p52": {
 "first_seen": "2026-12-11T02:27:00.909145+00:00",
@@ -9329,11 +9417,15 @@
 {
 "name": "Unite.AI",
 "url": "https://www.unite.ai/openai-names-georgie-jeffreys-cmo-to-lead-global-marketing/"
+},
+{
+"name": "Wall Street Journal",
+"url": "https://www.wsj.com/cmo-today/everyday-creators-are-getting-paid-to-link-household-brands-to-serious-health-risks-57ab86e7"
 }
 ],
 "original": "https://www.adweek.com/brand-marketing/openai-hires-uber-georgie-jeffreys-cmo/",
 "outlet": "Adweek",
-"updated": "2026-12-11T14:27:47.345264+00:00"
+"updated": "2026-12-11T17:28:06.903061+00:00"
 },
 "261210p53": {
 "first_seen": "2026-12-11T02:27:00.909145+00:00",
@@ -9353,7 +9445,7 @@
 ],
 "original": "https://www.wsj.com/finance/fintech-company-plaid-plans-long-awaited-ipo-next-year-a2a6040e",
 "outlet": "Wall Street Journal",
-"updated": "2026-12-11T14:27:47.345264+00:00"
+"updated": "2026-12-11T17:28:06.903061+00:00"
 },
 "261210p54": {
 "first_seen": "2026-12-11T02:27:00.909145+00:00",
@@ -9413,11 +9505,15 @@
 {
 "name": "Houston Chronicle",
 "url": "https://www.houstonchronicle.com/business/energy/article/texas-data-centers-audit-ercot-power-water-22573215.php"
+},
+{
+"name": "Tom's Hardware",
+"url": "https://www.tomshardware.com/tech-industry/data-centers/400-megawatt-texas-ai-data-center-pauses-construction-amid-uncertainty-about-electrical-grid-connection-operator-complains-of-unfair-ercot-reclassification-following-governor-abbot-moratorium"
 }
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-10/rowan-pauses-300-mw-texas-data-center-project-amid-grid-audit-mxhvww0a",
 "outlet": "Bloomberg",
-"updated": "2026-12-11T14:27:47.345264+00:00"
+"updated": "2026-12-11T17:28:06.903061+00:00"
 },
 "261210p56": {
 "first_seen": "2026-12-11T05:27:04.633924+00:00",
@@ -9517,7 +9613,7 @@
 ],
 "original": "https://www.reuters.com/world/india/india-drops-plan-mandating-whatsapp-other-apps-link-sim-card-or-app-will-stop-2026-12-10/",
 "outlet": "Reuters",
-"updated": "2026-12-11T14:27:47.345264+00:00"
+"updated": "2026-12-11T17:28:06.903061+00:00"
 },
 "261210p6": {
 "first_seen": "2026-12-10T08:27:05.291970+00:00",
@@ -9677,11 +9773,15 @@
 {
 "name": "The Hill",
 "url": "https://thehill.com/homenews/house/6272960-house-gop-rebels-block-ndaa-fisa/"
+},
+{
+"name": "A Few Thoughts …",
+"url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/"
 }
 ],
 "original": "https://x.com/matthew_d_green/status/2131211650216636517",
 "outlet": "@matthew_d_green",
-"updated": "2026-12-11T14:27:47.345264+00:00"
+"updated": "2026-12-11T17:28:06.903061+00:00"
 },
 "261211p10": {
 "first_seen": "2026-12-11T14:27:47.345264+00:00",
@@ -9705,21 +9805,133 @@
 ],
 "original": "https://www.theblock.co/news/regulation/2026-12-11-fdic-board-approves-final-rule-genius-act-454693",
 "outlet": "The Block",
-"updated": "2026-12-11T14:27:47.345264+00:00"
+"updated": "2026-12-11T17:28:06.903061+00:00"
+},
+"261211p11": {
+"first_seen": "2026-12-11T17:28:06.903061+00:00",
+"more": [
+{
+"name": "Reuters",
+"url": "https://www.reuters.com/technology/volkswagen-develop-own-automotive-chips-silicon-saxony-hub-germany-2026-12-11/"
+},
+{
+"name": "electrive.com",
+"url": "https://www.electrive.com/2026/12/11/vw-plant-in-dresden-to-develop-its-own-chips-for-software-defined-vehicles/"
+},
+{
+"name": "Sky News",
+"url": "https://news.sky.com/story/is-britain-becoming-a-back-door-in-the-us-china-ai-race-13622494"
+}
+],
+"original": "https://www.bloomberg.com/news/articles/2026-12-11/vw-pushes-into-chip-design-in-global-race-for-car-computing",
+"outlet": "Bloomberg",
+"updated": "2026-12-11T17:28:06.903061+00:00"
+},
+"261211p12": {
+"first_seen": "2026-12-11T17:28:06.903061+00:00",
+"more": [
+{
+"name": "The Independent",
+"url": "https://www.the-independent.com/tech/anthropic-ai-risk-claude-rsi-amodei-b3100876.html"
+},
+{
+"name": "The Decoder",
+"url": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/"
+},
+{
+"name": "Forbes",
+"url": "https://www.forbes.com/sites/siladityaray/2026/12/11/anthropic-warns-of-growing-catastrophic-ai-risks-as-ceo-knocks-huang-and-zuckerberg/"
+},
+{
+"name": "How Things Work",
+"url": "https://www.hamiltonnolan.com/p/nationalize-it"
+},
+{
+"name": "Türkiye Today",
+"url": "https://www.turkiyetoday.com/business/anthropic-raises-its-ai-risk-assessments-citing-newest-model-and-security-gaps-3234299"
+},
+{
+"name": "prinz",
+"url": "https://www.prinzai.com/p/rsi-the-state-of-the-race"
+},
+{
+"name": "TRT World",
+"url": "https://www.trtworld.com/article/59a3f635e6db"
+},
+{
+"name": "Blockchain.News",
+"url": "https://blockchain.news/news/anthropic-updates-risk-assessments-dec-2026"
+}
+],
+"original": "https://www.anthropic.com/news/risk-report-updates",
+"outlet": "Anthropic",
+"updated": "2026-12-11T17:28:06.903061+00:00"
+},
+"261211p13": {
+"first_seen": "2026-12-11T17:28:06.903061+00:00",
+"more": [
+{
+"name": "Google Developers Blog",
+"url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/"
+}
+],
+"original": "https://www.theregister.com/ai-and-ml/2026/12/10/pour-one-out-for-tensorflow-as-google-stops-working-on-its-groundbreaking-ml-library/5315937",
+"outlet": "The Register",
+"updated": "2026-12-11T17:28:06.903061+00:00"
+},
+"261211p14": {
+"first_seen": "2026-12-11T17:28:06.903061+00:00",
+"more": [
+{
+"name": "TechTarget",
+"url": "https://www.techtarget.com/news/hashicorp-takes-hcp-terraform-offline-after-confirmed-intrusion/877029/"
+},
+{
+"name": "eSecurity Planet",
+"url": "https://www.esecurityplanet.com/cloud-security/news-hashicorp-hcp-terraform-unauthorized-access/"
+},
+{
+"name": "BleepingComputer",
+"url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/"
+}
+],
+"original": "https://www.helpnetsecurity.com/2026/12/10/hashicorp-hcp-terraform-breach-service-suspended/",
+"outlet": "Help Net Security",
+"updated": "2026-12-11T17:28:06.903061+00:00"
+},
+"261211p15": {
+"first_seen": "2026-12-11T17:28:06.903061+00:00",
+"more": [
+{
+"name": "404 Media",
+"url": "https://www.404media.co/perfect-intelligent-media/"
+},
+{
+"name": "The Independent",
+"url": "https://www.the-independent.com/news/world/americas/artificial-intelligence-video-startup-perfect-b3100588.html"
+},
+{
+"name": "Futurism",
+"url": "https://futurism.com/artificial-intelligence/horrific-new-app-infuses-doomscrolling-with-ai-generated-brainrot-thats-made-just-for-you-in-real-time"
+}
+],
+"original": "https://www.businessinsider.com/ai-shopping-app-perfect-sparks-online-hate-tech-investors-defend-2026-12",
+"outlet": "Business Insider",
+"updated": "2026-12-11T17:28:06.903061+00:00"
 },
 "261211p2": {
 "first_seen": "2026-12-11T11:28:11.749471+00:00",
 "more": [],
 "original": "https://www.bloomberg.com/news/features/2026-12-11/budding-protests-risk-india-s-shot-at-being-ai-data-center-giant",
 "outlet": "Bloomberg",
-"updated": "2026-12-11T14:27:47.345264+00:00"
+"updated": "2026-12-11T17:28:06.903061+00:00"
 },
 "261211p3": {
 "first_seen": "2026-12-11T11:28:11.749471+00:00",
 "more": [],
 "original": "https://asia.nikkei.com/business/technology/tsmc-housewives-turn-entrepreneurs-in-arizona-makeover",
 "outlet": "Nikkei Asia",
-"updated": "2026-12-11T14:27:47.345264+00:00"
+"updated": "2026-12-11T17:28:06.903061+00:00"
 },
 "261211p4": {
 "first_seen": "2026-12-11T11:28:11.749471+00:00",
@@ -9747,11 +9959,15 @@
 {
 "name": "Seeking Alpha",
 "url": "https://seekingalpha.com/news/4681536-openai-sets-up-first-mainland-china-subsidiary-with-supply-chain-focus---report"
+},
+{
+"name": "Proactive",
+"url": "https://www.proactiveinvestors.com/companies/news/1103414/openai-sets-up-its-first-mainland-china-subsidiary-focused-on-supply-chains-1103414.html"
 }
 ],
 "original": "https://www.reuters.com/world/china/openai-sets-up-first-mainland-china-subsidiary-2026-12-11/",
 "outlet": "Reuters",
-"updated": "2026-12-11T14:27:47.345264+00:00"
+"updated": "2026-12-11T17:28:06.903061+00:00"
 },
 "261211p5": {
 "first_seen": "2026-12-11T11:28:11.749471+00:00",
@@ -9879,18 +10095,74 @@
 {
 "name": "Fox News",
 "url": "https://www.foxnews.com/world/hacker-dumps-passport-info-millions-people-after-exploiting-six-nations-immigration-systems"
+},
+{
+"name": "Associated Press",
+"url": "https://apnews.com/article/passport-nigeria-cybersecurity-data-f158b74763f4699786ab4efef66207ef"
+},
+{
+"name": "The Verge",
+"url": "https://www.theverge.com/tech/1054819/cybersecurity-researcher-passport-immigration-system-flaws"
+},
+{
+"name": "The Record",
+"url": "https://therecord.media/passport-systems-breached-hacked-researcher-eaton-zveare"
+},
+{
+"name": "Washington Examiner",
+"url": "https://www.washingtonexaminer.com/policy/technology/4831099/passport-data-harry-meghan-sam-altman-leaked-immigration-hack/"
+},
+{
+"name": "BBC",
+"url": "https://www.bbc.com/news/live/c893r22d1yk4t"
+},
+{
+"name": "The Register",
+"url": "https://www.theregister.com/security/2026/12/11/vip-passports-exposed-by-swiss-cheese-border-security/5316083"
+},
+{
+"name": "ITPro",
+"url": "https://www.itpro.com/cyber-resilience/data-breaches/you-can-be-sure-that-criminals-and-hostile-states-are-looking-for-the-exact-same-gaps-cyber-experts-sound-alarm-after-immigration-system-flaws-expose-passport-info-on-royals-ex-pms"
+},
+{
+"name": "Hackread",
+"url": "https://hackread.com/god-mode-border-system-flaws-exposed-travel-records/"
+},
+{
+"name": "The Hollywood Gossip",
+"url": "https://www.thehollywoodgossip.com/meghan-markle-prince-harrys-passports-leaked-in-major-security-breach-report/"
+},
+{
+"name": "RuntimeWire",
+"url": "https://runtimewire.com/article/flaws-let-one-researcher-reach-immigration-records-in-six-countries"
+},
+{
+"name": "Türkiye Today",
+"url": "https://www.turkiyetoday.com/business/us-hacker-says-he-breached-passport-and-visa-systems-in-six-countries-3234303"
+},
+{
+"name": "Newser",
+"url": "https://www.newser.com/story/401503/massive-passport-data-breach-in-uk-exposes-royals-travelers.html"
+},
+{
+"name": "TechCrunch",
+"url": "https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/"
+},
+{
+"name": "Page Six",
+"url": "https://pagesix.com/2026/12/11/royal-family/strange-detail-spotted-on-prince-harrys-passport-revealed-amid-alleged-security-breach/"
 }
 ],
 "original": "https://www.reuters.com/legal/litigation/immigration-system-flaws-expose-passport-data-royals-business-leaders-researcher-2026-12-11/",
 "outlet": "Reuters",
-"updated": "2026-12-11T14:27:47.345264+00:00"
+"updated": "2026-12-11T17:28:06.903061+00:00"
 },
 "261211p6": {
 "first_seen": "2026-12-11T11:28:11.749471+00:00",
 "more": [],
 "original": "https://www.calcalistech.com/ctechnews/article/ankmtuatz",
 "outlet": "CTech",
-"updated": "2026-12-11T14:27:47.345264+00:00"
+"updated": "2026-12-11T17:28:06.903061+00:00"
 },
 "261211p7": {
 "first_seen": "2026-12-11T14:27:47.345264+00:00",
@@ -9906,11 +10178,15 @@
 {
 "name": "Seoul Economic Daily",
 "url": "https://en.sedaily.com/world/2026/12/11/ai-cyberattack-fears-spread-as-us-payrolls-australian"
+},
+{
+"name": "Associated Press",
+"url": "https://www.thestar.com/news/world/united-states/cyberattacks-are-hitting-state-agencies-many-have-lost-grant-funding-for-web-security/article_4f6c4d82-2ad5-57b1-9dae-6b7f1a81c4b3.html"
 }
 ],
 "original": "https://www.nytimes.com/2026/12/11/world/asia/australia-ai-cyberattacks.html",
 "outlet": "New York Times",
-"updated": "2026-12-11T14:27:47.345264+00:00"
+"updated": "2026-12-11T17:28:06.903061+00:00"
 },
 "261211p8": {
 "first_seen": "2026-12-11T14:27:47.345264+00:00",
@@ -9918,11 +10194,23 @@
 {
 "name": "RuntimeWire",
 "url": "https://runtimewire.com/article/karman-industries-hits-1-6b-valuation-without-publicly-naming-a-customer"
+},
+{
+"name": "TechCrunch",
+"url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/"
+},
+{
+"name": "Karman Industries Inc.",
+"url": "https://www.globenewswire.com/news-release/2026/12/11/3419919/0/en/karman-industries-raises-320-million-to-build-modern-thermal-and-power-infrastructure-with-over-3gw-of-data-center-demand.html"
+},
+{
+"name": "Unite.AI",
+"url": "https://www.unite.ai/karman-industries-raises-320m-series-b-at-1-6b-valuation-to-scale-hpus/"
 }
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-11/jane-street-backs-data-center-cooling-firm-karman-industries-in-new-round",
 "outlet": "Bloomberg",
-"updated": "2026-12-11T14:27:47.345264+00:00"
+"updated": "2026-12-11T17:28:06.903061+00:00"
 },
 "261211p9": {
 "first_seen": "2026-12-11T14:27:47.345264+00:00",
@@ -9930,10 +10218,14 @@
 {
 "name": "The Independent",
 "url": "https://www.the-independent.com/tech/tesla-self-driving-technology-vote-eu-b3101007.html"
+},
+{
+"name": "Automotive World",
+"url": "https://www.automotiveworld.com/news/survey-finds-only-half-of-europeans-back-tesla-fsd-rollout/"
 }
 ],
 "original": "https://www.reuters.com/business/autos-transportation/europeans-split-teslas-self-driving-tech-eu-vote-nears-2026-12-11/",
 "outlet": "Reuters",
-"updated": "2026-12-11T14:27:47.345264+00:00"
+"updated": "2026-12-11T17:28:06.903061+00:00"
 }
 }
