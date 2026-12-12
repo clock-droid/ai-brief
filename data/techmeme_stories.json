@@ -1,275 +1,4 @@
 {
-"261209p38": {
-"first_seen": "2026-12-09T20:28:04.777009+00:00",
-"more": [
-{
-"name": "Brain Co.",
-"url": "https://brain.co/blog/brain-co-raises-150-million-series-b"
-}
-],
-"original": "https://fortune.com/2026/12/09/brain-co-productivity-paradox-ai-stanford-parking-pass-kleiner-perkins/",
-"outlet": "Fortune",
-"updated": "2026-12-10T11:27:21.687240+00:00"
-},
-"261209p39": {
-"first_seen": "2026-12-09T20:28:04.777009+00:00",
-"more": [
-{
-"name": "The Verge",
-"url": "https://www.theverge.com/policy/1053032/polymarket-utah-ban-first-amendment-lawsuit"
-},
-{
-"name": "US District Court, District of Utah",
-"url": "https://s3.documentcloud.org/documents/28974502/polymarket-utah-complaint.pdf"
-},
-{
-"name": "Bloomberg Law",
-"url": "https://news.bloomberglaw.com/securities-law/polymarket-uses-first-amendment-challenge-to-confront-utah-ban"
-},
-{
-"name": "Front Office Sports",
-"url": "https://frontofficesports.com/article/polymarket-claims-utah-is-violating-its-first-amendment-rights/"
-},
-{
-"name": "Gizmodo",
-"url": "https://gizmodo.com/polymarket-is-now-arguing-that-gambling-is-free-speech-2000850919"
-},
-{
-"name": "Engadget",
-"url": "https://www.engadget.com/2341416/polymarket-is-mounting-a-first-amendment-defense-against-a-ban-in-utah/"
-},
-{
-"name": "Washington Examiner",
-"url": "https://www.washingtonexaminer.com/news/justice/4828649/polymarket-first-amendment-lawsuit-utah-prediction-market-ban/"
-},
-{
-"name": "The Washington Sun",
-"url": "https://www.washingtonsun.com/legal/polymarket-ban-free-speech"
-},
-{
-"name": "Deseret News",
-"url": "https://www.deseret.com/utah/2026/12/09/polymarket-sue-utah-lawsuit-claims-free-speech-event-contracts-trading-prediciton-market/"
-}
-],
-"original": "https://www.wired.com/story/polymarket-claims-its-a-media-company-and-cant-be-banned/",
-"outlet": "Wired",
-"updated": "2026-12-10T11:27:21.687240+00:00"
-},
-"261209p40": {
-"first_seen": "2026-12-09T20:28:04.777009+00:00",
-"more": [
-{
-"name": "Unite.AI",
-"url": "https://www.unite.ai/ai-app-builder-hercules-raises-41m-series-a-led-by-general-catalyst/"
-},
-{
-"name": "PYMNTS.com",
-"url": "https://www.pymnts.com/news/artificial-intelligence/2026/fig-founder-raises-41-million-to-challenge-salesforce-and-sap-with-ai/"
-},
-{
-"name": "Australian Financial Review",
-"url": "https://www.afr.com/technology/australian-founder-raises-62m-from-vcs-to-take-on-salesforce-sap-20261210-p61kyv"
-},
-{
-"name": "SiliconANGLE",
-"url": "https://siliconangle.com/2026/12/09/vibe-coding-startup-hercules-raises-41m-in-funding/"
-},
-{
-"name": "Startup Daily",
-"url": "https://www.startupdaily.net/topic/funding/aussie-expat-who-sold-his-last-startup-to-aws-aged-25-raises-62m-series-a-for-his-salesforce-rival-hercules/"
-}
-],
-"original": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
-"outlet": "TechCrunch",
-"updated": "2026-12-10T11:27:21.687240+00:00"
-},
-"261209p41": {
-"first_seen": "2026-12-09T20:28:04.777009+00:00",
-"more": [],
-"original": "https://www.ft.com/content/3348f031-6a00-4f60-91d2-3e4abe244ac6",
-"outlet": "Financial Times",
-"updated": "2026-12-10T11:27:21.687240+00:00"
-},
-"261209p42": {
-"first_seen": "2026-12-09T20:28:04.777009+00:00",
-"more": [
-{
-"name": "Reuters",
-"url": "https://www.reuters.com/world/uk-investigates-meta-over-alleged-curbs-rival-ai-assistants-whatsapp-2026-12-09/"
-},
-{
-"name": "Associated Press",
-"url": "https://apnews.com/article/britain-meta-ai-agents-chatbots-b3d5b051e1e6bf8b2bc9a96da98e96a0"
-},
-{
-"name": "Wall Street Journal",
-"url": "https://www.wsj.com/tech/meta-faces-u-k-antitrust-investigation-over-ai-agents-52d854a1"
-},
-{
-"name": "GOV.UK",
-"url": "https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp"
-},
-{
-"name": "The Standard",
-"url": "https://www.standard.co.uk/news/tech/meta-muse-facebook-mark-zuckerberg-press-association-b1308398.html"
-},
-{
-"name": "Unite.AI",
-"url": "https://www.unite.ai/uk-cma-probes-metas-whatsapp-restrictions-on-rival-ai-agents/"
-},
-{
-"name": "Dow Jones Newswires",
-"url": "https://www.morningstar.com/news/dow-jones/202612096332/meta-faces-uk-antitrust-scrutiny-over-ai-agents-2nd-update"
-},
-{
-"name": "WABetaInfo",
-"url": "https://wabetainfo.com/whatsapp-is-testing-a-feature-to-delete-screenshots-on-android/"
-},
-{
-"name": "Türkiye Today",
-"url": "https://www.turkiyetoday.com/business/uk-regulator-opens-investigation-into-meta-over-whatsapp-access-for-rival-ai-agents-3234190"
-},
-{
-"name": "Channel NewsAsia",
-"url": "https://www.channelnewsasia.com/business/britain-probes-meta-over-access-rival-ai-agents-whatsapp-6659006"
-},
-{
-"name": "Times of India",
-"url": "https://timesofindia.indiatimes.com/technology/tech-news/weeks-after-muse-rollout-in-the-uk-britain-launches-probe-into-meta-over-whatsapp-ai-rules/articleshow/136602408.cms"
-},
-{
-"name": "Forbes Middle East",
-"url": "https://www.forbesmiddleeast.com/innovation/technology/meta-faces-uk-probe-over-whatsapp-access-for-competing-ai-agents"
-},
-{
-"name": "PYMNTS.com",
-"url": "https://www.pymnts.com/cpi-posts/meta-faces-uk-antitrust-probe-over-curbs-on-rival-ai-chatbots/"
-},
-{
-"name": "Engadget",
-"url": "https://www.engadget.com/2341499/meta-faces-uk-antitrust-investigation-over-blocking-third-party-ai-agents-from-whatsapp/"
-},
-{
-"name": "Android Authority",
-"url": "https://www.androidauthority.com/whatsapp-status-scheduling-3744816/"
-},
-{
-"name": "Stocktwits",
-"url": "https://stocktwits.com/news-articles/markets/equity/uk-watchdog-targets-meta-over-blocking-rival-ai-bots/cN5kcgFR9wD"
-},
-{
-"name": "UPI",
-"url": "https://www.upi.com/Top_News/World-News/2026/12/09/cma-investigates-meta-ai-agents/5441796841613/"
-},
-{
-"name": "The Next Web",
-"url": "https://thenextweb.com/news/cma-investigates-meta-whatsapp-rival-ai-agents-muse"
-},
-{
-"name": "Associated Press",
-"url": "https://www.seattletimes.com/business/meta-faces-uk-probe-into-allegations-that-it-restricts-access-to-third-party-ai-agents-via-whatsapp/"
-},
-{
-"name": "The Straits Times",
-"url": "https://www.straitstimes.com/world/europe/uk-probes-metas-ai-dominance-on-whatsapp-exclusion-of-third-party-agents"
-},
-{
-"name": "Euronews",
-"url": "https://www.euronews.com/2026/12/09/uk-launches-investigation-into-metas-ai-dominance-on-whatsapp"
-},
-{
-"name": "PPC Land",
-"url": "https://ppc.land/meta-faces-uk-probe-over-blocking-rival-ai-agents-on-whatsapp/"
-},
-{
-"name": "International Business Times",
-"url": "https://www.ibtimes.com/uk-antitrust-probe-meta-whatsapp-ai-assistants-3810702"
-}
-],
-"original": "https://www.bloomberg.com/news/articles/2026-12-09/meta-investigated-over-curbs-on-ai-rivals-whatsapp-access",
-"outlet": "Bloomberg",
-"updated": "2026-12-10T11:27:21.687240+00:00"
-},
-"261209p43": {
-"first_seen": "2026-12-09T20:28:04.777009+00:00",
-"more": [
-{
-"name": "Variety",
-"url": "https://variety.com/2026/gaming/news/tencent-investment-ubisoft-ownership-vantage-studios-1236970150/"
-},
-{
-"name": "UBISOFT ENTERTAINMENT",
-"url": "https://www.globenewswire.com/news-release/2026/12/09/3418564/0/en/ubisoft-announces-a-c-450-million-investment-from-tencent-supporting-ubisoft-s-strategic-roadmap.html"
-},
-{
-"name": "GamesMarket",
-"url": "https://www.gamesmarket.global/playstation-allows-disc-ordering-until-december-2027-re-orders-remain-possible/"
-},
-{
-"name": "RuntimeWire",
-"url": "https://runtimewire.com/article/tencent-deal-values-ubisoft-s-assassin-s-creed-studio-at-roughly-nine-times"
-},
-{
-"name": "Reuters",
-"url": "https://www.reuters.com/markets/europe/assassins-creed-maker-ubisoft-signs-448-million-tencent-investment-deal-2026-12-09/"
-},
-{
-"name": "Vertical Slice",
-"url": "https://www.verticalslice.news/ubisoft-nets-eur448-million-tencent-investment-to-help-repay-debt/"
-},
-{
-"name": "Inven Global",
-"url": "https://www.invenglobal.com/articles/29775/tencent-to-invest-448m-in-ubisoft-and-raise-its-vantage-studios-stake"
-},
-{
-"name": "Inven Global",
-"url": "https://www.invenglobal.com/articles/29799/ubisoft-secures-6431-billion-won-emergency-lifeline-from-tencent"
-},
-{
-"name": "Push Square",
-"url": "https://www.pushsquare.com/news/2026/12/chinese-mega-company-tencent-invests-another-massive-chunk-of-money-in-ubisoft"
-},
-{
-"name": "TechNode",
-"url": "https://technode.com/2026/12/10/tencent-signs-e448-million-ubisoft-investment-deal-increasing-vantage-studios-stake/"
-},
-{
-"name": "Channel NewsAsia",
-"url": "https://www.channelnewsasia.com/business/ubisoft-jumps-tencent-commits-refinance-videogame-makers-debt-6686816"
-},
-{
-"name": "CNBC",
-"url": "https://www.cnbc.com/2026/12/10/assassins-creed-maker-ubisoft.html"
-},
-{
-"name": "Game World Observer",
-"url": "https://gameworldobserver.com/2026/12/10/tencent-will-invest-nearly-half-a-billion-euros-more-in-ubisoft"
-},
-{
-"name": "GamesIndustry.biz",
-"url": "https://www.gamesindustry.biz/tencent-invests-additional-448m-in-ubisoft-of-which-350m-is-in-subsidiary-vantage-studios"
-},
-{
-"name": "Rock, Paper, Shotgun",
-"url": "https://www.rockpapershotgun.com/tencent-throw-ubisoft-another-448-million-in-return-for-more-control-over-assassins-creed-far-cry-and-rainbow-six-subsidiary-vantage-studios"
-},
-{
-"name": "GamingBolt",
-"url": "https://gamingbolt.com/tencents-newest-investment-into-ubisoft-gives-it-32-53-percent-ownership-of-vantage-studios"
-},
-{
-"name": "Kotaku",
-"url": "https://kotaku.com/ubisoft-debt-bailout-tencent-vantage-studio-assassins-creed-far-cry-2001007015"
-},
-{
-"name": "Reuters",
-"url": "https://www.dealstreetasia.com/stories/tencent-commits-to-refinance-ubisoft-503617/"
-}
-],
-"original": "https://www.bloomberg.com/news/articles/2026-12-09/tencent-invests-448-million-into-ubisoft-for-debt-repayments",
-"outlet": "Bloomberg",
-"updated": "2026-12-10T14:27:46.967956+00:00"
-},
 "261209p44": {
 "first_seen": "2026-12-09T23:27:16.532009+00:00",
 "more": [
@@ -5312,7 +5041,7 @@
 ],
 "original": "https://www.anthropic.com/news/risk-report-updates",
 "outlet": "Anthropic",
-"updated": "2026-12-12T20:27:10.992235+00:00"
+"updated": "2026-12-12T23:27:11.296140+00:00"
 },
 "261211p13": {
 "first_seen": "2026-12-11T17:28:06.903061+00:00",
@@ -5886,11 +5615,15 @@
 {
 "name": "Axios",
 "url": "https://www.axios.com/2026/12/12/ai-cyberattacks-daily-life"
+},
+{
+"name": "Washington Post",
+"url": "https://www.washingtonpost.com/wp-intelligence/ai-tech-brief/2026/12/11/ai-tech-brief-washington-feels-heat/"
 }
 ],
 "original": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
 "outlet": "Anthropic",
-"updated": "2026-12-12T20:27:10.992235+00:00"
+"updated": "2026-12-12T23:27:11.296140+00:00"
 },
 "261211p25": {
 "first_seen": "2026-12-11T20:28:14.209493+00:00",
@@ -6010,7 +5743,7 @@
 ],
 "original": "https://www.axios.com/2026/12/11/anthropic-shares-trump-announts",
 "outlet": "Axios",
-"updated": "2026-12-12T20:27:10.992235+00:00"
+"updated": "2026-12-12T23:27:11.296140+00:00"
 },
 "261211p26": {
 "first_seen": "2026-12-11T20:28:14.209493+00:00",
@@ -6350,7 +6083,7 @@
 ],
 "original": "https://www.scientificamerican.com/article/scientists-call-out-anthropic-openai-saying-preventing-ai-from-codebreaking-is-riskier-in-the-long-term/",
 "outlet": "Scientific American",
-"updated": "2026-12-12T20:27:10.992235+00:00"
+"updated": "2026-12-12T23:27:11.296140+00:00"
 },
 "261211p33": {
 "first_seen": "2026-12-11T23:27:52.454340+00:00",
@@ -6590,11 +6323,19 @@
 {
 "name": "Associated Press",
 "url": "https://www.fastcompany.com/91656859/enticing-targets-state-agencies-vulnerable-ai-powered-cyberattacks-lack-funding-web-security"
+},
+{
+"name": "Associated Press",
+"url": "https://apnews.com/article/cybersecurity-attacks-states-social-security-unemployment-90ae60c2ee614593815484c1bacf6930"
+},
+{
+"name": "RedState",
+"url": "https://redstate.com/wardclark/2026/12/12/one-contractor-multiple-states-cyberattack-forces-alaska-to-shut-down-payment-system-n2210420"
 }
 ],
 "original": "https://www.nytimes.com/2026/12/11/business/economy/maryland-unemployment-insurance-cyberattack.html?unlocked_article_code=1.XFE.f0pE.HMkkMHHJzV-A&smid=url-share",
 "outlet": "New York Times",
-"updated": "2026-12-12T20:27:10.992235+00:00"
+"updated": "2026-12-12T23:27:11.296140+00:00"
 },
 "261211p36": {
 "first_seen": "2026-12-11T23:27:52.454340+00:00",
@@ -6734,7 +6475,7 @@
 ],
 "original": "https://www.cybersecuritydive.com/news/trump-cybersecurity-memorandum-ai-networks-grants-incident-response/877160/",
 "outlet": "Cybersecurity Dive",
-"updated": "2026-12-12T20:27:10.992235+00:00"
+"updated": "2026-12-12T23:27:11.296140+00:00"
 },
 "261211p4": {
 "first_seen": "2026-12-11T11:28:11.749471+00:00",
@@ -6794,7 +6535,7 @@
 ],
 "original": "https://fortune.com/2026/12/11/openai-will-not-reveal-hardware-device-in-2026-as-planned-ceo-sam-altman-says-leaks-could-start-to-happen/",
 "outlet": "Fortune",
-"updated": "2026-12-12T20:27:10.992235+00:00"
+"updated": "2026-12-12T23:27:11.296140+00:00"
 },
 "261211p41": {
 "first_seen": "2026-12-12T02:28:00.168505+00:00",
@@ -6826,18 +6567,26 @@
 {
 "name": "2paragraph News",
 "url": "https://2paragraphs.com/2026/12/congressman-disputes-fbis-account-of-kash-patel-call-about-nvidia-100-not-true/"
+},
+{
+"name": "The Guardian",
+"url": "https://www.theguardian.com/technology/2026/dec/12/jensen-huang-affair-china-inquiry"
+},
+{
+"name": "Wall Street Journal",
+"url": "https://www.wsj.com/politics/national-security/lutnick-slams-bessent-to-senators-ahead-of-nvidia-hearing-next-week-6d0a52cc?st=71S93R"
 }
 ],
 "original": "https://www.cbsnews.com/news/commerce-officials-nvidia-jensen-huang-trump-china/",
 "outlet": "CBS News",
-"updated": "2026-12-12T20:27:10.992235+00:00"
+"updated": "2026-12-12T23:27:11.296140+00:00"
 },
 "261211p42": {
 "first_seen": "2026-12-12T05:28:06.678039+00:00",
 "more": [],
 "original": "https://www.bloomberg.com/news/articles/2026-12-12/iconiq-raises-5-66-billion-for-its-next-flagship-venture-fund?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzA0MTA3NCwiZXhwIjoxNzk3NjQ1ODc0LCJhcnRpY2xlSWQiOiJUUFdRM1RSS1YyVEswMCIsImJjb25uZWN0SWQiOiI4OUM4OTNDMDhGOTQ0NThDQkQwQTQyREY1RDFCOTY0QyJ9.zuxMseqyYRNuhr0INo9Z5QraYTh0LM-PU12EtnLmuwQ",
 "outlet": "Bloomberg",
-"updated": "2026-12-12T20:27:10.992235+00:00"
+"updated": "2026-12-12T23:27:11.296140+00:00"
 },
 "261211p5": {
 "first_seen": "2026-12-11T11:28:11.749471+00:00",
@@ -7224,7 +6973,7 @@
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-12/woolworths-shelves-thin-out-as-stores-feel-cyberattack-effects",
 "outlet": "Bloomberg",
-"updated": "2026-12-12T20:27:10.992235+00:00"
+"updated": "2026-12-12T23:27:11.296140+00:00"
 },
 "261212p10": {
 "first_seen": "2026-12-12T08:27:42.024036+00:00",
@@ -7280,14 +7029,14 @@
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-11/most-data-centers-planned-for-texas-don-t-yet-have-customers",
 "outlet": "Bloomberg",
-"updated": "2026-12-12T20:27:10.992235+00:00"
+"updated": "2026-12-12T23:27:11.296140+00:00"
 },
 "261212p11": {
 "first_seen": "2026-12-12T14:27:41.482702+00:00",
 "more": [],
 "original": "https://www.nature.com/articles/d41586-026-04061-4",
 "outlet": "Nature",
-"updated": "2026-12-12T20:27:10.992235+00:00"
+"updated": "2026-12-12T23:27:11.296140+00:00"
 },
 "261212p12": {
 "first_seen": "2026-12-12T17:28:22.298550+00:00",
@@ -7303,7 +7052,7 @@
 ],
 "original": "https://www.axios.com/pro/health-tech-deals/2026/12/09/kaon-debut-265m-brain-mapping",
 "outlet": "Axios",
-"updated": "2026-12-12T20:27:10.992235+00:00"
+"updated": "2026-12-12T23:27:11.296140+00:00"
 },
 "261212p13": {
 "first_seen": "2026-12-12T17:28:22.298550+00:00",
@@ -7351,7 +7100,7 @@
 ],
 "original": "https://www.ft.com/content/e989ebf2-345b-4849-97f2-9a3574c38ccc",
 "outlet": "Financial Times",
-"updated": "2026-12-12T20:27:10.992235+00:00"
+"updated": "2026-12-12T23:27:11.296140+00:00"
 },
 "261212p14": {
 "first_seen": "2026-12-12T17:28:22.298550+00:00",
@@ -7415,18 +7164,26 @@
 {
 "name": "Gizmodo",
 "url": "https://gizmodo.com/what-ai-may-have-to-do-with-the-airline-breaches-in-the-u-k-and-europe-2000852085"
+},
+{
+"name": "PinkNews",
+"url": "https://www.thepinknews.com/2026/12/12/ryanair-data-breach-2026/"
+},
+{
+"name": "The Standard",
+"url": "https://www.standard.co.uk/news/uk/ryanair-jet2-wizz-air-tony-blair-british-b1308764.html"
 }
 ],
 "original": "https://www.ft.com/content/bf4f5eb7-5827-43ec-bcb6-9d2088050674",
 "outlet": "Financial Times",
-"updated": "2026-12-12T20:27:10.992235+00:00"
+"updated": "2026-12-12T23:27:11.296140+00:00"
 },
 "261212p15": {
 "first_seen": "2026-12-12T17:28:22.298550+00:00",
 "more": [],
 "original": "https://www.nytimes.com/2026/12/08/technology/ai-farming.html?unlocked_article_code=1.XVE.yaI1.wJgh3bL3Ttuf&smid=url-share",
 "outlet": "New York Times",
-"updated": "2026-12-12T20:27:10.992235+00:00"
+"updated": "2026-12-12T23:27:11.296140+00:00"
 },
 "261212p16": {
 "first_seen": "2026-12-12T20:27:10.992235+00:00",
@@ -7446,7 +7203,7 @@
 ],
 "original": "https://www.axios.com/pro/health-tech-deals/2026/12/10/zoomlogi-series-a-28m",
 "outlet": "Axios",
-"updated": "2026-12-12T20:27:10.992235+00:00"
+"updated": "2026-12-12T23:27:11.296140+00:00"
 },
 "261212p17": {
 "first_seen": "2026-12-12T20:27:10.992235+00:00",
@@ -7458,7 +7215,42 @@
 ],
 "original": "https://www.reuters.com/legal/litigation/characterai-may-have-chat-data-over-100-million-young-users-watchdog-says-2026-12-11/",
 "outlet": "Reuters",
-"updated": "2026-12-12T20:27:10.992235+00:00"
+"updated": "2026-12-12T23:27:11.296140+00:00"
+},
+"261212p18": {
+"first_seen": "2026-12-12T23:27:11.296140+00:00",
+"more": [],
+"original": "https://www.bloomberg.com/news/features/2026-12-11/japan-s-elderly-are-turning-to-robot-companions-for-love-and-comfort?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5Njk5MzM5MywiZXhwIjoxNzk3NTk4MTkzLCJhcnRpY2xlSWQiOiJUUFVXNFRLSVVQU08wMCIsImJjb25uZWN0SWQiOiJEMzU0MUJFQjhBQUY0QkUwQkFBOUQzNkI3QjlCRjI4OCJ9.6wEfi0tVaWzEyNe8_8oH2U3NZB7S9efMvISKmth_D1s&utm_source=reddit&utm_medium=social&utm_content=business&utm_campaign=giftlink",
+"outlet": "Bloomberg",
+"updated": "2026-12-12T23:27:11.296140+00:00"
+},
+"261212p19": {
+"first_seen": "2026-12-12T23:27:11.296140+00:00",
+"more": [
+{
+"name": "Forbes",
+"url": "https://www.forbes.com/sites/danielwallach/2026/12/12/kalshis-peer-to-peer-model-is-no-safe-harbor-under-new-york-gambling-law/"
+},
+{
+"name": "Baller Alert",
+"url": "https://balleralert.com/gambling-addiction-warning-signs/"
+},
+{
+"name": "Cape Times",
+"url": "https://capetimes.co.za/news/2026-12-11-south-africas-gambling-turnover-reaches-r18-trillion-as-festive-season-warning-issued/"
+},
+{
+"name": "The Sun",
+"url": "https://www.thesun.co.uk/sport/23342198/best-betting-offers-this-week/"
+},
+{
+"name": "Bloomberg",
+"url": "https://www.bloomberg.com/opinion/articles/2026-12-11/jontay-porter-exposed-a-blind-spot-in-pro-sports-gambling-rules"
+}
+],
+"original": "https://www.nbcnews.com/news/us-news/sports-betting-online-gambling-new-jersey-addiction-rcna612631",
+"outlet": "NBC News",
+"updated": "2026-12-12T23:27:11.296140+00:00"
 },
 "261212p2": {
 "first_seen": "2026-12-12T08:27:42.024036+00:00",
@@ -7478,7 +7270,14 @@
 ],
 "original": "https://www.wsj.com/tech/softbank-sold-data-center-startup-over-possible-alice-huang-link-17683e1e?st=osGdHS&reflink=desktopwebshare_permalink",
 "outlet": "Wall Street Journal",
-"updated": "2026-12-12T20:27:10.992235+00:00"
+"updated": "2026-12-12T23:27:11.296140+00:00"
+},
+"261212p20": {
+"first_seen": "2026-12-12T23:27:11.296140+00:00",
+"more": [],
+"original": "https://www.derekthompson.org/p/the-regret-economy",
+"outlet": "Derek Thompson",
+"updated": "2026-12-12T23:27:11.296140+00:00"
 },
 "261212p3": {
 "first_seen": "2026-12-12T08:27:42.024036+00:00",
@@ -7494,14 +7293,19 @@
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-12/huawei-says-ascend-shipments-topped-1-million-beat-expectations",
 "outlet": "Bloomberg",
-"updated": "2026-12-12T20:27:10.992235+00:00"
+"updated": "2026-12-12T23:27:11.296140+00:00"
 },
 "261212p4": {
 "first_seen": "2026-12-12T08:27:42.024036+00:00",
-"more": [],
+"more": [
+{
+"name": "TechCrunch",
+"url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
+}
+],
 "original": "http://www.economist.com/business/2026/12/10/china-may-have-found-a-new-way-to-steal-american-ai",
 "outlet": "The Economist",
-"updated": "2026-12-12T20:27:10.992235+00:00"
+"updated": "2026-12-12T23:27:11.296140+00:00"
 },
 "261212p5": {
 "first_seen": "2026-12-12T08:27:42.024036+00:00",
@@ -7509,11 +7313,15 @@
 {
 "name": "Persuasion",
 "url": "https://www.persuasion.community/p/america-could-still-lose-a-race-its"
+},
+{
+"name": "Unite.AI",
+"url": "https://www.unite.ai/google-reportedly-pauses-work-with-ai-training-data-provider-mercor/"
 }
 ],
 "original": "http://www.forbes.com/sites/rashishrivastava/2026/12/11/google-pauses-work-with-ai-data-labeler-mercor/",
 "outlet": "Forbes",
-"updated": "2026-12-12T20:27:10.992235+00:00"
+"updated": "2026-12-12T23:27:11.296140+00:00"
 },
 "261212p6": {
 "first_seen": "2026-12-12T08:27:42.024036+00:00",
@@ -7525,7 +7333,7 @@
 ],
 "original": "https://www.scmp.com/tech/big-tech/article/3377558/huawei-chip-unit-hisilicon-doubles-smartphone-market-share-defying-dip",
 "outlet": "South China Morning Post",
-"updated": "2026-12-12T20:27:10.992235+00:00"
+"updated": "2026-12-12T23:27:11.296140+00:00"
 },
 "261212p7": {
 "first_seen": "2026-12-12T08:27:42.024036+00:00",
@@ -7537,7 +7345,7 @@
 ],
 "original": "https://www.taiwannews.com.tw/news/6485533",
 "outlet": "Taiwan News",
-"updated": "2026-12-12T20:27:10.992235+00:00"
+"updated": "2026-12-12T23:27:11.296140+00:00"
 },
 "261212p8": {
 "first_seen": "2026-12-12T08:27:42.024036+00:00",
@@ -7569,7 +7377,7 @@
 ],
 "original": "https://www.calcalistech.com/ctechnews/article/rjul11eegxx",
 "outlet": "CTech",
-"updated": "2026-12-12T20:27:10.992235+00:00"
+"updated": "2026-12-12T23:27:11.296140+00:00"
 },
 "261212p9": {
 "first_seen": "2026-12-12T08:27:42.024036+00:00",
@@ -7589,6 +7397,6 @@
 ],
 "original": "https://www.hpcwire.com/bigdatawire/2026/12/10/zeta-closes-525m-tealium-deal-as-independent-cdps-keep-disappearing/",
 "outlet": "HPCwire",
-"updated": "2026-12-12T20:27:10.992235+00:00"
+"updated": "2026-12-12T23:27:11.296140+00:00"
 }
 }
