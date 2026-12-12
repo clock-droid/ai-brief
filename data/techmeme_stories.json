@@ -6208,11 +6208,15 @@
 {
 "name": "Reuters",
 "url": "https://www.reuters.com/legal/legalindustry/anthropic-ceo-amodei-says-tech-leaders-misunderstand-ai-risks-2026-12-11/"
+},
+{
+"name": "Joshua Saxe",
+"url": "https://joshuasaxe181906.substack.com/p/if-misalignment-is-ai-safetys-main"
 }
 ],
 "original": "https://www.anthropic.com/news/risk-report-updates",
 "outlet": "Anthropic",
-"updated": "2026-12-12T11:27:48.337976+00:00"
+"updated": "2026-12-12T14:27:41.482702+00:00"
 },
 "261211p13": {
 "first_seen": "2026-12-11T17:28:06.903061+00:00",
@@ -6228,11 +6232,15 @@
 {
 "name": "QUE.com",
 "url": "https://que.com/tensorflow-enters-maintenance-mode-google-ends-new-features-and-points-builders-to-keras-3-jax-and-pytorch-on-tpus/"
+},
+{
+"name": "PyTorch",
+"url": "https://pytorch.org/blog/save-the-dates-for-pytorch-conferences-in-2027/"
 }
 ],
 "original": "https://www.theregister.com/ai-and-ml/2026/12/10/pour-one-out-for-tensorflow-as-google-stops-working-on-its-groundbreaking-ml-library/5315937",
 "outlet": "The Register",
-"updated": "2026-12-12T11:27:48.337976+00:00"
+"updated": "2026-12-12T14:27:41.482702+00:00"
 },
 "261211p14": {
 "first_seen": "2026-12-11T17:28:06.903061+00:00",
@@ -6252,11 +6260,15 @@
 {
 "name": "RuntimeWire",
 "url": "https://runtimewire.com/article/hashicorp-says-breach-hit-some-hcp-terraform-customers-as-service-stays-down"
+},
+{
+"name": "The Hacker News",
+"url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html"
 }
 ],
 "original": "https://www.helpnetsecurity.com/2026/12/10/hashicorp-hcp-terraform-breach-service-suspended/",
 "outlet": "Help Net Security",
-"updated": "2026-12-12T11:27:48.337976+00:00"
+"updated": "2026-12-12T14:27:41.482702+00:00"
 },
 "261211p15": {
 "first_seen": "2026-12-11T17:28:06.903061+00:00",
@@ -6276,7 +6288,7 @@
 ],
 "original": "https://www.businessinsider.com/ai-shopping-app-perfect-sparks-online-hate-tech-investors-defend-2026-12",
 "outlet": "Business Insider",
-"updated": "2026-12-12T11:27:48.337976+00:00"
+"updated": "2026-12-12T14:27:41.482702+00:00"
 },
 "261211p16": {
 "first_seen": "2026-12-11T20:28:14.209493+00:00",
@@ -6523,11 +6535,19 @@
 {
 "name": "Forbes Australia",
 "url": "https://www.forbes.com.au/news/investing/netflix-outbids-fox-us-world-cup-rights-2030-2034/"
+},
+{
+"name": "Joe.My.God.",
+"url": "https://www.joemygod.com/2026/12/netflix-buys-rights-to-air-next-two-mens-world-cups/"
+},
+{
+"name": "Waking The Red",
+"url": "https://wakingthered.com/2026/12/12/27861/would-the-world-cup-on-netflix-be-bad-for-soccer-in-canada/"
 }
 ],
 "original": "https://nypost.com/2026/12/11/business/netflix-wins-rights-to-fifa-world-cup-as-rival-says-deal-puts-us-soccer-momentum-in-jeopardy/",
 "outlet": "New York Post",
-"updated": "2026-12-12T11:27:48.337976+00:00"
+"updated": "2026-12-12T14:27:41.482702+00:00"
 },
 "261211p18": {
 "first_seen": "2026-12-11T20:28:14.209493+00:00",
@@ -6567,7 +6587,7 @@
 ],
 "original": "https://www.axios.com/2026/12/11/ai-soft-nationalization-security-clearance",
 "outlet": "Axios",
-"updated": "2026-12-12T11:27:48.337976+00:00"
+"updated": "2026-12-12T14:27:41.482702+00:00"
 },
 "261211p19": {
 "first_seen": "2026-12-11T20:28:14.209493+00:00",
@@ -6607,7 +6627,7 @@
 ],
 "original": "https://www.politico.com/news/2026/12/11/newsom-new-ai-safety-measures-01206254",
 "outlet": "Politico",
-"updated": "2026-12-12T11:27:48.337976+00:00"
+"updated": "2026-12-12T14:27:41.482702+00:00"
 },
 "261211p2": {
 "first_seen": "2026-12-11T11:28:11.749471+00:00",
@@ -6690,7 +6710,7 @@
 ],
 "original": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
 "outlet": "The Verge",
-"updated": "2026-12-12T11:27:48.337976+00:00"
+"updated": "2026-12-12T14:27:41.482702+00:00"
 },
 "261211p22": {
 "first_seen": "2026-12-11T20:28:14.209493+00:00",
@@ -6726,11 +6746,15 @@
 {
 "name": "Reuters",
 "url": "https://www.reuters.com/business/openai-unveils-gpt-63-astra-it-seeks-keep-pace-with-anthropic-2026-12-11/"
+},
+{
+"name": "Forbes Middle East",
+"url": "https://www.forbesmiddleeast.com/innovation/artificial-intelligence-machine-learning/openai-launches-gpt-63-astra-with-autonomous-mode-that-can-run-for-more-than-a-day"
 }
 ],
 "original": "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/",
 "outlet": "9to5Mac",
-"updated": "2026-12-12T11:27:48.337976+00:00"
+"updated": "2026-12-12T14:27:41.482702+00:00"
 },
 "261211p23": {
 "first_seen": "2026-12-11T20:28:14.209493+00:00",
@@ -6742,7 +6766,7 @@
 ],
 "original": "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode",
 "outlet": "VentureBeat",
-"updated": "2026-12-12T11:27:48.337976+00:00"
+"updated": "2026-12-12T14:27:41.482702+00:00"
 },
 "261211p24": {
 "first_seen": "2026-12-11T20:28:14.209493+00:00",
@@ -6762,7 +6786,7 @@
 ],
 "original": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
 "outlet": "Anthropic",
-"updated": "2026-12-12T11:27:48.337976+00:00"
+"updated": "2026-12-12T14:27:41.482702+00:00"
 },
 "261211p25": {
 "first_seen": "2026-12-11T20:28:14.209493+00:00",
@@ -6854,11 +6878,23 @@
 {
 "name": "Billionaires.Africa",
 "url": "https://www.billionaires.africa/2026/12/12/anthropic-billionaire-tom-brown-gives-20-million-children-2-4-billion-in-shares/"
+},
+{
+"name": "Moneycontrol",
+"url": "https://www.moneycontrol.com/technology/anthropic-co-founder-tom-brown-pledges-company-shares-for-nearly-20-million-children-under-trump-accounts-article-14102379.html"
+},
+{
+"name": "The American Bazaar",
+"url": "https://americanbazaaronline.com/2026/12/12/anthropic-tom-brown-2-billion-shares-children-494456/"
+},
+{
+"name": "People",
+"url": "https://finance.yahoo.com/technology/ai/articles/anthropic-co-founder-wife-pledge-012050051.html"
 }
 ],
 "original": "https://www.axios.com/2026/12/11/anthropic-shares-trump-announts",
 "outlet": "Axios",
-"updated": "2026-12-12T11:27:48.337976+00:00"
+"updated": "2026-12-12T14:27:41.482702+00:00"
 },
 "261211p26": {
 "first_seen": "2026-12-11T20:28:14.209493+00:00",
@@ -6898,7 +6934,7 @@
 ],
 "original": "https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/",
 "outlet": "SecurityWeek",
-"updated": "2026-12-12T11:27:48.337976+00:00"
+"updated": "2026-12-12T14:27:41.482702+00:00"
 },
 "261211p27": {
 "first_seen": "2026-12-11T20:28:14.209493+00:00",
@@ -6922,7 +6958,7 @@
 ],
 "original": "https://www.politico.com/news/2026/12/10/nsa-congress-briefings-ai-encryption-billions-01206043",
 "outlet": "Politico",
-"updated": "2026-12-12T11:27:48.337976+00:00"
+"updated": "2026-12-12T14:27:41.482702+00:00"
 },
 "261211p28": {
 "first_seen": "2026-12-11T23:27:52.454340+00:00",
@@ -6934,7 +6970,7 @@
 ],
 "original": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
 "outlet": "Artificial Analysis",
-"updated": "2026-12-12T11:27:48.337976+00:00"
+"updated": "2026-12-12T14:27:41.482702+00:00"
 },
 "261211p29": {
 "first_seen": "2026-12-11T23:27:52.454340+00:00",
@@ -7042,11 +7078,23 @@
 {
 "name": "QUE.com",
 "url": "https://que.com/openais-gpt-6-3-astra-can-work-for-more-than-a-day-and-turn-known-chrome-flaws-into-exploits-90-of-the-time/"
+},
+{
+"name": "Tao of Mac",
+"url": "https://taoofmac.com/space/notes/2026/12/12/1141#writing-and-well-being"
+},
+{
+"name": "Implicator.ai",
+"url": "https://www.implicator.ai/openai-gpt-6-3-astra-claude-cost-per-task/"
+},
+{
+"name": "Generative History",
+"url": "https://generativehistory.substack.com/p/ai-can-operate-microfilm-scanners"
 }
 ],
 "original": "https://openai.com/index/introducing-gpt-6-3-astra/",
 "outlet": "OpenAI",
-"updated": "2026-12-12T11:27:48.337976+00:00"
+"updated": "2026-12-12T14:27:41.482702+00:00"
 },
 "261211p3": {
 "first_seen": "2026-12-11T11:28:11.749471+00:00",
@@ -7078,7 +7126,7 @@
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-11/us-to-impose-export-curbs-on-technology-for-quantum-computing",
 "outlet": "Bloomberg",
-"updated": "2026-12-12T11:27:48.337976+00:00"
+"updated": "2026-12-12T14:27:41.482702+00:00"
 },
 "261211p31": {
 "first_seen": "2026-12-11T23:27:52.454340+00:00",
@@ -7094,7 +7142,7 @@
 ],
 "original": "https://www.reuters.com/legal/litigation/potential-boon-ai-firms-funding-bill-would-give-trump-control-over-us-copyright-2026-12-11/",
 "outlet": "Reuters",
-"updated": "2026-12-12T11:27:48.337976+00:00"
+"updated": "2026-12-12T14:27:41.482702+00:00"
 },
 "261211p32": {
 "first_seen": "2026-12-11T23:27:52.454340+00:00",
@@ -7126,7 +7174,7 @@
 ],
 "original": "https://www.scientificamerican.com/article/scientists-call-out-anthropic-openai-saying-preventing-ai-from-codebreaking-is-riskier-in-the-long-term/",
 "outlet": "Scientific American",
-"updated": "2026-12-12T11:27:48.337976+00:00"
+"updated": "2026-12-12T14:27:41.482702+00:00"
 },
 "261211p33": {
 "first_seen": "2026-12-11T23:27:52.454340+00:00",
@@ -7138,11 +7186,15 @@
 {
 "name": "Tech in Asia",
 "url": "https://www.techinasia.com/news/openai-eyes-ipo-early-2027-expand-funding-options"
+},
+{
+"name": "The Motley Fool",
+"url": "https://www.fool.com/investing/2026/12/12/openai-could-be-the-biggest-ipo-of-2027-here-s-what-the-anthropic-and-spacex-ipos-taught-me/"
 }
 ],
 "original": "https://www.businessinsider.com/openai-to-aim-for-a-first-half-of-2027-2026-12",
 "outlet": "Business Insider",
-"updated": "2026-12-12T11:27:48.337976+00:00"
+"updated": "2026-12-12T14:27:41.482702+00:00"
 },
 "261211p34": {
 "first_seen": "2026-12-11T23:27:52.454340+00:00",
@@ -7182,11 +7234,23 @@
 {
 "name": "Today's Edition Newsletter",
 "url": "https://roberthubbell.substack.com/p/trump-maintains-silence-after-attack"
+},
+{
+"name": "The Guardian",
+"url": "https://www.theguardian.com/technology/2026/dec/12/jensen-huang-affair-china-inquiry"
+},
+{
+"name": "The Independent",
+"url": "https://www.the-independent.com/news/world/americas/us-politics/howard-lutnick-nvidia-hearing-scott-bessent-b3101443.html"
+},
+{
+"name": "Joe.My.God.",
+"url": "https://www.joemygod.com/2026/12/lutnick-to-senators-blame-bessent-for-chips-scandal/"
 }
 ],
 "original": "https://www.wsj.com/politics/national-security/lutnick-slams-bessent-to-senators-ahead-of-nvidia-hearing-next-week-6d0a52cc?st=71S93R",
 "outlet": "Wall Street Journal",
-"updated": "2026-12-12T11:27:48.337976+00:00"
+"updated": "2026-12-12T14:27:41.482702+00:00"
 },
 "261211p35": {
 "first_seen": "2026-12-11T23:27:52.454340+00:00",
@@ -7290,7 +7354,7 @@
 ],
 "original": "https://www.nytimes.com/2026/12/11/business/economy/maryland-unemployment-insurance-cyberattack.html?unlocked_article_code=1.XFE.f0pE.HMkkMHHJzV-A&smid=url-share",
 "outlet": "New York Times",
-"updated": "2026-12-12T11:27:48.337976+00:00"
+"updated": "2026-12-12T14:27:41.482702+00:00"
 },
 "261211p36": {
 "first_seen": "2026-12-11T23:27:52.454340+00:00",
@@ -7302,7 +7366,7 @@
 ],
 "original": "https://www.politico.com/news/2026/12/11/white-house-weighs-ai-safety-01207240",
 "outlet": "Politico",
-"updated": "2026-12-12T11:27:48.337976+00:00"
+"updated": "2026-12-12T14:27:41.482702+00:00"
 },
 "261211p37": {
 "first_seen": "2026-12-12T02:28:00.168505+00:00",
@@ -7334,7 +7398,7 @@
 ],
 "original": "https://fedscoop.com/cisa-cyber-testing-fail-inspector-general-report/",
 "outlet": "FedScoop",
-"updated": "2026-12-12T11:27:48.337976+00:00"
+"updated": "2026-12-12T14:27:41.482702+00:00"
 },
 "261211p38": {
 "first_seen": "2026-12-12T02:28:00.168505+00:00",
@@ -7358,11 +7422,19 @@
 {
 "name": "The Motley Fool",
 "url": "https://www.fool.com/investing/2026/12/11/openai-s-annualized-revenue-just-went-flat-here-s-what-it-means-for-anthropic-s-usd1-5-trillion-valuation/"
+},
+{
+"name": "24/7 Wall St.",
+"url": "https://finance.yahoo.com/technology/ai/articles/openai-big-customers-pulling-back-124319724.html"
+},
+{
+"name": "The Decoder",
+"url": "https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/"
 }
 ],
 "original": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98?st=fxR5WM&reflink=desktopwebshare_permalink",
 "outlet": "Wall Street Journal",
-"updated": "2026-12-12T11:27:48.337976+00:00"
+"updated": "2026-12-12T14:27:41.482702+00:00"
 },
 "261211p39": {
 "first_seen": "2026-12-12T02:28:00.168505+00:00",
@@ -7414,7 +7486,7 @@
 ],
 "original": "https://www.cybersecuritydive.com/news/trump-cybersecurity-memorandum-ai-networks-grants-incident-response/877160/",
 "outlet": "Cybersecurity Dive",
-"updated": "2026-12-12T11:27:48.337976+00:00"
+"updated": "2026-12-12T14:27:41.482702+00:00"
 },
 "261211p4": {
 "first_seen": "2026-12-11T11:28:11.749471+00:00",
@@ -7474,7 +7546,7 @@
 ],
 "original": "https://fortune.com/2026/12/11/openai-will-not-reveal-hardware-device-in-2026-as-planned-ceo-sam-altman-says-leaks-could-start-to-happen/",
 "outlet": "Fortune",
-"updated": "2026-12-12T11:27:48.337976+00:00"
+"updated": "2026-12-12T14:27:41.482702+00:00"
 },
 "261211p41": {
 "first_seen": "2026-12-12T02:28:00.168505+00:00",
@@ -7494,14 +7566,14 @@
 ],
 "original": "https://www.cbsnews.com/news/commerce-officials-nvidia-jensen-huang-trump-china/",
 "outlet": "CBS News",
-"updated": "2026-12-12T11:27:48.337976+00:00"
+"updated": "2026-12-12T14:27:41.482702+00:00"
 },
 "261211p42": {
 "first_seen": "2026-12-12T05:28:06.678039+00:00",
 "more": [],
 "original": "https://www.bloomberg.com/news/articles/2026-12-12/iconiq-raises-5-66-billion-for-its-next-flagship-venture-fund?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzA0MTA3NCwiZXhwIjoxNzk3NjQ1ODc0LCJhcnRpY2xlSWQiOiJUUFdRM1RSS1YyVEswMCIsImJjb25uZWN0SWQiOiI4OUM4OTNDMDhGOTQ0NThDQkQwQTQyREY1RDFCOTY0QyJ9.zuxMseqyYRNuhr0INo9Z5QraYTh0LM-PU12EtnLmuwQ",
 "outlet": "Bloomberg",
-"updated": "2026-12-12T11:27:48.337976+00:00"
+"updated": "2026-12-12T14:27:41.482702+00:00"
 },
 "261211p5": {
 "first_seen": "2026-12-11T11:28:11.749471+00:00",
@@ -7880,11 +7952,15 @@
 {
 "name": "Australian Financial Review",
 "url": "https://www.afr.com/companies/retail/woolworths-temporary-supply-gaps-hide-real-damage-caused-by-hack-20261211-p61lqp"
+},
+{
+"name": "Implicator.ai",
+"url": "https://www.implicator.ai/australias-largest-grocer-woolworths-faces-store-supply/"
 }
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-12/woolworths-shelves-thin-out-as-stores-feel-cyberattack-effects",
 "outlet": "Bloomberg",
-"updated": "2026-12-12T11:27:48.337976+00:00"
+"updated": "2026-12-12T14:27:41.482702+00:00"
 },
 "261212p10": {
 "first_seen": "2026-12-12T08:27:42.024036+00:00",
@@ -7912,7 +7988,14 @@
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-11/most-data-centers-planned-for-texas-don-t-yet-have-customers",
 "outlet": "Bloomberg",
-"updated": "2026-12-12T11:27:48.337976+00:00"
+"updated": "2026-12-12T14:27:41.482702+00:00"
+},
+"261212p11": {
+"first_seen": "2026-12-12T14:27:41.482702+00:00",
+"more": [],
+"original": "https://www.nature.com/articles/d41586-026-04061-4",
+"outlet": "Nature",
+"updated": "2026-12-12T14:27:41.482702+00:00"
 },
 "261212p2": {
 "first_seen": "2026-12-12T08:27:42.024036+00:00",
@@ -7924,11 +8007,15 @@
 {
 "name": "Ed Zitron's Where's Your Ed At",
 "url": "https://www.wheresyoured.at/premium-did-softbank-work-with-alice-huang/"
+},
+{
+"name": "Hindustan Times",
+"url": "https://www.hindustantimes.com/world-news/us-news/softbank-sells-data-centre-firm-skyvault-amid-concerns-over-links-to-alice-huang-report-101797076649237.html"
 }
 ],
 "original": "https://www.wsj.com/tech/softbank-sold-data-center-startup-over-possible-alice-huang-link-17683e1e?st=osGdHS&reflink=desktopwebshare_permalink",
 "outlet": "Wall Street Journal",
-"updated": "2026-12-12T11:27:48.337976+00:00"
+"updated": "2026-12-12T14:27:41.482702+00:00"
 },
 "261212p3": {
 "first_seen": "2026-12-12T08:27:42.024036+00:00",
@@ -7940,28 +8027,28 @@
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-12/huawei-says-ascend-shipments-topped-1-million-beat-expectations",
 "outlet": "Bloomberg",
-"updated": "2026-12-12T11:27:48.337976+00:00"
+"updated": "2026-12-12T14:27:41.482702+00:00"
 },
 "261212p4": {
 "first_seen": "2026-12-12T08:27:42.024036+00:00",
 "more": [],
 "original": "http://www.economist.com/business/2026/12/10/china-may-have-found-a-new-way-to-steal-american-ai",
 "outlet": "The Economist",
-"updated": "2026-12-12T11:27:48.337976+00:00"
+"updated": "2026-12-12T14:27:41.482702+00:00"
 },
 "261212p5": {
 "first_seen": "2026-12-12T08:27:42.024036+00:00",
 "more": [],
 "original": "http://www.forbes.com/sites/rashishrivastava/2026/12/11/google-pauses-work-with-ai-data-labeler-mercor/",
 "outlet": "Forbes",
-"updated": "2026-12-12T11:27:48.337976+00:00"
+"updated": "2026-12-12T14:27:41.482702+00:00"
 },
 "261212p6": {
 "first_seen": "2026-12-12T08:27:42.024036+00:00",
 "more": [],
 "original": "https://www.scmp.com/tech/big-tech/article/3377558/huawei-chip-unit-hisilicon-doubles-smartphone-market-share-defying-dip",
 "outlet": "South China Morning Post",
-"updated": "2026-12-12T11:27:48.337976+00:00"
+"updated": "2026-12-12T14:27:41.482702+00:00"
 },
 "261212p7": {
 "first_seen": "2026-12-12T08:27:42.024036+00:00",
@@ -7973,7 +8060,7 @@
 ],
 "original": "https://www.taiwannews.com.tw/news/6485533",
 "outlet": "Taiwan News",
-"updated": "2026-12-12T11:27:48.337976+00:00"
+"updated": "2026-12-12T14:27:41.482702+00:00"
 },
 "261212p8": {
 "first_seen": "2026-12-12T08:27:42.024036+00:00",
@@ -8005,7 +8092,7 @@
 ],
 "original": "https://www.calcalistech.com/ctechnews/article/rjul11eegxx",
 "outlet": "CTech",
-"updated": "2026-12-12T11:27:48.337976+00:00"
+"updated": "2026-12-12T14:27:41.482702+00:00"
 },
 "261212p9": {
 "first_seen": "2026-12-12T08:27:42.024036+00:00",
@@ -8025,6 +8112,6 @@
 ],
 "original": "https://www.hpcwire.com/bigdatawire/2026/12/10/zeta-closes-525m-tealium-deal-as-independent-cdps-keep-disappearing/",
 "outlet": "HPCwire",
-"updated": "2026-12-12T11:27:48.337976+00:00"
+"updated": "2026-12-12T14:27:41.482702+00:00"
 }
 }
