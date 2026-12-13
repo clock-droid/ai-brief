@@ -3971,7 +3971,7 @@
 ],
 "original": "https://www.cybersecuritydive.com/news/trump-cybersecurity-memorandum-ai-networks-grants-incident-response/877160/",
 "outlet": "Cybersecurity Dive",
-"updated": "2026-12-13T11:27:48.498177+00:00"
+"updated": "2026-12-13T14:27:42.958685+00:00"
 },
 "261211p4": {
 "first_seen": "2026-12-11T11:28:11.749471+00:00",
@@ -4537,7 +4537,7 @@
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-11/most-data-centers-planned-for-texas-don-t-yet-have-customers",
 "outlet": "Bloomberg",
-"updated": "2026-12-13T11:27:48.498177+00:00"
+"updated": "2026-12-13T14:27:42.958685+00:00"
 },
 "261212p11": {
 "first_seen": "2026-12-12T14:27:41.482702+00:00",
@@ -4707,7 +4707,7 @@
 "more": [],
 "original": "https://www.nytimes.com/2026/12/08/technology/ai-farming.html?unlocked_article_code=1.XVE.yaI1.wJgh3bL3Ttuf&smid=url-share",
 "outlet": "New York Times",
-"updated": "2026-12-13T11:27:48.498177+00:00"
+"updated": "2026-12-13T14:27:42.958685+00:00"
 },
 "261212p16": {
 "first_seen": "2026-12-12T20:27:10.992235+00:00",
@@ -4727,7 +4727,7 @@
 ],
 "original": "https://www.axios.com/pro/health-tech-deals/2026/12/10/zoomlogi-series-a-28m",
 "outlet": "Axios",
-"updated": "2026-12-13T11:27:48.498177+00:00"
+"updated": "2026-12-13T14:27:42.958685+00:00"
 },
 "261212p17": {
 "first_seen": "2026-12-12T20:27:10.992235+00:00",
@@ -4739,7 +4739,7 @@
 ],
 "original": "https://www.reuters.com/legal/litigation/characterai-may-have-chat-data-over-100-million-young-users-watchdog-says-2026-12-11/",
 "outlet": "Reuters",
-"updated": "2026-12-13T11:27:48.498177+00:00"
+"updated": "2026-12-13T14:27:42.958685+00:00"
 },
 "261212p18": {
 "first_seen": "2026-12-12T23:27:11.296140+00:00",
@@ -4751,7 +4751,7 @@
 ],
 "original": "https://www.bloomberg.com/news/features/2026-12-11/japan-s-elderly-are-turning-to-robot-companions-for-love-and-comfort?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5Njk5MzM5MywiZXhwIjoxNzk3NTk4MTkzLCJhcnRpY2xlSWQiOiJUUFVXNFRLSVVQU08wMCIsImJjb25uZWN0SWQiOiJEMzU0MUJFQjhBQUY0QkUwQkFBOUQzNkI3QjlCRjI4OCJ9.6wEfi0tVaWzEyNe8_8oH2U3NZB7S9efMvISKmth_D1s&utm_source=reddit&utm_medium=social&utm_content=business&utm_campaign=giftlink",
 "outlet": "Bloomberg",
-"updated": "2026-12-13T11:27:48.498177+00:00"
+"updated": "2026-12-13T14:27:42.958685+00:00"
 },
 "261212p19": {
 "first_seen": "2026-12-12T23:27:11.296140+00:00",
@@ -4775,11 +4775,15 @@
 {
 "name": "Bloomberg",
 "url": "https://www.bloomberg.com/opinion/articles/2026-12-11/jontay-porter-exposed-a-blind-spot-in-pro-sports-gambling-rules"
+},
+{
+"name": "Fox News",
+"url": "https://www.foxnews.com/politics/legendary-american-city-bets-future-moving-beyond-vice-made-it-famous"
 }
 ],
 "original": "https://www.nbcnews.com/news/us-news/sports-betting-online-gambling-new-jersey-addiction-rcna612631",
 "outlet": "NBC News",
-"updated": "2026-12-13T11:27:48.498177+00:00"
+"updated": "2026-12-13T14:27:42.958685+00:00"
 },
 "261212p2": {
 "first_seen": "2026-12-12T08:27:42.024036+00:00",
@@ -4806,7 +4810,7 @@
 "more": [],
 "original": "https://www.derekthompson.org/p/the-regret-economy",
 "outlet": "Derek Thompson",
-"updated": "2026-12-13T11:27:48.498177+00:00"
+"updated": "2026-12-13T14:27:42.958685+00:00"
 },
 "261212p21": {
 "first_seen": "2026-12-13T05:28:03.130237+00:00",
@@ -4838,21 +4842,21 @@
 ],
 "original": "https://institute.anthropic.com/your-thoughts-on-ai/",
 "outlet": "Anthropic",
-"updated": "2026-12-13T11:27:48.498177+00:00"
+"updated": "2026-12-13T14:27:42.958685+00:00"
 },
 "261212p22": {
 "first_seen": "2026-12-13T05:28:03.130237+00:00",
 "more": [],
 "original": "https://www.bloomberg.com/news/features/2026-12-11/peru-fintechs-digital-wallet-yape-is-about-to-get-more-competition",
 "outlet": "Bloomberg",
-"updated": "2026-12-13T11:27:48.498177+00:00"
+"updated": "2026-12-13T14:27:42.958685+00:00"
 },
 "261212p23": {
 "first_seen": "2026-12-13T05:28:03.130237+00:00",
 "more": [],
 "original": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
 "outlet": "Tom's Hardware",
-"updated": "2026-12-13T11:27:48.498177+00:00"
+"updated": "2026-12-13T14:27:42.958685+00:00"
 },
 "261212p3": {
 "first_seen": "2026-12-12T08:27:42.024036+00:00",
@@ -5064,18 +5068,22 @@
 {
 "name": "Tech in Asia",
 "url": "https://www.techinasia.com/news/india-tightens-simlinking-rules-messaging-apps-2027"
+},
+{
+"name": "Implicator.ai",
+"url": "https://www.implicator.ai/india-says-messaging-apps-like-whatsapp-must-link-new/"
 }
 ],
 "original": "https://www.reuters.com/business/media-telecom/india-tightens-sim-binding-rules-messaging-apps-like-whatsapp-days-after-2026-12-12/",
 "outlet": "Reuters",
-"updated": "2026-12-13T11:27:48.498177+00:00"
+"updated": "2026-12-13T14:27:42.958685+00:00"
 },
 "261213p10": {
 "first_seen": "2026-12-13T08:27:55.466164+00:00",
 "more": [],
 "original": "https://knowablemagazine.org/content/article/technology/2026/the-rise-of-autonomous-labs-in-materials-science",
 "outlet": "Knowable Magazine",
-"updated": "2026-12-13T11:27:48.498177+00:00"
+"updated": "2026-12-13T14:27:42.958685+00:00"
 },
 "261213p11": {
 "first_seen": "2026-12-13T11:27:48.498177+00:00",
@@ -5087,21 +5095,48 @@
 ],
 "original": "https://www.ft.com/content/0a31936f-c3c5-4fac-a9b6-06970fa717f7",
 "outlet": "Financial Times",
-"updated": "2026-12-13T11:27:48.498177+00:00"
+"updated": "2026-12-13T14:27:42.958685+00:00"
+},
+"261213p12": {
+"first_seen": "2026-12-13T14:27:42.958685+00:00",
+"more": [
+{
+"name": "Quanta Magazine",
+"url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/"
+},
+{
+"name": "Harvard Math",
+"url": "https://www.math.harvard.edu/demystifying-math-55/"
+},
+{
+"name": "Wikipedia",
+"url": "https://en.wikipedia.org/wiki/Math_55"
+}
+],
+"original": "https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa?st=Ty6jQA&reflink=desktopwebshare_permalink",
+"outlet": "Wall Street Journal",
+"updated": "2026-12-13T14:27:42.958685+00:00"
+},
+"261213p13": {
+"first_seen": "2026-12-13T14:27:42.958685+00:00",
+"more": [],
+"original": "https://www.ft.com/content/f94c9738-82b4-4f29-80db-116f5a722e06",
+"outlet": "Financial Times",
+"updated": "2026-12-13T14:27:42.958685+00:00"
 },
 "261213p2": {
 "first_seen": "2026-12-13T08:27:55.466164+00:00",
 "more": [],
 "original": "https://www.ft.com/content/524aa3d7-77c6-4ad4-b5ca-db953a6f5328",
 "outlet": "Financial Times",
-"updated": "2026-12-13T11:27:48.498177+00:00"
+"updated": "2026-12-13T14:27:42.958685+00:00"
 },
 "261213p3": {
 "first_seen": "2026-12-13T08:27:55.466164+00:00",
 "more": [],
 "original": "https://www.wsj.com/world/china/behind-xis-purge-of-shanghai-boss-clashes-over-ai-policy-91450d8a?st=d3ck8v&reflink=desktopwebshare_permalink",
 "outlet": "Wall Street Journal",
-"updated": "2026-12-13T11:27:48.498177+00:00"
+"updated": "2026-12-13T14:27:42.958685+00:00"
 },
 "261213p4": {
 "first_seen": "2026-12-13T08:27:55.466164+00:00",
@@ -5129,7 +5164,7 @@
 ],
 "original": "https://betakit.com/quantum-unicorn-nord-quantique-closes-series-a-round-at-64-million-usd/",
 "outlet": "BetaKit",
-"updated": "2026-12-13T11:27:48.498177+00:00"
+"updated": "2026-12-13T14:27:42.958685+00:00"
 },
 "261213p5": {
 "first_seen": "2026-12-13T08:27:55.466164+00:00",
@@ -5141,7 +5176,7 @@
 ],
 "original": "https://www.wsj.com/finance/currencies/ai-fears-push-bitcoins-rebels-into-an-unlikely-alliance-with-wall-street-ab217947?st=JMuUvw&reflink=desktopwebshare_permalink",
 "outlet": "Wall Street Journal",
-"updated": "2026-12-13T11:27:48.498177+00:00"
+"updated": "2026-12-13T14:27:42.958685+00:00"
 },
 "261213p6": {
 "first_seen": "2026-12-13T08:27:55.466164+00:00",
@@ -5161,7 +5196,7 @@
 ],
 "original": "https://ventureburn.com/sonera-raises-126m-growth-investment-silversmith/",
 "outlet": "Ventureburn",
-"updated": "2026-12-13T11:27:48.498177+00:00"
+"updated": "2026-12-13T14:27:42.958685+00:00"
 },
 "261213p7": {
 "first_seen": "2026-12-13T08:27:55.466164+00:00",
@@ -5197,7 +5232,7 @@
 ],
 "original": "https://techfundingnews.com/rematiq-raises-23m-series-a-led-by-acton-and-karma-to-automate-life-sciences-compliance-with-ai/",
 "outlet": "Tech Funding News",
-"updated": "2026-12-13T11:27:48.498177+00:00"
+"updated": "2026-12-13T14:27:42.958685+00:00"
 },
 "261213p8": {
 "first_seen": "2026-12-13T08:27:55.466164+00:00",
@@ -5217,7 +5252,7 @@
 ],
 "original": "https://fintech.global/2026/12/10/setpoint-lands-330m-to-take-abf-verification-to-europe/",
 "outlet": "FinTech Global",
-"updated": "2026-12-13T11:27:48.498177+00:00"
+"updated": "2026-12-13T14:27:42.958685+00:00"
 },
 "261213p9": {
 "first_seen": "2026-12-13T08:27:55.466164+00:00",
@@ -5233,6 +5268,6 @@
 ],
 "original": "https://technode.com/2026/12/08/ai-materials-startup-kairos-materials-raises-nearly-100-million-in-pre-a-funding/",
 "outlet": "TechNode",
-"updated": "2026-12-13T11:27:48.498177+00:00"
+"updated": "2026-12-13T14:27:42.958685+00:00"
 }
 }
