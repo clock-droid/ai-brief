@@ -1,436 +1,4 @@
 {
-"261210p27": {
-"first_seen": "2026-12-10T17:28:17.109586+00:00",
-"more": [
-{
-"name": "Unite.AI",
-"url": "https://www.unite.ai/us-officials-warn-frontier-ai-labs-over-office-security-gaps/"
-},
-{
-"name": "Gizmodo",
-"url": "https://gizmodo.com/the-nsa-would-really-like-the-guys-building-doomsday-machines-to-lock-their-doors-2000851372"
-},
-{
-"name": "Platformer",
-"url": "https://www.platformer.news/australia-teen-social-media-ban-report/"
-},
-{
-"name": "Christopher Soghoian",
-"url": "https://soghoian.net/blog/internet-needs-new-locks/"
-}
-],
-"original": "https://www.axios.com/2026/12/10/ai-nsa-safety-offices",
-"outlet": "Axios",
-"updated": "2026-12-11T11:28:11.749471+00:00"
-},
-"261210p28": {
-"first_seen": "2026-12-10T17:28:17.109586+00:00",
-"more": [
-{
-"name": "Reuters",
-"url": "https://www.reuters.com/world/britain-publishes-draft-ai-safety-standards-before-g20-talks-2026-12-10/"
-},
-{
-"name": "Bloomberg",
-"url": "https://www.bloomberg.com/news/articles/2026-12-10/uk-proposes-framework-for-global-guardrails-on-ai-development"
-},
-{
-"name": "Unite.AI",
-"url": "https://www.unite.ai/uk-aisi-publishes-draft-best-practices-for-frontier-ai-oversight/"
-},
-{
-"name": "The Deep View",
-"url": "https://www.thedeepview.com/articles/ai-safety-s-biggest-blind-spot-is-accountability"
-}
-],
-"original": "https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices",
-"outlet": "AI Security Institute",
-"updated": "2026-12-11T05:27:04.633924+00:00"
-},
-"261210p29": {
-"first_seen": "2026-12-10T17:28:17.109586+00:00",
-"more": [
-{
-"name": "Ars Technica",
-"url": "https://arstechnica.com/space/2026/12/two-years-after-a-near-death-experience-relativity-space-is-roaring-back-to-life/"
-},
-{
-"name": "Reuters",
-"url": "https://www.reuters.com/legal/transactional/amazon-books-least-28-rocket-launches-with-relativity-space-2026-12-10/"
-},
-{
-"name": "About Amazon",
-"url": "https://www.aboutamazon.com/news/amazon-leo/amazon-leo-relativity-space-terran-r-launches"
-},
-{
-"name": "Yahoo Finance",
-"url": "https://finance.yahoo.com/technology/article/amazons-rocket-deals-show-why-catching-up-to-spacexs-starlink-will-be-so-hard-180122383.html"
-},
-{
-"name": "Dow Jones Newswires",
-"url": "https://www.morningstar.com/news/dow-jones/202612107630/amazon-taps-relativity-space-for-satellite-launches-in-bid-to-challenge-starlink"
-},
-{
-"name": "Bloomberg",
-"url": "https://www.bloomberg.com/news/articles/2026-12-10/amazon-buys-70-launches-from-relativity-space-for-leo-satellites"
-},
-{
-"name": "The Daily Upside",
-"url": "https://www.thedailyupside.com/industries/industrials/with-new-amazon-contract-and-7-billion-backlog-relativity-space-lifts-off-under-former-google-head/"
-}
-],
-"original": "https://www.cnbc.com/2026/12/10/amazon-relativity-space-leo-launches.html",
-"outlet": "CNBC",
-"updated": "2026-12-11T11:28:11.749471+00:00"
-},
-"261210p30": {
-"first_seen": "2026-12-10T17:28:17.109586+00:00",
-"more": [
-{
-"name": "TestingCatalog AI News",
-"url": "https://www.testingcatalog.com/google-brings-ai-ultra-plans-to-third-party-coding-agents/"
-},
-{
-"name": "Neowin",
-"url": "https://www.neowin.net/news/google-ai-ultra-adds-third-party-coding-agent-support-but-theres-a-privacy-catch/"
-},
-{
-"name": "9to5Google",
-"url": "https://9to5google.com/2026/12/09/google-ai-ultra-gemini-agents/"
-},
-{
-"name": "RuntimeWire",
-"url": "https://runtimewire.com/article/google-s-30-day-ai-ultra-pilot-lets-eligible-subscribers-use-gemini-in-seven"
-},
-{
-"name": "OpenClaw Blog",
-"url": "https://openclaw.ai/blog/oc-google-ai-ultra/"
-},
-{
-"name": "WinBuzzer",
-"url": "https://winbuzzer.com/2026/12/11/google-ai-ultra-pilot-lets-subscribers-run-gemini-4-in-outside-coding-apps-xcxwbn/"
-}
-],
-"original": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-"outlet": "Google",
-"updated": "2026-12-11T14:27:47.345264+00:00"
-},
-"261210p31": {
-"first_seen": "2026-12-10T17:28:17.109586+00:00",
-"more": [
-{
-"name": "Investor's Business Daily",
-"url": "https://www.investors.com/news/technology/ibm-stock-quantum-30-billion/"
-},
-{
-"name": "IBM",
-"url": "https://newsroom.ibm.com/2026-12-10-ibm-showcases-scale-of-its-quantum-business-projects-annual-revenue-potential-of-30-billion-within-a-decade#_ftn1"
-},
-{
-"name": "Seeking Alpha",
-"url": "https://seekingalpha.com/news/4681277-ibm-expects-quantum-biz-to-generate-5b-in-annual-revenue-by-2030"
-},
-{
-"name": "Barron's Online",
-"url": "https://www.barrons.com/articles/ibm-stock-quantum-computing-revenue-target-0b87f67f"
-},
-{
-"name": "The Quantum Insider",
-"url": "https://thequantuminsider.com/2026/12/10/ibm-showcases-scale-of-its-quantum-business-projects-annual-revenue-potential-of-30-billion-within-a-decade/"
-},
-{
-"name": "Fierce Network",
-"url": "https://www.fierce-network.com/newswire/ibm-quantum-revenue-could-hit-30b-annually-within-decade"
-},
-{
-"name": "The American Bazaar",
-"url": "https://americanbazaaronline.com/2026/12/10/ibm-projects-30-billion-in-annual-quantum-revenue-494335/"
-},
-{
-"name": "Network World",
-"url": "https://www.networkworld.com/article/4259324/ibm-expects-30-billion-in-annual-quantum-revenue-within-10-years.html"
-},
-{
-"name": "Seeking Alpha",
-"url": "https://seekingalpha.com/article/4976882-ibm-quantum-day-maps-a-30b-opportunity-that-could-re-rate-this-legacy-giant"
-},
-{
-"name": "Semafor",
-"url": "https://www.semafor.com/article/12/10/2026/ibm-puts-a-number-on-its-quantum-business-for-the-first-time"
-},
-{
-"name": "IBM",
-"url": "https://newsroom.ibm.com/2026-12-10-ibm-showcases-scale-of-its-quantum-business-projects-annual-revenue-potential-of-30-billion-within-a-decade"
-},
-{
-"name": "SiliconANGLE",
-"url": "https://siliconangle.com/2026/12/10/ibms-quantum-forecast-runs-from-nearly-5b-by-2030-to-30b-a-year-within-a-decade/"
-},
-{
-"name": "Agence France-Presse",
-"url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/now-people-care-ibm-ceo-sees-rush-to-post-quantum-security/articleshow/136641224.cms"
-},
-{
-"name": "eeNews Europe",
-"url": "https://www.eenewseurope.com/en/ibm-targets-30-billion-quantum-revenue-within-a-decade/"
-},
-{
-"name": "Wall Street Journal",
-"url": "https://www.wsj.com/cio-journal/ibm-offers-investors-a-business-case-for-quantum-computing-6202f9ee"
-}
-],
-"original": "https://www.cnbc.com/2026/12/10/ibm-quantum-revenue-projection.html",
-"outlet": "CNBC",
-"updated": "2026-12-11T14:27:47.345264+00:00"
-},
-"261210p32": {
-"first_seen": "2026-12-10T17:28:17.109586+00:00",
-"more": [
-{
-"name": "iPhone in Canada",
-"url": "https://www.iphoneincanada.ca/2026/12/10/meta-muse-small-business-hootsuite-adobe/"
-},
-{
-"name": "The Adobe Blog",
-"url": "https://blog.adobe.com/en/publish/2026/12/10/adobe-expands-ai-assistant-connectors"
-},
-{
-"name": "Semafor",
-"url": "https://www.semafor.com/article/12/10/2026/meta-looks-to-small-businesses-at-it-plans-monetization-of-ai-agent-muse"
-},
-{
-"name": "Engadget",
-"url": "https://www.engadget.com/2342602/adobe-announces-integration-with-metas-muse-ai-agent/"
-},
-{
-"name": "Thurrott",
-"url": "https://www.thurrott.com/a-i/344743/adobe-expands-access-to-third-party-ai"
-},
-{
-"name": "Engadget",
-"url": "https://www.engadget.com/2342919/meta-is-banning-instinct-from-whatsapp-in-the-us-and-most-other-countries-founder-says/"
-},
-{
-"name": "PYMNTS.com",
-"url": "https://www.pymnts.com/smbs/2026/meta-connects-muse-to-7-more-business-apps-ahead-of-paid-plan-rollout/"
-},
-{
-"name": "Meta",
-"url": "https://business.meta.com/news/more-ways-to-grow-your-small-business-with-muse/"
-},
-{
-"name": "9to5Mac",
-"url": "https://9to5mac.com/2026/12/10/adobe-just-gave-metas-muse-a-useful-new-set-of-skills/"
-},
-{
-"name": "Social Media Today",
-"url": "https://www.socialmediatoday.com/news/meta-adds-new-connectors-to-muse-for-small-business/877035/"
-},
-{
-"name": "Tech in Asia",
-"url": "https://www.techinasia.com/news/meta-links-smallbusiness-ai-muse-adobe-hubspot-xero"
-}
-],
-"original": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
-"outlet": "TechCrunch",
-"updated": "2026-12-11T14:27:47.345264+00:00"
-},
-"261210p33": {
-"first_seen": "2026-12-10T17:28:17.109586+00:00",
-"more": [
-{
-"name": "The Verge",
-"url": "https://www.theverge.com/streaming/1053585/youtube-books-section-launch"
-},
-{
-"name": "The Hollywood Reporter",
-"url": "https://www.hollywoodreporter.com/business/digital/youtube-launches-books-hub-1236773848/"
-},
-{
-"name": "Tubefilter",
-"url": "https://www.tubefilter.com/2026/12/10/youtube-booktube-destination-page/"
-},
-{
-"name": "Mashable",
-"url": "https://mashable.com/life/youtube-books-hub"
-},
-{
-"name": "Thurrott",
-"url": "https://www.thurrott.com/music-videos/344751/audiobooks-are-coming-to-youtube"
-},
-{
-"name": "YouTube Official Blog",
-"url": "https://blog.youtube/news-and-events/new-chapter-books-youtube/"
-},
-{
-"name": "Android Central",
-"url": "https://www.androidcentral.com/apps-software/youtube/youtube-takes-on-booktok-with-new-books-section-for-vloggers-plus-audiobooks"
-},
-{
-"name": "Good e-Reader",
-"url": "https://goodereader.com/blog/e-book-news/youtube-launches-a-new-hub-for-free-books-and-audiobooks"
-},
-{
-"name": "Simon Owens's Media Newsletter",
-"url": "https://simonowens.substack.com/p/is-buzzfeed-becoming-a-zombie-media"
-},
-{
-"name": "Publishing Perspectives",
-"url": "https://publishingperspectives.com/2026/12/youtube-is-the-new-kid-on-the-audiobook-block/"
-}
-],
-"original": "https://www.bloomberg.com/news/articles/2026-12-10/youtube-enters-audiobook-market-to-take-on-spotify-amazon",
-"outlet": "Bloomberg",
-"updated": "2026-12-11T14:27:47.345264+00:00"
-},
-"261210p34": {
-"first_seen": "2026-12-10T17:28:17.109586+00:00",
-"more": [
-{
-"name": "Digital Trends",
-"url": "https://www.digitaltrends.com/phones/instagram-edits-cloud-free-10gb-storage/"
-},
-{
-"name": "Digit",
-"url": "https://www.digit.in/news/apps/meta-edits-plus-subscription-for-edits-video-editing-app-now-out-price-in-india-benefits-and-more.html"
-},
-{
-"name": "Business Today",
-"url": "https://www.businesstoday.in/technology/news/story/meta-adds-premium-tier-to-edits-video-editing-app-heres-what-subscribers-will-get-572536-2026-12-11"
-},
-{
-"name": "Storyboard18",
-"url": "https://www.storyboard18.com/digital/instagram-launches-edits-cloud-with-free-storage-for-creators-ws-l-116577.htm"
-}
-],
-"original": "https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/",
-"outlet": "TechCrunch",
-"updated": "2026-12-11T14:27:47.345264+00:00"
-},
-"261210p35": {
-"first_seen": "2026-12-10T17:28:17.109586+00:00",
-"more": [
-{
-"name": "Reuters",
-"url": "https://www.reuters.com/world/foreign-adversary-hacked-two-us-cyber-command-networks-nbc-reports-2026-12-10/"
-},
-{
-"name": "Meidas+",
-"url": "https://www.meidasplus.com/p/thursday-midday-us-cyber-command"
-},
-{
-"name": "The Gateway Pundit",
-"url": "https://www.thegatewaypundit.com/2026/12/two-internal-networks-cyber-command-breached/"
-},
-{
-"name": "New Republic",
-"url": "https://newrepublic.com/post/218871/hegseth-defense-department-cyber-command-hacked-foreign-adversaries"
-},
-{
-"name": "Futurism",
-"url": "https://futurism.com/future-society/pentagon-cyber-command-hacked"
-},
-{
-"name": "ZeroHedge News",
-"url": "https://www.zerohedge.com/technology/us-cyber-command-hacked-foreign-adversary-nbc"
-},
-{
-"name": "Forbes",
-"url": "https://www.forbes.com/sites/maryroeloffs/2026/12/10/foreign-hackers-reportedly-breached-us-cyber-command/"
-},
-{
-"name": "International Business Times",
-"url": "https://www.ibtimes.com/foreign-adversary-breached-us-cyber-command-networks-3810752"
-},
-{
-"name": "Daily Mail",
-"url": "https://www.dailymail.com/sciencetech/article-16360693/pentagon-cyber-command-air-force-breach-china.html"
-},
-{
-"name": "Nextgov/FCW",
-"url": "https://www.nextgov.com/cybersecurity/2026/12/cyber-command-other-defense-department-systems-targeted-foreign-hackers-people-familiar-say/417722/"
-},
-{
-"name": "Insurance Business",
-"url": "https://www.insurancebusinessmag.com/us/news/breaking-news/foreign-hackers-breach-two-us-cyber-command-networks--pentagon-isolates-software-600708.aspx"
-},
-{
-"name": "Gizmodo",
-"url": "https://gizmodo.com/us-cyber-command-reportedly-hacked-on-its-own-cyberturf-2000851610"
-},
-{
-"name": "Daily Kos",
-"url": "https://www.dailykos.com/stories/2026/12/10/800140403/news/trump-team-getting-hacked/"
-},
-{
-"name": "RuntimeWire",
-"url": "https://runtimewire.com/article/foreign-hackers-reportedly-breach-two-u-s-cyber-command-networks-as-pentagon"
-},
-{
-"name": "Seoul Economic Daily",
-"url": "https://en.sedaily.com/world/2026/12/11/us-cyber-command-breached-threat-unlike-anything-in-history"
-},
-{
-"name": "Digital Trends",
-"url": "https://www.digitaltrends.com/computing/the-us-militarys-cyber-defenders-just-got-hacked-its-software-work-is-offline-too/"
-},
-{
-"name": "Security Affairs",
-"url": "https://securityaffairs.com/205256/intelligence/foreign-nation-state-actors-reportedly-breaches-two-us-cyber-command-networks.html"
-},
-{
-"name": "Tech Times",
-"url": "https://www.techtimes.com/articles/332488/20261211/cyber-command-hack-nbc-says-pentagon-took-software-offline-after-vendor-reported-code-tampering.htm"
-},
-{
-"name": "Silicon UK",
-"url": "https://www.silicon.co.uk/cloud/ai/us-dod-hack-632667"
-}
-],
-"original": "https://www.nbcnews.com/politics/national-security/new-cyber-incidents-targeted-defense-department-systems-sources-say-rcna613881",
-"outlet": "NBC News",
-"updated": "2026-12-11T14:27:47.345264+00:00"
-},
-"261210p36": {
-"first_seen": "2026-12-10T17:28:17.109586+00:00",
-"more": [
-{
-"name": "9to5Mac",
-"url": "https://9to5mac.com/2026/12/07/apple-launches-new-way-to-buy-iphone-with-managed-financing/"
-},
-{
-"name": "The Verge",
-"url": "https://www.theverge.com/tech/1053739/apple-iphone-managed-financing-disable-apps"
-},
-{
-"name": "GEEKSPIN",
-"url": "https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/"
-},
-{
-"name": "MacRumors",
-"url": "https://www.macrumors.com/2026/12/10/iphone-managed-financing-restricted-mode/"
-},
-{
-"name": "NeoTeo",
-"url": "https://www.neoteo.com/en/apple-says-missed-payments-may-limit-apps-on-financed-iphones"
-},
-{
-"name": "Engadget",
-"url": "https://www.engadget.com/2342657/apples-managed-financing-will-let-lenders-restrict-your-phone-if-you-miss-payments/"
-},
-{
-"name": "Gadget Review",
-"url": "https://www.gadgetreview.com/apple-tests-locking-iphone-apps-when-users-miss-device-payments"
-},
-{
-"name": "Tom's Guide",
-"url": "https://www.tomsguide.com/phones/iphones/apples-new-managed-financing-locks-down-your-phone-if-you-miss-monthly-payments-what-you-need-to-know"
-}
-],
-"original": "https://appleinsider.com/articles/26/12/07/new-managed-financing-can-shut-down-your-iphone-if-you-dont-pay",
-"outlet": "AppleInsider",
-"updated": "2026-12-11T14:27:47.345264+00:00"
-},
 "261210p37": {
 "first_seen": "2026-12-10T20:27:25.956053+00:00",
 "more": [
@@ -4079,10 +3647,15 @@
 },
 "261212p20": {
 "first_seen": "2026-12-12T23:27:11.296140+00:00",
-"more": [],
+"more": [
+{
+"name": "NBC News",
+"url": "https://www.nbcnews.com/news/us-news/sports-betting-online-gambling-new-jersey-addiction-rcna612631"
+}
+],
 "original": "https://www.derekthompson.org/p/the-regret-economy",
 "outlet": "Derek Thompson",
-"updated": "2026-12-13T17:27:19.822544+00:00"
+"updated": "2026-12-13T20:27:05.212095+00:00"
 },
 "261212p21": {
 "first_seen": "2026-12-13T05:28:03.130237+00:00",
@@ -4110,25 +3683,33 @@
 {
 "name": "Tom's Guide",
 "url": "https://www.tomsguide.com/ai/anthropic-interviewed-490-000-people-and-found-3-things-they-wont-let-ai-touch"
+},
+{
+"name": "TechCrunch",
+"url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
+},
+{
+"name": "The Decoder",
+"url": "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/"
 }
 ],
 "original": "https://institute.anthropic.com/your-thoughts-on-ai/",
 "outlet": "Anthropic",
-"updated": "2026-12-13T17:27:19.822544+00:00"
+"updated": "2026-12-13T20:27:05.212095+00:00"
 },
 "261212p22": {
 "first_seen": "2026-12-13T05:28:03.130237+00:00",
 "more": [],
 "original": "https://www.bloomberg.com/news/features/2026-12-11/peru-fintechs-digital-wallet-yape-is-about-to-get-more-competition",
 "outlet": "Bloomberg",
-"updated": "2026-12-13T17:27:19.822544+00:00"
+"updated": "2026-12-13T20:27:05.212095+00:00"
 },
 "261212p23": {
 "first_seen": "2026-12-13T05:28:03.130237+00:00",
 "more": [],
 "original": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
 "outlet": "Tom's Hardware",
-"updated": "2026-12-13T17:27:19.822544+00:00"
+"updated": "2026-12-13T20:27:05.212095+00:00"
 },
 "261212p3": {
 "first_seen": "2026-12-12T08:27:42.024036+00:00",
@@ -4348,14 +3929,14 @@
 ],
 "original": "https://www.reuters.com/business/media-telecom/india-tightens-sim-binding-rules-messaging-apps-like-whatsapp-days-after-2026-12-12/",
 "outlet": "Reuters",
-"updated": "2026-12-13T17:27:19.822544+00:00"
+"updated": "2026-12-13T20:27:05.212095+00:00"
 },
 "261213p10": {
 "first_seen": "2026-12-13T08:27:55.466164+00:00",
 "more": [],
 "original": "https://knowablemagazine.org/content/article/technology/2026/the-rise-of-autonomous-labs-in-materials-science",
 "outlet": "Knowable Magazine",
-"updated": "2026-12-13T17:27:19.822544+00:00"
+"updated": "2026-12-13T20:27:05.212095+00:00"
 },
 "261213p11": {
 "first_seen": "2026-12-13T11:27:48.498177+00:00",
@@ -4367,7 +3948,7 @@
 ],
 "original": "https://www.ft.com/content/0a31936f-c3c5-4fac-a9b6-06970fa717f7",
 "outlet": "Financial Times",
-"updated": "2026-12-13T17:27:19.822544+00:00"
+"updated": "2026-12-13T20:27:05.212095+00:00"
 },
 "261213p12": {
 "first_seen": "2026-12-13T14:27:42.958685+00:00",
@@ -4387,7 +3968,7 @@
 ],
 "original": "https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa?st=Ty6jQA&reflink=desktopwebshare_permalink",
 "outlet": "Wall Street Journal",
-"updated": "2026-12-13T17:27:19.822544+00:00"
+"updated": "2026-12-13T20:27:05.212095+00:00"
 },
 "261213p13": {
 "first_seen": "2026-12-13T14:27:42.958685+00:00",
@@ -4399,7 +3980,7 @@
 ],
 "original": "https://www.ft.com/content/f94c9738-82b4-4f29-80db-116f5a722e06",
 "outlet": "Financial Times",
-"updated": "2026-12-13T17:27:19.822544+00:00"
+"updated": "2026-12-13T20:27:05.212095+00:00"
 },
 "261213p14": {
 "first_seen": "2026-12-13T17:27:19.822544+00:00",
@@ -4419,11 +4000,23 @@
 {
 "name": "Tracebit Research",
 "url": "https://tracebit.com/blog/agents-play-games"
+},
+{
+"name": "Kotaku",
+"url": "https://kotaku.com/study-suggests-ai-cyber-attacks-can-be-slowed-down-by-tetris-2001008318"
+},
+{
+"name": "RuntimeWire",
+"url": "https://runtimewire.com/article/tracebit-says-games-cut-ai-agents-confirmed-objectives-by-21"
+},
+{
+"name": "Help Net Security",
+"url": "https://www.helpnetsecurity.com/2026/12/11/ai-agents-video-games-distractions/"
 }
 ],
 "original": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
 "outlet": "BleepingComputer",
-"updated": "2026-12-13T17:27:19.822544+00:00"
+"updated": "2026-12-13T20:27:05.212095+00:00"
 },
 "261213p15": {
 "first_seen": "2026-12-13T17:27:19.822544+00:00",
@@ -4471,11 +4064,69 @@
 {
 "name": "The Apple Post",
 "url": "https://www.theapplepost.com/2026/12/13/74855/apple-could-redesign-every-apple-watch-model-in-2027-with-major-watchos-changes-also-planned/"
+},
+{
+"name": "MacRumors",
+"url": "https://www.macrumors.com/2026/12/13/new-apple-products-by-march-report/"
+},
+{
+"name": "AppleInsider",
+"url": "https://appleinsider.com/articles/26/12/13/apples-early-2027-launches-will-include-iphones-macbook-neo"
+},
+{
+"name": "PhoneArena",
+"url": "https://www.phonearena.com/news/apple-watch-series-13-ultra-5-and-se-4-could-all-get-full-redesigns-in-2027_id185541"
+},
+{
+"name": "iPhone in Canada",
+"url": "https://www.iphoneincanada.ca/2026/12/13/apple-2027-roadmap-iphone-20-glasses-m7-ios-28/"
+},
+{
+"name": "iThinkDifferent",
+"url": "https://www.ithinkdiff.com/apple-2027-ipad-launches-first-half-oled-ipad-air-pencils/"
+},
+{
+"name": "Digital Trends",
+"url": "https://www.digitaltrends.com/computing/apple-is-eyeing-a-record-number-of-new-products-for-launch-next-year/"
 }
 ],
 "original": "https://www.bloomberg.com/news/newsletters/2026-12-13/apple-2027-product-roadmap-iphone-20-glasses-robot-m7-ios-28-multitasking?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzE3NDA3MCwiZXhwIjoxNzk3Nzc4ODcwLCJhcnRpY2xlSWQiOiJUUFpPQzJSS1YyVEQwMCIsImJjb25uZWN0SWQiOiJDNEVEQ0FFMUZBMDU0MEJFQTI0QTlGMjExQzFFOTA4MCJ9.I9rFaDkN6VyzfxFoJhqks1PNSbTncHz6egfGdYy3I1k",
 "outlet": "Bloomberg",
-"updated": "2026-12-13T17:27:19.822544+00:00"
+"updated": "2026-12-13T20:27:05.212095+00:00"
+},
+"261213p16": {
+"first_seen": "2026-12-13T20:27:05.212095+00:00",
+"more": [
+{
+"name": "Los Angeles Times",
+"url": "https://www.latimes.com/world-nation/story/2026-12-13/trump-xi-prepare-to-meet-again-at-g-20-amid-nvidia-fallout"
+},
+{
+"name": "Hindustan Times",
+"url": "https://www.hindustantimes.com/world-news/moditrump-meeting-us-china-trade-truce-nvidia-row-what-to-watch-at-g20-101797163930644.html"
+},
+{
+"name": "Anadolu Ajansı …",
+"url": "https://www.aa.com.tr/en/americas/us-china-ai-dialogue-hits-impasse-before-trump-xi-meeting-in-miami-report/4157563"
+}
+],
+"original": "https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06",
+"outlet": "Financial Times",
+"updated": "2026-12-13T20:27:05.212095+00:00"
+},
+"261213p17": {
+"first_seen": "2026-12-13T20:27:05.212095+00:00",
+"more": [],
+"original": "https://www.bloomberg.com/news/articles/2026-12-13/ai-bust-threat-gets-xi-s-attention-as-china-faces-off-against-us",
+"outlet": "Bloomberg",
+"updated": "2026-12-13T20:27:05.212095+00:00"
+},
+"261213p18": {
+"first_seen": "2026-12-13T20:27:05.212095+00:00",
+"more": [],
+"original": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/",
+"outlet": "TechCrunch",
+"updated": "2026-12-13T20:27:05.212095+00:00"
 },
 "261213p2": {
 "first_seen": "2026-12-13T08:27:55.466164+00:00",
@@ -4485,16 +4136,16 @@
 "url": "https://www.theblock.co/news/regulation/2026-12-13-sanctioned-russian-firm-a7-swapped-moscow-cash-for-tethers-usdt-in-10-billion-scheme-ft-455059"
 }
 ],
-"original": "https://www.ft.com/content/524aa3d7-77c6-4ad4-b5ca-db953a6f5328",
+"original": "https://www.ft.com/content/524aa3d7-77c6-4ad4-b5ca-db953a6f5328?accessToken=zwAAAaJxCtMTkc9SSqPXd8ZK1NO1ytuVOm9TKA.MEUCIDakvZNXAKvmjARcwuL7efuSgXudZfVOnztRwUBLR8MfAiEAh6aJbYhtz8oJUpPCBrtw0RzLfldMM1DAi65fBGKi-l0&segmentId=e95a9ae7-622c-6235-5f87-51e412b47e97&shareType=enterprise&shareId=3ef9ad0f-9a02-4e8b-ae5a-1ed0db098e75",
 "outlet": "Financial Times",
-"updated": "2026-12-13T17:27:19.822544+00:00"
+"updated": "2026-12-13T20:27:05.212095+00:00"
 },
 "261213p3": {
 "first_seen": "2026-12-13T08:27:55.466164+00:00",
 "more": [],
 "original": "https://www.wsj.com/world/china/behind-xis-purge-of-shanghai-boss-clashes-over-ai-policy-91450d8a?st=d3ck8v&reflink=desktopwebshare_permalink",
 "outlet": "Wall Street Journal",
-"updated": "2026-12-13T17:27:19.822544+00:00"
+"updated": "2026-12-13T20:27:05.212095+00:00"
 },
 "261213p4": {
 "first_seen": "2026-12-13T08:27:55.466164+00:00",
@@ -4522,7 +4173,7 @@
 ],
 "original": "https://betakit.com/quantum-unicorn-nord-quantique-closes-series-a-round-at-64-million-usd/",
 "outlet": "BetaKit",
-"updated": "2026-12-13T17:27:19.822544+00:00"
+"updated": "2026-12-13T20:27:05.212095+00:00"
 },
 "261213p5": {
 "first_seen": "2026-12-13T08:27:55.466164+00:00",
@@ -4534,7 +4185,7 @@
 ],
 "original": "https://www.wsj.com/finance/currencies/ai-fears-push-bitcoins-rebels-into-an-unlikely-alliance-with-wall-street-ab217947?st=JMuUvw&reflink=desktopwebshare_permalink",
 "outlet": "Wall Street Journal",
-"updated": "2026-12-13T17:27:19.822544+00:00"
+"updated": "2026-12-13T20:27:05.212095+00:00"
 },
 "261213p6": {
 "first_seen": "2026-12-13T08:27:55.466164+00:00",
@@ -4554,7 +4205,7 @@
 ],
 "original": "https://ventureburn.com/sonera-raises-126m-growth-investment-silversmith/",
 "outlet": "Ventureburn",
-"updated": "2026-12-13T17:27:19.822544+00:00"
+"updated": "2026-12-13T20:27:05.212095+00:00"
 },
 "261213p7": {
 "first_seen": "2026-12-13T08:27:55.466164+00:00",
@@ -4590,7 +4241,7 @@
 ],
 "original": "https://techfundingnews.com/rematiq-raises-23m-series-a-led-by-acton-and-karma-to-automate-life-sciences-compliance-with-ai/",
 "outlet": "Tech Funding News",
-"updated": "2026-12-13T17:27:19.822544+00:00"
+"updated": "2026-12-13T20:27:05.212095+00:00"
 },
 "261213p8": {
 "first_seen": "2026-12-13T08:27:55.466164+00:00",
@@ -4610,7 +4261,7 @@
 ],
 "original": "https://fintech.global/2026/12/10/setpoint-lands-330m-to-take-abf-verification-to-europe/",
 "outlet": "FinTech Global",
-"updated": "2026-12-13T17:27:19.822544+00:00"
+"updated": "2026-12-13T20:27:05.212095+00:00"
 },
 "261213p9": {
 "first_seen": "2026-12-13T08:27:55.466164+00:00",
@@ -4626,6 +4277,6 @@
 ],
 "original": "https://technode.com/2026/12/08/ai-materials-startup-kairos-materials-raises-nearly-100-million-in-pre-a-funding/",
 "outlet": "TechNode",
-"updated": "2026-12-13T17:27:19.822544+00:00"
+"updated": "2026-12-13T20:27:05.212095+00:00"
 }
 }
