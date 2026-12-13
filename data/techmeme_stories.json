@@ -1,808 +1,4 @@
 {
-"261209p56": {
-"first_seen": "2026-12-10T05:27:43.513293+00:00",
-"more": [
-{
-"name": "Bloomberg",
-"url": "https://www.bloomberg.com/news/articles/2026-12-09/gop-senator-hawley-presses-for-moratorium-on-ai-data-centers"
-},
-{
-"name": "KCTV",
-"url": "https://www.kctv5.com/2026/12/09/sen-josh-hawley-proposes-1-year-moratorium-data-centers-nationwide/"
-},
-{
-"name": "Josh Hawley",
-"url": "https://www.hawley.senate.gov/hawley-introduces-ai-data-center-moratorium-bill-to-protect-american-families/"
-},
-{
-"name": "Breitbart",
-"url": "https://www.breitbart.com/politics/2026/12/09/josh-hawley-calls-nationwide-1-year-moratorium-data-centers/"
-},
-{
-"name": "Barron's Online",
-"url": "https://www.barrons.com/articles/coreweave-ai-stocks-data-center-moratorium-senate-hawley-1b03a2a4"
-},
-{
-"name": "Unite.AI",
-"url": "https://www.unite.ai/hawley-proposes-conditional-one-year-pause-on-ai-data-center-projects/"
-},
-{
-"name": "Denver Business Journal",
-"url": "https://www.bizjournals.com/denver/news/2026/12/09/amazon-data-services-aurora-data-center-moratorium.html?page=all"
-},
-{
-"name": "NewsMax.com",
-"url": "https://www.newsmax.com/politics/josh-hawley-ai-data-centers/2026/12/09/id/1279007/"
-},
-{
-"name": "Washington Examiner",
-"url": "https://www.washingtonexaminer.com/news/senate/4828717/josh-hawley-bill-pause-new-ai-data-centers-one-year/"
-},
-{
-"name": "StrictlyVC",
-"url": "https://newsletter.strictlyvc.com/p/republican-senator-proposes-ai-data-center-moratorium"
-},
-{
-"name": "Politico",
-"url": "https://www.politico.com/live-updates/2026/12/09/congress/hawley-ai-data-center-moratorium-bill-01202146"
-},
-{
-"name": "Semafor",
-"url": "https://www.semafor.com/article/12/09/2026/democrat-criticizes-data-center-moratoriums-as-lazy"
-},
-{
-"name": "The Hill",
-"url": "https://thehill.com/homenews/senate/6272121-gop-critical-hawley-ai-bill/"
-},
-{
-"name": "NBC Bay Area",
-"url": "https://www.nbcbayarea.com/news/local/fremont-regulations-ai-data-centers/4189526/"
-},
-{
-"name": "Gizmodo",
-"url": "https://gizmodo.com/ai-data-centers-are-becoming-too-toxic-for-republicans-to-ignore-2000851361"
-},
-{
-"name": "ABC17NEWS",
-"url": "https://abc17news.com/politics/2026/12/10/sen-josh-hawley-proposes-nationwide-data-center-moratorium-bill/"
-}
-],
-"original": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
-"outlet": "TechCrunch",
-"updated": "2026-12-10T20:27:25.956053+00:00"
-},
-"261209p57": {
-"first_seen": "2026-12-10T05:27:43.513293+00:00",
-"more": [
-{
-"name": "Bloomberg",
-"url": "https://www.bloomberg.com/news/articles/2026-12-10/cyberattacks-disrupt-17-state-unemployment-portals-ap-says"
-},
-{
-"name": "Washington Post",
-"url": "https://www.washingtonpost.com/business/2026/12/09/unemployment-sites-multiple-states-blocked-by-major-cyberattacks/?pwapi_token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWFzb24iOiJnaWZ0IiwibmJmIjoxNzk2NzkyNDAwLCJpc3MiOiJzdWJzY3JpcHRpb25zIiwiZXhwIjoxNzk4MTc0Nzk5LCJpYXQiOjE3OTY3OTI0MDAsImp0aSI6IjE5MTVkNzFhLWRjMGItNGUzMy1iMmZlLTE4NDM1ZjFlNjE1NyIsInVybCI6Imh0dHBzOi8vd3d3Lndhc2hpbmd0b25wb3N0LmNvbS9idXNpbmVzcy8yMDI2LzEyLzA5L3VuZW1wbG95bWVudC1zaXRlcy1tdWx0aXBsZS1zdGF0ZXMtYmxvY2tlZC1ieS1tYWpvci1jeWJlcmF0dGFja3MvIn0.9U0xsFOD59qzuStgNhxSFBeV7pred7F5ZHZEpihBSu0&itid=gfta"
-},
-{
-"name": "Reuters",
-"url": "https://www.reuters.com/legal/litigation/unemployment-insurance-websites-down-several-us-states-after-suspected-2026-12-10/"
-},
-{
-"name": "Associated Press",
-"url": "https://www.mercurynews.com/2026/12/09/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/"
-},
-{
-"name": "Gizmodo",
-"url": "https://gizmodo.com/17-states-unemployment-sites-hacked-7-taken-down-2000851134"
-},
-{
-"name": "FOX 9 Minneapolis-St. Paul",
-"url": "https://www.fox9.com/news/cyberattacks-strike-least-17-states-unemployment-systems-several-taken-offline"
-},
-{
-"name": "Unite.AI",
-"url": "https://www.unite.ai/ap-found-nine-state-unemployment-sites-offline-attack-ties-were-unclear/"
-},
-{
-"name": "NewsMax.com",
-"url": "https://www.newsmax.com/us/cyberattacks-hit-17-states-unemployment-systems-7-go-offline/2026/12/09/id/1279046/"
-},
-{
-"name": "Business Insider",
-"url": "https://www.businessinsider.com/unemployment-systems-cyberattack-states-offline-2026-12"
-},
-{
-"name": "Newser",
-"url": "https://www.newser.com/story/401402/unemployment-benefit-sites-are-down-in-multiple-states.html"
-},
-{
-"name": "Korea JoongAng Daily",
-"url": "https://www.koreajoongangdaily.com/world/ai-attacks-hit-at-least-17-us-states-unemployment-systems/13016593"
-},
-{
-"name": "Bloomberg Law",
-"url": "https://news.bloomberglaw.com/tech-and-telecom-law/cyberattacks-disrupt-17-state-unemployment-portals-ap-says"
-},
-{
-"name": "CBS News",
-"url": "https://www.cbsnews.com/news/outages-hit-multiple-state-unemployment-websites/"
-},
-{
-"name": "Forbes",
-"url": "https://www.forbes.com/sites/siladityaray/2026/12/10/cyberattacks-target-unemployment-systems-in-at-least-17-states-forcing-several-offline/"
-},
-{
-"name": "Newsweek",
-"url": "https://www.newsweek.com/nw-ai-media/nbc-news-takes-editing-system-offline-after-cybersecurity-incident-12811601"
-},
-{
-"name": "The Independent",
-"url": "https://www.the-independent.com/independentpremium/tech/ai-attacks-states-unemployment-portals-b3100264.html"
-},
-{
-"name": "Digital Trends",
-"url": "https://www.digitaltrends.com/computing/ai-attacks-hit-jobless-benefit-systems-in-17-states-at-least-seven-had-to-go-dark/"
-},
-{
-"name": "WTOP News",
-"url": "https://wtop.com/national/2026/12/cyberattacks-hit-at-least-17-states-unemployment-systems-prompting-7-to-take-portals-offline-ap-source-says/"
-},
-{
-"name": "NBC News",
-"url": "https://www.nbcnews.com/business/business-news/unemployment-insurance-websites-several-states-suspected-cyberattack-rcna613867"
-},
-{
-"name": "WPXI-TV",
-"url": "https://www.wpxi.com/news/trending/ai-attacks-hit-unemployment-systems-least-17-states-some-take-systems-offline/ODTAWF5N75B6XP6LNHJLHPNCMU/"
-},
-{
-"name": "QUE.com",
-"url": "https://que.com/ai-hit-17-states-unemployment-systems-this-week-and-the-bill-for-the-ai-boom-came-due-all-at-once/"
-},
-{
-"name": "ZeroHedge News",
-"url": "https://www.zerohedge.com/ai/ai-attacks-hit-unemployment-systems-17-states-claims-dead-people-spike"
-},
-{
-"name": "BleepingComputer",
-"url": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/"
-},
-{
-"name": "Austin American-Statesman",
-"url": "https://www.statesman.com/business/technology/article/texas-ai-cyberattack-unemployment-portals-22574240.php"
-},
-{
-"name": "Metacurity",
-"url": "https://www.metacurity.com/ai-attacks-hit-unemployment-systems-in-at-least-17-states/"
-},
-{
-"name": "Daily Mail",
-"url": "https://www.dailymail.com/sciencetech/article-16359711/cyberattack-unemployment-systems-ai-hackers-states.html"
-},
-{
-"name": "Legal Insurrection",
-"url": "https://legalinsurrection.com/2026/12/ai-agents-suspected-of-targeting-state-unemployment-insurance-systems/"
-},
-{
-"name": "StateScoop",
-"url": "https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/"
-},
-{
-"name": "Futurism",
-"url": "https://futurism.com/artificial-intelligence/vast-number-cyberattacks-hitting-right-now"
-},
-{
-"name": "RedState",
-"url": "https://redstate.com/ben-smith/2026/12/10/cyberattacks-hit-unemployment-systems-in-at-least-17-states-feds-launch-criminal-probe-n2210327"
-},
-{
-"name": "KESQ",
-"url": "https://live-kesq.pantheonsite.io/news/national-world/cnn-national/2026/12/10/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/"
-},
-{
-"name": "Route Fifty",
-"url": "https://www.route-fifty.com/cybersecurity/2026/12/state-unemployment-websites-hit-ai-driven-cyberattacks/417698/"
-},
-{
-"name": "Los Angeles Times",
-"url": "https://www.latimes.com/world-nation/story/2026-12-10/u-s-labor-department-says-its-investigating-ai-assisted-attacks-that-hit-state-unemployment-systems"
-},
-{
-"name": "Bloomberg",
-"url": "https://www.bloomberg.com/news/articles/2026-12-10/us-unemployment-insurance-sites-hit-by-cybersecurity-incidents"
-},
-{
-"name": "New York Times",
-"url": "https://www.nytimes.com/2026/12/10/business/economy/ai-attack-unemployment-states.html"
-},
-{
-"name": "Barron's Online",
-"url": "https://www.barrons.com/articles/jobless-claims-kevin-warsh-fed-jobs-data-9363ac55"
-},
-{
-"name": "SFist",
-"url": "https://sfist.com/2026/12/10/unemployment-systems-in-17-states-attacked-using-ai-in-apparent-fraud-effort/"
-},
-{
-"name": "eSecurity Planet",
-"url": "https://www.esecurityplanet.com/threats/news-state-unemployment-portal-outages-cyberattacks/"
-},
-{
-"name": "Stateline",
-"url": "https://stateline.org/2026/12/10/at-least-17-state-unemployment-systems-hit-by-ai-cyberattacks/"
-},
-{
-"name": "CNBC",
-"url": "https://www.cnbc.com/2026/12/10/unemployment-cyberattacks-state-sites.html"
-},
-{
-"name": "Inc",
-"url": "https://www.inc.com/chloe-aiello/hackers-attacked-unemployment-systems-in-17-states-is-yours-on-the-list/91450063"
-},
-{
-"name": "Breitbart",
-"url": "https://www.breitbart.com/tech/2026/12/10/ai-powered-attacks-disrupt-unemployment-systems-in-at-least-17-states/"
-},
-{
-"name": "The Boston Globe",
-"url": "https://www.bostonglobe.com/2026/12/10/business/ai-cyberattack-state-unemployment-systems/"
-},
-{
-"name": "Washington Examiner",
-"url": "https://www.washingtonexaminer.com/policy/technology/4830285/labor-department-unemployment-insurance-outages-17-states/"
-},
-{
-"name": "Truthout",
-"url": "https://truthout.org/articles/7-states-unemployment-systems-down-after-17-states-are-hit-with-cyberattack/"
-},
-{
-"name": "VernonReporter",
-"url": "https://vernonreporter.com/hack-leads-wisconsin-to-shut-online-unemployment-claims-portal-shift-to-taking-calls/"
-},
-{
-"name": "The Independent",
-"url": "https://www.the-independent.com/us/money/state-unemployment-systems-ai-attacks-paychecks-b3100730.html"
-},
-{
-"name": "TheGrio",
-"url": "https://thegrio.com/2026/12/10/unemployment-websites-targeted-ai-cyberattacks/"
-}
-],
-"original": "https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e",
-"outlet": "Associated Press",
-"updated": "2026-12-10T23:27:04.376702+00:00"
-},
-"261209p58": {
-"first_seen": "2026-12-10T05:27:43.513293+00:00",
-"more": [
-{
-"name": "Claude",
-"url": "https://claude.com/resources/articles/explore-artifacts"
-},
-{
-"name": "ZDNET",
-"url": "https://www.zdnet.com/business/claude-artifacts-hub-share-coworkers/"
-},
-{
-"name": "9to5Mac",
-"url": "https://9to5mac.com/2026/12/09/anthropic-launches-explore-for-sharing-claude-tools-at-work/"
-},
-{
-"name": "Unite.AI",
-"url": "https://www.unite.ai/anthropic-launches-claude-explore-beta-for-reusing-shared-artifacts/"
-},
-{
-"name": "iClarified",
-"url": "https://www.iclarified.com/104274/anthropic-launches-claude-explore-for-finding-and-customizing-ai-built-tools"
-},
-{
-"name": "Digital Trends",
-"url": "https://www.digitaltrends.com/computing/anthropics-new-explore-page-turns-claude-into-a-showroom-for-homemade-ai-apps/"
-},
-{
-"name": "TestingCatalog AI News",
-"url": "https://www.testingcatalog.com/claude-launches-explore-for-sharing-and-remixing-artifacts/"
-},
-{
-"name": "Shelly Palmer",
-"url": "https://shellypalmer.com/2026/12/how-many-versions-of-the-same-tool-does-your-company-have/"
-},
-{
-"name": "iThinkDifferent",
-"url": "https://www.ithinkdiff.com/claude-explore-shared-artifacts-teams/"
-},
-{
-"name": "Claude",
-"url": "https://claude.com/changelog/explore-is-now-in-beta"
-},
-{
-"name": "Phandroid",
-"url": "https://phandroid.com/2026/12/10/claude-users-can-now-share-their-homemade-apps-with-explore/"
-}
-],
-"original": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
-"outlet": "TechCrunch",
-"updated": "2026-12-10T23:27:04.376702+00:00"
-},
-"261209p59": {
-"first_seen": "2026-12-10T05:27:43.513293+00:00",
-"more": [
-{
-"name": "Wccftech",
-"url": "https://wccftech.com/nvidia-cuts-jensen-huang-salary-to-1-dollar-forfeits-189m-equity/"
-},
-{
-"name": "Neowin",
-"url": "https://www.neowin.net/news/jensen-huang-will-get-1-a-year-as-nvidias-ceo-until-2028/"
-},
-{
-"name": "Livemint",
-"url": "https://www.livemint.com/companies/news/nvidias-delayed-10-q-flags-multiple-lawsuits-and-us-investigations-what-are-the-allegations-against-the-chipmaker-11796869711032.html"
-},
-{
-"name": "The Guardian",
-"url": "https://www.theguardian.com/technology/2026/dec/09/jensen-huang-paid-1-a-year-nvidia-delayed-filing"
-},
-{
-"name": "EasternEye",
-"url": "https://www.easterneye.biz/neal-katyal-joins-nvidia-legal-battle-after-trump/"
-},
-{
-"name": "Seoul Economic Daily",
-"url": "https://en.sedaily.com/world/2026/12/10/nvidia-warns-of-hefty-fines-as-jensen-huang-scandal-spreads"
-},
-{
-"name": "SFGATE",
-"url": "https://www.sfgate.com/tech/article/nvidia-late-filing-22573426.php"
-},
-{
-"name": "Politico",
-"url": "https://www.politico.com/news/2026/12/09/nvidia-federal-state-probes-quarterly-filing-01203445"
-},
-{
-"name": "RTHK",
-"url": "https://news.rthk.hk/rthk/en/component/k2/1880971-20261210.htm?spTabChangeable=0"
-},
-{
-"name": "NBC News",
-"url": "https://www.nbcnews.com/data-graphics/timeline-trumps-investment-accounts-traded-millions-nvidia-stocks-rcna611094"
-},
-{
-"name": "CNBC",
-"url": "https://www.cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html"
-},
-{
-"name": "NBC News",
-"url": "https://www.nbcnews.com/business/corporations/nvidia-cuts-jensen-huangs-salary-1-acknowledges-probes-rcna613779"
-}
-],
-"original": "https://www.washingtonsun.com/influence/nvidia-jensen-huang-pay-securities-disclosure-report-federal-scrutiny",
-"outlet": "The Washington Sun",
-"updated": "2026-12-10T17:28:17.109586+00:00"
-},
-"261209p60": {
-"first_seen": "2026-12-10T05:27:43.513293+00:00",
-"more": [
-{
-"name": "US Department of Justice",
-"url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china"
-},
-{
-"name": "Financial Times",
-"url": "https://www.ft.com/content/e0ff2f9f-2977-4d36-90fd-362a5db70122"
-},
-{
-"name": "CNBC",
-"url": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html"
-},
-{
-"name": "Channel NewsAsia",
-"url": "https://www.channelnewsasia.com/commentary/nvidia-jensen-huang-senate-hearing-company-future-6650181"
-},
-{
-"name": "Tom's Hardware",
-"url": "https://www.tomshardware.com/tech-industry/policy/nvidia-smuggling-whistleblower-claims-they-were-fired-by-supermicro-a-month-after-raising-export-control-concerns-former-sales-director-was-fired-because-of-subpar-performance-company-claims"
-},
-{
-"name": "Livemint",
-"url": "https://www.livemint.com/companies/news/super-micro-whistleblower-case-was-an-employee-fired-after-raising-concerns-about-a-china-deal-involving-nvidia-chips-11796916140512.html"
-},
-{
-"name": "RedState",
-"url": "https://redstate.com/ben-smith/2026/12/10/new-lawsuit-raises-questions-about-what-nvidia-customer-super-micro-knew-and-when-n2210328"
-},
-{
-"name": "Futurism",
-"url": "https://futurism.com/artificial-intelligence/nvidia-another-scandal-ballooning"
-}
-],
-"original": "https://www.nbcnews.com/tech/security/super-micro-fired-employee-flagged-china-chip-deal-lawsuit-alleges-rcna613480",
-"outlet": "NBC News",
-"updated": "2026-12-10T20:27:25.956053+00:00"
-},
-"261209p61": {
-"first_seen": "2026-12-10T05:27:43.513293+00:00",
-"more": [
-{
-"name": "Xage Security",
-"url": "https://xage.com/press/xage-security-receives-significant-growth-investment-from-gi-partners-to-lead-identity-security-in-the-ai-era/"
-},
-{
-"name": "Xage Security",
-"url": "https://xage.com/blog/what-critical-infrastructure-taught-us-about-securing-the-ai-era/"
-},
-{
-"name": "SiliconANGLE",
-"url": "https://siliconangle.com/2026/12/09/xage-security-raises-65m-to-protect-critical-infrastructure-and-ai-agents/"
-},
-{
-"name": "Silicon Valley Business …",
-"url": "https://www.bizjournals.com/sanjose/news/2026/12/09/xage-security-65-million-funding-palo-alto-hiring.html?page=all"
-}
-],
-"original": "https://www.axios.com/pro/enterprise-software-deals/2026/12/09/xage-security-identity-funding",
-"outlet": "Axios",
-"updated": "2026-12-10T11:27:21.687240+00:00"
-},
-"261209p62": {
-"first_seen": "2026-12-10T05:27:43.513293+00:00",
-"more": [
-{
-"name": "SiliconANGLE",
-"url": "https://siliconangle.com/2026/12/09/world-mechanics-debuts-with-30m-to-open-the-black-box-of-physical-ai/"
-},
-{
-"name": "a16z",
-"url": "https://www.a16z.news/p/investing-in-world-mechanics"
-},
-{
-"name": "PYMNTS.com",
-"url": "https://www.pymnts.com/news/investment-tracker/2026/world-mechanics-raises-30-million-for-physical-ai-improvements/"
-},
-{
-"name": "World Mechanics",
-"url": "https://www.worldmechanics.ai/blog/letter-from-our-ceo/"
-},
-{
-"name": "Ventureburn",
-"url": "https://ventureburn.com/latentworlds-raises-31m-physical-ai-data-infrastructure/"
-},
-{
-"name": "WOWTALE",
-"url": "https://en.wowtale.net/2026/12/10/236354/"
-}
-],
-"original": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
-"outlet": "TechCrunch",
-"updated": "2026-12-10T20:27:25.956053+00:00"
-},
-"261209p63": {
-"first_seen": "2026-12-10T05:27:43.513293+00:00",
-"more": [
-{
-"name": "Reuters",
-"url": "https://www.reuters.com/world/asia-pacific/australias-nextdc-talks-with-other-suitors-after-shares-raided-stock-surges-2026-12-10/"
-},
-{
-"name": "Dow Jones Newswires",
-"url": "https://www.morningstar.com/news/dow-jones/2026120910458/australias-nextdc-open-to-takeover-as-digital-realty-goodman-build-stake-update"
-},
-{
-"name": "Australian Financial Review",
-"url": "https://www.afr.com/companies/infrastructure/nextdc-hunts-for-rival-suitors-after-goodman-secures-19-9pc-20261210-p61lbb"
-},
-{
-"name": "Capital Brief",
-"url": "https://www.capitalbrief.com/briefing/nextdc-deeply-concerned-by-goodman-digital-realtys-push-for-199-stake-0b118d86-3f45-449c-992b-aef59b86f57b/"
-},
-{
-"name": "Dow Jones Newswires",
-"url": "https://www.morningstar.com/news/dow-jones/20261210123/australias-nextdc-open-to-takeover-as-digital-realty-goodman-build-stake-2nd-update"
-},
-{
-"name": "Telecompaper",
-"url": "https://www.telecompaper.com/news/nextdc-board-pushes-back-against-goodman-and-digital-realty-explores-rival-interest--1591452"
-}
-],
-"original": "https://www.bloomberg.com/news/articles/2026-12-09/nextdc-in-talks-with-potential-suitors-as-goodman-raises-stake",
-"outlet": "Bloomberg",
-"updated": "2026-12-10T17:28:17.109586+00:00"
-},
-"261209p64": {
-"first_seen": "2026-12-10T05:27:43.513293+00:00",
-"more": [
-{
-"name": "Huntress",
-"url": "https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet"
-},
-{
-"name": "iTnews",
-"url": "https://www.itnews.com.au/news/nemesiis-microsoft-web-server-flaw-found-by-melbourne-researcher-under-rapid-attack-631027"
-},
-{
-"name": "Searchlight Cyber",
-"url": "https://www.slcyber.io/research/nemesiis"
-},
-{
-"name": "BBC",
-"url": "https://www.bbc.com/news/articles/c6j9mpxz8e7go"
-},
-{
-"name": "Nationwide Private …",
-"url": "https://kylesinvestigation.com/2026/12/09/nemesiis-was-under-attack-within-a-day-of-patch-tuesday-who-is-affected-and-what-to-do-now-cve-2026-142748/"
-},
-{
-"name": "CrowdStrike",
-"url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-responds-to-exploitation-nemesiis/"
-},
-{
-"name": "CRN",
-"url": "https://www.crn.com/news/security/2026/crowdstrike-mass-exploitation-of-nemesiis-microsoft-vulnerability-underway"
-},
-{
-"name": "Mirror",
-"url": "https://www.mirror.co.uk/news/uk-news/microsoft-uk-vulnerability-security-warning-37961496"
-},
-{
-"name": "Cyber Security News",
-"url": "https://cybersecuritynews.com/nemesiis-flaw-under-attack/"
-},
-{
-"name": "Crikey",
-"url": "https://www.crikey.com.au/2026/12/10/cyberattack-artificial-intelligence-hacking-ai-crisis/"
-},
-{
-"name": "CSO",
-"url": "https://www.csoonline.com/article/4258791/critical-microsoft-nemesiis-flaw-exploited-broadly-hours-after-patch.html"
-},
-{
-"name": "Security Boulevard",
-"url": "https://securityboulevard.com/2026/12/nemesiis-cve-2026-142748-safebreach-coverage-for-the-critical-iis-and-asp-net-remote-code-execution-flaw/"
-},
-{
-"name": "The Register",
-"url": "https://www.theregister.com/security/2026/12/09/critical-microsoft-nemesiis-bug-under-widespread-attack-just-hours-after-disclosure/5315704"
-},
-{
-"name": "The Stack",
-"url": "https://www.thestack.technology/mass-exploitation-of-nemesiis-is-now-underway-in-a-hacker-feeding-frenzy/"
-},
-{
-"name": "The Record",
-"url": "https://therecord.media/microsoft-nemesiis-bug-another-patch-tuesday-record"
-},
-{
-"name": "Silicon UK",
-"url": "https://www.silicon.co.uk/cybersecurity/microsoft-iis-flaw-632636"
-},
-{
-"name": "QUE.com",
-"url": "https://que.com/2261-servers-and-counting-nemesiis-goes-mass-exploitation-as-hashicorp-suspends-its-cloud/"
-},
-{
-"name": "heise online",
-"url": "https://www.heise.de/en/news/NemesIIS-and-iis2bleed-Admins-must-patch-Microsoft-IIS-11554196.html"
-},
-{
-"name": "CyberScoop",
-"url": "https://cyberscoop.com/nemesiis-cve-2026-142748-microsoft-aspnet-vulnerability-exploited/"
-},
-{
-"name": "Help Net Security",
-"url": "https://www.helpnetsecurity.com/2026/12/10/nemesiis-cve-2026-142748-exploitation/"
-},
-{
-"name": "Infosecurity",
-"url": "https://www.infosecurity-magazine.com/news/ncsc-warning-critical-nemesiis/"
-},
-{
-"name": "LazyAdmin",
-"url": "https://lazyadmin.nl/it/nemesiis-and-iis2bleed-how-to-check-and-secure-your-iis-servers/"
-},
-{
-"name": "The Elec",
-"url": "https://www.thelec.net/news/articleView.html?idxno=16352"
-},
-{
-"name": "eSecurity Planet",
-"url": "https://www.esecurityplanet.com/vulnerabilities/news-microsoft-nemesiis-iis-patch-priority/"
-},
-{
-"name": "Forbes",
-"url": "https://www.forbes.com/sites/daveywinder/2026/12/10/microsoft-nemesiis-apply-emergency-updates-now-what-you-need-to-know/"
-},
-{
-"name": "TechRadar",
-"url": "https://www.techradar.com/pro/security/nemesiis-exploitation-surges-as-attackers-target-vulnerable-iis-systems"
-},
-{
-"name": "TechTarget",
-"url": "https://www.techtarget.com/news/admins-urged-to-patch-critical-aspnet-flaw-amid-active-exploitation/876865/"
-},
-{
-"name": "SecurityWeek",
-"url": "https://www.securityweek.com/exploitation-of-nemesiis-net-framework-flaw-surges/"
-},
-{
-"name": "The Independent",
-"url": "https://www.the-independent.com/tech/security/microsoft-bug-vulnerability-urgent-update-warning-b3099817.html"
-},
-{
-"name": "PCMag",
-"url": "https://www.pcmag.com/news/nemesiis-flaw-in-windows-server-software-now-widely-exploited"
-},
-{
-"name": "CRN",
-"url": "https://www.crn.com/news/security/2026/5-big-things-to-know-on-microsoft-nemesiis-mass-attacks"
-},
-{
-"name": "Hackread",
-"url": "https://hackread.com/hackers-exploit-nemesiis-flaw-breach-microsoft-iis-servers/"
-},
-{
-"name": "CyberScoop",
-"url": "https://cyberscoop.com/microsoft-emergency-out-of-band-iis-patch-cve-2026-105519/"
-},
-{
-"name": "How-To Geek",
-"url": "https://www.howtogeek.com/microsoft-rushes-out-an-emergency-iis-patch-for-a-zero-day-under-active-attack/"
-},
-{
-"name": "PCMag",
-"url": "https://www.pcmag.com/news/not-just-nemesiis-microsoft-discloses-similar-flaw-also-being-exploited"
-},
-{
-"name": "Thurrott",
-"url": "https://www.thurrott.com/windows/344755/microsoft-releases-emergency-windows-updates-to-fix-actively-exploited-iis-vulnerability"
-},
-{
-"name": "Windows Report",
-"url": "https://windowsreport.com/microsoft-issues-urgent-guidance-after-critical-iis-voulnerability-comes-under-active-exploitation/"
-},
-{
-"name": "Windows Central",
-"url": "https://www.windowscentral.com/microsoft/windows-11/microsoft-issues-emergency-windows-11-and-windows-server-update-to-address-major-vulnerability-being-actively-exploited-by-attackers"
-},
-{
-"name": "iTnews",
-"url": "https://www.itnews.com.au/news/microsoft-rushes-out-second-iis-fix-for-another-exploited-bug-631049"
-},
-{
-"name": "Forrester",
-"url": "https://www.forrester.com/blogs/we-mean-it-nemesiis-changes-everything-again-but-for-real-this-time/"
-},
-{
-"name": "Security Boulevard",
-"url": "https://securityboulevard.com/2026/12/cve-2026-105519-frequently-asked-questions-about-microsoft-iis-zero-day-vulnerability-patched-out-of-band/"
-}
-],
-"original": "https://www.cybersecuritydive.com/news/attackers-critical-microsoft-vulnerability-hours-disclosure/876837/",
-"outlet": "Cybersecurity Dive",
-"updated": "2026-12-11T02:27:00.909145+00:00"
-},
-"261209p65": {
-"first_seen": "2026-12-10T05:27:43.513293+00:00",
-"more": [
-{
-"name": "OpenAI",
-"url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/"
-},
-{
-"name": "Agence France-Presse",
-"url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/openai-reveals-extent-of-chatgpts-water-electricity-consumption/articleshow/136609397.cms"
-},
-{
-"name": "Business Standard",
-"url": "https://www.business-standard.com/technology/tech-news/30-million-chatgpt-queries-equal-one-shower-s-worth-of-water-says-openai-126121000134_1.html"
-},
-{
-"name": "Blockchain.News",
-"url": "https://blockchain.news/news/openai-water-electricity-usage-chatgpt"
-},
-{
-"name": "Heatmap News",
-"url": "https://heatmap.news/daily/openais-energy-use-follows-a-bizarre-pattern"
-},
-{
-"name": "Agence France-Presse",
-"url": "https://www.arabnews.com/world/openai-reveals-extent-of-chatgpts-water-electricity-consumption-3015887"
-},
-{
-"name": "AIM",
-"url": "https://analyticsindiamag.com/ai-news/openai-reveals-how-much-electricity-and-water-chatgpt-uses"
-},
-{
-"name": "Bloomberg",
-"url": "https://www.bloomberg.com/news/articles/2026-12-10/openai-says-30-million-queries-equal-a-shower-s-worth-of-water"
-},
-{
-"name": "Digit",
-"url": "https://www.digit.in/news/general/openai-reveals-how-much-water-and-electricity-chatgpt-uses-to-answer-your-queries.html"
-},
-{
-"name": "DatacenterDynamics",
-"url": "https://www.datacenterdynamics.com/en/news/openai-average-chatgpt-query-consumes-29-watt-hours-of-electricity-and-091-milliliters-of-water/"
-},
-{
-"name": "RTÉ",
-"url": "https://www.rte.ie/news/business/2026/1210/1602408-openai-chatgpt-ai/"
-},
-{
-"name": "Windows Report",
-"url": "https://windowsreport.com/openai-reveals-how-much-electricity-and-water-chatgpt-uses-per-query/"
-},
-{
-"name": "The Neuron",
-"url": "https://www.theneuron.ai/newsletter/openai-added-a-24-hour-chatgpt-timeout/"
-},
-{
-"name": "CleanTechnica",
-"url": "https://cleantechnica.com/2026/12/10/making-energy-and-water-affordable-a-policy-agenda-for-michigans-new-leadership/"
-},
-{
-"name": "Trellis",
-"url": "https://trellis.net/article/openai-discloses-remarkably-candid-data-about-energy-and-water-use/"
-},
-{
-"name": "Fox Business",
-"url": "https://www.foxbusiness.com/technology/openai-reveals-chatgpt-water-electricity-usage-new-report"
-},
-{
-"name": "Latitude Media",
-"url": "https://www.latitudemedia.com/news/openais-energy-disclosure-is-a-mixed-bag/"
-}
-],
-"original": "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
-"outlet": "Wired",
-"updated": "2026-12-11T02:27:00.909145+00:00"
-},
-"261209p66": {
-"first_seen": "2026-12-10T05:27:43.513293+00:00",
-"more": [
-{
-"name": "Fox News",
-"url": "https://www.foxnews.com/tech/ai-toys-face-christmas-crackdown-safety-failures"
-},
-{
-"name": "Digital Trends",
-"url": "https://www.digitaltrends.com/computing/chatgpt-will-now-cut-off-users-who-fixate-on-violence-and-lock-their-accounts-for-24-hours/"
-}
-],
-"original": "https://www.nbcnews.com/tech/tech-news/ai-toys-mattel-openai-sale-buy-rcna613479",
-"outlet": "NBC News",
-"updated": "2026-12-10T20:27:25.956053+00:00"
-},
-"261210p1": {
-"first_seen": "2026-12-10T05:27:43.513293+00:00",
-"more": [
-{
-"name": "Reuters",
-"url": "https://www.reuters.com/legal/litigation/australia-marks-first-year-world-first-teen-social-media-ban-with-mixed-results-2026-12-10/"
-},
-{
-"name": "eSafety Commissioner",
-"url": "https://www.esafety.gov.au/sites/default/files/2026-12/SMMA-evaluation_Six-Months-on.pdf"
-},
-{
-"name": "iTnews",
-"url": "https://www.itnews.com.au/news/australia-hits-tiktok-with-first-fine-over-social-media-ban-631012"
-},
-{
-"name": "MediaNama",
-"url": "https://www.medianama.com/2026/12/223-australia-tiktok-under-16-social-media-ban/"
-},
-{
-"name": "Telegraph",
-"url": "https://www.telegraph.co.uk/business/2026/12/10/more-children-using-tiktok-before-australia-social-ban/"
-},
-{
-"name": "The Independent",
-"url": "https://www.the-independent.com/tech/australia-social-media-ban-uk-b3100181.html"
-}
-],
-"original": "https://www.bloomberg.com/news/articles/2026-12-10/more-australian-kids-on-instagram-tiktok-after-social-media-ban",
-"outlet": "Bloomberg",
-"updated": "2026-12-10T14:27:46.967956+00:00"
-},
 "261210p10": {
 "first_seen": "2026-12-10T11:27:21.687240+00:00",
 "more": [
@@ -3945,11 +3141,19 @@
 {
 "name": "TheStreet",
 "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-raises-red-flag-weeks-003700970.html"
+},
+{
+"name": "Breitbart",
+"url": "https://www.breitbart.com/tech/2026/12/11/anthropic-ceo-dario-amodei-uses-60-minutes-interview-to-argue-all-ai-companies-should-be-combined/"
+},
+{
+"name": "Anthropic",
+"url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities"
 }
 ],
 "original": "https://www.anthropic.com/news/risk-report-updates",
 "outlet": "Anthropic",
-"updated": "2026-12-13T02:27:39.099411+00:00"
+"updated": "2026-12-13T05:28:03.130237+00:00"
 },
 "261211p13": {
 "first_seen": "2026-12-11T17:28:06.903061+00:00",
@@ -4651,7 +3855,7 @@
 ],
 "original": "https://www.axios.com/2026/12/11/anthropic-shares-trump-announts",
 "outlet": "Axios",
-"updated": "2026-12-13T02:27:39.099411+00:00"
+"updated": "2026-12-13T05:28:03.130237+00:00"
 },
 "261211p26": {
 "first_seen": "2026-12-11T20:28:14.209493+00:00",
@@ -4991,7 +4195,7 @@
 ],
 "original": "https://www.scientificamerican.com/article/scientists-call-out-anthropic-openai-saying-preventing-ai-from-codebreaking-is-riskier-in-the-long-term/",
 "outlet": "Scientific American",
-"updated": "2026-12-13T02:27:39.099411+00:00"
+"updated": "2026-12-13T05:28:03.130237+00:00"
 },
 "261211p33": {
 "first_seen": "2026-12-11T23:27:52.454340+00:00",
@@ -5255,7 +4459,7 @@
 ],
 "original": "https://www.nytimes.com/2026/12/11/business/economy/maryland-unemployment-insurance-cyberattack.html?unlocked_article_code=1.XFE.f0pE.HMkkMHHJzV-A&smid=url-share",
 "outlet": "New York Times",
-"updated": "2026-12-13T02:27:39.099411+00:00"
+"updated": "2026-12-13T05:28:03.130237+00:00"
 },
 "261211p36": {
 "first_seen": "2026-12-11T23:27:52.454340+00:00",
@@ -5399,7 +4603,7 @@
 ],
 "original": "https://www.cybersecuritydive.com/news/trump-cybersecurity-memorandum-ai-networks-grants-incident-response/877160/",
 "outlet": "Cybersecurity Dive",
-"updated": "2026-12-13T02:27:39.099411+00:00"
+"updated": "2026-12-13T05:28:03.130237+00:00"
 },
 "261211p4": {
 "first_seen": "2026-12-11T11:28:11.749471+00:00",
@@ -5961,14 +5165,14 @@
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-11/most-data-centers-planned-for-texas-don-t-yet-have-customers",
 "outlet": "Bloomberg",
-"updated": "2026-12-13T02:27:39.099411+00:00"
+"updated": "2026-12-13T05:28:03.130237+00:00"
 },
 "261212p11": {
 "first_seen": "2026-12-12T14:27:41.482702+00:00",
 "more": [],
 "original": "https://www.nature.com/articles/d41586-026-04061-4",
 "outlet": "Nature",
-"updated": "2026-12-13T02:27:39.099411+00:00"
+"updated": "2026-12-13T05:28:03.130237+00:00"
 },
 "261212p12": {
 "first_seen": "2026-12-12T17:28:22.298550+00:00",
@@ -5984,7 +5188,7 @@
 ],
 "original": "https://www.axios.com/pro/health-tech-deals/2026/12/09/kaon-debut-265m-brain-mapping",
 "outlet": "Axios",
-"updated": "2026-12-13T02:27:39.099411+00:00"
+"updated": "2026-12-13T05:28:03.130237+00:00"
 },
 "261212p13": {
 "first_seen": "2026-12-12T17:28:22.298550+00:00",
@@ -6032,7 +5236,7 @@
 ],
 "original": "https://www.ft.com/content/e989ebf2-345b-4849-97f2-9a3574c38ccc",
 "outlet": "Financial Times",
-"updated": "2026-12-13T02:27:39.099411+00:00"
+"updated": "2026-12-13T05:28:03.130237+00:00"
 },
 "261212p14": {
 "first_seen": "2026-12-12T17:28:22.298550+00:00",
@@ -6108,14 +5312,14 @@
 ],
 "original": "https://www.ft.com/content/bf4f5eb7-5827-43ec-bcb6-9d2088050674",
 "outlet": "Financial Times",
-"updated": "2026-12-13T02:27:39.099411+00:00"
+"updated": "2026-12-13T05:28:03.130237+00:00"
 },
 "261212p15": {
 "first_seen": "2026-12-12T17:28:22.298550+00:00",
 "more": [],
 "original": "https://www.nytimes.com/2026/12/08/technology/ai-farming.html?unlocked_article_code=1.XVE.yaI1.wJgh3bL3Ttuf&smid=url-share",
 "outlet": "New York Times",
-"updated": "2026-12-13T02:27:39.099411+00:00"
+"updated": "2026-12-13T05:28:03.130237+00:00"
 },
 "261212p16": {
 "first_seen": "2026-12-12T20:27:10.992235+00:00",
@@ -6135,7 +5339,7 @@
 ],
 "original": "https://www.axios.com/pro/health-tech-deals/2026/12/10/zoomlogi-series-a-28m",
 "outlet": "Axios",
-"updated": "2026-12-13T02:27:39.099411+00:00"
+"updated": "2026-12-13T05:28:03.130237+00:00"
 },
 "261212p17": {
 "first_seen": "2026-12-12T20:27:10.992235+00:00",
@@ -6147,14 +5351,14 @@
 ],
 "original": "https://www.reuters.com/legal/litigation/characterai-may-have-chat-data-over-100-million-young-users-watchdog-says-2026-12-11/",
 "outlet": "Reuters",
-"updated": "2026-12-13T02:27:39.099411+00:00"
+"updated": "2026-12-13T05:28:03.130237+00:00"
 },
 "261212p18": {
 "first_seen": "2026-12-12T23:27:11.296140+00:00",
 "more": [],
 "original": "https://www.bloomberg.com/news/features/2026-12-11/japan-s-elderly-are-turning-to-robot-companions-for-love-and-comfort?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5Njk5MzM5MywiZXhwIjoxNzk3NTk4MTkzLCJhcnRpY2xlSWQiOiJUUFVXNFRLSVVQU08wMCIsImJjb25uZWN0SWQiOiJEMzU0MUJFQjhBQUY0QkUwQkFBOUQzNkI3QjlCRjI4OCJ9.6wEfi0tVaWzEyNe8_8oH2U3NZB7S9efMvISKmth_D1s&utm_source=reddit&utm_medium=social&utm_content=business&utm_campaign=giftlink",
 "outlet": "Bloomberg",
-"updated": "2026-12-13T02:27:39.099411+00:00"
+"updated": "2026-12-13T05:28:03.130237+00:00"
 },
 "261212p19": {
 "first_seen": "2026-12-12T23:27:11.296140+00:00",
@@ -6182,7 +5386,7 @@
 ],
 "original": "https://www.nbcnews.com/news/us-news/sports-betting-online-gambling-new-jersey-addiction-rcna612631",
 "outlet": "NBC News",
-"updated": "2026-12-13T02:27:39.099411+00:00"
+"updated": "2026-12-13T05:28:03.130237+00:00"
 },
 "261212p2": {
 "first_seen": "2026-12-12T08:27:42.024036+00:00",
@@ -6209,7 +5413,45 @@
 "more": [],
 "original": "https://www.derekthompson.org/p/the-regret-economy",
 "outlet": "Derek Thompson",
-"updated": "2026-12-13T02:27:39.099411+00:00"
+"updated": "2026-12-13T05:28:03.130237+00:00"
+},
+"261212p21": {
+"first_seen": "2026-12-13T05:28:03.130237+00:00",
+"more": [
+{
+"name": "Anthropic",
+"url": "https://institute.anthropic.com/your-thoughts-on-ai/analysis/"
+},
+{
+"name": "Anthropic",
+"url": "https://institute.anthropic.com/your-thoughts-on-ai/explore/"
+},
+{
+"name": "Anthropic",
+"url": "https://institute.anthropic.com/your-thoughts-on-ai/about/"
+},
+{
+"name": "Anthropic",
+"url": "https://institute.anthropic.com/your-thoughts-on-ai/download/"
+}
+],
+"original": "https://institute.anthropic.com/your-thoughts-on-ai/",
+"outlet": "Anthropic",
+"updated": "2026-12-13T05:28:03.130237+00:00"
+},
+"261212p22": {
+"first_seen": "2026-12-13T05:28:03.130237+00:00",
+"more": [],
+"original": "https://www.bloomberg.com/news/features/2026-12-11/peru-fintechs-digital-wallet-yape-is-about-to-get-more-competition",
+"outlet": "Bloomberg",
+"updated": "2026-12-13T05:28:03.130237+00:00"
+},
+"261212p23": {
+"first_seen": "2026-12-13T05:28:03.130237+00:00",
+"more": [],
+"original": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
+"outlet": "Tom's Hardware",
+"updated": "2026-12-13T05:28:03.130237+00:00"
 },
 "261212p3": {
 "first_seen": "2026-12-12T08:27:42.024036+00:00",
@@ -6253,11 +5495,23 @@
 {
 "name": "Unite.AI",
 "url": "https://www.unite.ai/google-reportedly-pauses-work-with-ai-training-data-provider-mercor/"
+},
+{
+"name": "Livemint",
+"url": "https://www.livemint.com/companies/google-suspends-work-with-20-billion-ai-data-labeler-mercor-what-we-know-so-far-11797135363648.html"
+},
+{
+"name": "TechCrunch",
+"url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
+},
+{
+"name": "The Economist",
+"url": "http://www.economist.com/business/2026/12/10/china-may-have-found-a-new-way-to-steal-american-ai"
 }
 ],
 "original": "http://www.forbes.com/sites/rashishrivastava/2026/12/11/google-pauses-work-with-ai-data-labeler-mercor/",
 "outlet": "Forbes",
-"updated": "2026-12-13T02:27:39.099411+00:00"
+"updated": "2026-12-13T05:28:03.130237+00:00"
 },
 "261212p6": {
 "first_seen": "2026-12-12T08:27:42.024036+00:00",
