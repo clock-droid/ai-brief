@@ -1,92 +1,4 @@
 {
-"261210p52": {
-"first_seen": "2026-12-11T02:27:00.909145+00:00",
-"more": [
-{
-"name": "The Information",
-"url": "https://www.theinformation.com/briefings/openai-hires-new-cmo-uber"
-},
-{
-"name": "Bloomberg",
-"url": "https://www.bloomberg.com/news/articles/2026-12-10/openai-hires-uber-s-georgie-jeffreys-as-its-marketing-chief"
-},
-{
-"name": "Mumbrella",
-"url": "https://mumbrella.com.au/uber-global-cmo-georgie-jeffreys-joins-openai-948014"
-},
-{
-"name": "Storyboard18",
-"url": "https://www.storyboard18.com/brand-makers/openai-appoints-former-uber-marketing-executive-georgie-jeffreys-as-cmo-ws-l-116546.htm"
-},
-{
-"name": "Unite.AI",
-"url": "https://www.unite.ai/openai-names-georgie-jeffreys-cmo-to-lead-global-marketing/"
-},
-{
-"name": "Wall Street Journal",
-"url": "https://www.wsj.com/cmo-today/everyday-creators-are-getting-paid-to-link-household-brands-to-serious-health-risks-57ab86e7"
-}
-],
-"original": "https://www.adweek.com/brand-marketing/openai-hires-uber-georgie-jeffreys-cmo/",
-"outlet": "Adweek",
-"updated": "2026-12-11T20:28:14.209493+00:00"
-},
-"261210p53": {
-"first_seen": "2026-12-11T02:27:00.909145+00:00",
-"more": [
-{
-"name": "The Information",
-"url": "https://www.theinformation.com/articles/vercel-plaid-take-ipo-steps-anthropics-culture-fit-m-a-process"
-},
-{
-"name": "The Paypers",
-"url": "https://thepaypers.com/fintech/news/plaid-reportedly-targets-early-2027-ipo-at-usd-15-billion-valuation"
-},
-{
-"name": "PYMNTS.com",
-"url": "https://www.pymnts.com/news/investment-tracker/ipo/2026/plaid-targets-ipo-as-soon-as-early-2027-at-15-billion-plus-valuation/"
-}
-],
-"original": "https://www.wsj.com/finance/fintech-company-plaid-plans-long-awaited-ipo-next-year-a2a6040e",
-"outlet": "Wall Street Journal",
-"updated": "2026-12-11T23:27:52.454340+00:00"
-},
-"261210p54": {
-"first_seen": "2026-12-11T02:27:00.909145+00:00",
-"more": [
-{
-"name": "Why I left Google",
-"url": "https://whyileftgoogle.ai/"
-},
-{
-"name": "Daily Mail",
-"url": "https://www.dailymail.com/sciencetech/article-16361155/google-ai-autonomous-weapons-engineer-quits.html"
-},
-{
-"name": "Business Insider",
-"url": "https://www.businessinsider.com/google-resignation-jeff-klingner-ai-rsi-2026-12"
-},
-{
-"name": "Digit",
-"url": "https://www.digit.in/news/general/google-broke-its-promise-engineer-quits-after-14-years-over-ai-weapons-deal.html"
-},
-{
-"name": "Financial Express",
-"url": "https://www.financialexpress.com/world-news/reckless-pace-of-ai-development-why-another-google-engineer-quit-after-14-years/4407063/"
-},
-{
-"name": "Business Today",
-"url": "https://www.businesstoday.in/technology/news/story/google-engineer-resigns-after-14-years-says-company-broke-its-ai-weapons-promise-572586-2026-12-11"
-},
-{
-"name": "It's FOSS",
-"url": "https://feed.itsfoss.com/link/24361/17567934/google-engineer-quits-over-ai-weapons"
-}
-],
-"original": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
-"outlet": "TechCrunch",
-"updated": "2026-12-11T14:27:47.345264+00:00"
-},
 "261210p55": {
 "first_seen": "2026-12-11T05:27:04.633924+00:00",
 "more": [
@@ -2757,7 +2669,7 @@
 "more": [],
 "original": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
 "outlet": "Tom's Hardware",
-"updated": "2026-12-13T23:27:12.474590+00:00"
+"updated": "2026-12-14T02:27:40.347165+00:00"
 },
 "261212p3": {
 "first_seen": "2026-12-12T08:27:42.024036+00:00",
@@ -2973,18 +2885,22 @@
 {
 "name": "Implicator.ai",
 "url": "https://www.implicator.ai/india-says-messaging-apps-like-whatsapp-must-link-new/"
+},
+{
+"name": "Ministry of Communications",
+"url": "https://www.dot.gov.in/static/uploads/2026/12/e65fb79e433a534949325d3e903fa38a.pdf"
 }
 ],
 "original": "https://www.reuters.com/business/media-telecom/india-tightens-sim-binding-rules-messaging-apps-like-whatsapp-days-after-2026-12-12/",
 "outlet": "Reuters",
-"updated": "2026-12-13T23:27:12.474590+00:00"
+"updated": "2026-12-14T02:27:40.347165+00:00"
 },
 "261213p10": {
 "first_seen": "2026-12-13T08:27:55.466164+00:00",
 "more": [],
 "original": "https://knowablemagazine.org/content/article/technology/2026/the-rise-of-autonomous-labs-in-materials-science",
 "outlet": "Knowable Magazine",
-"updated": "2026-12-13T23:27:12.474590+00:00"
+"updated": "2026-12-14T02:27:40.347165+00:00"
 },
 "261213p11": {
 "first_seen": "2026-12-13T11:27:48.498177+00:00",
@@ -2996,7 +2912,7 @@
 ],
 "original": "https://www.ft.com/content/0a31936f-c3c5-4fac-a9b6-06970fa717f7",
 "outlet": "Financial Times",
-"updated": "2026-12-13T23:27:12.474590+00:00"
+"updated": "2026-12-14T02:27:40.347165+00:00"
 },
 "261213p12": {
 "first_seen": "2026-12-13T14:27:42.958685+00:00",
@@ -3016,7 +2932,7 @@
 ],
 "original": "https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa?st=Ty6jQA&reflink=desktopwebshare_permalink",
 "outlet": "Wall Street Journal",
-"updated": "2026-12-13T23:27:12.474590+00:00"
+"updated": "2026-12-14T02:27:40.347165+00:00"
 },
 "261213p13": {
 "first_seen": "2026-12-13T14:27:42.958685+00:00",
@@ -3024,11 +2940,15 @@
 {
 "name": "Daily Sabah",
 "url": "https://www.dailysabah.com/business/economy/ecb-set-to-close-year-with-another-rate-hike-amid-higher-inflation"
+},
+{
+"name": "PYMNTS.com",
+"url": "https://www.pymnts.com/news/artificial-intelligence/2026/computer-prices-jump-10-5-percent-amid-rising-ai-demand/"
 }
 ],
 "original": "https://www.ft.com/content/f94c9738-82b4-4f29-80db-116f5a722e06",
 "outlet": "Financial Times",
-"updated": "2026-12-13T23:27:12.474590+00:00"
+"updated": "2026-12-14T02:27:40.347165+00:00"
 },
 "261213p14": {
 "first_seen": "2026-12-13T17:27:19.822544+00:00",
@@ -3068,7 +2988,7 @@
 ],
 "original": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
 "outlet": "BleepingComputer",
-"updated": "2026-12-13T23:27:12.474590+00:00"
+"updated": "2026-12-14T02:27:40.347165+00:00"
 },
 "261213p15": {
 "first_seen": "2026-12-13T17:27:19.822544+00:00",
@@ -3148,11 +3068,19 @@
 {
 "name": "Forbes",
 "url": "https://www.forbes.com/sites/davidphelan/2026/12/13/apple-iphone-18-release-date-still-tipped-for-early-march-reports-suggest/"
+},
+{
+"name": "PYMNTS.com",
+"url": "https://www.pymnts.com/technology/2026/apple-eyes-mass-product-launch-to-mark-iphones-20th-birthday/"
+},
+{
+"name": "PhoneArena",
+"url": "https://www.phonearena.com/news/apple-homeview-27.3-update-adds-third-party-ai-apps-but-they-run-through-a-workaround_id185543"
 }
 ],
 "original": "https://www.bloomberg.com/news/newsletters/2026-12-13/apple-2027-product-roadmap-iphone-20-glasses-robot-m7-ios-28-multitasking?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzE3NDA3MCwiZXhwIjoxNzk3Nzc4ODcwLCJhcnRpY2xlSWQiOiJUUFpPQzJSS1YyVEQwMCIsImJjb25uZWN0SWQiOiJDNEVEQ0FFMUZBMDU0MEJFQTI0QTlGMjExQzFFOTA4MCJ9.I9rFaDkN6VyzfxFoJhqks1PNSbTncHz6egfGdYy3I1k",
 "outlet": "Bloomberg",
-"updated": "2026-12-13T23:27:12.474590+00:00"
+"updated": "2026-12-14T02:27:40.347165+00:00"
 },
 "261213p16": {
 "first_seen": "2026-12-13T20:27:05.212095+00:00",
@@ -3168,11 +3096,23 @@
 {
 "name": "Anadolu Ajansı …",
 "url": "https://www.aa.com.tr/en/americas/us-china-ai-dialogue-hits-impasse-before-trump-xi-meeting-in-miami-report/4157563"
+},
+{
+"name": "Bloomberg",
+"url": "https://www.bloomberg.com/news/articles/2026-12-13/us-won-t-bow-to-china-threats-over-chip-curbs-trade-chief-says"
+},
+{
+"name": "The Guardian",
+"url": "https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks"
+},
+{
+"name": "ZeroHedge News",
+"url": "https://www.zerohedge.com/geopolitical/greer-shrugs-beijings-chip-threats-us-china-ai-dialogue-stalls-days-trump-xi-dinner"
 }
 ],
 "original": "https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06",
 "outlet": "Financial Times",
-"updated": "2026-12-13T23:27:12.474590+00:00"
+"updated": "2026-12-14T02:27:40.347165+00:00"
 },
 "261213p17": {
 "first_seen": "2026-12-13T20:27:05.212095+00:00",
@@ -3184,14 +3124,14 @@
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-13/ai-bust-threat-gets-xi-s-attention-as-china-faces-off-against-us",
 "outlet": "Bloomberg",
-"updated": "2026-12-13T23:27:12.474590+00:00"
+"updated": "2026-12-14T02:27:40.347165+00:00"
 },
 "261213p18": {
 "first_seen": "2026-12-13T20:27:05.212095+00:00",
 "more": [],
 "original": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/",
 "outlet": "TechCrunch",
-"updated": "2026-12-13T23:27:12.474590+00:00"
+"updated": "2026-12-14T02:27:40.347165+00:00"
 },
 "261213p19": {
 "first_seen": "2026-12-13T23:27:12.474590+00:00",
@@ -3207,11 +3147,15 @@
 {
 "name": "Seoul Economic Daily",
 "url": "https://en.sedaily.com/business/2026/12/13/samsung-bets-on-npus-invests-200-million-in-rebellions"
+},
+{
+"name": "Seoul Economic Daily",
+"url": "https://en.sedaily.com/economy/2026/12/14/samsung-weighs-2655-billion-won-investment-in-rebellions"
 }
 ],
 "original": "https://en.yna.co.kr/view/AEN20261213001800320",
 "outlet": "Yonhap News Agency",
-"updated": "2026-12-13T23:27:12.474590+00:00"
+"updated": "2026-12-14T02:27:40.347165+00:00"
 },
 "261213p2": {
 "first_seen": "2026-12-13T08:27:55.466164+00:00",
@@ -3223,7 +3167,7 @@
 ],
 "original": "https://www.ft.com/content/524aa3d7-77c6-4ad4-b5ca-db953a6f5328?accessToken=zwAAAaJxCtMTkc9SSqPXd8ZK1NO1ytuVOm9TKA.MEUCIDakvZNXAKvmjARcwuL7efuSgXudZfVOnztRwUBLR8MfAiEAh6aJbYhtz8oJUpPCBrtw0RzLfldMM1DAi65fBGKi-l0&segmentId=e95a9ae7-622c-6235-5f87-51e412b47e97&shareType=enterprise&shareId=3ef9ad0f-9a02-4e8b-ae5a-1ed0db098e75",
 "outlet": "Financial Times",
-"updated": "2026-12-13T23:27:12.474590+00:00"
+"updated": "2026-12-14T02:27:40.347165+00:00"
 },
 "261213p20": {
 "first_seen": "2026-12-13T23:27:12.474590+00:00",
@@ -3247,7 +3191,42 @@
 ],
 "original": "https://www.businessinsider.com/openai-math-solutions-list-2026-12",
 "outlet": "Business Insider",
-"updated": "2026-12-13T23:27:12.474590+00:00"
+"updated": "2026-12-14T02:27:40.347165+00:00"
+},
+"261213p21": {
+"first_seen": "2026-12-14T02:27:40.347165+00:00",
+"more": [
+{
+"name": "Tom's Hardware",
+"url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/deleted-github-bug-report-posts-suggest-baidu-trained-ai-models-on-6-144-banned-nvidia-b300-gpus-disguised-b30z-cluster-packs-3x-the-chips-deepseek-used-for-v3"
+}
+],
+"original": "https://unemploymentlabs.com/checkpoint-forensics-2",
+"outlet": "Unemployment Labs",
+"updated": "2026-12-14T02:27:40.347165+00:00"
+},
+"261213p22": {
+"first_seen": "2026-12-14T02:27:40.347165+00:00",
+"more": [
+{
+"name": "azure.status.microsoft",
+"url": "https://azure.status.microsoft/en-us/status"
+},
+{
+"name": "RuntimeWire",
+"url": "https://runtimewire.com/article/azure-s-storage-outage-puts-snowflake-queries-at-risk-in-18-regions"
+}
+],
+"original": "https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267",
+"outlet": "The Register",
+"updated": "2026-12-14T02:27:40.347165+00:00"
+},
+"261213p23": {
+"first_seen": "2026-12-14T02:27:40.347165+00:00",
+"more": [],
+"original": "https://www.bloomberg.com/news/articles/2026-12-13/ai-boom-s-biggest-leveraged-etf-bet-ends-in-crash-and-reckoning",
+"outlet": "Bloomberg",
+"updated": "2026-12-14T02:27:40.347165+00:00"
 },
 "261213p3": {
 "first_seen": "2026-12-13T08:27:55.466164+00:00",
@@ -3259,7 +3238,7 @@
 ],
 "original": "https://www.wsj.com/world/china/behind-xis-purge-of-shanghai-boss-clashes-over-ai-policy-91450d8a?st=d3ck8v&reflink=desktopwebshare_permalink",
 "outlet": "Wall Street Journal",
-"updated": "2026-12-13T23:27:12.474590+00:00"
+"updated": "2026-12-14T02:27:40.347165+00:00"
 },
 "261213p4": {
 "first_seen": "2026-12-13T08:27:55.466164+00:00",
@@ -3299,7 +3278,7 @@
 ],
 "original": "https://www.wsj.com/finance/currencies/ai-fears-push-bitcoins-rebels-into-an-unlikely-alliance-with-wall-street-ab217947?st=JMuUvw&reflink=desktopwebshare_permalink",
 "outlet": "Wall Street Journal",
-"updated": "2026-12-13T23:27:12.474590+00:00"
+"updated": "2026-12-14T02:27:40.347165+00:00"
 },
 "261213p6": {
 "first_seen": "2026-12-13T08:27:55.466164+00:00",
@@ -3319,7 +3298,7 @@
 ],
 "original": "https://ventureburn.com/sonera-raises-126m-growth-investment-silversmith/",
 "outlet": "Ventureburn",
-"updated": "2026-12-13T23:27:12.474590+00:00"
+"updated": "2026-12-14T02:27:40.347165+00:00"
 },
 "261213p7": {
 "first_seen": "2026-12-13T08:27:55.466164+00:00",
@@ -3355,7 +3334,7 @@
 ],
 "original": "https://techfundingnews.com/rematiq-raises-23m-series-a-led-by-acton-and-karma-to-automate-life-sciences-compliance-with-ai/",
 "outlet": "Tech Funding News",
-"updated": "2026-12-13T23:27:12.474590+00:00"
+"updated": "2026-12-14T02:27:40.347165+00:00"
 },
 "261213p8": {
 "first_seen": "2026-12-13T08:27:55.466164+00:00",
@@ -3391,6 +3370,6 @@
 ],
 "original": "https://technode.com/2026/12/08/ai-materials-startup-kairos-materials-raises-nearly-100-million-in-pre-a-funding/",
 "outlet": "TechNode",
-"updated": "2026-12-13T23:27:12.474590+00:00"
+"updated": "2026-12-14T02:27:40.347165+00:00"
 }
 }
