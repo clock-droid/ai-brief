@@ -3,11 +3,11 @@ title: "AI 데이터센터 공사 잇단 중단, 엔스케일 상장 연기에�
 date: 2026-12-11T15:00:00+09:00
 category: companies
 format: 정리
-updated: 2026-12-12T18:00:00+09:00
+updated: 2026-12-15T03:00:00+09:00
 summary:
   - "12월 3일 엔스케일의 상장 연기 보도 뒤로 애니스케일 인수 철회(9일), 앤트로픽용 웨스트버지니아 공사 중단(9일), 긴급 자금 조달·부지 매각 협의 보도(10일)가 이어졌어요."
   - "10일엔 로완이 텍사스 데이터센터 공사를 멈췄고, ERCOT가 11GW 규모 AI 관련 사업 18건을 미뤘어요. 엔스케일이 돈 문제라면 로완은 전력망 승인 문제예요. 같은 날 ERCOT 보고서로는 연결 대기 429곳 중 286곳이 아직 입주 고객과 계약하지 못했어요."
-  - "같은 날 미국 11월 물가와 연준 추가 인상 우려까지 겹쳐 뉴욕 3대 지수가 3% 안팎 떨어졌고, 11일 코스피는 매도 사이드카 속에 장중 4.7% 넘게 밀렸어요."
+  - "14일엔 엔스케일이 공사 자금 대출을 위해 엔비디아에 금융 보증을 요청해 논의해 왔다는 뉴욕타임스 보도가 나왔어요. 엔비디아는 이미 지분 5% 넘게와 8억 6030만 달러 임대 보증을 갖고 있어요."
 sources:
   - name: Utility Dive — Most data centers planned for Texas have no end-use customer under contract, ERCOT says
     url: https://www.utilitydive.com/news/most-data-centers-planned-texas-no-end-use-customer-under-contract-ercot/877057/
@@ -59,6 +59,15 @@ sources:
     published: 2026-12-11T02:09:00+00:00
   - name: Troutman Pepper — Texas Hits Pause on Data Center Grid Connections (배경)
     url: https://www.troutman.com/insights/texas-hits-pause-on-data-center-grid-connections-amid-growing-oversight-push/
+  - name: Techmeme — 뉴욕타임스 "Nscale has been in discussions with Nvidia about a financial guarantee …"
+    url: https://www.techmeme.com/261214/p27#a261214p27
+    published: 2026-12-14T15:10:02+00:00
+  - name: 헤럴드경제 — 데이터센터, 줄줄이 건설 중단에 AI 붐 '빨간불'
+    url: https://biz.heraldcorp.com/article/10967097
+    published: 2026-12-13T11:04:00+00:00
+  - name: 아주경제 — 엔비디아는 "GPU 파는 대신 빌려줄게"
+    url: https://www.ajunews.com/view/20261214143400085
+    published: 2026-12-14T09:05:00+00:00
 ---
 
 AI 데이터센터를 짓던 회사들이 일주일 사이 잇달아 공사를 멈췄어요. 이유는 둘로 갈려요. 엔스케일(Nscale)은 돈이 모자라서, 로완 디지털 인프라스트럭처(Rowan Digital Infrastructure)는 전력망 연결 승인이 멈춰서예요. 여기에 미국 물가와 금리 인상 우려가 겹치면서 11일 아시아 증시까지 흔들렸어요. 이 사이트가 다룬 전개를 순서대로 모았어요. 분석과 전망은 모두 인용한 사람의 말이에요.
@@ -94,3 +103,13 @@ AI 데이터센터를 짓던 회사들이 일주일 사이 잇달아 공사를 �
 **지금 어디까지 왔나 (12월 12일 18시 기준)**
 
 멈춘 대형 공사는 두 곳 그대로이고, 텍사스 공공시설위원회는 17일 ERCOT 보고서를 검토한 뒤 배치 제로 심사를 1월에 다시 이어가요.
+
+## 12월 15일 03시
+
+7. **NYT "엔스케일, 엔비디아에 대출 보증 타진"** (12월 14일, 뉴욕타임스·헤럴드경제·아주경제)
+   1·2번의 엔스케일이 앤트로픽용 모나크 캠퍼스를 계속 짓기 위한 대출을 받으려고 엔비디아에 금융 보증을 요청해 논의해 왔다고 뉴욕타임스가 소식통을 인용해 보도했어요. 헤럴드경제는 엔스케일이 9월 상장 서류에서 완공까지 최소 300억 달러가 든다고 추산했고, 엔비디아의 브리지론 보증 협상이 예상보다 길어지고 있다고 전했어요. 아주경제에 따르면 엔비디아는 이미 엔스케일 지분 5% 넘게와 8억 6030만 달러 규모의 임대 보증을 갖고 있어요(카드: 2026-12-15-0300-nscale-nvidia-guarantee-nyt).
+   ▶ 2번에서 엔스케일은 "자금 조달을 매듭짓는 동안" 공사를 멈춘다고 했는데, 그 조달이 엔비디아 보증 협상과 엮여 있다는 보도예요. 아주경제는 엔비디아가 칩 공급사를 넘어 AI 데이터센터의 사실상 자금줄 역할까지 맡게 됐다고 평가했어요. NYT 원문(유료)은 확인하지 못했고 Techmeme 헤드라인과 한국 언론 보도 기준이에요.
+
+**지금 어디까지 왔나 (12월 15일 03시 기준)**
+
+멈춘 대형 공사는 두 곳 그대로예요. 엔스케일의 재개는 엔비디아 보증 협상 결과에 달려 있고, 텍사스 공공시설위원회의 ERCOT 보고서 검토는 17일이에요.
