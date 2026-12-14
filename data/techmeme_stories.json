@@ -1,160 +1,4 @@
 {
-"261210p55": {
-"first_seen": "2026-12-11T05:27:04.633924+00:00",
-"more": [
-{
-"name": "Bloomberg",
-"url": "https://www.bloomberg.com/news/articles/2026-12-10/blackstone-backed-rowan-plans-1-25-billion-abs-for-data-center"
-},
-{
-"name": "Channel NewsAsia",
-"url": "https://www.channelnewsasia.com/business/texas-power-demand-could-triple-over-next-8-years-data-center-boom-grid-operator-says-6709136"
-},
-{
-"name": "Yahoo Finance",
-"url": "https://finance.yahoo.com/technology/article/ai-stocks-are-getting-hammered-data-center-delays-and-power-grid-fears-are-why-102134322.html"
-},
-{
-"name": "Financial Times",
-"url": "https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914"
-},
-{
-"name": "Houston Chronicle",
-"url": "https://www.houstonchronicle.com/business/energy/article/texas-data-centers-audit-ercot-power-water-22573215.php"
-},
-{
-"name": "Tom's Hardware",
-"url": "https://www.tomshardware.com/tech-industry/data-centers/400-megawatt-texas-ai-data-center-pauses-construction-amid-uncertainty-about-electrical-grid-connection-operator-complains-of-unfair-ercot-reclassification-following-governor-abbot-moratorium"
-},
-{
-"name": "PCMag",
-"url": "https://www.pcmag.com/news/most-planned-texas-data-centers-dont-have-any-customers"
-},
-{
-"name": "Utility Dive",
-"url": "https://www.utilitydive.com/news/most-data-centers-planned-texas-no-end-use-customer-under-contract-ercot/877057/"
-},
-{
-"name": "Bisnow",
-"url": "https://www.bisnow.com/news/national/data-center-development/texas-presses-pause-on-18-data-center-projects-grid-connection-after-audit"
-},
-{
-"name": "Austin Business Journal",
-"url": "https://www.bizjournals.com/austin/news/2026/12/11/rowan-temple-construction-ercot-abbott-audit-texas.html?page=all"
-}
-],
-"original": "https://www.bloomberg.com/news/articles/2026-12-10/rowan-pauses-300-mw-texas-data-center-project-amid-grid-audit-mxhvww0a",
-"outlet": "Bloomberg",
-"updated": "2026-12-11T23:27:52.454340+00:00"
-},
-"261210p56": {
-"first_seen": "2026-12-11T05:27:04.633924+00:00",
-"more": [
-{
-"name": "Moneycontrol",
-"url": "https://www.moneycontrol.com/technology/government-drops-january-1-sim-binding-deadline-what-changes-and-everything-you-need-to-know-article-14101413.html"
-},
-{
-"name": "IBTimes India",
-"url": "https://www.ibtimes.co.in/india-drops-mandatory-sim-binding-whatsapp-telegram-after-metas-opposition-what-users-need-know-909054"
-},
-{
-"name": "Fusion - WeRIndia",
-"url": "https://fusion.werindia.com/hot-from-the-oven/centre-drops-sim-binding-rule-for-whatsapp-telegram"
-},
-{
-"name": "Fortune India",
-"url": "https://www.fortuneindia.com/business-news/dot-makes-sim-binding-need-based-drops-mandatory-implementation-clause-2/175161"
-},
-{
-"name": "Times of India",
-"url": "https://timesofindia.indiatimes.com/india/meta-has-its-way-govt-drops-sim-binding-plan/articleshow/136639367.cms"
-},
-{
-"name": "India Press Information Bureau",
-"url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2348099&v=2®=48&lang=2"
-},
-{
-"name": "Trak.in",
-"url": "https://trak.in/stories/india-drops-mandatory-sim-binding-rule-whatsapp-telegram/"
-},
-{
-"name": "Financial Express",
-"url": "https://www.financialexpress.com/life/technology/govt-defers-sim-binding-rules-for-messaging-apps/4406938/"
-},
-{
-"name": "Digit",
-"url": "https://www.digit.in/news/general/whatsapp-telegram-and-signal-get-more-time-as-govt-reportedly-revises-sim-binding-rules-check-details.html"
-},
-{
-"name": "Rediff",
-"url": "https://money.rediff.com/news/market/dot-softens-sim-binding-rules-for-messaging-apps/59790920261210"
-},
-{
-"name": "Times of India",
-"url": "https://timesofindia.indiatimes.com/technology/tech-news/whatsapp-sim-binding-rule-government-drops-plan-to-block-app-access-without-sim/articleshow/136630472.cms"
-},
-{
-"name": "Inc42",
-"url": "https://inc42.com/buzz/govt-withdraws-sim-binding-mandate-amid-industry-outcry/"
-},
-{
-"name": "The Indian Express",
-"url": "https://indianexpress.com/article/business/government-eases-sim-binding-mandate-amid-pushback-11000614/"
-},
-{
-"name": "News18",
-"url": "https://www.news18.com/india/whatsapp-users-get-relief-as-govt-drops-mandatory-sim-binding-rule-after-pushback-ws-l-10461834.html"
-},
-{
-"name": "Republic World",
-"url": "https://www.republicworld.com/tech/whatsapp-won-t-stop-working-without-sim-govt-drops-sim-binding-plan-2026-12-10-142995"
-},
-{
-"name": "Livemint",
-"url": "https://www.livemint.com/companies/news/india-drops-mandatory-sim-binding-plan-for-whatsapp-other-apps-amid-metas-opposition-11796916038630.html"
-},
-{
-"name": "India Today",
-"url": "https://www.indiatoday.in/technology/story/india-drops-plan-to-stop-whatsapp-other-apps-from-working-when-registered-sim-card-is-removed-reuters-3058676-2026-12-10"
-},
-{
-"name": "India Today",
-"url": "https://www.indiatoday.in/technology/news/story/india-forcing-sim-binding-from-jan-1-the-way-you-use-whatsapp-will-chan-3058296-2026-12-10"
-},
-{
-"name": "Storyboard18",
-"url": "https://www.storyboard18.com/digital/centre-sets-phased-sim-binding-rollout-for-whatsapp-and-telegram-ws-l-116582.htm"
-},
-{
-"name": "MediaNama",
-"url": "https://www.medianama.com/2026/12/223-dot-softens-sim-binding-mandate/"
-},
-{
-"name": "The Indian Express",
-"url": "https://indianexpress.com/article/explained/explained-law/sim-binding-rules-whatsapp-telegram-relaxed-policy-user-impact-11000921/"
-},
-{
-"name": "The Indian Express",
-"url": "https://indianexpress.com/article/upsc-current-affairs/upsc-key-sim-binding-high-seas-treaty-and-us-fed-tapering-11001851/"
-},
-{
-"name": "MediaNama",
-"url": "https://www.medianama.com/2026/12/223-arattai-implements-sim-binding-process/"
-},
-{
-"name": "Business Standard",
-"url": "https://www.business-standard.com/technology/tech-news/explained-what-is-sim-binding-and-what-does-it-mean-for-consumers-126121100757_1.html"
-},
-{
-"name": "Times of India",
-"url": "https://timesofindia.indiatimes.com/india/creating-telegram-or-whatsapp-accounts-from-january-1-may-need-sim-binding/articleshow/136666830.cms"
-}
-],
-"original": "https://www.reuters.com/world/india/india-drops-plan-mandating-whatsapp-other-apps-link-sim-card-or-app-will-stop-2026-12-10/",
-"outlet": "Reuters",
-"updated": "2026-12-11T23:27:52.454340+00:00"
-},
 "261211p1": {
 "first_seen": "2026-12-11T11:28:11.749471+00:00",
 "more": [
@@ -2932,7 +2776,7 @@
 ],
 "original": "https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa?st=Ty6jQA&reflink=desktopwebshare_permalink",
 "outlet": "Wall Street Journal",
-"updated": "2026-12-14T02:27:40.347165+00:00"
+"updated": "2026-12-14T05:28:04.321007+00:00"
 },
 "261213p13": {
 "first_seen": "2026-12-13T14:27:42.958685+00:00",
@@ -2948,7 +2792,7 @@
 ],
 "original": "https://www.ft.com/content/f94c9738-82b4-4f29-80db-116f5a722e06",
 "outlet": "Financial Times",
-"updated": "2026-12-14T02:27:40.347165+00:00"
+"updated": "2026-12-14T05:28:04.321007+00:00"
 },
 "261213p14": {
 "first_seen": "2026-12-13T17:27:19.822544+00:00",
@@ -2984,11 +2828,15 @@
 {
 "name": "SiliconANGLE",
 "url": "https://siliconangle.com/2026/12/13/ai-hacking-agents-stop-to-play-video-games-planted-in-their-path-tracebit-study-finds/"
+},
+{
+"name": "Neowin",
+"url": "https://www.neowin.net/news/ai-powered-cyberattacks-can-be-disrupted-by-video-games-study-finds/"
 }
 ],
 "original": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
 "outlet": "BleepingComputer",
-"updated": "2026-12-14T02:27:40.347165+00:00"
+"updated": "2026-12-14T05:28:04.321007+00:00"
 },
 "261213p15": {
 "first_seen": "2026-12-13T17:27:19.822544+00:00",
@@ -3076,11 +2924,19 @@
 {
 "name": "PhoneArena",
 "url": "https://www.phonearena.com/news/apple-homeview-27.3-update-adds-third-party-ai-apps-but-they-run-through-a-workaround_id185543"
+},
+{
+"name": "Trak.in",
+"url": "https://trak.in/stories/apple-plans-six-iphones-first-smart-glasses-2027/"
+},
+{
+"name": "Digital Trends",
+"url": "https://www.digitaltrends.com/phones/apple-watch-might-get-a-watchos-rethink-in-2027-because-apps-never-quite-took-off/"
 }
 ],
 "original": "https://www.bloomberg.com/news/newsletters/2026-12-13/apple-2027-product-roadmap-iphone-20-glasses-robot-m7-ios-28-multitasking?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzE3NDA3MCwiZXhwIjoxNzk3Nzc4ODcwLCJhcnRpY2xlSWQiOiJUUFpPQzJSS1YyVEQwMCIsImJjb25uZWN0SWQiOiJDNEVEQ0FFMUZBMDU0MEJFQTI0QTlGMjExQzFFOTA4MCJ9.I9rFaDkN6VyzfxFoJhqks1PNSbTncHz6egfGdYy3I1k",
 "outlet": "Bloomberg",
-"updated": "2026-12-14T02:27:40.347165+00:00"
+"updated": "2026-12-14T05:28:04.321007+00:00"
 },
 "261213p16": {
 "first_seen": "2026-12-13T20:27:05.212095+00:00",
@@ -3112,7 +2968,7 @@
 ],
 "original": "https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06",
 "outlet": "Financial Times",
-"updated": "2026-12-14T02:27:40.347165+00:00"
+"updated": "2026-12-14T05:28:04.321007+00:00"
 },
 "261213p17": {
 "first_seen": "2026-12-13T20:27:05.212095+00:00",
@@ -3120,18 +2976,22 @@
 {
 "name": "Bloomberg Law",
 "url": "https://news.bloomberglaw.com/tech-and-telecom-law/ai-bust-threat-gets-xis-attention-as-china-faces-off-against-us"
+},
+{
+"name": "Wall Street Journal",
+"url": "https://www.wsj.com/world/china/behind-xis-purge-of-shanghai-boss-clashes-over-ai-policy-91450d8a?st=d3ck8v&reflink=desktopwebshare_permalink"
 }
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-13/ai-bust-threat-gets-xi-s-attention-as-china-faces-off-against-us",
 "outlet": "Bloomberg",
-"updated": "2026-12-14T02:27:40.347165+00:00"
+"updated": "2026-12-14T05:28:04.321007+00:00"
 },
 "261213p18": {
 "first_seen": "2026-12-13T20:27:05.212095+00:00",
 "more": [],
 "original": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/",
 "outlet": "TechCrunch",
-"updated": "2026-12-14T02:27:40.347165+00:00"
+"updated": "2026-12-14T05:28:04.321007+00:00"
 },
 "261213p19": {
 "first_seen": "2026-12-13T23:27:12.474590+00:00",
@@ -3151,11 +3011,19 @@
 {
 "name": "Seoul Economic Daily",
 "url": "https://en.sedaily.com/economy/2026/12/14/samsung-weighs-2655-billion-won-investment-in-rebellions"
+},
+{
+"name": "Seoul Economic Daily",
+"url": "https://en.sedaily.com/finance/2026/12/14/samsung-to-invest-2655-billion-won-in-rebellions"
+},
+{
+"name": "KED Global",
+"url": "https://www.kedglobal.com/korean-chipmakers/newsView/ked202612140003"
 }
 ],
 "original": "https://en.yna.co.kr/view/AEN20261213001800320",
 "outlet": "Yonhap News Agency",
-"updated": "2026-12-14T02:27:40.347165+00:00"
+"updated": "2026-12-14T05:28:04.321007+00:00"
 },
 "261213p2": {
 "first_seen": "2026-12-13T08:27:55.466164+00:00",
@@ -3187,11 +3055,15 @@
 {
 "name": "Unite.AI",
 "url": "https://www.unite.ai/openai-adds-12-manuscripts-claiming-riemann-and-abc-proofs/"
+},
+{
+"name": "The Information",
+"url": "https://www.theinformation.com/briefings/openai-posts-new-math-solutions-including-approach-riemann-hypothesis"
 }
 ],
 "original": "https://www.businessinsider.com/openai-math-solutions-list-2026-12",
 "outlet": "Business Insider",
-"updated": "2026-12-14T02:27:40.347165+00:00"
+"updated": "2026-12-14T05:28:04.321007+00:00"
 },
 "261213p21": {
 "first_seen": "2026-12-14T02:27:40.347165+00:00",
@@ -3203,7 +3075,7 @@
 ],
 "original": "https://unemploymentlabs.com/checkpoint-forensics-2",
 "outlet": "Unemployment Labs",
-"updated": "2026-12-14T02:27:40.347165+00:00"
+"updated": "2026-12-14T05:28:04.321007+00:00"
 },
 "261213p22": {
 "first_seen": "2026-12-14T02:27:40.347165+00:00",
@@ -3215,18 +3087,174 @@
 {
 "name": "RuntimeWire",
 "url": "https://runtimewire.com/article/azure-s-storage-outage-puts-snowflake-queries-at-risk-in-18-regions"
+},
+{
+"name": "Moneycontrol",
+"url": "https://www.moneycontrol.com/technology/microsoft-azure-outage-affects-storage-services-across-multiple-regions-database-platforms-report-recovery-article-14102959.html"
+},
+{
+"name": "Cyber Daily",
+"url": "https://www.cyberdaily.au/tech/14578-oh-no-not-again-microsoft-tackling-major-global-azure-outage"
+},
+{
+"name": "Wall Street Journal",
+"url": "https://www.wsj.com/tech/microsoft-azure-outage-disrupts-cloud-storage-prompts-flight-cancellations-b78b512a"
+},
+{
+"name": "Neowin",
+"url": "https://www.neowin.net/news/major-microsoft-azure-outage-takes-down-services-worldwide/"
+},
+{
+"name": "Unite.AI",
+"url": "https://www.unite.ai/microsoft-reports-azure-storage-recovery-with-manual-work-outstanding/"
 }
 ],
 "original": "https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267",
 "outlet": "The Register",
-"updated": "2026-12-14T02:27:40.347165+00:00"
+"updated": "2026-12-14T05:28:04.321007+00:00"
 },
 "261213p23": {
 "first_seen": "2026-12-14T02:27:40.347165+00:00",
 "more": [],
 "original": "https://www.bloomberg.com/news/articles/2026-12-13/ai-boom-s-biggest-leveraged-etf-bet-ends-in-crash-and-reckoning",
 "outlet": "Bloomberg",
-"updated": "2026-12-14T02:27:40.347165+00:00"
+"updated": "2026-12-14T05:28:04.321007+00:00"
+},
+"261213p24": {
+"first_seen": "2026-12-14T05:28:04.321007+00:00",
+"more": [
+{
+"name": "Beacon Photonics",
+"url": "https://www.beaconphotonics.com/news/beacon-photonics-raises-20-million"
+}
+],
+"original": "https://siliconangle.com/2026/12/08/beacon-photonics-shines-with-20m-in-seed-funding-to-build-chip-scale-lasers-for-ai-and-quantum-computers/",
+"outlet": "SiliconANGLE",
+"updated": "2026-12-14T05:28:04.321007+00:00"
+},
+"261213p25": {
+"first_seen": "2026-12-14T05:28:04.321007+00:00",
+"more": [
+{
+"name": "FinSMEs",
+"url": "https://www.finsmes.com/2026/12/opmed-raises-30m-in-series-b-funding.html"
+},
+{
+"name": "Unite.AI",
+"url": "https://www.unite.ai/opmed-30-million-series-b-hospital-scheduling/"
+},
+{
+"name": "The Next Web",
+"url": "https://thenextweb.com/news/opmed-30m-series-b-hospital-ai-agents"
+}
+],
+"original": "https://www.calcalistech.com/ctechnews/article/hkjjotsxxl",
+"outlet": "CTech",
+"updated": "2026-12-14T05:28:04.321007+00:00"
+},
+"261213p26": {
+"first_seen": "2026-12-14T05:28:04.321007+00:00",
+"more": [
+{
+"name": "BBC",
+"url": "https://www.bbc.com/news/articles/cr0qjxl5dkwdo"
+},
+{
+"name": "CBS News",
+"url": "https://www.cbsnews.com/video/dario-amodei-anthropic-ai-60-minutes-video-2026-12-13/"
+},
+{
+"name": "Ziarul Bursa",
+"url": "https://www.bursa.ro/anthropic-warns-of-increasing-catastrophic8221-risks-associated-with-artificial-intelligence-01093160"
+},
+{
+"name": "Security Affairs",
+"url": "https://securityaffairs.com/205366/ai/anthropic-warns-that-ai-research-automation-risks-are-becoming-harder-to-assess.html"
+}
+],
+"original": "https://www.bloomberg.com/news/articles/2026-12-14/anthropic-ceo-says-none-of-its-models-too-dangerous-to-release",
+"outlet": "Bloomberg",
+"updated": "2026-12-14T05:28:04.321007+00:00"
+},
+"261213p27": {
+"first_seen": "2026-12-14T05:28:04.321007+00:00",
+"more": [
+{
+"name": "Tapstitch",
+"url": "https://www.prnewswire.com/news-releases/tapstitch-raises-42m-in-series-a-funding-surpasses-150m-in-annualized-revenue-302961637.html"
+},
+{
+"name": "The SaaS News",
+"url": "https://www.thesaasnews.com/news/tapstitch-raises-42m-series-a/"
+},
+{
+"name": "VC News Daily",
+"url": "https://vcnewsdaily.com/tapstitch/venture-capital-funding/bhyrjmpwrk"
+},
+{
+"name": "FinSMEs",
+"url": "https://www.finsmes.com/2026/12/tapstitch-raises-42m-in-series-a-funding.html"
+}
+],
+"original": "https://ventureburn.com/tapstitch-raises-42m-fashion-on-demand/",
+"outlet": "Ventureburn",
+"updated": "2026-12-14T05:28:04.321007+00:00"
+},
+"261213p28": {
+"first_seen": "2026-12-14T05:28:04.321007+00:00",
+"more": [
+{
+"name": "Barrett Media",
+"url": "https://barrettmedia.com/2026/12/14/dario-amodei-60-minutes-ai-takeaways-media/"
+},
+{
+"name": "Mediaite",
+"url": "https://www.mediaite.com/media/tv/60-minutes-ross-douthat-asks-anthropic-ceo-dario-amodei-if-ai-industry-is-committing-treason-against-the-human-race/"
+}
+],
+"original": "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/",
+"outlet": "CBS News",
+"updated": "2026-12-14T05:28:04.321007+00:00"
+},
+"261213p29": {
+"first_seen": "2026-12-14T05:28:04.321007+00:00",
+"more": [
+{
+"name": "CNBC",
+"url": "https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html"
+},
+{
+"name": "Agence France-Presse",
+"url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-ceo-dario-amodei-warns-we-dont-know-how-ai-models-work/articleshow/136714236.cms"
+},
+{
+"name": "Bloomberg Law",
+"url": "https://news.bloomberglaw.com/tech-and-telecom-law/anthropic-ceo-says-none-of-its-models-too-dangerous-to-release"
+},
+{
+"name": "RealClearPolitics",
+"url": "https://www.realclearpolitics.com/technology/video/anthropics-dario-amodei-on-building-ai-more-like-growing-a-plant-than-designing-a-bridge-2026-12-13"
+},
+{
+"name": "Unite.AI",
+"url": "https://www.unite.ai/amodei-says-no-anthropic-model-is-too-dangerous-to-release/"
+},
+{
+"name": "Storyboard18",
+"url": "https://www.storyboard18.com/brand-makers/anthropic-ceo-dario-amodei-turns-to-claude-for-business-advice-says-final-decisions-must-remain-human-116696.htm"
+},
+{
+"name": "Barron's Online",
+"url": "https://www.barrons.com/articles/anthropic-ceo-amodei-60-minutes-5325e29a"
+},
+{
+"name": "Moneycontrol",
+"url": "https://www.moneycontrol.com/technology/anthropic-ceo-dario-amodei-says-he-seeks-claude-s-advice-but-ai-must-not-take-away-human-agency-article-14102515.html"
+}
+],
+"original": "https://www.cbsnews.com/news/9-takeaways-anthropic-ceo-dario-amodeis-60-minutes-interview/",
+"outlet": "CBS News",
+"updated": "2026-12-14T05:28:04.321007+00:00"
 },
 "261213p3": {
 "first_seen": "2026-12-13T08:27:55.466164+00:00",
@@ -3239,6 +3267,50 @@
 "original": "https://www.wsj.com/world/china/behind-xis-purge-of-shanghai-boss-clashes-over-ai-policy-91450d8a?st=d3ck8v&reflink=desktopwebshare_permalink",
 "outlet": "Wall Street Journal",
 "updated": "2026-12-14T02:27:40.347165+00:00"
+},
+"261213p30": {
+"first_seen": "2026-12-14T05:28:04.321007+00:00",
+"more": [
+{
+"name": "Pulse 2.0",
+"url": "https://pulse2.com/litellm-raises-24-7-million-led-by-kleiner-perkins-to-expand-enterprise-ai-gateway/"
+},
+{
+"name": "FinSMEs",
+"url": "https://www.finsmes.com/2026/12/litellm-raises-24-7m-in-funding.html"
+},
+{
+"name": "LiteLLM Blog",
+"url": "https://www.litellm.ai/blog?post=series-a-and-platform-teams"
+}
+],
+"original": "https://www.axios.com/pro/all-deals/2026/12/08/litellm-24-million-ai-auto-routing",
+"outlet": "Axios",
+"updated": "2026-12-14T05:28:04.321007+00:00"
+},
+"261213p31": {
+"first_seen": "2026-12-14T05:28:04.321007+00:00",
+"more": [
+{
+"name": "Perimeter Compute",
+"url": "https://www.prnewswire.com/news-releases/perimeter-compute-raises-41m-to-turn-stranded-building-power-into-ai-compute-302962380.html"
+},
+{
+"name": "FinSMEs",
+"url": "https://www.finsmes.com/2026/12/perimeter-compute-raises-41m-in-seed-funding.html"
+},
+{
+"name": "Unite.AI",
+"url": "https://www.unite.ai/perimeter-compute-raises-41m-seed-to-deploy-ai-inference-hubs/"
+},
+{
+"name": "VC News Daily",
+"url": "https://vcnewsdaily.com/perimeter-compute/venture-capital-funding/xzdznqlnlc"
+}
+],
+"original": "https://ventureburn.com/perimeter-compute-raises-41m-ai-inference/",
+"outlet": "Ventureburn",
+"updated": "2026-12-14T05:28:04.321007+00:00"
 },
 "261213p4": {
 "first_seen": "2026-12-13T08:27:55.466164+00:00",
@@ -3371,5 +3443,25 @@
 "original": "https://technode.com/2026/12/08/ai-materials-startup-kairos-materials-raises-nearly-100-million-in-pre-a-funding/",
 "outlet": "TechNode",
 "updated": "2026-12-14T02:27:40.347165+00:00"
+},
+"261214p1": {
+"first_seen": "2026-12-14T05:28:04.321007+00:00",
+"more": [
+{
+"name": "Pulse 2.0",
+"url": "https://pulse2.com/nventr-profile-jito-chadha-interview/"
+},
+{
+"name": "AIM",
+"url": "https://analyticsindiamag.com/ai-features/enterprise-ai-agents-had-their-breakout-year-now-comes-the-hard-part"
+},
+{
+"name": "Ascertain",
+"url": "https://www.prnewswire.com/news-releases/ascertain-announces-24-million-investment-to-scale-agentic-ai-platform-and-expand-commercial-deployments-302963409.html"
+}
+],
+"original": "https://www.fiercehealthcare.com/ai-and-machine-learning/ascertain-lands-24m-scale-agentic-ai-healthcare-administrative-work",
+"outlet": "Fierce Healthcare",
+"updated": "2026-12-14T05:28:04.321007+00:00"
 }
 }
