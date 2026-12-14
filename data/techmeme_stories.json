@@ -1,28 +1,4 @@
 {
-"261211p1": {
-"first_seen": "2026-12-11T11:28:11.749471+00:00",
-"more": [
-{
-"name": "Techdirt",
-"url": "https://www.techdirt.com/2026/12/08/congress-is-once-again-using-the-ndaa-to-pass-a-bad-internet-law-this-time-its-stop-csam/"
-},
-{
-"name": "The Daily Caller",
-"url": "https://dailycaller.com/2026/12/10/house-debate-fisa-ndaa-fails"
-},
-{
-"name": "The Hill",
-"url": "https://thehill.com/homenews/house/6272960-house-gop-rebels-block-ndaa-fisa/"
-},
-{
-"name": "A Few Thoughts …",
-"url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/"
-}
-],
-"original": "https://x.com/matthew_d_green/status/2131211650216636517",
-"outlet": "@matthew_d_green",
-"updated": "2026-12-12T02:28:00.168505+00:00"
-},
 "261211p10": {
 "first_seen": "2026-12-11T14:27:47.345264+00:00",
 "more": [
@@ -570,13 +546,6 @@
 "outlet": "Politico",
 "updated": "2026-12-12T17:28:22.298550+00:00"
 },
-"261211p2": {
-"first_seen": "2026-12-11T11:28:11.749471+00:00",
-"more": [],
-"original": "https://www.bloomberg.com/news/features/2026-12-11/budding-protests-risk-india-s-shot-at-being-ai-data-center-giant",
-"outlet": "Bloomberg",
-"updated": "2026-12-12T02:28:00.168505+00:00"
-},
 "261211p20": {
 "first_seen": "2026-12-11T20:28:14.209493+00:00",
 "more": [
@@ -1093,18 +1062,6 @@
 "outlet": "OpenAI",
 "updated": "2026-12-12T17:28:22.298550+00:00"
 },
-"261211p3": {
-"first_seen": "2026-12-11T11:28:11.749471+00:00",
-"more": [
-{
-"name": "Pulse 2.0",
-"url": "https://pulse2.com/tsmc-breaks-ground-on-fifth-arizona-fab-and-unveils-expanded-2000-acre-semiconductor-campus/"
-}
-],
-"original": "https://asia.nikkei.com/business/technology/tsmc-housewives-turn-entrepreneurs-in-arizona-makeover",
-"outlet": "Nikkei Asia",
-"updated": "2026-12-12T02:28:00.168505+00:00"
-},
 "261211p30": {
 "first_seen": "2026-12-11T23:27:52.454340+00:00",
 "more": [
@@ -1617,46 +1574,6 @@
 "outlet": "Cybersecurity Dive",
 "updated": "2026-12-13T14:27:42.958685+00:00"
 },
-"261211p4": {
-"first_seen": "2026-12-11T11:28:11.749471+00:00",
-"more": [
-{
-"name": "TechNode",
-"url": "https://technode.com/2026/12/11/openai-establishes-first-china-subsidiary-in-shanghai-for-supply-chain-and-hardware-business/"
-},
-{
-"name": "South China Morning Post",
-"url": "https://www.scmp.com/tech/tech-trends/article/3377772/openai-sets-first-mainland-china-subsidiary-focused-hardware-and-supply-chains"
-},
-{
-"name": "Seoul Economic Daily",
-"url": "https://en.sedaily.com/world/2026/12/11/openai-sets-up-first-subsidiary-in-china"
-},
-{
-"name": "Unite.AI",
-"url": "https://www.unite.ai/openai-establishes-shanghai-supply-chain-unit-for-consumer-hardware/"
-},
-{
-"name": "AIM",
-"url": "https://analyticsindiamag.com/ai-news/openai-anchors-its-hardware-push-in-shanghai-with-new-supply-chain-entity"
-},
-{
-"name": "Seeking Alpha",
-"url": "https://seekingalpha.com/news/4681536-openai-sets-up-first-mainland-china-subsidiary-with-supply-chain-focus---report"
-},
-{
-"name": "Proactive",
-"url": "https://www.proactiveinvestors.com/companies/news/1103414/openai-sets-up-its-first-mainland-china-subsidiary-focused-on-supply-chains-1103414.html"
-},
-{
-"name": "RuntimeWire",
-"url": "https://runtimewire.com/article/openai-registered-its-first-mainland-china-subsidiary-for-hardware-supply-chains"
-}
-],
-"original": "https://www.reuters.com/world/china/openai-sets-up-first-mainland-china-subsidiary-2026-12-11/",
-"outlet": "Reuters",
-"updated": "2026-12-12T05:28:06.678039+00:00"
-},
 "261211p40": {
 "first_seen": "2026-12-12T02:28:00.168505+00:00",
 "more": [
@@ -1727,261 +1644,6 @@
 "original": "https://www.bloomberg.com/news/articles/2026-12-12/iconiq-raises-5-66-billion-for-its-next-flagship-venture-fund?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzA0MTA3NCwiZXhwIjoxNzk3NjQ1ODc0LCJhcnRpY2xlSWQiOiJUUFdRM1RSS1YyVEswMCIsImJjb25uZWN0SWQiOiI4OUM4OTNDMDhGOTQ0NThDQkQwQTQyREY1RDFCOTY0QyJ9.zuxMseqyYRNuhr0INo9Z5QraYTh0LM-PU12EtnLmuwQ",
 "outlet": "Bloomberg",
 "updated": "2026-12-12T23:27:11.296140+00:00"
-},
-"261211p5": {
-"first_seen": "2026-12-11T11:28:11.749471+00:00",
-"more": [
-{
-"name": "Bloomberg",
-"url": "https://www.bloomberg.com/news/articles/2026-12-11/uk-investigating-hack-claims-of-royal-family-passports"
-},
-{
-"name": "Eaton Works Feed",
-"url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/"
-},
-{
-"name": "Associated Press",
-"url": "https://www.nbcnews.com/world/africa/nigeria-confirms-data-breach-passports-royals-appear-posted-online-rcna614039"
-},
-{
-"name": "Agence France-Presse",
-"url": "https://www.euronews.com/2026/12/11/hacker-claims-to-have-breached-immigration-systems-in-six-countries"
-},
-{
-"name": "Forbes",
-"url": "https://www.forbes.com/sites/siladityaray/2026/12/11/bill-gates-sam-altman-and-prince-harry-among-millions-with-passport-data-exposed-by-security-flaws/"
-},
-{
-"name": "CNBC",
-"url": "https://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html"
-},
-{
-"name": "New York Post",
-"url": "https://nypost.com/2026/12/11/world-news/prince-harry-meghan-markle-bill-gates-passports-allegedly-exposed-in-cyber-security-breach/"
-},
-{
-"name": "The Standard",
-"url": "https://www.standard.co.uk/news/uk/passports-boris-johnson-harry-meghan-tony-blair-breach-security-immigration-b1308623.html"
-},
-{
-"name": "The Standard",
-"url": "https://www.standard.co.uk/news/politics/tony-blair-wes-streeting-boris-johnson-government-sussex-b1308631.html"
-},
-{
-"name": "The Guardian",
-"url": "https://www.theguardian.com/world/2026/dec/11/uk-urgently-investigating-claims-passport-details-royals-world-leaders-exposed"
-},
-{
-"name": "WTOP News",
-"url": "https://wtop.com/world/2026/12/nigerian-authorities-confirm-large-scale-data-breach-of-world-leaders-travel-documents/"
-},
-{
-"name": "Sky News",
-"url": "https://news.sky.com/story/uk-urgently-investigating-breach-appearing-to-expose-passports-of-royals-and-world-leaders-13622572"
-},
-{
-"name": "CryptoPotato",
-"url": "https://cryptopotato.com/vitalik-buterin-sam-altman-and-bill-gates-hit-by-passport-data-exposure/"
-},
-{
-"name": "The Indian Express",
-"url": "https://indianexpress.com/article/world/modi-sam-altman-prince-harry-passport-details-breached-11000999/"
-},
-{
-"name": "KESQ",
-"url": "https://live-kesq.pantheonsite.io/news/national-world/cnn-world/2026/12/11/travel-documents-of-harry-and-meghan-sam-altman-and-bill-gates-exposed-in-data-breach/"
-},
-{
-"name": "THISDAYLIVE",
-"url": "https://www.thisdaylive.com/2026/12/11/how-cyber-attacks-compromised-nigeria-immigration-exposed-passport-data-of-blair-johnson-harry-meghan-others/"
-},
-{
-"name": "GB News",
-"url": "https://www.gbnews.com/royal/prince-harry-meghan-hack-passports-online-cyber-attack"
-},
-{
-"name": "Billionaires.Africa",
-"url": "https://www.billionaires.africa/2026/12/11/american-billionaire-bill-gatess-passport-among-millions-exposed-by-nigerias-immigration-system/"
-},
-{
-"name": "The Sun",
-"url": "https://www.thesun.co.uk/news/41345318/hackers-passports-harry-megham-leaders/"
-},
-{
-"name": "ZeroHedge News",
-"url": "https://www.zerohedge.com/technology/god-mode-border-researcher-finds-security-flaws-exposed-passports-world-leaders-bill"
-},
-{
-"name": "Press Association",
-"url": "https://www.standard.co.uk/news/tech/home-office-british-andy-burnham-wes-streeting-tony-blair-b1308667.html"
-},
-{
-"name": "Associated Press",
-"url": "https://apnews.com/article/nigeria-immigration-breach-a82c296bab52506a727f79530b0c07d3"
-},
-{
-"name": "Agence France-Presse",
-"url": "https://www.breitbart.com/news/hacker-says-posted-documents-of-royals-world-leaders-in-immigration-breach/"
-},
-{
-"name": "The Independent",
-"url": "https://www.the-independent.com/tech/security/passport-leak-security-advice-explained-b3101159.html"
-},
-{
-"name": "Digit",
-"url": "https://www.digit.in/news/general/pm-modis-passport-details-reportedly-exposed-in-major-data-leak-across-six-countries-check-details.html"
-},
-{
-"name": "Seoul Economic Daily",
-"url": "https://en.sedaily.com/world/2026/12/11/macron-prince-harry-sam-altman-passport-data-feared-exposed"
-},
-{
-"name": "PinkNews",
-"url": "https://www.thepinknews.com/2026/12/11/harry-meghan-passport-leak-2026/"
-},
-{
-"name": "Cele|bitchy",
-"url": "https://www.celebitchy.com/1011289/prince_harry_meghans_passports_include_their_full_sussex_titles_and_their_hrhs/"
-},
-{
-"name": "Metro.co.uk",
-"url": "https://metro.co.uk/2026/12/11/meghan-harrys-passports-leaked-massive-security-breach-mine-safe-29845748/"
-},
-{
-"name": "Cyber Security News",
-"url": "https://cybersecuritynews.com/critical-border-control-flaws/"
-},
-{
-"name": "Fox News",
-"url": "https://www.foxnews.com/world/hacker-dumps-passport-info-millions-people-after-exploiting-six-nations-immigration-systems"
-},
-{
-"name": "Associated Press",
-"url": "https://apnews.com/article/passport-nigeria-cybersecurity-data-f158b74763f4699786ab4efef66207ef"
-},
-{
-"name": "The Verge",
-"url": "https://www.theverge.com/tech/1054819/cybersecurity-researcher-passport-immigration-system-flaws"
-},
-{
-"name": "The Record",
-"url": "https://therecord.media/passport-systems-breached-hacked-researcher-eaton-zveare"
-},
-{
-"name": "Washington Examiner",
-"url": "https://www.washingtonexaminer.com/policy/technology/4831099/passport-data-harry-meghan-sam-altman-leaked-immigration-hack/"
-},
-{
-"name": "BBC",
-"url": "https://www.bbc.com/news/live/c893r22d1yk4t"
-},
-{
-"name": "The Register",
-"url": "https://www.theregister.com/security/2026/12/11/vip-passports-exposed-by-swiss-cheese-border-security/5316083"
-},
-{
-"name": "ITPro",
-"url": "https://www.itpro.com/cyber-resilience/data-breaches/you-can-be-sure-that-criminals-and-hostile-states-are-looking-for-the-exact-same-gaps-cyber-experts-sound-alarm-after-immigration-system-flaws-expose-passport-info-on-royals-ex-pms"
-},
-{
-"name": "Hackread",
-"url": "https://hackread.com/god-mode-border-system-flaws-exposed-travel-records/"
-},
-{
-"name": "The Hollywood Gossip",
-"url": "https://www.thehollywoodgossip.com/meghan-markle-prince-harrys-passports-leaked-in-major-security-breach-report/"
-},
-{
-"name": "RuntimeWire",
-"url": "https://runtimewire.com/article/flaws-let-one-researcher-reach-immigration-records-in-six-countries"
-},
-{
-"name": "Türkiye Today",
-"url": "https://www.turkiyetoday.com/business/us-hacker-says-he-breached-passport-and-visa-systems-in-six-countries-3234303"
-},
-{
-"name": "Newser",
-"url": "https://www.newser.com/story/401503/massive-passport-data-breach-in-uk-exposes-royals-travelers.html"
-},
-{
-"name": "TechCrunch",
-"url": "https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/"
-},
-{
-"name": "Page Six",
-"url": "https://pagesix.com/2026/12/11/royal-family/strange-detail-spotted-on-prince-harrys-passport-revealed-amid-alleged-security-breach/"
-},
-{
-"name": "Engadget",
-"url": "https://www.engadget.com/2343744/travel-documents-for-tech-figures-royals-and-world-leaders-were-reportedly-exposed/"
-},
-{
-"name": "Gizmodo",
-"url": "https://gizmodo.com/from-bill-gates-to-sam-altman-worlds-elite-had-passports-exposed-via-god-mode-access-in-immigration-systems-2000851869"
-},
-{
-"name": "New York Times",
-"url": "https://www.nytimes.com/2026/12/11/world/africa/border-control-hack-passports-harry-meghan-bill-gates.html"
-},
-{
-"name": "Reuters",
-"url": "https://www.aljazeera.com/news/2026/12/11/prince-harry-meghan-modi-and-altman-named-in-massive-passport-data-leak"
-},
-{
-"name": "Los Angeles Times",
-"url": "https://www.latimes.com/world-nation/story/2026-12-11/celebrities-politicians-tech-leaders-appear-to-have-been-caught-up-in-huge-passport-hack"
-},
-{
-"name": "Biometric Update",
-"url": "https://www.biometricupdate.com/202612/nigeria-confirms-border-system-breach-as-uk-investigates-passport-data-exposure"
-},
-{
-"name": "CNN",
-"url": "https://www.cnn.com/2026/12/11/world/harry-meghan-passports-cyber-security-intl-hnk"
-},
-{
-"name": "Foreign Policy",
-"url": "https://foreignpolicy.com/2026/12/11/cyberattacks-hacker-zveare-security-immigration-data-breach-nigeria-uk/"
-},
-{
-"name": "Hindustan Times",
-"url": "https://www.hindustantimes.com/world-news/bill-gates-sam-altman-meghan-markle-prince-harry-world-leaders-passport-data-exposed-in-major-security-breach-across-6-countries-report-101796962439627.html"
-},
-{
-"name": "One America News Network",
-"url": "https://www.oann.com/newsroom/hacker-allegedly-accesses-passports-and-visas-of-millions-including-royals-politicians-celebrities/"
-},
-{
-"name": "Capital Brief",
-"url": "https://www.capitalbrief.com/newsletter/albanese-takes-cyber-fight-to-ai-bosses-c2055c23-c919-4612-a5e9-7c6cc4053d6a/"
-},
-{
-"name": "Telegraph",
-"url": "https://www.telegraph.co.uk/news/2026/12/10/hackers-post-harry-and-meghans-passport-online/"
-},
-{
-"name": "WTOP News",
-"url": "https://wtop.com/national/2026/12/a-hacker-exposed-vips-passports-by-probing-weaknesses-in-an-immigration-database/"
-},
-{
-"name": "Associated Press",
-"url": "https://www.aljazeera.com/news/2026/12/12/harry-meghan-altman-what-we-know-about-the-global-passport-data-exposure"
-},
-{
-"name": "THISDAYLIVE",
-"url": "https://www.thisdaylive.com/2026/12/12/fg-immigration-repelled-72m-cyberattack-attempts-after-2025-data-breach/"
-}
-],
-"original": "https://www.reuters.com/legal/litigation/immigration-system-flaws-expose-passport-data-royals-business-leaders-researcher-2026-12-11/",
-"outlet": "Reuters",
-"updated": "2026-12-12T08:27:42.024036+00:00"
-},
-"261211p6": {
-"first_seen": "2026-12-11T11:28:11.749471+00:00",
-"more": [],
-"original": "https://www.calcalistech.com/ctechnews/article/ankmtuatz",
-"outlet": "CTech",
-"updated": "2026-12-12T05:28:06.678039+00:00"
 },
 "261211p7": {
 "first_seen": "2026-12-11T14:27:47.345264+00:00",
@@ -2836,11 +2498,19 @@
 {
 "name": "The Neuron",
 "url": "https://www.theneuron.ai/news/how-a-video-game-tricked-ai-hackers/"
+},
+{
+"name": "Wccftech",
+"url": "https://wccftech.com/researchers-discover-a-hilarious-way-to-disrupt-ai-powered-cyberattacks-distract-ai-agents-with-video-games/"
+},
+{
+"name": "Business Standard",
+"url": "https://www.business-standard.com/technology/artificial-intelligence/can-ai-led-cyberattacks-be-stopped-by-tricking-agents-into-playing-games-126121400930_1.html"
 }
 ],
 "original": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
 "outlet": "BleepingComputer",
-"updated": "2026-12-14T11:27:55.359017+00:00"
+"updated": "2026-12-14T14:27:13.361970+00:00"
 },
 "261213p15": {
 "first_seen": "2026-12-13T17:27:19.822544+00:00",
@@ -2956,11 +2626,43 @@
 {
 "name": "Mashable",
 "url": "https://mashable.com/tech/apple-2027-all-new-product-rumor"
+},
+{
+"name": "Stratechery",
+"url": "https://stratechery.com/2026/ai-computers/"
+},
+{
+"name": "MacRumors",
+"url": "https://www.macrumors.com/2026/12/14/apple-plans-four-ai-product-launches/"
+},
+{
+"name": "9to5Mac",
+"url": "https://9to5mac.com/2026/12/14/new-macbook-pros-coming-next-year-details/"
+},
+{
+"name": "Forbes",
+"url": "https://www.forbes.com/sites/paullamkin/2026/12/14/apple-adds-chatgpt-gemini-and-claude-to-keep-siri-company-on-homeview/"
+},
+{
+"name": "Financial Express",
+"url": "https://www.financialexpress.com/life/technology-iphones-20th-anniversary-analyst-says-apple-plans-big-for-its-future-4409575/"
+},
+{
+"name": "T3",
+"url": "https://www.t3.com/tech/smartwatches/apple-watch-might-never-be-the-same-again-apple-planning-major-change-to-smartwatch-lineup-in-2027-to-hold-off-garmin-google-samsung-and-other-rivals"
+},
+{
+"name": "PhoneArena",
+"url": "https://www.phonearena.com/news/major-ios-28-update-could-make-the-iphone-duo-2-worth-its-price_id185562"
+},
+{
+"name": "GSMArena.com",
+"url": "https://www.gsmarena.com/gurman_apple_is_kicking_off_2027_with_new_entrylevel_iphones_base_ipad_and_updated_macbook_air_and_n-news-75900.php"
 }
 ],
 "original": "https://www.bloomberg.com/news/newsletters/2026-12-13/apple-2027-product-roadmap-iphone-20-glasses-robot-m7-ios-28-multitasking?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzE3NDA3MCwiZXhwIjoxNzk3Nzc4ODcwLCJhcnRpY2xlSWQiOiJUUFpPQzJSS1YyVEQwMCIsImJjb25uZWN0SWQiOiJDNEVEQ0FFMUZBMDU0MEJFQTI0QTlGMjExQzFFOTA4MCJ9.I9rFaDkN6VyzfxFoJhqks1PNSbTncHz6egfGdYy3I1k",
 "outlet": "Bloomberg",
-"updated": "2026-12-14T11:27:55.359017+00:00"
+"updated": "2026-12-14T14:27:13.361970+00:00"
 },
 "261213p16": {
 "first_seen": "2026-12-13T20:27:05.212095+00:00",
@@ -3024,14 +2726,14 @@
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-13/ai-bust-threat-gets-xi-s-attention-as-china-faces-off-against-us",
 "outlet": "Bloomberg",
-"updated": "2026-12-14T11:27:55.359017+00:00"
+"updated": "2026-12-14T14:27:13.361970+00:00"
 },
 "261213p18": {
 "first_seen": "2026-12-13T20:27:05.212095+00:00",
 "more": [],
 "original": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/",
 "outlet": "TechCrunch",
-"updated": "2026-12-14T11:27:55.359017+00:00"
+"updated": "2026-12-14T14:27:13.361970+00:00"
 },
 "261213p19": {
 "first_seen": "2026-12-13T23:27:12.474590+00:00",
@@ -3067,11 +2769,15 @@
 {
 "name": "DigiTimes",
 "url": "https://www.digitimes.com/news/a20261214VL207.html"
+},
+{
+"name": "SammyGuru",
+"url": "https://sammyguru.com/samsung-eyes-over-225-million-investment-in-ai-chip-firm-rebellions/"
 }
 ],
 "original": "https://en.yna.co.kr/view/AEN20261213001800320",
 "outlet": "Yonhap News Agency",
-"updated": "2026-12-14T11:27:55.359017+00:00"
+"updated": "2026-12-14T14:27:13.361970+00:00"
 },
 "261213p2": {
 "first_seen": "2026-12-13T08:27:55.466164+00:00",
@@ -3115,7 +2821,7 @@
 ],
 "original": "https://www.businessinsider.com/openai-math-solutions-list-2026-12",
 "outlet": "Business Insider",
-"updated": "2026-12-14T11:27:55.359017+00:00"
+"updated": "2026-12-14T14:27:13.361970+00:00"
 },
 "261213p21": {
 "first_seen": "2026-12-14T02:27:40.347165+00:00",
@@ -3127,7 +2833,7 @@
 ],
 "original": "https://unemploymentlabs.com/checkpoint-forensics-2",
 "outlet": "Unemployment Labs",
-"updated": "2026-12-14T11:27:55.359017+00:00"
+"updated": "2026-12-14T14:27:13.361970+00:00"
 },
 "261213p22": {
 "first_seen": "2026-12-14T02:27:40.347165+00:00",
@@ -3207,18 +2913,30 @@
 {
 "name": "GeekWire",
 "url": "https://www.geekwire.com/2026/microsoft-restores-azure-storage-after-outage-disrupts-flights-school-software-and-business-apps/"
+},
+{
+"name": "New York Times",
+"url": "https://www.nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html"
+},
+{
+"name": "Network World",
+"url": "https://www.networkworld.com/article/4260337/azure-outage-hits-mongodb-snowflake-and-others-as-cloud-redundancy-falls-short.html"
+},
+{
+"name": "Joe.My.God.",
+"url": "https://www.joemygod.com/2026/12/reuters-microsoft-sees-global-cloud-services-outage/"
 }
 ],
 "original": "https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267",
 "outlet": "The Register",
-"updated": "2026-12-14T11:27:55.359017+00:00"
+"updated": "2026-12-14T14:27:13.361970+00:00"
 },
 "261213p23": {
 "first_seen": "2026-12-14T02:27:40.347165+00:00",
 "more": [],
 "original": "https://www.bloomberg.com/news/articles/2026-12-13/ai-boom-s-biggest-leveraged-etf-bet-ends-in-crash-and-reckoning",
 "outlet": "Bloomberg",
-"updated": "2026-12-14T11:27:55.359017+00:00"
+"updated": "2026-12-14T14:27:13.361970+00:00"
 },
 "261213p24": {
 "first_seen": "2026-12-14T05:28:04.321007+00:00",
@@ -3230,7 +2948,7 @@
 ],
 "original": "https://siliconangle.com/2026/12/08/beacon-photonics-shines-with-20m-in-seed-funding-to-build-chip-scale-lasers-for-ai-and-quantum-computers/",
 "outlet": "SiliconANGLE",
-"updated": "2026-12-14T11:27:55.359017+00:00"
+"updated": "2026-12-14T14:27:13.361970+00:00"
 },
 "261213p25": {
 "first_seen": "2026-12-14T05:28:04.321007+00:00",
@@ -3250,7 +2968,7 @@
 ],
 "original": "https://www.calcalistech.com/ctechnews/article/hkjjotsxxl",
 "outlet": "CTech",
-"updated": "2026-12-14T11:27:55.359017+00:00"
+"updated": "2026-12-14T14:27:13.361970+00:00"
 },
 "261213p26": {
 "first_seen": "2026-12-14T05:28:04.321007+00:00",
@@ -3286,11 +3004,23 @@
 {
 "name": "Unite.AI",
 "url": "https://www.unite.ai/amodei-says-no-anthropic-model-is-too-dangerous-to-release/"
+},
+{
+"name": "Fox Business",
+"url": "https://www.foxbusiness.com/fox-news-tech/anthropic-details-safety-risks-unreleased-model-7-ceo-says-no-current-models-too-risky-release"
+},
+{
+"name": "The Independent",
+"url": "https://www.the-independent.com/tech/anthropic-human-speed-amodei-share-price-b3102207.html"
+},
+{
+"name": "Benzinga",
+"url": "https://finance.yahoo.com/technology/ai/articles/anthropic-ceo-dario-amodei-says-072921853.html"
 }
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-14/anthropic-ceo-says-none-of-its-models-too-dangerous-to-release",
 "outlet": "Bloomberg",
-"updated": "2026-12-14T11:27:55.359017+00:00"
+"updated": "2026-12-14T14:27:13.361970+00:00"
 },
 "261213p27": {
 "first_seen": "2026-12-14T05:28:04.321007+00:00",
@@ -3314,7 +3044,7 @@
 ],
 "original": "https://ventureburn.com/tapstitch-raises-42m-fashion-on-demand/",
 "outlet": "Ventureburn",
-"updated": "2026-12-14T11:27:55.359017+00:00"
+"updated": "2026-12-14T14:27:13.361970+00:00"
 },
 "261213p28": {
 "first_seen": "2026-12-14T05:28:04.321007+00:00",
@@ -3358,11 +3088,27 @@
 {
 "name": "Washington Examiner",
 "url": "https://www.washingtonexaminer.com/policy/technology/4833048/anthropic-ceo-dario-amodei-rejects-ai-extinction-prediction/"
+},
+{
+"name": "CNBC",
+"url": "https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html"
+},
+{
+"name": "The Coin Republic",
+"url": "https://www.thecoinrepublic.com/2026/12/14/ai-news-anthropic-ceo-warns-china-could-build-an-ai-powered-surveillance-state/"
+},
+{
+"name": "Yahoo Finance",
+"url": "https://finance.yahoo.com/technology/article/anthropic-stock-falls-ahead-of-lockup-release-as-openai-closes-the-gap-130400671.html"
+},
+{
+"name": "Mediaite",
+"url": "https://www.mediaite.com/media/tv/anthropic-chief-dario-amodei-declares-we-dont-know-how-ai-models-work-in-stunning-60-minutes-moment/"
 }
 ],
 "original": "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/",
 "outlet": "CBS News",
-"updated": "2026-12-14T11:27:55.359017+00:00"
+"updated": "2026-12-14T14:27:13.361970+00:00"
 },
 "261213p29": {
 "first_seen": "2026-12-14T05:28:04.321007+00:00",
@@ -3414,11 +3160,23 @@
 {
 "name": "Anadolu Ajansı …",
 "url": "https://www.aa.com.tr/en/world/we-don-t-know-how-they-work-anthropic-ceo-says-of-advanced-ai-models/4157991"
+},
+{
+"name": "TechCrunch",
+"url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
+},
+{
+"name": "The Neuron",
+"url": "https://www.theneuron.ai/newsletter/claude-users-want-safer-ai/"
+},
+{
+"name": "Mediaite",
+"url": "https://www.mediaite.com/media/tv/60-minutes-ross-douthat-asks-anthropic-ceo-dario-amodei-if-ai-industry-is-committing-treason-against-the-human-race/"
 }
 ],
 "original": "https://www.cbsnews.com/news/9-takeaways-anthropic-ceo-dario-amodeis-60-minutes-interview/",
 "outlet": "CBS News",
-"updated": "2026-12-14T11:27:55.359017+00:00"
+"updated": "2026-12-14T14:27:13.361970+00:00"
 },
 "261213p3": {
 "first_seen": "2026-12-13T08:27:55.466164+00:00",
@@ -3454,7 +3212,7 @@
 ],
 "original": "https://www.axios.com/pro/all-deals/2026/12/08/litellm-24-million-ai-auto-routing",
 "outlet": "Axios",
-"updated": "2026-12-14T11:27:55.359017+00:00"
+"updated": "2026-12-14T14:27:13.361970+00:00"
 },
 "261213p31": {
 "first_seen": "2026-12-14T05:28:04.321007+00:00",
@@ -3478,7 +3236,7 @@
 ],
 "original": "https://ventureburn.com/perimeter-compute-raises-41m-ai-inference/",
 "outlet": "Ventureburn",
-"updated": "2026-12-14T11:27:55.359017+00:00"
+"updated": "2026-12-14T14:27:13.361970+00:00"
 },
 "261213p4": {
 "first_seen": "2026-12-13T08:27:55.466164+00:00",
@@ -3634,21 +3392,21 @@
 ],
 "original": "https://www.fiercehealthcare.com/ai-and-machine-learning/ascertain-lands-24m-scale-agentic-ai-healthcare-administrative-work",
 "outlet": "Fierce Healthcare",
-"updated": "2026-12-14T11:27:55.359017+00:00"
+"updated": "2026-12-14T14:27:13.361970+00:00"
 },
 "261214p10": {
 "first_seen": "2026-12-14T11:27:55.359017+00:00",
 "more": [],
 "original": "https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to",
 "outlet": "SemiAnalysis",
-"updated": "2026-12-14T11:27:55.359017+00:00"
+"updated": "2026-12-14T14:27:13.361970+00:00"
 },
 "261214p11": {
 "first_seen": "2026-12-14T11:27:55.359017+00:00",
 "more": [],
 "original": "https://www.nytimes.com/2026/12/12/us/politics/ai-gun-crime-revelen-police.html?unlocked_article_code=1.XlE.Vqv3.HL14al_THGHW&smid=url-share",
 "outlet": "New York Times",
-"updated": "2026-12-14T11:27:55.359017+00:00"
+"updated": "2026-12-14T14:27:13.361970+00:00"
 },
 "261214p12": {
 "first_seen": "2026-12-14T11:27:55.359017+00:00",
@@ -3684,11 +3442,19 @@
 {
 "name": "Tech in Asia",
 "url": "https://www.techinasia.com/news/south-korea-launch-free-statebacked-ai-services"
+},
+{
+"name": "Implicator.ai",
+"url": "https://www.implicator.ai/south-korea-top-market-paid-ai-plans-roll-out-free-state/"
+},
+{
+"name": "Windows Report",
+"url": "https://windowsreport.com/south-korea-to-launch-free-ai-for-all-services-nationwide-to-take-on-rivals-like-chatgpt-claude-gemini-copilot-and-more/"
 }
 ],
 "original": "https://www.reuters.com/business/media-telecom/south-korea-launch-free-homegrown-ai-service-challenge-foreign-rivals-2026-12-14/",
 "outlet": "Reuters",
-"updated": "2026-12-14T11:27:55.359017+00:00"
+"updated": "2026-12-14T14:27:13.361970+00:00"
 },
 "261214p13": {
 "first_seen": "2026-12-14T11:27:55.359017+00:00",
@@ -3700,21 +3466,90 @@
 ],
 "original": "https://www.ft.com/content/d465f39d-13d1-492d-8e24-7030dde260b0",
 "outlet": "Financial Times",
-"updated": "2026-12-14T11:27:55.359017+00:00"
+"updated": "2026-12-14T14:27:13.361970+00:00"
 },
 "261214p14": {
 "first_seen": "2026-12-14T11:27:55.359017+00:00",
 "more": [],
 "original": "https://www.wsj.com/tech/ai/the-workers-teaching-ai-how-to-run-a-factory-faa7bc46?st=MRjYN9",
 "outlet": "Wall Street Journal",
-"updated": "2026-12-14T11:27:55.359017+00:00"
+"updated": "2026-12-14T14:27:13.361970+00:00"
 },
 "261214p15": {
 "first_seen": "2026-12-14T11:27:55.359017+00:00",
 "more": [],
 "original": "https://www.ft.com/content/f2ef0436-22c0-46f3-91f0-27896bc340cf",
 "outlet": "Financial Times",
-"updated": "2026-12-14T11:27:55.359017+00:00"
+"updated": "2026-12-14T14:27:13.361970+00:00"
+},
+"261214p16": {
+"first_seen": "2026-12-14T14:27:13.361970+00:00",
+"more": [],
+"original": "https://www.nytimes.com/2026/12/13/technology/un-ai-children.html?unlocked_article_code=1.X1E.CEN4.rl7ubaJVG8IX&smid=url-share",
+"outlet": "New York Times",
+"updated": "2026-12-14T14:27:13.361970+00:00"
+},
+"261214p17": {
+"first_seen": "2026-12-14T14:27:13.361970+00:00",
+"more": [
+{
+"name": "Tech.eu",
+"url": "https://tech.eu/2026/12/14/monzos-valuation-jumps-to-94bn-as-it-raises-500m/"
+},
+{
+"name": "PYMNTS.com",
+"url": "https://www.pymnts.com/news/banking/2026/monzo-raises-500-million-for-uk-and-eu-expansion/"
+},
+{
+"name": "Bloomberg",
+"url": "https://www.bloomberg.com/news/articles/2026-12-14/uk-bank-monzo-raises-from-d-e-shaw-at-9-4-billion-valuation"
+},
+{
+"name": "The Irish Times",
+"url": "https://www.irishtimes.com/business/financial-services/2026/12/14/monzos-value-hits-94bn-in-funding-raised-partly-to-expand-in-eu-through-dublin/"
+},
+{
+"name": "Condia",
+"url": "https://thecondia.com/monzo-raises-500m-at-a-9-4bn-valuation/"
+},
+{
+"name": "The Independent",
+"url": "https://www.the-independent.com/news/business/monzo-spain-ireland-american-express-b3102329.html"
+},
+{
+"name": "The Paypers",
+"url": "https://thepaypers.com/fintech/news/monzo-secures-eur-453-million-at-eur-86-billion-valuation-to-expand-in-europe"
+},
+{
+"name": "City A.M.",
+"url": "https://www.cityam.com/monzo-bags-valuation-of-9-4bn-in-fresh-funding-injection/"
+},
+{
+"name": "The Banker",
+"url": "https://www.thebanker.com/content/386e669c-2ba1-4b4c-a7e2-c44333930c8d"
+},
+{
+"name": "Business Post",
+"url": "https://www.businesspost.ie/banking/monzos-valuation-hits-e8-6bn-after-latest-capital-raising-round/"
+}
+],
+"original": "https://www.reuters.com/business/finance/uk-bank-monzo-raises-500-million-94-billion-valuation-2026-12-14/",
+"outlet": "Reuters",
+"updated": "2026-12-14T14:27:13.361970+00:00"
+},
+"261214p18": {
+"first_seen": "2026-12-14T14:27:13.361970+00:00",
+"more": [],
+"original": "https://www.ft.com/content/57b389d7-7037-46c9-9c7d-f4fc1eeed99e",
+"outlet": "Financial Times",
+"updated": "2026-12-14T14:27:13.361970+00:00"
+},
+"261214p19": {
+"first_seen": "2026-12-14T14:27:13.361970+00:00",
+"more": [],
+"original": "https://www.politico.com/news/2026/12/14/project-vellum-inside-metas-effort-train-ai-on-millions-of-books-without-paying-the-authors",
+"outlet": "Politico",
+"updated": "2026-12-14T14:27:13.361970+00:00"
 },
 "261214p2": {
 "first_seen": "2026-12-14T08:28:04.233133+00:00",
@@ -3958,11 +3793,174 @@
 {
 "name": "APA.AZ",
 "url": "https://en.apa.az/ict/meta-resolves-issues-affecting-whatsapp-facebook-and-instagram-542085"
+},
+{
+"name": "Financial Express",
+"url": "https://www.financialexpress.com/life/technology-meta-outage-disrupts-whatsapp-instagram-facebook-and-ad-tools-globally-4409598/"
+},
+{
+"name": "PCMag",
+"url": "https://www.pcmag.com/news/meta-apps-microsoft-azure-hit-by-overnight-outages"
+},
+{
+"name": "BBC",
+"url": "https://www.bbc.com/news/live/crq8lekel478t"
+},
+{
+"name": "Toledo Blade",
+"url": "https://www.toledoblade.com/business/technology/2026/12/14/microsoft-and-meta-products-including-instagram-and-whatsapp-suffer-outages/stories/20261214080"
+},
+{
+"name": "Reuters",
+"url": "https://www.koreajoongangdaily.com/business/instagram-facebook-and-whatsapp-outages-hit-thousands-in-us/13021767"
+},
+{
+"name": "Cyprus Mail",
+"url": "https://cyprus-mail.com/2026/12/14/meta-outage-before-christmas-exposes-a-weak-spot-in-cyprus-digital-economy"
+},
+{
+"name": "24/7 Wall St.",
+"url": "https://finance.yahoo.com/markets/stocks/articles/instagram-whatsapp-going-down-during-121933367.html"
+},
+{
+"name": "Ukrainian National News",
+"url": "https://unn.ua/en/news/instagram-facebook-and-whatsapp-are-recovering-after-a-global-outage-what-is-happening-in-ukraine"
+},
+{
+"name": "The Sun",
+"url": "https://www.thesun.co.uk/tech/41382721/instagram-whatsapp-facebook-down-meta-outage-update/"
+},
+{
+"name": "allAfrica.com",
+"url": "https://allafrica.com/stories/202612140190.html"
+},
+{
+"name": "Coin Edition",
+"url": "https://coinedition.com/meta-outage-what-caused-instagram-facebook-and-whatsapp-to-go-down/"
+},
+{
+"name": "Agence France-Presse",
+"url": "https://www.rte.ie/news/world/2026/1214/1602796-social-media-outages/"
+},
+{
+"name": "RuntimeWire",
+"url": "https://runtimewire.com/article/whatsapp-business-api-high-disruptions-december-2026"
+},
+{
+"name": "Tuko.co.ke",
+"url": "https://www.tuko.co.ke/business-economy/technology/649791-meta-outage-hits-whatsapp-instagram-facebook-kenya-globally/"
+},
+{
+"name": "Proactive",
+"url": "https://www.proactiveinvestors.com/companies/news/1103465/meta-outage-disrupts-instagram-facebook-and-whatsapp-worldwide-1103465.html"
+},
+{
+"name": "Neowin",
+"url": "https://www.neowin.net/news/facebook-instagram-whatsapp-and-other-meta-services-are-down-worldwide/"
+},
+{
+"name": "Scroll.in",
+"url": "https://scroll.in/latest/1097734/instagram-facebook-and-whatsapp-down-for-thousands-of-users-amid-global-outage"
+},
+{
+"name": "The Jakarta Post",
+"url": "https://www.thejakartapost.com/business/2026/12/14/whatsapp-instagram-down-for-thousands-of-users"
+},
+{
+"name": "Trend.Az",
+"url": "https://www.trend.az/azerbaijan/4257219.html"
+},
+{
+"name": "The Hindu",
+"url": "https://www.thehindu.com/sci-tech/technology/whatsapp-facebook-instagram-and-threads-down-amidst-global-meta-outage/article71812868.ece"
+},
+{
+"name": "Anadolu Ajansı …",
+"url": "https://aa.com.tr/en/world/meta-says-global-outage-was-not-cyberattack-as-services-recover/4158399"
 }
 ],
 "original": "https://www.reuters.com/technology/metas-instagram-facebook-whatsapp-down-thousands-us-users-downdetector-shows-2026-12-14/",
 "outlet": "Reuters",
-"updated": "2026-12-14T11:27:55.359017+00:00"
+"updated": "2026-12-14T14:27:13.361970+00:00"
+},
+"261214p20": {
+"first_seen": "2026-12-14T14:27:13.361970+00:00",
+"more": [
+{
+"name": "American Prospect",
+"url": "https://prospect.org/2026/12/14/want-to-slow-down-ai-you-need-a-union/"
+}
+],
+"original": "https://www.axios.com/2026/12/13/unions-democrats-data-centers",
+"outlet": "Axios",
+"updated": "2026-12-14T14:27:13.361970+00:00"
+},
+"261214p21": {
+"first_seen": "2026-12-14T14:27:13.361970+00:00",
+"more": [
+{
+"name": "Broadband TV News",
+"url": "https://www.broadbandtvnews.com/2026/12/14/streaming-subscription-revenues-overtake-pay-tv-for-first-time/"
+},
+{
+"name": "Ampere Analysis",
+"url": "https://www.ampereanalysis.com/insight/streaming-overtakes-pay-tv-in-175bn-subscription-market-milestone"
+},
+{
+"name": "TVBEurope",
+"url": "https://www.tvbeurope.com/media-consumption/analysis-streaming-revenues-surpass-pay-tv-for-first-time"
+},
+{
+"name": "Telecompaper",
+"url": "https://www.telecompaper.com/news/streaming-subscription-revenue-to-overtake-global-pay-tv-turnover-in-2026-ampere--1591808"
+},
+{
+"name": "Media Play News",
+"url": "https://www.mediaplaynews.com/ampere-streaming-tops-pay-tv-revenue-at-175-billion/"
+}
+],
+"original": "https://www.hollywoodreporter.com/business/business-news/global-streaming-subscription-revenue-overtakes-pay-tv-1236775827/",
+"outlet": "The Hollywood Reporter",
+"updated": "2026-12-14T14:27:13.361970+00:00"
+},
+"261214p22": {
+"first_seen": "2026-12-14T14:27:13.361970+00:00",
+"more": [
+{
+"name": "Hugging Face",
+"url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+},
+{
+"name": "Unite.AI",
+"url": "https://www.unite.ai/deepseek-releases-v4-1-flash-1214-with-computer-use-support/"
+}
+],
+"original": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
+"outlet": "Interconnects AI",
+"updated": "2026-12-14T14:27:13.361970+00:00"
+},
+"261214p23": {
+"first_seen": "2026-12-14T14:27:13.361970+00:00",
+"more": [
+{
+"name": "Windows Report",
+"url": "https://windowsreport.com/deepseek-rolls-out-v4-1-flash-1214-with-major-coding-improvements-and-autonomous-computer-use/"
+},
+{
+"name": "RuntimeWire",
+"url": "https://runtimewire.com/article/deepseek-v4-1-flash-1214-agentic-update"
+}
+],
+"original": "https://www.bloomberg.com/news/articles/2026-12-14/deepseek-releases-ai-upgrade-trained-on-nvidia-huawei-chips",
+"outlet": "Bloomberg",
+"updated": "2026-12-14T14:27:13.361970+00:00"
+},
+"261214p24": {
+"first_seen": "2026-12-14T14:27:13.361970+00:00",
+"more": [],
+"original": "https://www.bloomberg.com/news/articles/2026-12-14/clickhouse-lands-500-million-eyes-2028-ipo",
+"outlet": "Bloomberg",
+"updated": "2026-12-14T14:27:13.361970+00:00"
 },
 "261214p3": {
 "first_seen": "2026-12-14T08:28:04.233133+00:00",
@@ -3982,7 +3980,7 @@
 ],
 "original": "https://www.axios.com/pro/supply-chain-deals/2026/12/09/slip-robotics-60m-fundraise-truck-loading-robots",
 "outlet": "Axios",
-"updated": "2026-12-14T11:27:55.359017+00:00"
+"updated": "2026-12-14T14:27:13.361970+00:00"
 },
 "261214p4": {
 "first_seen": "2026-12-14T08:28:04.233133+00:00",
@@ -3998,7 +3996,7 @@
 ],
 "original": "https://www.forbes.com/sites/johnkoetsier/2026/12/09/physical-ai-needs-its-own-databricks-says-vc-behind-31-million-latentworlds-seed/",
 "outlet": "Forbes",
-"updated": "2026-12-14T11:27:55.359017+00:00"
+"updated": "2026-12-14T14:27:13.361970+00:00"
 },
 "261214p5": {
 "first_seen": "2026-12-14T08:28:04.233133+00:00",
@@ -4014,11 +4012,15 @@
 {
 "name": "South China Morning Post",
 "url": "https://www.scmp.com/economy/china-economy/article/3377965/rare-move-china-takes-german-firm-export-control-list-following-xi-merz-meeting"
+},
+{
+"name": "The Information",
+"url": "https://www.theinformation.com/briefings/china-removes-asmls-german-supplier-export-control-list"
 }
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-14/china-lifts-sanctions-german-company-sindlhauser-materials-asml-supply-chain",
 "outlet": "Bloomberg",
-"updated": "2026-12-14T11:27:55.359017+00:00"
+"updated": "2026-12-14T14:27:13.361970+00:00"
 },
 "261214p6": {
 "first_seen": "2026-12-14T08:28:04.233133+00:00",
@@ -4046,7 +4048,7 @@
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-14/india-s-black-box-announces-500-million-us-data-center-deal",
 "outlet": "Bloomberg",
-"updated": "2026-12-14T11:27:55.359017+00:00"
+"updated": "2026-12-14T14:27:13.361970+00:00"
 },
 "261214p7": {
 "first_seen": "2026-12-14T08:28:04.233133+00:00",
@@ -4058,14 +4060,23 @@
 ],
 "original": "https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html?unlocked_article_code=1.X1E.8-cY.QXJBCdB1ksJ8&smid=tw-share",
 "outlet": "New York Times",
-"updated": "2026-12-14T11:27:55.359017+00:00"
+"updated": "2026-12-14T14:27:13.361970+00:00"
 },
 "261214p8": {
 "first_seen": "2026-12-14T08:28:04.233133+00:00",
-"more": [],
+"more": [
+{
+"name": "Gizmodo",
+"url": "https://gizmodo.com/chinas-leaders-are-reportedly-in-almost-as-much-turmoil-over-ai-as-ours-2000852187"
+},
+{
+"name": "RedState",
+"url": "https://redstate.com/jenvanlaar/2026/12/14/democrats-favorite-ai-ceo-cant-say-how-many-foreign-militaries-hes-doing-business-with-n2210452"
+}
+],
 "original": "https://www.tomshardware.com/tech-industry/semiconductors/co-founder-of-chinas-leading-chipmaker-says-country-is-now-five-or-six-years-behind-tsmc-collapsing-from-one-year-at-its-best-smic-blames-us-restrictions-on-chipmaking-equipment",
 "outlet": "Tom's Hardware",
-"updated": "2026-12-14T11:27:55.359017+00:00"
+"updated": "2026-12-14T14:27:13.361970+00:00"
 },
 "261214p9": {
 "first_seen": "2026-12-14T11:27:55.359017+00:00",
@@ -4085,6 +4096,6 @@
 ],
 "original": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
 "outlet": "Quanta Magazine",
-"updated": "2026-12-14T11:27:55.359017+00:00"
+"updated": "2026-12-14T14:27:13.361970+00:00"
 }
 }
