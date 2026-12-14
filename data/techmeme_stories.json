@@ -2776,7 +2776,7 @@
 ],
 "original": "https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa?st=Ty6jQA&reflink=desktopwebshare_permalink",
 "outlet": "Wall Street Journal",
-"updated": "2026-12-14T05:28:04.321007+00:00"
+"updated": "2026-12-14T08:28:04.233133+00:00"
 },
 "261213p13": {
 "first_seen": "2026-12-13T14:27:42.958685+00:00",
@@ -2836,7 +2836,7 @@
 ],
 "original": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
 "outlet": "BleepingComputer",
-"updated": "2026-12-14T05:28:04.321007+00:00"
+"updated": "2026-12-14T08:28:04.233133+00:00"
 },
 "261213p15": {
 "first_seen": "2026-12-13T17:27:19.822544+00:00",
@@ -2932,11 +2932,19 @@
 {
 "name": "Digital Trends",
 "url": "https://www.digitaltrends.com/phones/apple-watch-might-get-a-watchos-rethink-in-2027-because-apps-never-quite-took-off/"
+},
+{
+"name": "Tech Times",
+"url": "https://www.techtimes.com/articles/332524/20261214/apple-reportedly-plans-major-iphone-multitasking-changes-ios-28.htm"
+},
+{
+"name": "Cult of Mac",
+"url": "https://www.cultofmac.com/news/apple-plans-major-multitasking-overhaul-ios-28"
 }
 ],
 "original": "https://www.bloomberg.com/news/newsletters/2026-12-13/apple-2027-product-roadmap-iphone-20-glasses-robot-m7-ios-28-multitasking?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzE3NDA3MCwiZXhwIjoxNzk3Nzc4ODcwLCJhcnRpY2xlSWQiOiJUUFpPQzJSS1YyVEQwMCIsImJjb25uZWN0SWQiOiJDNEVEQ0FFMUZBMDU0MEJFQTI0QTlGMjExQzFFOTA4MCJ9.I9rFaDkN6VyzfxFoJhqks1PNSbTncHz6egfGdYy3I1k",
 "outlet": "Bloomberg",
-"updated": "2026-12-14T05:28:04.321007+00:00"
+"updated": "2026-12-14T08:28:04.233133+00:00"
 },
 "261213p16": {
 "first_seen": "2026-12-13T20:27:05.212095+00:00",
@@ -2964,11 +2972,15 @@
 {
 "name": "ZeroHedge News",
 "url": "https://www.zerohedge.com/geopolitical/greer-shrugs-beijings-chip-threats-us-china-ai-dialogue-stalls-days-trump-xi-dinner"
+},
+{
+"name": "South China Morning Post",
+"url": "https://www.scmp.com/tech/policy/article/3377966/can-china-and-us-make-progress-ai-guard-rails-g20-miami"
 }
 ],
 "original": "https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06",
 "outlet": "Financial Times",
-"updated": "2026-12-14T05:28:04.321007+00:00"
+"updated": "2026-12-14T08:28:04.233133+00:00"
 },
 "261213p17": {
 "first_seen": "2026-12-13T20:27:05.212095+00:00",
@@ -2984,14 +2996,14 @@
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-13/ai-bust-threat-gets-xi-s-attention-as-china-faces-off-against-us",
 "outlet": "Bloomberg",
-"updated": "2026-12-14T05:28:04.321007+00:00"
+"updated": "2026-12-14T08:28:04.233133+00:00"
 },
 "261213p18": {
 "first_seen": "2026-12-13T20:27:05.212095+00:00",
 "more": [],
 "original": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/",
 "outlet": "TechCrunch",
-"updated": "2026-12-14T05:28:04.321007+00:00"
+"updated": "2026-12-14T08:28:04.233133+00:00"
 },
 "261213p19": {
 "first_seen": "2026-12-13T23:27:12.474590+00:00",
@@ -3019,11 +3031,19 @@
 {
 "name": "KED Global",
 "url": "https://www.kedglobal.com/korean-chipmakers/newsView/ked202612140003"
+},
+{
+"name": "SamMobile",
+"url": "https://www.sammobile.com/news/samsung-invest-usd-225-million-ai-inference-chip-firm-rebellions/"
+},
+{
+"name": "DigiTimes",
+"url": "https://www.digitimes.com/news/a20261214VL207.html"
 }
 ],
 "original": "https://en.yna.co.kr/view/AEN20261213001800320",
 "outlet": "Yonhap News Agency",
-"updated": "2026-12-14T05:28:04.321007+00:00"
+"updated": "2026-12-14T08:28:04.233133+00:00"
 },
 "261213p2": {
 "first_seen": "2026-12-13T08:27:55.466164+00:00",
@@ -3063,7 +3083,7 @@
 ],
 "original": "https://www.businessinsider.com/openai-math-solutions-list-2026-12",
 "outlet": "Business Insider",
-"updated": "2026-12-14T05:28:04.321007+00:00"
+"updated": "2026-12-14T08:28:04.233133+00:00"
 },
 "261213p21": {
 "first_seen": "2026-12-14T02:27:40.347165+00:00",
@@ -3075,7 +3095,7 @@
 ],
 "original": "https://unemploymentlabs.com/checkpoint-forensics-2",
 "outlet": "Unemployment Labs",
-"updated": "2026-12-14T05:28:04.321007+00:00"
+"updated": "2026-12-14T08:28:04.233133+00:00"
 },
 "261213p22": {
 "first_seen": "2026-12-14T02:27:40.347165+00:00",
@@ -3107,18 +3127,42 @@
 {
 "name": "Unite.AI",
 "url": "https://www.unite.ai/microsoft-reports-azure-storage-recovery-with-manual-work-outstanding/"
+},
+{
+"name": "Reuters",
+"url": "https://www.reuters.com/world/india/indias-indigo-adjusts-flight-schedule-amid-global-microsoft-outage-2026-12-14/"
+},
+{
+"name": "Türkiye Today",
+"url": "https://www.turkiyetoday.com/business/microsoft-says-customer-data-safe-after-azure-outage-disrupts-indigo-flights-3234485"
+},
+{
+"name": "IBTimes India",
+"url": "https://www.ibtimes.co.in/microsoft-azure-outage-flights-cancelled-banking-services-hit-what-happened-company-rules-out-909137"
+},
+{
+"name": "Windows Report",
+"url": "https://windowsreport.com/microsoft-explains-the-cause-of-azure-outage-that-took-down-multiple-services-globally-businesses-and-flights-affected/"
+},
+{
+"name": "The Indian Express",
+"url": "https://indianexpress.com/article/technology/tech-news-technology/microsoft-azure-outage-5-things-to-know-11004831/"
+},
+{
+"name": "Cloud Computing News",
+"url": "https://www.cloudcomputing-news.net/news/microsoft-azure-outage-cloud-services/"
 }
 ],
 "original": "https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267",
 "outlet": "The Register",
-"updated": "2026-12-14T05:28:04.321007+00:00"
+"updated": "2026-12-14T08:28:04.233133+00:00"
 },
 "261213p23": {
 "first_seen": "2026-12-14T02:27:40.347165+00:00",
 "more": [],
 "original": "https://www.bloomberg.com/news/articles/2026-12-13/ai-boom-s-biggest-leveraged-etf-bet-ends-in-crash-and-reckoning",
 "outlet": "Bloomberg",
-"updated": "2026-12-14T05:28:04.321007+00:00"
+"updated": "2026-12-14T08:28:04.233133+00:00"
 },
 "261213p24": {
 "first_seen": "2026-12-14T05:28:04.321007+00:00",
@@ -3130,7 +3174,7 @@
 ],
 "original": "https://siliconangle.com/2026/12/08/beacon-photonics-shines-with-20m-in-seed-funding-to-build-chip-scale-lasers-for-ai-and-quantum-computers/",
 "outlet": "SiliconANGLE",
-"updated": "2026-12-14T05:28:04.321007+00:00"
+"updated": "2026-12-14T08:28:04.233133+00:00"
 },
 "261213p25": {
 "first_seen": "2026-12-14T05:28:04.321007+00:00",
@@ -3150,7 +3194,7 @@
 ],
 "original": "https://www.calcalistech.com/ctechnews/article/hkjjotsxxl",
 "outlet": "CTech",
-"updated": "2026-12-14T05:28:04.321007+00:00"
+"updated": "2026-12-14T08:28:04.233133+00:00"
 },
 "261213p26": {
 "first_seen": "2026-12-14T05:28:04.321007+00:00",
@@ -3174,7 +3218,7 @@
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-14/anthropic-ceo-says-none-of-its-models-too-dangerous-to-release",
 "outlet": "Bloomberg",
-"updated": "2026-12-14T05:28:04.321007+00:00"
+"updated": "2026-12-14T08:28:04.233133+00:00"
 },
 "261213p27": {
 "first_seen": "2026-12-14T05:28:04.321007+00:00",
@@ -3198,7 +3242,7 @@
 ],
 "original": "https://ventureburn.com/tapstitch-raises-42m-fashion-on-demand/",
 "outlet": "Ventureburn",
-"updated": "2026-12-14T05:28:04.321007+00:00"
+"updated": "2026-12-14T08:28:04.233133+00:00"
 },
 "261213p28": {
 "first_seen": "2026-12-14T05:28:04.321007+00:00",
@@ -3210,11 +3254,23 @@
 {
 "name": "Mediaite",
 "url": "https://www.mediaite.com/media/tv/60-minutes-ross-douthat-asks-anthropic-ceo-dario-amodei-if-ai-industry-is-committing-treason-against-the-human-race/"
+},
+{
+"name": "Sulat AI & Tech News",
+"url": "https://news.sulat.com/2026/12/14/amodei-60-minutes/"
+},
+{
+"name": "Forbes",
+"url": "https://www.forbes.com/sites/siladityaray/2026/12/14/anthropic-ceo-says-risk-of-ai-wiping-out-humanity-is-much-lower-than-10/"
+},
+{
+"name": "RealClearPolitics",
+"url": "https://www.realclearpolitics.com/technology/video/anthropics-dario-amodei-on-building-ai-more-like-growing-a-plant-than-designing-a-bridge-2026-12-13"
 }
 ],
 "original": "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/",
 "outlet": "CBS News",
-"updated": "2026-12-14T05:28:04.321007+00:00"
+"updated": "2026-12-14T08:28:04.233133+00:00"
 },
 "261213p29": {
 "first_seen": "2026-12-14T05:28:04.321007+00:00",
@@ -3250,11 +3306,19 @@
 {
 "name": "Moneycontrol",
 "url": "https://www.moneycontrol.com/technology/anthropic-ceo-dario-amodei-says-he-seeks-claude-s-advice-but-ai-must-not-take-away-human-agency-article-14102515.html"
+},
+{
+"name": "Digital Trends",
+"url": "https://www.digitaltrends.com/computing/claude-secretly-overruled-a-human-and-anthropics-safety-systems-never-noticed/"
+},
+{
+"name": "Bitcoin News",
+"url": "https://news.bitcoin.com/technology/dario-amodei-60-minutes-codes-never-secure-pompliano-hayes/"
 }
 ],
 "original": "https://www.cbsnews.com/news/9-takeaways-anthropic-ceo-dario-amodeis-60-minutes-interview/",
 "outlet": "CBS News",
-"updated": "2026-12-14T05:28:04.321007+00:00"
+"updated": "2026-12-14T08:28:04.233133+00:00"
 },
 "261213p3": {
 "first_seen": "2026-12-13T08:27:55.466164+00:00",
@@ -3282,11 +3346,15 @@
 {
 "name": "LiteLLM Blog",
 "url": "https://www.litellm.ai/blog?post=series-a-and-platform-teams"
+},
+{
+"name": "Help Net Security",
+"url": "https://www.helpnetsecurity.com/2026/12/14/litellm-24-7-million-funding/"
 }
 ],
 "original": "https://www.axios.com/pro/all-deals/2026/12/08/litellm-24-million-ai-auto-routing",
 "outlet": "Axios",
-"updated": "2026-12-14T05:28:04.321007+00:00"
+"updated": "2026-12-14T08:28:04.233133+00:00"
 },
 "261213p31": {
 "first_seen": "2026-12-14T05:28:04.321007+00:00",
@@ -3310,7 +3378,7 @@
 ],
 "original": "https://ventureburn.com/perimeter-compute-raises-41m-ai-inference/",
 "outlet": "Ventureburn",
-"updated": "2026-12-14T05:28:04.321007+00:00"
+"updated": "2026-12-14T08:28:04.233133+00:00"
 },
 "261213p4": {
 "first_seen": "2026-12-13T08:27:55.466164+00:00",
@@ -3458,10 +3526,324 @@
 {
 "name": "Ascertain",
 "url": "https://www.prnewswire.com/news-releases/ascertain-announces-24-million-investment-to-scale-agentic-ai-platform-and-expand-commercial-deployments-302963409.html"
+},
+{
+"name": "The SaaS News",
+"url": "https://www.thesaasnews.com/news/setpoint-raises-330m-growth-capital/"
 }
 ],
 "original": "https://www.fiercehealthcare.com/ai-and-machine-learning/ascertain-lands-24m-scale-agentic-ai-healthcare-administrative-work",
 "outlet": "Fierce Healthcare",
-"updated": "2026-12-14T05:28:04.321007+00:00"
+"updated": "2026-12-14T08:28:04.233133+00:00"
+},
+"261214p2": {
+"first_seen": "2026-12-14T08:28:04.233133+00:00",
+"more": [
+{
+"name": "Euronews",
+"url": "https://www.euronews.com/2026/12/14/instagram-whatsapp-facebook-down-in-major-global-meta-outage"
+},
+{
+"name": "The Guardian",
+"url": "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia"
+},
+{
+"name": "Moneycontrol",
+"url": "https://www.moneycontrol.com/technology/meta-outage-company-confirms-whatsapp-instagram-and-other-platforms-are-facing-issues-says-fix-underway-article-14103164.html"
+},
+{
+"name": "CNBC",
+"url": "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html"
+},
+{
+"name": "The Irish Times",
+"url": "https://www.irishtimes.com/technology/consumer-tech/2026/12/14/meta-outages-hit-instagram-facebook-whatsapp-users-across-globe/"
+},
+{
+"name": "Android Police",
+"url": "https://www.androidpolice.com/meta-outage-takes-down-whatsapp-instagram-facebook-worldwide/"
+},
+{
+"name": "CNN",
+"url": "http://www.cnn.com/2026/12/14/tech/whatsapp-instagram-facebook-report-outages-intl-hnk"
+},
+{
+"name": "Fox Business",
+"url": "https://www.foxbusiness.com/technology/metas-instagram-facebook-whatsapp-hit-global-service-outage"
+},
+{
+"name": "The Sun",
+"url": "https://www.thesun.co.uk/news/41346211/meta-apps-crash-instagram-whatsapp-facebook-down/"
+},
+{
+"name": "ABC",
+"url": "https://www.abc.net.au/news/2026-12-14/global-meta-outage-affects-instagram-facebook-messenger/107498944"
+},
+{
+"name": "Press Trust of India",
+"url": "https://www.thehindubusinessline.com/info-tech/social-media/whatsapp-instagram-and-facebook-down-in-india-as-meta-services-face-global-outage/article71813136.ece"
+},
+{
+"name": "The Standard",
+"url": "https://www.standard.co.uk/news/uk/is-instagram-and-whatsapp-down-meta-facebook-downdetector-b1308898.html"
+},
+{
+"name": "Novinite.com",
+"url": "https://www.novinite.com/articles/242052/Meta+Outage+Disrupts+Facebook%2C+Instagram+and+WhatsApp+Worldwide"
+},
+{
+"name": "Euro Weekly News",
+"url": "https://euroweeklynews.com/2026/12/14/whatsapp-facebook-and-instagram-outage-hits-spain/"
+},
+{
+"name": "Business Plus",
+"url": "https://businessplus.ie/news/how-meta-outage-disrupts-irish-users/"
+},
+{
+"name": "RTHK",
+"url": "https://news.rthk.hk/rthk/en/component/k2/1881460-20261214.htm?spTabChangeable=0"
+},
+{
+"name": "Echo",
+"url": "https://www.echo-news.co.uk/news/26814664.meta-instagram-facebook-whatsapp-users-outages/"
+},
+{
+"name": "Global News",
+"url": "https://globalnation.inquirer.net/352729/facebook-instagram-whatsapp-down-since-monday-noon-ph-time"
+},
+{
+"name": "AsiaOne",
+"url": "https://www.asiaone.com/singapore/meta-facebook-instagram-whatsapp-disruptions-outage"
+},
+{
+"name": "North press agency",
+"url": "https://npasyria.com/en/144614/"
+},
+{
+"name": "The North West Star",
+"url": "https://www.northweststar.com.au/story/9409012/meta-works-to-restore-facebook-instagram-disruptions/"
+},
+{
+"name": "TRT World",
+"url": "https://www.trtworld.com/article/f0dce7b0a495"
+},
+{
+"name": "WinCentral",
+"url": "https://thewincentral.com/meta-global-outage-facebook-instagram-whatsapp-messenger-december-14-2026/"
+},
+{
+"name": "Mashable",
+"url": "https://mashable.com/tech/t-mobile-outage-down-december-2026"
+},
+{
+"name": "RTL Today",
+"url": "https://today.rtl.lu/news/business-and-tech/outages-hit-instagram-whatsapp-other-meta-platforms-197174547"
+},
+{
+"name": "Seoul Economic Daily",
+"url": "https://en.sedaily.com/business/2026/12/14/instagram-facebook-hit-by-access-disruptions-in-suspected"
+},
+{
+"name": "Windows Report",
+"url": "https://windowsreport.com/instagram-facebook-whatsapp-messenger-muse-ai-are-down-and-not-working-globally-in-latest-outage/"
+},
+{
+"name": "The Business Times",
+"url": "https://www.businesstimes.com.sg/companies-markets/telcos-media-tech/whatsapp-instagram-facebook-down-thousands-singapore-users-other-meta-apps-also-affected"
+},
+{
+"name": "Storyboard18",
+"url": "https://www.storyboard18.com/digital/meta-platforms-suffer-widespread-outages-across-instagram-and-whatsapp-ws-l-116726.htm"
+},
+{
+"name": "Communicate Online",
+"url": "https://communicateonline.me/news/whatsapp-facebook-and-instagram-face-global-outage/"
+},
+{
+"name": "Coinpedia Fintech News",
+"url": "https://coinpedia.org/crypto-live-news/meta-crash-today-instagram-facebook-and-whatsapp-down-across-multiple-countries/"
+},
+{
+"name": "Metro.co.uk",
+"url": "https://metro.co.uk/2026/12/14/facebook-instagram-whatsapp-suffer-outages-worldwide-29848067/"
+},
+{
+"name": "Coinpaper",
+"url": "https://coinpaper.com/40321/why-is-instagram-down-thousands-report-issues-across-meta-platforms"
+},
+{
+"name": "NTD",
+"url": "https://www.ntd.com/metas-instagram-facebook-whatsapp-down-for-thousands-of-us-users-downdetector-shows_1191017.html"
+},
+{
+"name": "ITV News",
+"url": "https://www.itv.com/news/2026-12-14/facebook-instagram-and-messenger-down-as-meta-experiences-global-outage"
+},
+{
+"name": "Mirror",
+"url": "https://www.mirror.co.uk/news/uk-news/facebook-instagram-whatsapp-outage-live-37974520"
+},
+{
+"name": "Stroud",
+"url": "https://www.stroudnewsandjournal.co.uk/news/26814706.meta-confirms-issues-whatsapp-facebook-instagram/"
+},
+{
+"name": "NDTV",
+"url": "https://www.ndtv.com/world-news/meta-outage-whatsapp-instagram-facebook-down-for-many-users-12460167"
+},
+{
+"name": "Inc42",
+"url": "https://inc42.com/buzz/meta-apps-face-disruptions-whatsapp-draws-over-11k-outage-reports/"
+},
+{
+"name": "South China Morning Post",
+"url": "https://www.scmp.com/news/hong-kong/society/article/3377964/global-meta-outage-hits-whatsapp-facebook-and-muse-disrupting-users-hong-kong"
+},
+{
+"name": "Western Telegraph",
+"url": "https://www.westerntelegraph.co.uk/news/26814682.facebook-instagram-whatsapp-hit-global-outage/"
+},
+{
+"name": "Dow Jones Newswires",
+"url": "https://www.morningstar.com/news/dow-jones/20261214483/meta-products-including-instagram-whatsapp-suffer-widespread-outage"
+},
+{
+"name": "Daily Mail",
+"url": "https://www.dailymail.com/news/article-16367439/Meta-outage-sparks-chaos-Tech-giant-says-users-having-trouble-accessing-Facebook-Instagram-WhatsApp-hit-high-disruptions.html"
+},
+{
+"name": "The Indian Express",
+"url": "https://indianexpress.com/article/technology/tech-news-technology/facebook-whatsapp-instagram-down-downdetector-shows-spike-in-outage-reports-11004757/"
+},
+{
+"name": "The Nightly",
+"url": "https://thenightly.com.au/society/technology/meta-outage-facebook-instagram-whatsapp-down-with-users-unable-to-access-accounts-c-23296107"
+},
+{
+"name": "NZ Herald",
+"url": "https://www.nzherald.co.nz/technology/meta-outage-facebook-users-around-the-world-report-access-issues/ZYZOTQ5E3NE7FM6GA5YKRC73UE/"
+},
+{
+"name": "India Today",
+"url": "https://www.indiatoday.in/technology/story/whatsapp-instagram-services-likely-hit-downdetector-shows-spike-in-complaints-3060680-2026-12-14"
+},
+{
+"name": "Deadline",
+"url": "https://deadline.com/2026/12/meta-outages-worldwide-instagram-whatsapp-zuckerberg-1237249324/"
+},
+{
+"name": "LADbible",
+"url": "https://www.ladbible.com/technology/facebook-down-meta-instagram-whatsapp-248972-20261214"
+},
+{
+"name": "@onmanorama",
+"url": "https://www.onmanorama.com/news/business/2026/12/14/meta-instagram-facebook-whatsapp-face-outage.html"
+},
+{
+"name": "Arab News",
+"url": "https://www.arabnews.com/world/meta-platforms-instagram-and-whatsapp-face-global-outages-3016397"
+},
+{
+"name": "The Korea Times",
+"url": "https://www.koreatimes.co.kr/business/companies/20261214/facebook-instagram-ai-agent-muse-experience-service-disruption"
+},
+{
+"name": "Anadolu Ajansı …",
+"url": "https://www.aa.com.tr/en/world/meta-hit-by-apparent-outage-as-users-report-issues-accessing-facebook-instagram-whatsapp/4157772"
+}
+],
+"original": "https://www.reuters.com/technology/metas-instagram-facebook-whatsapp-down-thousands-us-users-downdetector-shows-2026-12-14/",
+"outlet": "Reuters",
+"updated": "2026-12-14T08:28:04.233133+00:00"
+},
+"261214p3": {
+"first_seen": "2026-12-14T08:28:04.233133+00:00",
+"more": [
+{
+"name": "TechCrunch",
+"url": "https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/"
+},
+{
+"name": "Slip Robotics",
+"url": "https://www.businesswire.com/news/home/20261210272003/en/Slip-Robotics-Raises-%2460-Million-to-Make-Moving-the-Heaviest-Loads-Simple"
+},
+{
+"name": "FinSMEs",
+"url": "https://www.finsmes.com/2026/12/slip-robotics-raises-60m-in-series-c-funding.html"
+}
+],
+"original": "https://www.axios.com/pro/supply-chain-deals/2026/12/09/slip-robotics-60m-fundraise-truck-loading-robots",
+"outlet": "Axios",
+"updated": "2026-12-14T08:28:04.233133+00:00"
+},
+"261214p4": {
+"first_seen": "2026-12-14T08:28:04.233133+00:00",
+"more": [
+{
+"name": "LatentWorlds",
+"url": "https://www.businesswire.com/news/home/20261209071256/en/LatentWorlds-Raises-%2431M-Seed-to-Build-the-Modern-Data-Infrastructure-Stack-for-Physical-AI"
+},
+{
+"name": "WOWTALE",
+"url": "https://en.wowtale.net/2026/12/13/236458/"
+}
+],
+"original": "https://www.forbes.com/sites/johnkoetsier/2026/12/09/physical-ai-needs-its-own-databricks-says-vc-behind-31-million-latentworlds-seed/",
+"outlet": "Forbes",
+"updated": "2026-12-14T08:28:04.233133+00:00"
+},
+"261214p5": {
+"first_seen": "2026-12-14T08:28:04.233133+00:00",
+"more": [],
+"original": "https://www.bloomberg.com/news/articles/2026-12-14/china-lifts-sanctions-german-company-sindlhauser-materials-asml-supply-chain",
+"outlet": "Bloomberg",
+"updated": "2026-12-14T08:28:04.233133+00:00"
+},
+"261214p6": {
+"first_seen": "2026-12-14T08:28:04.233133+00:00",
+"more": [
+{
+"name": "BBTPS",
+"url": "https://www.blackbox.com/insights/news/detail/2026/12/14/black-box-500-million-hyperscaler-data-center-order"
+},
+{
+"name": "Business Today",
+"url": "https://www.businesstoday.in/latest/corporate/story/essar-groups-black-box-lands-rs5000-crore-us-hyperscaler-data-centre-order-573010-2026-12-14"
+},
+{
+"name": "Unite.AI",
+"url": "https://www.unite.ai/black-box-secures-expanded-hyperscaler-order-for-us-data-center/"
+},
+{
+"name": "The Hindu",
+"url": "https://www.thehindu.com/business/Industry/black-box-bags-500-million-data-centre-order/article71813023.ece"
+},
+{
+"name": "AIM",
+"url": "https://analyticsindiamag.com/ai-news/black-box-bags-500-million-data-centre-order-from-global-hyperscaler-in-us"
+}
+],
+"original": "https://www.bloomberg.com/news/articles/2026-12-14/india-s-black-box-announces-500-million-us-data-center-deal",
+"outlet": "Bloomberg",
+"updated": "2026-12-14T08:28:04.233133+00:00"
+},
+"261214p7": {
+"first_seen": "2026-12-14T08:28:04.233133+00:00",
+"more": [
+{
+"name": "The Business Times",
+"url": "https://www.businesstimes.com.sg/international/rare-earth-shortages-raise-stakes-trumps-meeting-xi-g20-summit"
+}
+],
+"original": "https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html?unlocked_article_code=1.X1E.8-cY.QXJBCdB1ksJ8&smid=tw-share",
+"outlet": "New York Times",
+"updated": "2026-12-14T08:28:04.233133+00:00"
+},
+"261214p8": {
+"first_seen": "2026-12-14T08:28:04.233133+00:00",
+"more": [],
+"original": "https://www.tomshardware.com/tech-industry/semiconductors/co-founder-of-chinas-leading-chipmaker-says-country-is-now-five-or-six-years-behind-tsmc-collapsing-from-one-year-at-its-best-smic-blames-us-restrictions-on-chipmaking-equipment",
+"outlet": "Tom's Hardware",
+"updated": "2026-12-14T08:28:04.233133+00:00"
 }
 }
