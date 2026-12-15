@@ -2717,11 +2717,27 @@
 {
 "name": "Cryptonews",
 "url": "https://cryptonews.com/news/akira-ransomware-conti-reborn-court-filings/"
+},
+{
+"name": "Metacurity",
+"url": "https://www.metacurity.com/global-police-crackdown-hits-akira-ransomware-gang-behind-382-million-extortion-spree/"
+},
+{
+"name": "PYMNTS.com",
+"url": "https://www.pymnts.com/cybersecurity/2026/doj-targets-400-million-ransomware-network/"
+},
+{
+"name": "ITPro",
+"url": "https://www.itpro.com/cyber-resilience/ransomware/akira-ransomware-group-disrupted-in-global-operation"
+},
+{
+"name": "SecurityWeek",
+"url": "https://www.securityweek.com/akira-ransomware-disrupted-bulletproof-hosting-provider-arrested/"
 }
 ],
 "original": "https://cyberscoop.com/akira-ransomware-gangs-infrastructure-seized-in-12-country-crackdown/",
 "outlet": "CyberScoop",
-"updated": "2026-12-15T11:27:32.143566+00:00"
+"updated": "2026-12-15T14:26:52.415260+00:00"
 },
 "261214p3": {
 "first_seen": "2026-12-14T08:28:04.233133+00:00",
@@ -2901,11 +2917,15 @@
 {
 "name": "The Independent",
 "url": "https://www.the-independent.com/tech/google-gemini-agent-ai-dots-muse-b3102889.html"
+},
+{
+"name": "TechRadar",
+"url": "https://www.techradar.com/ai-platforms-assistants/google-geminis-new-ai-agent-can-make-phone-calls-shop-online-and-generally-keep-your-life-on-track-but-once-again-there-is-a-catch-for-uk-and-european-users"
 }
 ],
 "original": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
 "outlet": "Wired",
-"updated": "2026-12-15T11:27:32.143566+00:00"
+"updated": "2026-12-15T14:26:52.415260+00:00"
 },
 "261214p32": {
 "first_seen": "2026-12-14T17:27:41.155450+00:00",
@@ -2941,11 +2961,19 @@
 {
 "name": "The Information",
 "url": "https://www.theinformation.com/articles/googles-new-agent-can"
+},
+{
+"name": "Business Insider",
+"url": "https://www.businessinsider.com/google-gemini-meta-muse-openai-dots-instinct-ai-agents-compared-2026-12"
+},
+{
+"name": "TechCity",
+"url": "https://www.techcityng.com/gemini-agent-free-settings-to-check/"
 }
 ],
 "original": "https://9to5google.com/2026/12/14/gemini-app-agent/",
 "outlet": "9to5Google",
-"updated": "2026-12-15T11:27:32.143566+00:00"
+"updated": "2026-12-15T14:26:52.415260+00:00"
 },
 "261214p33": {
 "first_seen": "2026-12-14T17:27:41.155450+00:00",
@@ -3037,7 +3065,7 @@
 ],
 "original": "https://9to5google.com/2026/12/14/gemini-live-agentic-google-messages/",
 "outlet": "9to5Google",
-"updated": "2026-12-15T11:27:32.143566+00:00"
+"updated": "2026-12-15T14:26:52.415260+00:00"
 },
 "261214p35": {
 "first_seen": "2026-12-14T20:27:47.356710+00:00",
@@ -3213,11 +3241,35 @@
 {
 "name": "Moneycontrol",
 "url": "https://www.moneycontrol.com/technology/anthropic-claude-now-lets-users-build-custom-home-screen-widgets-on-iphone-ipad-and-android-article-14104417.html"
+},
+{
+"name": "How-To Geek",
+"url": "https://www.howtogeek.com/android-17-quantum-resistant-security-years-before-threat-arrives/"
+},
+{
+"name": "Android Police",
+"url": "https://www.androidpolice.com/ugreen-nas-widget-shortcuts-workflow/"
+},
+{
+"name": "TechCrunch",
+"url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/"
+},
+{
+"name": "Macworld",
+"url": "https://www.macworld.com/article/3313207/creating-custom-widgets-for-your-iphone-is-now-as-easy-as-asking-claude.html"
+},
+{
+"name": "The Decoder",
+"url": "https://the-decoder.com/claudes-new-widgets-hint-at-a-future-where-you-prompt-your-own-phone-os/"
+},
+{
+"name": "Phandroid",
+"url": "https://phandroid.com/2026/12/15/claude-can-now-build-iphone-widgets-that-do-exactly-what-you-want/"
 }
 ],
 "original": "https://claude.com/resources/articles/make-widgets",
 "outlet": "Claude",
-"updated": "2026-12-15T11:27:32.143566+00:00"
+"updated": "2026-12-15T14:26:52.415260+00:00"
 },
 "261214p39": {
 "first_seen": "2026-12-14T20:27:47.356710+00:00",
@@ -3617,11 +3669,35 @@
 {
 "name": "Silicon UK",
 "url": "https://www.silicon.co.uk/cloud/ai/apple-audio-watch-632693"
+},
+{
+"name": "~this week in security~",
+"url": "https://this.weekinsecurity.com/apple-delays-its-always-listening-apple-watch-update-to-address-feedback/"
+},
+{
+"name": "T3",
+"url": "https://www.t3.com/tech/smartwatches/two-apple-watch-features-have-disappeared-into-the-ether-officially-delayed-for-refinements"
+},
+{
+"name": "Silicon Republic",
+"url": "https://www.siliconrepublic.com/business/apple-delays-controversial-smartwatch-ai-listening-features-siri-rewind-live-recap"
+},
+{
+"name": "Türkiye Today",
+"url": "https://www.turkiyetoday.com/business/apple-hits-pause-on-two-siri-features-for-apple-watch-3234602"
+},
+{
+"name": "Mashable",
+"url": "https://mashable.com/tech/apple-pulls-live-rewind-siri-recap"
+},
+{
+"name": "MacRumors",
+"url": "https://www.macrumors.com/2026/12/14/apple-releases-macos-27-3/"
 }
 ],
 "original": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
 "outlet": "The Verge",
-"updated": "2026-12-15T11:27:32.143566+00:00"
+"updated": "2026-12-15T14:26:52.415260+00:00"
 },
 "261214p41": {
 "first_seen": "2026-12-14T20:27:47.356710+00:00",
@@ -3689,11 +3765,19 @@
 {
 "name": "Telecompaper",
 "url": "https://www.telecompaper.com/news/meta-ordered-by-cma-to-allow-competing-ai-agents-access-to-whatsapp--1591921"
+},
+{
+"name": "The Register",
+"url": "https://www.theregister.com/applications/2026/12/15/brit-competition-cops-order-meta-to-let-rival-ai-agents-back-into-whatsapp/5316672"
+},
+{
+"name": "TechCrunch",
+"url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/"
 }
 ],
 "original": "https://www.reuters.com/technology/uks-competition-watchdog-orders-meta-allow-rival-ai-agents-operate-whatsapp-2026-12-14/",
 "outlet": "Reuters",
-"updated": "2026-12-15T11:27:32.143566+00:00"
+"updated": "2026-12-15T14:26:52.415260+00:00"
 },
 "261214p42": {
 "first_seen": "2026-12-14T20:27:47.356710+00:00",
@@ -3949,11 +4033,27 @@
 {
 "name": "Silicon Republic",
 "url": "https://www.siliconrepublic.com/business/openai-skydive-gpt-6-live-ai-chatgpt-google-gemini-2026-launch"
+},
+{
+"name": "Help Net Security",
+"url": "https://www.helpnetsecurity.com/2026/12/15/openai-skydive-chatgpt-feature/"
+},
+{
+"name": "Yahoo Finance",
+"url": "https://finance.yahoo.com/technology/ai/articles/philadelphia-whiz-kid-took-100k-124000299.html"
+},
+{
+"name": "Bloomberg",
+"url": "https://www.bloomberg.com/news/articles/2026-12-14/openai-s-skydive-will-let-users-control-computers-by-voice-at-human-speed?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzI3NTE1MiwiZXhwIjoxNzk3ODc5OTUyLCJhcnRpY2xlSWQiOiJUUFdNOEpOM04wOTQwMCIsImJjb25uZWN0SWQiOiJDNEVEQ0FFMUZBMDU0MEJFQTI0QTlGMjExQzFFOTA4MCJ9.TLHhvgBLgmY1SnrG_gkrFz8QJump3zVARnoy0CG411Q"
+},
+{
+"name": "PC Gamer",
+"url": "https://www.pcgamer.com/software/ai/openai-claims-its-new-chatgpt-feature-is-better-at-using-your-computer-than-you/"
 }
 ],
 "original": "https://www.axios.com/2026/12/14/openai-skydive-speech-computing",
 "outlet": "Axios",
-"updated": "2026-12-15T11:27:32.143566+00:00"
+"updated": "2026-12-15T14:26:52.415260+00:00"
 },
 "261214p45": {
 "first_seen": "2026-12-14T20:27:47.356710+00:00",
@@ -4101,11 +4201,31 @@
 {
 "name": "Livemint",
 "url": "https://www.livemint.com/ai/openai-launches-skydive-for-chatgpt-lets-users-control-computers-with-voice-commands-17-times-faster-11797309258269.html"
+},
+{
+"name": "TechRadar",
+"url": "https://www.techradar.com/ai-platforms-assistants/chatgpt/it-responds-to-commands-faster-than-a-human-with-a-mouse-could-openais-new-skydive-ai-can-control-your-computer-in-real-time-and-its-blowing-peoples-minds"
+},
+{
+"name": "Shelly Palmer",
+"url": "https://shellypalmer.com/2026/12/openais-new-scary-interface/"
+},
+{
+"name": "The Rundown AI",
+"url": "https://www.therundown.ai/articles/openai-skydive-runs-your-computer-by-voice"
+},
+{
+"name": "ITPro",
+"url": "https://www.itpro.com/artificial-intelligence/agentic-ai/everything-you-need-to-know-about-skydive-openais-new-computer-agent"
+},
+{
+"name": "Digit",
+"url": "https://www.digit.in/features/general/openai-skydive-why-sam-altman-is-comparing-chatgpt-voice-control-to-multitouch.html"
 }
 ],
 "original": "https://www.thedeepview.com/articles/openai-s-skydive-shifts-how-we-interact-with-ai",
 "outlet": "The Deep View",
-"updated": "2026-12-15T11:27:32.143566+00:00"
+"updated": "2026-12-15T14:26:52.415260+00:00"
 },
 "261214p46": {
 "first_seen": "2026-12-14T20:27:47.356710+00:00",
@@ -4277,11 +4397,23 @@
 {
 "name": "El País",
 "url": "https://english.elpais.com/usa/2026-12-15/a-turnpike-reserved-for-dignitaries-and-a-colossal-crab-this-is-the-g-20-summit-organized-by-trump.html"
+},
+{
+"name": "JusttheNews.com",
+"url": "https://justthenews.com/government/white-house/musk-among-top-tech-execs-who-attended-trumps-g20-summit-dinner-nvidias"
+},
+{
+"name": "New York Times",
+"url": "https://www.nytimes.com/2026/12/14/us/politics/g20-summit-dinner-jensen-huang-trump.html"
+},
+{
+"name": "Hindustan Times",
+"url": "https://www.hindustantimes.com/world-news/us-news/jensen-huang-skips-trump-s-g20-banquet-at-mar-a-lago-amid-nvidia-controversy-101797333427553.html"
 }
 ],
 "original": "https://www.washingtonexaminer.com/news/business/4833595/jensen-huang-excluded-mar-a-lago-g20-dinner-guest-list/",
 "outlet": "Washington Examiner",
-"updated": "2026-12-15T11:27:32.143566+00:00"
+"updated": "2026-12-15T14:26:52.415260+00:00"
 },
 "261214p49": {
 "first_seen": "2026-12-14T23:27:10.552679+00:00",
@@ -4405,11 +4537,15 @@
 {
 "name": "Storyboard18",
 "url": "https://www.storyboard18.com/brand-marketing/oracle-beats-earnings-estimates-as-ai-demand-drives-cloud-revenue-surge-ws-l-116804.htm"
+},
+{
+"name": "Yahoo Finance",
+"url": "https://finance.yahoo.com/markets/stocks/article/oracle-stock-jumps-after-beat-on-earnings-and-revenue-132151584.html"
 }
 ],
 "original": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
 "outlet": "CNBC",
-"updated": "2026-12-15T11:27:32.143566+00:00"
+"updated": "2026-12-15T14:26:52.415260+00:00"
 },
 "261214p5": {
 "first_seen": "2026-12-14T08:28:04.233133+00:00",
@@ -4453,11 +4589,19 @@
 {
 "name": "New York Times",
 "url": "https://www.nytimes.com/2026/12/14/technology/ai-data-center-companies-financing.html?unlocked_article_code=1.X1E.TX9Y.8xeXFnOsqXGf&smid=url-share"
+},
+{
+"name": "DatacenterDynamics",
+"url": "https://www.datacenterdynamics.com/en/news/nscale-and-ionic-digital-briefly-explored-merger/"
+},
+{
+"name": "New York Times",
+"url": "https://www.nytimes.com/2026/12/15/business/dealbook/oracle-ai-stocks.html"
 }
 ],
 "original": "https://www.reuters.com/world/nscale-explored-ionic-digital-merger-recent-days-financial-pressures-mounted-2026-12-14/",
 "outlet": "Reuters",
-"updated": "2026-12-15T11:27:32.143566+00:00"
+"updated": "2026-12-15T14:26:52.415260+00:00"
 },
 "261214p51": {
 "first_seen": "2026-12-14T23:27:10.552679+00:00",
@@ -4473,7 +4617,7 @@
 ],
 "original": "https://www.mediapost.com/publications/article/420098/florida-ag-investigates-metas-muse-over-privacy.html",
 "outlet": "MediaPost",
-"updated": "2026-12-15T11:27:32.143566+00:00"
+"updated": "2026-12-15T14:26:52.415260+00:00"
 },
 "261214p52": {
 "first_seen": "2026-12-14T23:27:10.552679+00:00",
@@ -4521,11 +4665,23 @@
 {
 "name": "Tech Monitor",
 "url": "https://www.techmonitor.ai/news/cloudflare-to-supply-cpu-infrastructure-in-8-6bn-deal"
+},
+{
+"name": "Investor's Business Daily",
+"url": "https://www.investors.com/news/technology/cloudflare-stock/"
+},
+{
+"name": "DatacenterDynamics",
+"url": "https://www.datacenterdynamics.com/en/news/cloudflare-secures-86bn-customer-agreement-with-ai-company/"
+},
+{
+"name": "Help Net Security",
+"url": "https://www.helpnetsecurity.com/2026/12/15/cloudflare-8-6-billion-agreement/"
 }
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-14/cloudflare-signs-8-6-billion-computing-deal-with-major-ai-lab",
 "outlet": "Bloomberg",
-"updated": "2026-12-15T11:27:32.143566+00:00"
+"updated": "2026-12-15T14:26:52.415260+00:00"
 },
 "261214p53": {
 "first_seen": "2026-12-15T02:28:18.780039+00:00",
@@ -4537,7 +4693,7 @@
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-14/terawulf-offers-5-25-billion-junk-bond-for-anthropic-ai-project",
 "outlet": "Bloomberg",
-"updated": "2026-12-15T11:27:32.143566+00:00"
+"updated": "2026-12-15T14:26:52.415260+00:00"
 },
 "261214p54": {
 "first_seen": "2026-12-15T02:28:18.780039+00:00",
@@ -4545,11 +4701,15 @@
 {
 "name": "CNBC",
 "url": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html"
+},
+{
+"name": "Joe.My.God.",
+"url": "https://www.joemygod.com/2026/12/nyt-intel-chief-helped-get-jensen-huang-reinstated/"
 }
 ],
 "original": "https://www.nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html?unlocked_article_code=1.YFE.2vzQ.ofgAPUGHiAa4&smid=nytcore-ios-share",
 "outlet": "New York Times",
-"updated": "2026-12-15T11:27:32.143566+00:00"
+"updated": "2026-12-15T14:26:52.415260+00:00"
 },
 "261214p55": {
 "first_seen": "2026-12-15T02:28:18.780039+00:00",
@@ -4609,11 +4769,23 @@
 {
 "name": "CryptoPotato",
 "url": "https://cryptopotato.com/3-setbacks-hit-prediction-markets-in-a-single-day/"
+},
+{
+"name": "Los Angeles Times",
+"url": "https://www.latimes.com/california/story/2026-12-15/players-win-lose-money-how-are-prediction-markets-not-gambling"
+},
+{
+"name": "Sports Business Journal",
+"url": "https://www.sportsbusinessjournal.com/Articles/2026/12/15/coalition-of-24-states-sues-cftc-over-prediction-markets/"
+},
+{
+"name": "Jezebel",
+"url": "https://www.jezebel.com/kalshi-gambling-or-swaps-prediction-market-pennsylvania-supreme-court-cases-bans-lawsuits-criminal-charges-trump"
 }
 ],
 "original": "https://www.cnn.com/2026/12/14/politics/trump-prediction-markets-republicans",
 "outlet": "CNN",
-"updated": "2026-12-15T11:27:32.143566+00:00"
+"updated": "2026-12-15T14:26:52.415260+00:00"
 },
 "261214p56": {
 "first_seen": "2026-12-15T05:27:43.805845+00:00",
@@ -4673,11 +4845,23 @@
 {
 "name": "SOCRadar",
 "url": "https://socradar.io/blog/global-nemesiis-campaign-cve-2026-142748/"
+},
+{
+"name": "The Rage",
+"url": "https://www.therage.co/french-treasury-80-us-government-systems-hacked/"
+},
+{
+"name": "Digit",
+"url": "https://www.digit.in/features/general/microsoft-iis-flaw-explained-how-hackers-breached-us-govt-agencies.html"
+},
+{
+"name": "KDFX-TV",
+"url": "https://kesq.com/news/national-politics/cnn-us-politics/2026/12/14/chinese-speaking-hackers-used-ai-to-breach-80-different-us-government-websites-in-hours-researchers-say/"
 }
 ],
 "original": "https://www.politico.com/news/2026/12/14/hackers-microsoft-nemesiis-vulnerability-01210254",
 "outlet": "Politico",
-"updated": "2026-12-15T11:27:32.143566+00:00"
+"updated": "2026-12-15T14:26:52.415260+00:00"
 },
 "261214p6": {
 "first_seen": "2026-12-14T08:28:04.233133+00:00",
@@ -4785,11 +4969,19 @@
 {
 "name": "NextDraft",
 "url": "https://managingeditor.substack.com/p/now-youre-cooking"
+},
+{
+"name": "Media Nation",
+"url": "https://dankennedy.net/2026/12/15/a-few-thoughts-about-that-times-tech-bro-piece-and-the-fraught-ethics-of-undercover-reporting/"
+},
+{
+"name": "The Decoder",
+"url": "https://the-decoder.com/this-developer-got-a-real-college-diploma-while-an-ai-agent-handled-his-coursework-and-exams/"
 }
 ],
 "original": "https://www.nytimes.com/interactive/2026/12/14/opinion/ai-college-education.html?unlocked_article_code=1.X1E.kFaJ.fjq4FQa3ZPuX",
 "outlet": "New York Times",
-"updated": "2026-12-15T11:27:32.143566+00:00"
+"updated": "2026-12-15T14:26:52.415260+00:00"
 },
 "261215p10": {
 "first_seen": "2026-12-15T11:27:32.143566+00:00",
@@ -4805,11 +4997,31 @@
 {
 "name": "Global Competition Review",
 "url": "https://globalcompetitionreview.com/article/meta-ordered-pay-eur275m-fine-opaque-ad-partnership-conditions"
+},
+{
+"name": "Engadget",
+"url": "https://www.engadget.com/2346308/meta-fined-295-million-for-boxing-out-french-ad-company/"
+},
+{
+"name": "Reuters",
+"url": "https://www.koreatimes.co.kr/business/tech-science/20261215/french-competition-watchdog-fines-meta-29535-mil-for-abusing-position-in-online-ad-market"
+},
+{
+"name": "Ukrainian National News",
+"url": "https://unn.ua/en/news/france-fined-the-owner-of-facebook-and-instagram-euro275-million-over-its-advertising-practices"
+},
+{
+"name": "France 24",
+"url": "https://www.france24.com/en/business/20261215-meta-fined-275-million-euros-french-watchdog-social-media-advertising-practices"
+},
+{
+"name": "Implicator.ai",
+"url": "https://www.implicator.ai/french-regulators-fine-meta-275m-abusing-dominant-position/"
 }
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-15/meta-fined-275-million-by-french-watchdog-over-ad-verification",
 "outlet": "Bloomberg",
-"updated": "2026-12-15T11:27:32.143566+00:00"
+"updated": "2026-12-15T14:26:52.415260+00:00"
 },
 "261215p11": {
 "first_seen": "2026-12-15T11:27:32.143566+00:00",
@@ -4821,11 +5033,23 @@
 {
 "name": "Austin American-Statesman",
 "url": "https://www.statesman.com/business/technology/article/oracle-data-center-abilene-revenue-surge-22579925.php"
+},
+{
+"name": "DatacenterDynamics",
+"url": "https://www.datacenterdynamics.com/en/news/oracle-completes-openais-abilene-stargate-campus-in-texas-ahead-of-schedule/"
+},
+{
+"name": "TheEnergyMag",
+"url": "https://www.theenergymag.com/news/market-news/oracle-completes-open-ai-s-flagship-stargate-data-center-ahead-of-schedule"
+},
+{
+"name": "Wall Street Journal",
+"url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-15-2026/card/oracle-s-fate-is-an-open-question-UH3TEHhrONBdBxOaKvFs"
 }
 ],
 "original": "https://www.ft.com/content/238c82c1-9208-474f-af95-f498b064698d",
 "outlet": "Financial Times",
-"updated": "2026-12-15T11:27:32.143566+00:00"
+"updated": "2026-12-15T14:26:52.415260+00:00"
 },
 "261215p12": {
 "first_seen": "2026-12-15T11:27:32.143566+00:00",
@@ -4841,11 +5065,15 @@
 {
 "name": "ZeroHedge News",
 "url": "https://www.zerohedge.com/energy/european-natgas-plunges-american-energy-lifeline-keeps-brussels-warm"
+},
+{
+"name": "Tech.eu",
+"url": "https://tech.eu/2026/12/15/atomico-and-eqt-back-new-brussels-lobbying-group-for-european-startups/"
 }
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-15/tech-vcs-create-lobby-firm-to-bolster-startups-influence-in-eu",
 "outlet": "Bloomberg",
-"updated": "2026-12-15T11:27:32.143566+00:00"
+"updated": "2026-12-15T14:26:52.415260+00:00"
 },
 "261215p13": {
 "first_seen": "2026-12-15T11:27:32.143566+00:00",
@@ -4857,7 +5085,7 @@
 ],
 "original": "https://cepa.org/article/lighting-the-match-us-export-controls-squeeze-allies/",
 "outlet": "CEPA",
-"updated": "2026-12-15T11:27:32.143566+00:00"
+"updated": "2026-12-15T14:26:52.415260+00:00"
 },
 "261215p14": {
 "first_seen": "2026-12-15T11:27:32.143566+00:00",
@@ -4873,11 +5101,147 @@
 {
 "name": "Reuters",
 "url": "https://www.reuters.com/world/china/chinese-executive-shao-resigns-lettall-days-after-us-nvidia-chip-indictment-2026-12-15/"
+},
+{
+"name": "Unite.AI",
+"url": "https://www.unite.ai/shuwei-shao-resigns-as-lettall-chairman-after-nvidia-chip-indictment/"
 }
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-15/chinese-executive-resigns-after-us-accusations-of-chip-smuggling",
 "outlet": "Bloomberg",
-"updated": "2026-12-15T11:27:32.143566+00:00"
+"updated": "2026-12-15T14:26:52.415260+00:00"
+},
+"261215p15": {
+"first_seen": "2026-12-15T14:26:52.415260+00:00",
+"more": [
+{
+"name": "Harvard Business Review",
+"url": "https://hbr.org/2027/01/redesign-how-your-organization-thinks"
+},
+{
+"name": "The Neuron",
+"url": "https://www.theneuron.ai/newsletter/openai-s-new-skydive-runs-your-mac/"
+}
+],
+"original": "https://openai.com/index/preserving-human-understanding",
+"outlet": "OpenAI",
+"updated": "2026-12-15T14:26:52.415260+00:00"
+},
+"261215p16": {
+"first_seen": "2026-12-15T14:26:52.415260+00:00",
+"more": [
+{
+"name": "The Information",
+"url": "https://www.theinformation.com/briefings/sequoia-talks-shift-stripe-stakes-new-continuation-vehicle"
+}
+],
+"original": "https://www.axios.com/2026/12/14/stripe-sequoia",
+"outlet": "Axios",
+"updated": "2026-12-15T14:26:52.415260+00:00"
+},
+"261215p17": {
+"first_seen": "2026-12-15T14:26:52.415260+00:00",
+"more": [
+{
+"name": "Bloomberg",
+"url": "https://www.bloomberg.com/news/articles/2026-12-15/nvidia-s-stock-swings-wildly-as-huang-scrutiny-lingers-over-firm"
+},
+{
+"name": "Fortune",
+"url": "https://fortune.com/2026/12/15/companies-targeted-in-ai-cyber-attacks/"
+},
+{
+"name": "Barron's Online",
+"url": "https://www.barrons.com/articles/nvidia-stock-price-deals-huang-fe0ecbf2"
+}
+],
+"original": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
+"outlet": "CNBC",
+"updated": "2026-12-15T14:26:52.415260+00:00"
+},
+"261215p18": {
+"first_seen": "2026-12-15T14:26:52.415260+00:00",
+"more": [
+{
+"name": "Electrek",
+"url": "https://electrek.co/2026/12/15/tesla-assisted-driving-fsd-eu-approval-vote/"
+},
+{
+"name": "BBC",
+"url": "https://www.bbc.com/news/articles/cmd61d5d6dvxo"
+},
+{
+"name": "Barron's Online",
+"url": "https://www.barrons.com/articles/tesla-stock-self-driving-europe-approval-5c87b4e1"
+},
+{
+"name": "CNBC",
+"url": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html"
+},
+{
+"name": "Reuters",
+"url": "https://www.reuters.com/markets/europe/eu-countries-approve-tesla-assisted-driving-across-europe-2026-12-15/"
+},
+{
+"name": "Euronews",
+"url": "https://finance.yahoo.com/technology/ai/articles/tesla-gets-green-light-assisted-132752655.html"
+},
+{
+"name": "Dow Jones Newswires",
+"url": "https://www.morningstar.com/news/dow-jones/202612152573/tesla-wins-eu-approval-for-assisted-driving-rollout-update"
+},
+{
+"name": "Automotive World",
+"url": "https://www.automotiveworld.com/news/eu-member-states-approve-teslas-fsd-in-europe/"
+},
+{
+"name": "Financial Times",
+"url": "https://www.ft.com/content/d260038e-c603-47e5-bbc9-25c2d569dbb2"
+},
+{
+"name": "RTÉ",
+"url": "https://www.rte.ie/news/business/2026/1215/1602984-teslas-assisted-driving-system-wins-eu-wide-approval/"
+},
+{
+"name": "Euro Weekly News",
+"url": "https://euroweeklynews.com/2026/12/15/no-hands-teslas-assisted-driving-gets-eu-backing-across-europe/"
+},
+{
+"name": "Wall Street Journal",
+"url": "https://www.wsj.com/business/autos/european-union-votes-to-approve-teslas-assisted-driving-software-17c47da0?st=rvaDpF&reflink=desktopwebshare_permalink"
+},
+{
+"name": "Yahoo Finance",
+"url": "https://finance.yahoo.com/technology/article/tesla-stock-jumps-after-eu-votes-to-approve-assisted-driving-125902501.html"
+},
+{
+"name": "Seoul Economic Daily",
+"url": "https://en.sedaily.com/world/2026/12/15/tesla-clears-eu-hurdle-for-bloc-wide-driver-assistance"
+},
+{
+"name": "Daily Sabah",
+"url": "https://www.dailysabah.com/business/economy/tesla-gets-eu-green-light-for-assisted-driving"
+}
+],
+"original": "https://www.bloomberg.com/news/articles/2026-12-15/tesla-secures-approval-to-launch-assisted-driving-across-the-eu",
+"outlet": "Bloomberg",
+"updated": "2026-12-15T14:26:52.415260+00:00"
+},
+"261215p19": {
+"first_seen": "2026-12-15T14:26:52.415260+00:00",
+"more": [
+{
+"name": "NewsMax.com",
+"url": "https://www.newsmax.com/politics/openai-altman-pitch/2026/12/15/id/1279574/"
+},
+{
+"name": "Unite.AI",
+"url": "https://www.unite.ai/openai-pitches-us-ai-agency-and-companion-international-body/"
+}
+],
+"original": "https://www.axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies",
+"outlet": "Axios",
+"updated": "2026-12-15T14:26:52.415260+00:00"
 },
 "261215p2": {
 "first_seen": "2026-12-15T08:28:06.570735+00:00",
@@ -4905,11 +5269,139 @@
 {
 "name": "Livemint",
 "url": "https://www.livemint.com/companies/news/nvidia-offers-amazon-extended-payment-window-of-up-to-a-year-for-ai-chips-meta-gets-90-days-heres-why-11797326320892.html"
+},
+{
+"name": "CoinDesk",
+"url": "https://www.coindesk.com/daybook-us/2026/12/15/australia-sold-half-its-gold-and-that-makes-bitcoin-s-future-at-central-banks-look-shakier"
+},
+{
+"name": "Bloomberg",
+"url": "https://www.bloomberg.com/news/newsletters/2026-12-15/wall-street-s-new-problem-is-too-much-stock"
+},
+{
+"name": "Semafor",
+"url": "https://www.semafor.com/article/12/15/2026/chipmaking-giant-nvidia-turns-away-from-chinese-customers"
 }
 ],
 "original": "https://www.ft.com/content/a825f06a-ebb9-42d8-9cae-433dc71b181d",
 "outlet": "Financial Times",
-"updated": "2026-12-15T11:27:32.143566+00:00"
+"updated": "2026-12-15T14:26:52.415260+00:00"
+},
+"261215p20": {
+"first_seen": "2026-12-15T14:26:52.415260+00:00",
+"more": [],
+"original": "https://www.anthropic.com/institute/scaling-agents",
+"outlet": "Anthropic",
+"updated": "2026-12-15T14:26:52.415260+00:00"
+},
+"261215p21": {
+"first_seen": "2026-12-15T14:26:52.415260+00:00",
+"more": [
+{
+"name": "Apple",
+"url": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/"
+},
+{
+"name": "9to5Mac",
+"url": "https://9to5mac.com/2026/12/15/mac-mini-made-in-the-us-shipping-customers/"
+},
+{
+"name": "Houston Business Journal",
+"url": "https://www.bizjournals.com/houston/news/2026/12/15/apple-starts-mac-mini-shipments-from-houston.html?page=all"
+},
+{
+"name": "AppleInsider",
+"url": "https://appleinsider.com/articles/26/12/15/mac-mini-production-has-started-in-houston"
+},
+{
+"name": "MacRumors",
+"url": "https://www.macrumors.com/2026/12/15/apple-begins-shipping-mac-minis-assembled-in-texas/"
+},
+{
+"name": "Dow Jones Newswires",
+"url": "https://www.morningstar.com/news/dow-jones/202612152768/apple-begins-shipping-mac-mini-computers-from-houston-factory"
+},
+{
+"name": "The Apple Post",
+"url": "https://www.theapplepost.com/2026/12/15/74910/apple-begins-shipping-mac-mini-assembled-in-the-united-states/"
+},
+{
+"name": "MacDailyNews",
+"url": "https://macdailynews.com/2026/12/15/apple-begins-final-assembly-of-the-mac-mini-in-houston-texas/"
+}
+],
+"original": "https://www.cnbc.com/2026/12/15/apple-starts-shipping-first-us-made-mac-minis-from-houston.html",
+"outlet": "CNBC",
+"updated": "2026-12-15T14:26:52.415260+00:00"
+},
+"261215p22": {
+"first_seen": "2026-12-15T14:26:52.415260+00:00",
+"more": [],
+"original": "https://www.theguardian.com/politics/2026/dec/15/google-deepmind-chief-no-10-expand-use-ai-uk-defence",
+"outlet": "The Guardian",
+"updated": "2026-12-15T14:26:52.415260+00:00"
+},
+"261215p23": {
+"first_seen": "2026-12-15T14:26:52.415260+00:00",
+"more": [
+{
+"name": "PhoneArena",
+"url": "https://www.phonearena.com/news/recycled-ram-chips-to-be-found-on-more-than-50-million-phones_id185585"
+},
+{
+"name": "SammyGuru",
+"url": "https://sammyguru.com/more-than-50-million-phones-could-rely-on-recycled-memory-2027/"
+}
+],
+"original": "http://www.counterpointresearch.com/en/insights/refurbished-memory-to-power-over-50-million-smartphones-in-2027",
+"outlet": "Counterpoint Research",
+"updated": "2026-12-15T14:26:52.415260+00:00"
+},
+"261215p24": {
+"first_seen": "2026-12-15T14:26:52.415260+00:00",
+"more": [
+{
+"name": "Wall Street Journal",
+"url": "https://www.wsj.com/pro/venture-capital/how-an-investment-idea-put-this-vc-back-in-founder-mode-4cf49f80"
+},
+{
+"name": "All Purpose",
+"url": "https://www.globenewswire.com/news-release/2026/12/15/3421527/0/en/all-purpose-debuts-with-180-million-to-build-safe-capable-and-efficient-collective-intelligence.html"
+}
+],
+"original": "https://www.wsj.com/pro/venture-capital/all-purpose-a-startup-seeking-to-corral-ai-swarms-is-valued-at-1-billion-5d4c5834?st=1PNr7t&reflink=article_copyURL_share",
+"outlet": "Wall Street Journal",
+"updated": "2026-12-15T14:26:52.415260+00:00"
+},
+"261215p25": {
+"first_seen": "2026-12-15T14:26:52.415260+00:00",
+"more": [],
+"original": "https://www.bloomberg.com/news/features/2026-12-15/us-cargo-theft-surges-as-crime-rings-target-ai-chips-and-crypto-gear",
+"outlet": "Bloomberg",
+"updated": "2026-12-15T14:26:52.415260+00:00"
+},
+"261215p26": {
+"first_seen": "2026-12-15T14:26:52.415260+00:00",
+"more": [],
+"original": "https://www.bloomberg.com/news/articles/2026-12-15/halter-hits-5-3-billion-valuation-with-new-deal-bringing-ai-to-cows",
+"outlet": "Bloomberg",
+"updated": "2026-12-15T14:26:52.415260+00:00"
+},
+"261215p27": {
+"first_seen": "2026-12-15T14:26:52.415260+00:00",
+"more": [
+{
+"name": "CTech",
+"url": "https://www.calcalistech.com/ctechnews/article/peki3qp7w"
+},
+{
+"name": "Globes",
+"url": "https://en.globes.co.il/en/article-security-lab-irregular-linked-to-rogue-agent-breaches-raises-200m-1001567541"
+}
+],
+"original": "https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html",
+"outlet": "CNBC",
+"updated": "2026-12-15T14:26:52.415260+00:00"
 },
 "261215p3": {
 "first_seen": "2026-12-15T08:28:06.570735+00:00",
@@ -4937,7 +5429,7 @@
 ],
 "original": "https://siliconangle.com/2026/12/14/network-visibility-startup-netbox-labs-nabs-85m-investment-backed-by-tech-giants/",
 "outlet": "SiliconANGLE",
-"updated": "2026-12-15T11:27:32.143566+00:00"
+"updated": "2026-12-15T14:26:52.415260+00:00"
 },
 "261215p4": {
 "first_seen": "2026-12-15T08:28:06.570735+00:00",
@@ -4949,11 +5441,19 @@
 {
 "name": "Unite.AI",
 "url": "https://www.unite.ai/oracle-relets-microsofts-former-gpu-cluster-at-a-12-higher-rate/"
+},
+{
+"name": "24/7 Wall St.",
+"url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-walked-away-oracle-gpu-123250618.html"
+},
+{
+"name": "Motley Fool",
+"url": "https://www.fool.com/investing/2026/12/15/5-things-oracle-revealed-on-its-q2-earnings-call/"
 }
 ],
 "original": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/",
 "outlet": "TechCrunch",
-"updated": "2026-12-15T11:27:32.143566+00:00"
+"updated": "2026-12-15T14:26:52.415260+00:00"
 },
 "261215p5": {
 "first_seen": "2026-12-15T08:28:06.570735+00:00",
@@ -4977,18 +5477,34 @@
 {
 "name": "The Independent",
 "url": "https://www.the-independent.com/tech/nvidia-suspends-china-ai-chips-b3102859.html"
+},
+{
+"name": "Tom's Hardware",
+"url": "https://www.tomshardware.com/tech-industry/policy/nvidia-suspends-china-shipments-of-ai-chips-permitted-under-us-export-rules-cancels-planned-rtx-pro-5500-servers-move-comes-amid-heightened-scrutiny-on-firms-china-business"
+},
+{
+"name": "The Decoder",
+"url": "https://the-decoder.com/nvidia-halts-shipments-of-four-us-compliant-ai-chips-to-china/"
+},
+{
+"name": "WinBuzzer",
+"url": "https://winbuzzer.com/2026/12/15/nvidia-reportedly-pauses-china-shipments-of-ai-chips-that-meet-us-rules-xcxwbn/"
+},
+{
+"name": "Daily Sabah",
+"url": "https://www.dailysabah.com/business/economy/nvidia-reportedly-halts-shipments-of-several-us-approved-ai-chips-to-china"
 }
 ],
 "original": "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/",
 "outlet": "Reuters",
-"updated": "2026-12-15T11:27:32.143566+00:00"
+"updated": "2026-12-15T14:26:52.415260+00:00"
 },
 "261215p6": {
 "first_seen": "2026-12-15T08:28:06.570735+00:00",
 "more": [],
 "original": "https://www.bloomberg.com/news/articles/2026-12-15/openai-vows-to-help-australia-s-defenses-as-cyberattacks-drag-on",
 "outlet": "Bloomberg",
-"updated": "2026-12-15T11:27:32.143566+00:00"
+"updated": "2026-12-15T14:26:52.415260+00:00"
 },
 "261215p7": {
 "first_seen": "2026-12-15T08:28:06.570735+00:00",
@@ -5000,11 +5516,19 @@
 {
 "name": "Proactive",
 "url": "https://www.proactiveinvestors.com/companies/news/1103562/openai-enlists-chinese-ad-agencies-to-attract-overseas-advertisers-before-2027-ipo-1103562.html"
+},
+{
+"name": "Seeking Alpha",
+"url": "https://seekingalpha.com/news/4682543-openais-consumer-device-looks-to-separate-it-from-anthropics-ipo-analyst"
+},
+{
+"name": "24/7 Wall St.",
+"url": "https://finance.yahoo.com/media-advertising/articles/openai-sells-chatgpt-ads-chinese-115029062.html"
 }
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-15/openai-taps-chinese-ad-firms-to-boost-revenue-ahead-of-ipo",
 "outlet": "Bloomberg",
-"updated": "2026-12-15T11:27:32.143566+00:00"
+"updated": "2026-12-15T14:26:52.415260+00:00"
 },
 "261215p8": {
 "first_seen": "2026-12-15T11:27:32.143566+00:00",
@@ -5020,11 +5544,19 @@
 {
 "name": "Developer Forum",
 "url": "https://devforum.roblox.com/t/pre-roll-ads-a-new-way-to-earn-on-roblox/5032249"
+},
+{
+"name": "PocketGamer.biz",
+"url": "https://www.pocketgamer.biz/roblox-begins-rolling-out-pre-roll-video-ads-on-mobile/"
+},
+{
+"name": "Windows Report",
+"url": "https://windowsreport.com/roblox-starts-rolling-out-5-second-skippable-pre-roll-ads-to-free-to-play-mobile-games/"
 }
 ],
 "original": "https://gamesbeat.com/roblox-to-begin-serving-pre-roll-ads-to-players-on-december-15/",
 "outlet": "GamesBeat",
-"updated": "2026-12-15T11:27:32.143566+00:00"
+"updated": "2026-12-15T14:26:52.415260+00:00"
 },
 "261215p9": {
 "first_seen": "2026-12-15T11:27:32.143566+00:00",
@@ -5036,6 +5568,6 @@
 ],
 "original": "https://thenewstack.io/muse-ember-claude-haiku/",
 "outlet": "The New Stack",
-"updated": "2026-12-15T11:27:32.143566+00:00"
+"updated": "2026-12-15T14:26:52.415260+00:00"
 }
 }
