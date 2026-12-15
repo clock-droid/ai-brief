@@ -1,13 +1,13 @@
 ---
-title: "미국 주정부 'AI 해킹' 일주일 정리: 실업급여에서 비상사태까지 (12월 12일 15시 기준)"
+title: "미국 정부 'AI 해킹' 정리: 실업급여에서 연방기관 80곳까지 (12월 15일 15시 기준)"
 date: 2026-12-12T09:00:00+09:00
-updated: 2026-12-12T15:00:00+09:00
+updated: 2026-12-15T15:00:00+09:00
 category: society
 format: 정리
 summary:
-  - "12월 4일 시작된 공격이 9일까지 최소 17개 주 실업급여 시스템에 닿았고, 사망자 이름으로 된 신청과 수급자 계좌 정보 변경 시도가 쏟아졌어요. 정부 관계자는 AI가 쓰인 공격이라고 설명했어요."
-  - "장애는 공무원 급여를 처리하는 업체 CGI와 건강보험 거래소 운영 업체로 번졌고, 11일 메릴랜드가 이번 사태로는 처음 비상사태를 선포했어요. 같은 날 트럼프 대통령은 각서 NSPM-19로 연방기관에 30일·90일·180일·12개월 마감의 점검·보수를 지시했어요."
-  - "공격 배후, 주별 공격 사이의 연결, AI의 실제 역할, 부정 지급 여부는 아직 확인되지 않았어요."
+  - "12월 4일 시작된 공격이 9일까지 최소 17개 주 실업급여 시스템에 닿았고, 11일 메릴랜드가 처음 비상사태를 선포했어요. 같은 날 트럼프 대통령은 각서 NSPM-19로 연방기관에 30일·90일·180일·12개월 마감의 점검·보수를 지시했어요."
+  - "14일에는 8일 패치된 IIS 결함 '네메시스'를 악용한 공격이 NASA·에너지부·특허상표청 등 연방·주·지방 정부기관 80곳 넘게 겨냥했다는 로이터 보도가 나왔어요. 공격자들은 AI 해킹 도구 '아텍스'로 공격을 자동화했다고 해요."
+  - "실업급여 공격과 네메시스 공격이 같은 세력인지, 배후가 누구인지, 피해 규모는 아직 확인되지 않았어요."
 sources:
   - name: AP — AI attacks hit at least 17 states' unemployment systems, source says
     url: https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e
@@ -27,6 +27,21 @@ sources:
   - name: The White House — National Security Presidential Memorandum/NSPM-19
     url: https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/
     published: 2026-12-11T21:36:10+00:00
+  - name: AI타임스 — NASA·에너지부 등 미 정부기관 80여곳, 대규모 AI 해킹 공격에 노출 (로이터 인용)
+    url: https://www.aitimes.com/news/articleView.html?idxno=218449
+    published: 2026-12-15T03:00:48+00:00
+  - name: "Techmeme — Researchers: hackers used a Microsoft .NET flaw to target 80+ government agencies (Politico)"
+    url: https://www.techmeme.com/261214/p56#a261214p56
+    published: 2026-12-15T02:45:01+00:00
+  - name: Cybersecurity Dive — Attackers exploit critical Microsoft vulnerability hours after disclosure
+    url: https://www.cybersecuritydive.com/news/attackers-critical-microsoft-vulnerability-hours-disclosure/876837/
+    published: 2026-12-09
+  - name: OpenAI — Scaling a coordinated response to critical vulnerabilities
+    url: https://openai.com/index/vulnerability-response-with-ai
+    published: 2026-12-08T18:00:00+00:00
+  - name: Nextgov/FCW — Artex and other AI hacking tools are giving government defenders less time to react
+    url: https://www.nextgov.com/cybersecurity/2026/12/artex-and-other-ai-hacking-tools-are-giving-government-defenders-less-time-react/417500/
+    published: 2026-12-02
 ---
 
 12월 첫 주부터 미국 여러 주의 행정 시스템이 잇달아 공격받고 멈췄어요. 처음엔 실업급여 사이트 몇 곳의 장애로 보였지만, 일주일 만에 주정부 비상사태와 대통령 지시로 커졌는데요. 지금까지 나온 보도를 날짜순으로 묶었어요. 여기서 'AI 해킹'은 정부 관계자와 주지사의 설명이고, AI가 공격에서 정확히 무슨 일을 했는지는 아직 공개되지 않았어요.
@@ -64,3 +79,17 @@ sources:
 트럼프 대통령의 지시 원문이 백악관에 올라왔어요(카드: 2026-12-12-1500-nspm-19-si-cyber-deadlines). 이름은 국가안보 대통령 각서 19호(NSPM-19), 제목은 '초지능 시대의 미국 사이버보안 강화'예요. 행정명령이 아닌 각서지만 연방기관에 날짜가 박힌 숙제를 줬어요. 비군사 연방기관은 30일 안에 인터넷에 노출된 IT·운영기술(OT) 시스템 목록을 만들고, 90일 안에 위험 평가와 보수를 하고, 180일 안에 모든 시스템의 취약점 분석을 끝내고, 낡은 시스템은 예산이 허락하는 한 12개월 안에 걷어 내는 계획을 세워야 해요.
 
 09시 기준에 적은 세 갈래 지시도 원문으로 확인됐어요. 주정부 쪽은 60일 안에 연방 대비·기반시설 보조금에 최소 사이버보안 수칙 조건을 붙이는 검토로, 기업 쪽은 자발적 신고에 규제 불이익을 줄이고 빨리 고친 곳엔 민사 벌금을 조건부 면제하는 정책으로 구체화됐어요. 대응 체계도 30일 안에 손보는데, 연방 사고 대응 지침을 'AI가 쓰인 위협'과 '여러 기관 동시 사고'에 맞게 고치라는 대목이 이번 주 상황과 겹쳐요. 다만 각서는 실업급여 공격을 직접 언급하지 않아요. 배후·AI의 실제 역할·부정 지급 여부는 15시 현재도 확인되지 않았어요.
+
+## 12월 15일 15시
+
+공격 무대가 주정부에서 연방기관으로 넓어졌어요. 로이터는 14일(현지시간) 마이크로소프트 IIS 웹서버 결함 '네메시스(NemesIIS)'를 악용한 공격이 최근 며칠 새 연방·주·지방 정부기관 80곳 넘게 겨냥했다고 보도했어요(카드: 2026-12-15-1500-nemesiis-80-gov-agencies). 이름이 나온 곳은 미 항공우주국(NASA), 에너지부, 특허상표청, 국립공원관리청, 오크리지 국립연구소, 연방법원이에요.
+
+이 결함은 보안업체 서치라이트 사이버가 OpenAI 코덱스와 보안 모델로 찾아내 12월 8일 패치된 것이에요(카드: 2026-12-09-0900-searchlight-codex-dotnet-rce). 로그인 없이 웹 요청 한 번으로 서버에서 코드를 실행할 수 있는 결함이라, 패치 공개 하루도 안 돼 공격이 시작됐고 36시간 만에 전 세계 서버 약 1,579대가 뚫렸다는 집계가 나왔어요(카드: 2026-12-10-1500-nemesiis-exploited-36h). AI가 결함을 찾아 고치는 속도가 빨라진 만큼, 공개된 결함을 공격자가 악용하는 속도도 빨라졌다는 게 OpenAI가 패치 때 내놓은 설명이었는데요. 이번 보도는 그 우려가 정부기관에서 현실이 된 사례예요.
+
+AI타임스가 전한 로이터 보도로는 공격자들이 AI 해킹 도구 '아텍스(Artex)'로 공격 과정을 자동화해 규모를 키웠어요. 아텍스는 7월 깃허브에 보안 점검용으로 공개됐다가 악용 보고가 이어지자 10월 개발자가 내렸지만, 사본이 계속 돌고 있는 도구예요(넥스트거브, 12월 2일). 공격자들이 자기 AI 해킹 시스템을 인터넷에 열어 둔 게 발견돼, 허드슨 록과 인프라워치가 표적과 침입 기록을 분석했다고. 보안 연구자 아누라그 센은 이 결함에 노출된 미국 정부 웹서버가 최소 1,800대라고 봤어요.
+
+피해는 아직 일부만 확인됐어요. 특허상표청은 침입을 확인했지만 영향이 매우 제한적이라고 했고, 에너지부는 조사 중이에요. 로이터가 검토한 자료에는 NASA 계정 정보와 이메일 파일이 탈취된 정황이 있었어요.
+
+**12월 15일 15시 기준 현황**
+
+정부를 겨냥한 공격은 이제 두 갈래로 확인돼요. 하나는 4일 시작된 주정부 실업급여·행정 시스템 공격, 다른 하나는 8일 패치된 IIS 결함을 악용한 연방·주·지방 기관 공격이에요. 두 공격이 같은 세력인지, 배후가 누구인지, 실업급여 쪽에서 AI가 실제로 어떤 역할을 했는지는 여전히 확인되지 않았어요. 네메시스 공격 원문(폴리티코)은 이 환경에서 열리지 않아, 로이터를 인용한 AI타임스 보도와 Techmeme 헤드라인으로 확인했어요.
