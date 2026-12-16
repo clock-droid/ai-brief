@@ -1,99 +1,4 @@
 {
-"261213p1": {
-"first_seen": "2026-12-13T08:27:55.466164+00:00",
-"more": [
-{
-"name": "Business Today",
-"url": "https://www.businesstoday.in/technology/story/2027-sim-binding-transition-web-chats-spared-as-govt-details-phased-rollout-from-january-1-572948-2026-12-13"
-},
-{
-"name": "Digit",
-"url": "https://www.digit.in/news/general/whatsapp-telegram-and-signal-to-mandate-sim-binding-for-new-accounts-from-jan-1-here-is-what-users-should-know.html"
-},
-{
-"name": "Storyboard18",
-"url": "https://www.storyboard18.com/digital/whatsapp-telegram-must-enforce-sim-binding-for-new-accounts-from-january-1-2027-dot-116676.htm"
-},
-{
-"name": "Trak.in",
-"url": "https://trak.in/stories/india-mandates-sim-binding-whatsapp-telegram-january-2027/"
-},
-{
-"name": "@onmanorama",
-"url": "https://www.onmanorama.com/news/india/2026/12/13/sim-binding-from-january-1-apps-will-check-your-phone-every-24-hours.html"
-},
-{
-"name": "Livemint",
-"url": "https://www.livemint.com/technology/messaging-apps-to-enforce-sim-binding-for-new-and-existing-accounts-from-january-1-11797081263156.html"
-},
-{
-"name": "Android Authority",
-"url": "https://www.androidauthority.com/whatsapp-sim-binding-3745690/"
-},
-{
-"name": "Times of India",
-"url": "https://timesofindia.indiatimes.com/india/creating-telegram-or-whatsapp-accounts-from-january-1-may-need-sim-binding/articleshow/136666830.cms"
-},
-{
-"name": "Times of India",
-"url": "https://timesofindia.indiatimes.com/business/india-business/messaging-apps-whatsapp-telegram-to-enforce-sim-binding-for-new-accounts-from-january-1-says-govt/articleshow/136684114.cms"
-},
-{
-"name": "Digit",
-"url": "https://www.digit.in/news/general/whatsapp-telegram-and-signal-get-more-time-as-govt-reportedly-revises-sim-binding-rules-check-details.html"
-},
-{
-"name": "Moneycontrol",
-"url": "https://www.moneycontrol.com/technology/government-drops-january-1-sim-binding-deadline-what-changes-and-everything-you-need-to-know-article-14101413.html"
-},
-{
-"name": "Livemint",
-"url": "https://www.livemint.com/technology/sim-binding-mandatory-for-new-whatsapp-other-messaging-app-accounts-from-jan-1-existing-users-face-phased-logout-11797089343829.html"
-},
-{
-"name": "Inc42",
-"url": "https://inc42.com/buzz/enforce-sim-binding-for-new-accounts-by-jan-1-govt-to-messaging-apps/"
-},
-{
-"name": "Financial Express",
-"url": "https://www.financialexpress.com/life/technology/sim-binding-rule-what-changes-for-dual-sim-users-whatsapp-web-and-existing-accounts/4408302/"
-},
-{
-"name": "IBTimes India",
-"url": "https://www.ibtimes.co.in/whatsapp-sim-binding-january-1-will-your-account-stop-working-909103"
-},
-{
-"name": "Gulf News",
-"url": "https://gulfnews.com/world/asia/india/whatsapp-telegram-users-in-india-to-face-sim-binding-rule-from-january-2027-1.500781459"
-},
-{
-"name": "Channel NewsAsia",
-"url": "https://www.channelnewsasia.com/business/india-tightens-sim-binding-rules-messaging-apps-whatsapp-days-after-dropping-earlier-proposal-6712096"
-},
-{
-"name": "Tech in Asia",
-"url": "https://www.techinasia.com/news/india-tightens-simlinking-rules-messaging-apps-2027"
-},
-{
-"name": "Implicator.ai",
-"url": "https://www.implicator.ai/india-says-messaging-apps-like-whatsapp-must-link-new/"
-},
-{
-"name": "Ministry of Communications",
-"url": "https://www.dot.gov.in/static/uploads/2026/12/e65fb79e433a534949325d3e903fa38a.pdf"
-}
-],
-"original": "https://www.reuters.com/business/media-telecom/india-tightens-sim-binding-rules-messaging-apps-like-whatsapp-days-after-2026-12-12/",
-"outlet": "Reuters",
-"updated": "2026-12-14T02:27:40.347165+00:00"
-},
-"261213p10": {
-"first_seen": "2026-12-13T08:27:55.466164+00:00",
-"more": [],
-"original": "https://knowablemagazine.org/content/article/technology/2026/the-rise-of-autonomous-labs-in-materials-science",
-"outlet": "Knowable Magazine",
-"updated": "2026-12-14T02:27:40.347165+00:00"
-},
 "261213p11": {
 "first_seen": "2026-12-13T11:27:48.498177+00:00",
 "more": [
@@ -464,18 +369,6 @@
 "original": "https://en.yna.co.kr/view/AEN20261213001800320",
 "outlet": "Yonhap News Agency",
 "updated": "2026-12-14T14:27:13.361970+00:00"
-},
-"261213p2": {
-"first_seen": "2026-12-13T08:27:55.466164+00:00",
-"more": [
-{
-"name": "The Block",
-"url": "https://www.theblock.co/news/regulation/2026-12-13-sanctioned-russian-firm-a7-swapped-moscow-cash-for-tethers-usdt-in-10-billion-scheme-ft-455059"
-}
-],
-"original": "https://www.ft.com/content/524aa3d7-77c6-4ad4-b5ca-db953a6f5328?accessToken=zwAAAaJxCtMTkc9SSqPXd8ZK1NO1ytuVOm9TKA.MEUCIDakvZNXAKvmjARcwuL7efuSgXudZfVOnztRwUBLR8MfAiEAh6aJbYhtz8oJUpPCBrtw0RzLfldMM1DAi65fBGKi-l0&segmentId=e95a9ae7-622c-6235-5f87-51e412b47e97&shareType=enterprise&shareId=3ef9ad0f-9a02-4e8b-ae5a-1ed0db098e75",
-"outlet": "Financial Times",
-"updated": "2026-12-14T02:27:40.347165+00:00"
 },
 "261213p20": {
 "first_seen": "2026-12-13T23:27:12.474590+00:00",
@@ -988,18 +881,6 @@
 "outlet": "CBS News",
 "updated": "2026-12-14T23:27:10.552679+00:00"
 },
-"261213p3": {
-"first_seen": "2026-12-13T08:27:55.466164+00:00",
-"more": [
-{
-"name": "New York Post",
-"url": "https://nypost.com/2026/12/13/world-news/telltale-sign-xi-jinping-is-uneasy-ai-is-growing-too-powerful-in-china-report/"
-}
-],
-"original": "https://www.wsj.com/world/china/behind-xis-purge-of-shanghai-boss-clashes-over-ai-policy-91450d8a?st=d3ck8v&reflink=desktopwebshare_permalink",
-"outlet": "Wall Street Journal",
-"updated": "2026-12-14T02:27:40.347165+00:00"
-},
 "261213p30": {
 "first_seen": "2026-12-14T05:28:04.321007+00:00",
 "more": [
@@ -1047,138 +928,6 @@
 "original": "https://ventureburn.com/perimeter-compute-raises-41m-ai-inference/",
 "outlet": "Ventureburn",
 "updated": "2026-12-14T17:27:41.155450+00:00"
-},
-"261213p4": {
-"first_seen": "2026-12-13T08:27:55.466164+00:00",
-"more": [
-{
-"name": "Dealroom.co",
-"url": "https://app.dealroom.co/news/note/nord-quantique-doubles-series-a-to-64m-at-1-4b-valuation"
-},
-{
-"name": "Nord Quantique",
-"url": "https://www.nordquantique.com/articles/nord-quantique-more-than-doubles-series-a-to-us64m-as-additional-investors-join/"
-},
-{
-"name": "Globe and Mail",
-"url": "https://www.theglobeandmail.com/business/technology/article-nord-quantique-raises-us64-million-develop-quantum-computers/"
-},
-{
-"name": "Quantum Computing Report",
-"url": "https://quantumcomputingreport.com/nord-quantique-expands-series-a-financing-to-us64-million-at-us1-4-billion-valuation/"
-},
-{
-"name": "The Quantum Insider",
-"url": "https://thequantuminsider.com/2026/12/07/nord-quantique-more-than-doubles-series-a-to-us64-million-as-additional-investors-join/"
-}
-],
-"original": "https://betakit.com/quantum-unicorn-nord-quantique-closes-series-a-round-at-64-million-usd/",
-"outlet": "BetaKit",
-"updated": "2026-12-13T23:27:12.474590+00:00"
-},
-"261213p5": {
-"first_seen": "2026-12-13T08:27:55.466164+00:00",
-"more": [
-{
-"name": "Seoul Economic Daily",
-"url": "https://en.sedaily.com/finance/2026/12/12/if-bitcoin-splits-in-two-which-one-is-the-real-bitcoin"
-}
-],
-"original": "https://www.wsj.com/finance/currencies/ai-fears-push-bitcoins-rebels-into-an-unlikely-alliance-with-wall-street-ab217947?st=JMuUvw&reflink=desktopwebshare_permalink",
-"outlet": "Wall Street Journal",
-"updated": "2026-12-14T02:27:40.347165+00:00"
-},
-"261213p6": {
-"first_seen": "2026-12-13T08:27:55.466164+00:00",
-"more": [
-{
-"name": "Silversmith Capital Partners",
-"url": "https://www.silversmith.com/news/sonera-raises-126-million-from-silversmith-and-names-chris-hecht-chief-executive-officer"
-},
-{
-"name": "VC News Daily",
-"url": "https://vcnewsdaily.com/sonera-ai/venture-capital-funding/fljvxhntjz"
-},
-{
-"name": "Sonera",
-"url": "https://sonera.co/press-release/sonera-raises-126-million-and-names-chris-hecht-ceo/"
-}
-],
-"original": "https://ventureburn.com/sonera-raises-126m-growth-investment-silversmith/",
-"outlet": "Ventureburn",
-"updated": "2026-12-14T02:27:40.347165+00:00"
-},
-"261213p7": {
-"first_seen": "2026-12-13T08:27:55.466164+00:00",
-"more": [
-{
-"name": "Pulse 2.0",
-"url": "https://pulse2.com/rematiq-raises-23-million-series-a-to-expand-ai-powered-regulatory-compliance-platform-for-life-sciences/"
-},
-{
-"name": "Dealroom.co",
-"url": "https://app.dealroom.co/news/note/rematiq-raises-23m-series-a-to-automate-life-sciences-compliance"
-},
-{
-"name": "HIT Consultant",
-"url": "https://hitconsultant.net/2026/12/10/rematiq-raises-23m-series-a-ai-product-compliance-life-sciences/"
-},
-{
-"name": "Unite.AI",
-"url": "https://www.unite.ai/rematiq-raises-23m-series-a-to-expand-ai-product-compliance-in-the-us/"
-},
-{
-"name": "FinSMEs",
-"url": "https://www.finsmes.com/2026/12/rematiq-raises-23m-in-series-a-funding.html"
-},
-{
-"name": "Wall Street Journal",
-"url": "https://www.wsj.com/pro/venture-capital/a-humbling-gaffe-birthed-rematiq-an-ai-medical-compliance-software-f1717e67"
-},
-{
-"name": "Business Wire",
-"url": "https://www.businesswire.com/news/home/20261210791424/en/REMATIQ-Raises-%2423-Million-Series-A-to-Accelerate-Medical-Innovation-with-AI-Powered-Regulatory-Automation"
-}
-],
-"original": "https://techfundingnews.com/rematiq-raises-23m-series-a-led-by-acton-and-karma-to-automate-life-sciences-compliance-with-ai/",
-"outlet": "Tech Funding News",
-"updated": "2026-12-14T02:27:40.347165+00:00"
-},
-"261213p8": {
-"first_seen": "2026-12-13T08:27:55.466164+00:00",
-"more": [
-{
-"name": "Wall Street Journal",
-"url": "https://www.wsj.com/pro/private-equity/tech-focused-firm-hg-invests-330-million-in-fintech-startup-setpoint-01d1d5e9"
-},
-{
-"name": "Setpoint",
-"url": "https://setpoint.io/company/newsroom/setpoint-secures-330m-strategic-investment-from-hg"
-},
-{
-"name": "Business Wire",
-"url": "https://www.businesswire.com/news/home/20261208629311/en/Setpoint-secures-%24330m-strategic-investment-from-Hg"
-}
-],
-"original": "https://fintech.global/2026/12/10/setpoint-lands-330m-to-take-abf-verification-to-europe/",
-"outlet": "FinTech Global",
-"updated": "2026-12-13T23:27:12.474590+00:00"
-},
-"261213p9": {
-"first_seen": "2026-12-13T08:27:55.466164+00:00",
-"more": [
-{
-"name": "Ventureburn",
-"url": "https://ventureburn.com/kairos-materials-raises-100-million-ai-materials-r-d/"
-},
-{
-"name": "Unite.AI",
-"url": "https://www.unite.ai/kairos-materials-raises-nearly-100m-pre-series-a-for-ai-materials-r-and-d/"
-}
-],
-"original": "https://technode.com/2026/12/08/ai-materials-startup-kairos-materials-raises-nearly-100-million-in-pre-a-funding/",
-"outlet": "TechNode",
-"updated": "2026-12-14T02:27:40.347165+00:00"
 },
 "261214p1": {
 "first_seen": "2026-12-14T05:28:04.321007+00:00",
@@ -5397,7 +5146,7 @@
 ],
 "original": "https://www.axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies",
 "outlet": "Axios",
-"updated": "2026-12-16T05:28:16.505694+00:00"
+"updated": "2026-12-16T08:27:58.925489+00:00"
 },
 "261215p2": {
 "first_seen": "2026-12-15T08:28:06.570735+00:00",
@@ -5497,7 +5246,7 @@
 ],
 "original": "https://www.anthropic.com/institute/scaling-agents",
 "outlet": "Anthropic",
-"updated": "2026-12-16T05:28:16.505694+00:00"
+"updated": "2026-12-16T08:27:58.925489+00:00"
 },
 "261215p21": {
 "first_seen": "2026-12-15T14:26:52.415260+00:00",
@@ -5581,11 +5330,19 @@
 {
 "name": "Inc",
 "url": "https://www.inc.com/jason-aten/apple-is-making-mac-minis-in-texas-thats-a-bigger-deal-than-it-sounds/91452256"
+},
+{
+"name": "Business Today",
+"url": "https://www.businesstoday.in/technology/news/story/apples-mac-mini-production-begins-in-houston-first-us-assembled-units-to-ship-next-week-573613-2026-12-16"
+},
+{
+"name": "The Daily Upside",
+"url": "https://www.thedailyupside.com/technology/big-tech/apples-assembled-in-america-mac-minis-are-launching-from-houston/"
 }
 ],
 "original": "https://www.cnbc.com/2026/12/15/apple-starts-shipping-first-us-made-mac-minis-from-houston.html",
 "outlet": "CNBC",
-"updated": "2026-12-16T05:28:16.505694+00:00"
+"updated": "2026-12-16T08:27:58.925489+00:00"
 },
 "261215p22": {
 "first_seen": "2026-12-15T14:26:52.415260+00:00",
@@ -5748,11 +5505,15 @@
 {
 "name": "SiliconANGLE",
 "url": "https://siliconangle.com/2026/12/15/ai-safety-specialist-irregular-closes-200m-investment/"
+},
+{
+"name": "The SaaS News",
+"url": "https://www.thesaasnews.com/news/irregular-raises-200m-series-b/"
 }
 ],
 "original": "https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html",
 "outlet": "CNBC",
-"updated": "2026-12-16T05:28:16.505694+00:00"
+"updated": "2026-12-16T08:27:58.925489+00:00"
 },
 "261215p28": {
 "first_seen": "2026-12-15T17:28:31.387252+00:00",
@@ -5772,7 +5533,7 @@
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-15/-super-intelligence-is-in-g20-statement-out-of-respect-for-us",
 "outlet": "Bloomberg",
-"updated": "2026-12-16T05:28:16.505694+00:00"
+"updated": "2026-12-16T08:27:58.925489+00:00"
 },
 "261215p29": {
 "first_seen": "2026-12-15T17:28:31.387252+00:00",
@@ -5828,11 +5589,15 @@
 {
 "name": "Storyboard18",
 "url": "https://www.storyboard18.com/digital/new-york-times-expands-ai-content-deal-with-google-amid-copyright-battles-with-ai-firms-116856.htm"
+},
+{
+"name": "MarketWatch",
+"url": "https://www.marketwatch.com/story/ny-times-strikes-ai-content-licensing-deal-with-google-ad79e755"
 }
 ],
 "original": "https://www.thewrap.com/media-platforms/journalism/new-york-times-google-ai-content-licensing-deal/",
 "outlet": "TheWrap",
-"updated": "2026-12-16T05:28:16.505694+00:00"
+"updated": "2026-12-16T08:27:58.925489+00:00"
 },
 "261215p3": {
 "first_seen": "2026-12-15T08:28:06.570735+00:00",
@@ -5872,7 +5637,7 @@
 ],
 "original": "http://www.forbes.com/sites/jeffkauflin/2026/12/15/this-fraud-fighting-fintech-just-doubled-its-valuation-to-1-billion/",
 "outlet": "Forbes",
-"updated": "2026-12-16T05:28:16.505694+00:00"
+"updated": "2026-12-16T08:27:58.925489+00:00"
 },
 "261215p31": {
 "first_seen": "2026-12-15T17:28:31.387252+00:00",
@@ -5888,7 +5653,7 @@
 ],
 "original": "https://thezvi.substack.com/p/almost-everybody-likes-astra-63",
 "outlet": "Don't Worry About the Vase",
-"updated": "2026-12-16T05:28:16.505694+00:00"
+"updated": "2026-12-16T08:27:58.925489+00:00"
 },
 "261215p32": {
 "first_seen": "2026-12-15T17:28:31.387252+00:00",
@@ -6008,11 +5773,27 @@
 {
 "name": "Associated Press",
 "url": "https://apnews.com/live/trump-g20-politics-news-updates-12-15-2026"
+},
+{
+"name": "The Guardian",
+"url": "https://www.theguardian.com/world/2026/dec/16/trump-xi-g20-miami-ai-safety-guardrails-china"
+},
+{
+"name": "Financial Times",
+"url": "https://www.ft.com/content/269c762d-e1bb-415d-a677-e065a96e9872"
+},
+{
+"name": "Financial Times",
+"url": "https://www.ft.com/content/ffb0c5e9-2dfe-4133-81ca-129d35a39e66"
+},
+{
+"name": "Capital Brief",
+"url": "https://www.capitalbrief.com/article/the-race-to-regulate-ai-is-suddenly-on-324cb5c6-7e76-4cc9-831d-3d0355a0f844/"
 }
 ],
 "original": "https://www.reuters.com/world/us/trump-tells-world-leaders-us-rejects-over-regulation-of-ai-2026-12-15/",
 "outlet": "Reuters",
-"updated": "2026-12-16T05:28:16.505694+00:00"
+"updated": "2026-12-16T08:27:58.925489+00:00"
 },
 "261215p33": {
 "first_seen": "2026-12-15T17:28:31.387252+00:00",
@@ -6036,7 +5817,7 @@
 ],
 "original": "https://www.semafor.com/article/12/15/2026/goodfire-raises-200-million-in-bid-to-finally-understand-ai",
 "outlet": "Semafor",
-"updated": "2026-12-16T05:28:16.505694+00:00"
+"updated": "2026-12-16T08:27:58.925489+00:00"
 },
 "261215p34": {
 "first_seen": "2026-12-15T17:28:31.387252+00:00",
@@ -6076,7 +5857,7 @@
 ],
 "original": "https://thenewstack.io/nvidia-nemotron-decision-model/",
 "outlet": "The New Stack",
-"updated": "2026-12-16T05:28:16.505694+00:00"
+"updated": "2026-12-16T08:27:58.925489+00:00"
 },
 "261215p35": {
 "first_seen": "2026-12-15T20:27:06.214667+00:00",
@@ -6124,11 +5905,15 @@
 {
 "name": "The Kyiv Independent",
 "url": "https://kyivindependent.com/russian-firm-used-ai-to-lure-foreign-recruits-into-war-against-ukraine-tech-companies-say/"
+},
+{
+"name": "Digit",
+"url": "https://www.digit.in/news/general/russian-firm-misuses-openai-anthropic-and-meta-ai-models-to-lure-foreign-men-to-fight-in-ukraine-here-is-what-happened.html"
 }
 ],
 "original": "https://www.nytimes.com/2026/12/15/us/politics/russia-ukraine-war-ai-recruitment-foreign-soldiers.html?unlocked_article_code=1.YFE.Edu5.T750qJRyGWly&smid=url-share",
 "outlet": "New York Times",
-"updated": "2026-12-16T05:28:16.505694+00:00"
+"updated": "2026-12-16T08:27:58.925489+00:00"
 },
 "261215p36": {
 "first_seen": "2026-12-15T20:27:06.214667+00:00",
@@ -6192,7 +5977,7 @@
 ],
 "original": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
 "outlet": "Google",
-"updated": "2026-12-16T05:28:16.505694+00:00"
+"updated": "2026-12-16T08:27:58.925489+00:00"
 },
 "261215p37": {
 "first_seen": "2026-12-15T20:27:06.214667+00:00",
@@ -6228,11 +6013,15 @@
 {
 "name": "SiliconANGLE",
 "url": "https://siliconangle.com/2026/12/15/aurascape-nabs-55m-to-secure-enterprise-ai-applications/"
+},
+{
+"name": "FinSMEs",
+"url": "https://www.finsmes.com/2026/12/netbox-labs-raises-over-84m-in-series-c-funding.html"
 }
 ],
 "original": "https://fortune.com/2026/12/15/exclusive-aurascape-raises-55-million-series-b-to-do-what-cybersecurity-giants-cant/",
 "outlet": "Fortune",
-"updated": "2026-12-16T05:28:16.505694+00:00"
+"updated": "2026-12-16T08:27:58.925489+00:00"
 },
 "261215p38": {
 "first_seen": "2026-12-15T20:27:06.214667+00:00",
@@ -6264,7 +6053,7 @@
 ],
 "original": "https://cyberinsider.com/hotd0g-ios-sandbox-escape-zero-day-exploit/",
 "outlet": "CyberInsider",
-"updated": "2026-12-16T05:28:16.505694+00:00"
+"updated": "2026-12-16T08:27:58.925489+00:00"
 },
 "261215p39": {
 "first_seen": "2026-12-15T20:27:06.214667+00:00",
@@ -6324,11 +6113,15 @@
 {
 "name": "iClarified",
 "url": "https://www.iclarified.com/104493/gemini-for-mac-adds-apple-app-integrations-and-free-computer-use"
+},
+{
+"name": "Cult of Mac",
+"url": "https://www.cultofmac.com/news/google-gemini-for-mac-app-apple-integration"
 }
 ],
 "original": "https://9to5google.com/2026/12/15/gemini-mac-messages-mail/",
 "outlet": "9to5Google",
-"updated": "2026-12-16T05:28:16.505694+00:00"
+"updated": "2026-12-16T08:27:58.925489+00:00"
 },
 "261215p4": {
 "first_seen": "2026-12-15T08:28:06.570735+00:00",
@@ -6380,11 +6173,15 @@
 {
 "name": "PYMNTS.com",
 "url": "https://www.pymnts.com/news/artificial-intelligence/2026/microsoft-doubles-commercial-copilot-users-as-enterprise-ai-battle-heats-up/"
+},
+{
+"name": "The Indian Express",
+"url": "https://indianexpress.com/article/technology/tech-news-technology/microsoft-copilot-weekly-users-double-enterprise-ai-11007971/"
 }
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-15/microsoft-s-ai-copilot-passes-80-million-active-weekly-users",
 "outlet": "Bloomberg",
-"updated": "2026-12-16T05:28:16.505694+00:00"
+"updated": "2026-12-16T08:27:58.925489+00:00"
 },
 "261215p41": {
 "first_seen": "2026-12-15T23:27:22.200353+00:00",
@@ -6408,11 +6205,15 @@
 {
 "name": "The Block",
 "url": "https://www.theblock.co/news/business/2026-12-15-coinbase-stock-perps-the-us-57-listings-jpmorgan-visa-tesla-455631"
+},
+{
+"name": "The Daily Upside",
+"url": "https://www.thedailyupside.com/etf/investing-strategies-etf/proshares-wants-to-sell-you-the-next-big-ipo/"
 }
 ],
 "original": "https://www.cnbc.com/2026/12/15/coinbase-us-stock-perpetual-futures.html",
 "outlet": "CNBC",
-"updated": "2026-12-16T05:28:16.505694+00:00"
+"updated": "2026-12-16T08:27:58.925489+00:00"
 },
 "261215p42": {
 "first_seen": "2026-12-15T23:27:22.200353+00:00",
@@ -6424,7 +6225,7 @@
 ],
 "original": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
 "outlet": "The Verge",
-"updated": "2026-12-16T05:28:16.505694+00:00"
+"updated": "2026-12-16T08:27:58.925489+00:00"
 },
 "261215p43": {
 "first_seen": "2026-12-15T23:27:22.200353+00:00",
@@ -6444,11 +6245,15 @@
 {
 "name": "NPowerUser",
 "url": "https://nokiapoweruser.com/google-gemini-decision-2-ai-model-release/"
+},
+{
+"name": "Moneycontrol",
+"url": "https://www.moneycontrol.com/technology/google-rolls-out-gemini-decision-2-model-with-faster-response-times-and-multimodal-input-support-article-14105130.html"
 }
 ],
 "original": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
 "outlet": "Google",
-"updated": "2026-12-16T05:28:16.505694+00:00"
+"updated": "2026-12-16T08:27:58.925489+00:00"
 },
 "261215p44": {
 "first_seen": "2026-12-15T23:27:22.200353+00:00",
@@ -6464,14 +6269,14 @@
 ],
 "original": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
 "outlet": "Anthropic",
-"updated": "2026-12-16T05:28:16.505694+00:00"
+"updated": "2026-12-16T08:27:58.925489+00:00"
 },
 "261215p45": {
 "first_seen": "2026-12-15T23:27:22.200353+00:00",
 "more": [],
 "original": "https://x.com/semianalysis_/status/2132922319513239687",
 "outlet": "@semianalysis_",
-"updated": "2026-12-16T05:28:16.505694+00:00"
+"updated": "2026-12-16T08:27:58.925489+00:00"
 },
 "261215p46": {
 "first_seen": "2026-12-16T02:27:31.079323+00:00",
@@ -6483,7 +6288,7 @@
 ],
 "original": "https://www.tomshardware.com/tech-industry/artificial-intelligence/bipartisan-safe-and-trace-bills-target-ai-with-strict-developer-liability-proposals-would-let-the-us-block-open-weight-downloads-and-force-bank-style-id-checks-on-huggingface",
 "outlet": "Tom's Hardware",
-"updated": "2026-12-16T05:28:16.505694+00:00"
+"updated": "2026-12-16T08:27:58.925489+00:00"
 },
 "261215p47": {
 "first_seen": "2026-12-16T02:27:31.079323+00:00",
@@ -6507,7 +6312,7 @@
 ],
 "original": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
 "outlet": "The Verge",
-"updated": "2026-12-16T05:28:16.505694+00:00"
+"updated": "2026-12-16T08:27:58.925489+00:00"
 },
 "261215p48": {
 "first_seen": "2026-12-16T02:27:31.079323+00:00",
@@ -6539,11 +6344,15 @@
 {
 "name": "VC News Daily",
 "url": "https://vcnewsdaily.com/doppel/venture-capital-funding/xwskqvmljf"
+},
+{
+"name": "WOWTALE",
+"url": "https://en.wowtale.net/2026/12/16/236493/"
 }
 ],
 "original": "https://siliconangle.com/2026/12/15/doppel-raises-150m-at-1-25b-valuation-to-protect-people-and-ai-agents-from-phishing/",
 "outlet": "SiliconANGLE",
-"updated": "2026-12-16T05:28:16.505694+00:00"
+"updated": "2026-12-16T08:27:58.925489+00:00"
 },
 "261215p49": {
 "first_seen": "2026-12-16T02:27:31.079323+00:00",
@@ -6651,11 +6460,51 @@
 {
 "name": "The Hill",
 "url": "https://thehill.com/homenews/6283730-jensen-huang-other-affairs-foreign-women/"
+},
+{
+"name": "MarketWatch",
+"url": "https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437"
+},
+{
+"name": "Forbes",
+"url": "https://www.forbes.com/sites/siladityaray/2026/12/16/jensen-huangs-sworn-testimony-under-scrutiny-after-reported-revelations-of-more-affairs/"
+},
+{
+"name": "Agence France-Presse",
+"url": "https://www.france24.com/en/live-news/20261216-nvidia-ceo-jensen-huang-acknowledges-more-affairs-nyt"
+},
+{
+"name": "AzerNews",
+"url": "https://www.azernews.az/region/269338.html"
+},
+{
+"name": "Newser",
+"url": "https://www.newser.com/story/401735/congress-probes-nvidia-ceo-over-undisclosed-affairs.html"
+},
+{
+"name": "Coinpaper",
+"url": "https://coinpaper.com/40519/jensen-huang-admits-to-more-foreign-affairs-in-classified-hearing-nvidia-stock-slides"
+},
+{
+"name": "Coinpedia Fintech News",
+"url": "https://coinpedia.org/crypto-live-news/nvidia-jensen-huang-affairs-ceo-reportedly-admits-relations-with-more-foreign-women/"
+},
+{
+"name": "The Asia Business Daily",
+"url": "https://www.asiae.co.kr/en/article/2026121613272871162"
+},
+{
+"name": "Seoul Economic Daily",
+"url": "https://en.sedaily.com/world/2026/12/16/jensen-huang-admits-other-foreign-liaisons-congress-reviews"
+},
+{
+"name": "Mediaite",
+"url": "https://www.mediaite.com/media/tv/reporter-asks-trump-if-he-regrets-getting-ousted-ceo-reinstated-do-you-feel-like-you-bet-on-the-wrong-horse/"
 }
 ],
 "original": "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html?unlocked_article_code=1.YVE.zptu.GzFT1d2WHdjK&smid=url-share",
 "outlet": "New York Times",
-"updated": "2026-12-16T05:28:16.505694+00:00"
+"updated": "2026-12-16T08:27:58.925489+00:00"
 },
 "261215p5": {
 "first_seen": "2026-12-15T08:28:06.570735+00:00",
@@ -6799,11 +6648,23 @@
 {
 "name": "The Straits Times",
 "url": "https://www.straitstimes.com/business/taiwans-tsmc-picks-site-for-us22-6-billion-chipmaking-plant-in-texas"
+},
+{
+"name": "Phoenix Business Journal",
+"url": "https://www.bizjournals.com/phoenix/news/2026/12/15/tsmc-semiconductor-factory-texas-official.html?page=all"
+},
+{
+"name": "Reuters",
+"url": "https://asia.nikkei.com/business/tech/semiconductors/tsmc-picks-texas-for-new-22.6bn-chip-campus-governor-says"
+},
+{
+"name": "Hürriyet Daily News",
+"url": "https://www.hurriyetdailynews.com/tsmc-to-build-22-billion-chip-factory-in-texas-230618"
 }
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-16/tsmc-picks-site-for-22-6-billion-chipmaking-plant-in-texas?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzM4MTY4NCwiZXhwIjoxNzk3OTg2NDg0LCJhcnRpY2xlSWQiOiJUUTQxVElUOTZPU0gwMCIsImJjb25uZWN0SWQiOiI4OUM4OTNDMDhGOTQ0NThDQkQwQTQyREY1RDFCOTY0QyJ9.m9hXcRUl3Y3xZld813OQ4nSK_tH0OvjNWxIL-D3itOI",
 "outlet": "Bloomberg",
-"updated": "2026-12-16T05:28:16.505694+00:00"
+"updated": "2026-12-16T08:27:58.925489+00:00"
 },
 "261215p51": {
 "first_seen": "2026-12-16T02:27:31.079323+00:00",
@@ -6815,7 +6676,7 @@
 ],
 "original": "https://www.forbes.com/sites/richardnieva/2026/12/15/mercor-hack-google-openai/",
 "outlet": "Forbes",
-"updated": "2026-12-16T05:28:16.505694+00:00"
+"updated": "2026-12-16T08:27:58.925489+00:00"
 },
 "261215p52": {
 "first_seen": "2026-12-16T02:27:31.079323+00:00",
@@ -6827,18 +6688,22 @@
 {
 "name": "Capital Brief",
 "url": "https://www.capitalbrief.com/briefing/us-labour-productivity-accelerates-in-ai-exposed-sectors-anthropic-81ca1949-0ee4-48f6-b428-32fc985f8185/"
+},
+{
+"name": "AIM",
+"url": "https://analyticsindiamag.com/ai-news/ai-can-handle-44-of-work-tasks-but-hasnt-cut-jobs-yet-says-anthropic"
 }
 ],
 "original": "https://www.anthropic.com/research/economic-index-december-2026-report",
 "outlet": "Anthropic",
-"updated": "2026-12-16T05:28:16.505694+00:00"
+"updated": "2026-12-16T08:27:58.925489+00:00"
 },
 "261215p53": {
 "first_seen": "2026-12-16T02:27:31.079323+00:00",
 "more": [],
 "original": "https://www.bloomberg.com/news/features/2026-12-15/inside-boston-dynamics-ceo-s-push-for-commercial-humanoids",
 "outlet": "Bloomberg",
-"updated": "2026-12-16T05:28:16.505694+00:00"
+"updated": "2026-12-16T08:27:58.925489+00:00"
 },
 "261215p54": {
 "first_seen": "2026-12-16T05:28:16.505694+00:00",
@@ -6858,11 +6723,15 @@
 {
 "name": "Unite.AI",
 "url": "https://www.unite.ai/openai-shows-gpt-6-cyber-adapting-an-nginx-exploit-at-runtime/"
+},
+{
+"name": "Cyber Security News",
+"url": "https://cybersecuritynews.com/openai-gpt-6-cyber-exploiting-nginx-http-2-flaw/"
 }
 ],
 "original": "https://openai.com/index/dynamic-weird-machine-programming",
 "outlet": "OpenAI",
-"updated": "2026-12-16T05:28:16.505694+00:00"
+"updated": "2026-12-16T08:27:58.925489+00:00"
 },
 "261215p55": {
 "first_seen": "2026-12-16T05:28:16.505694+00:00",
@@ -6878,7 +6747,7 @@
 ],
 "original": "https://www.washingtonpost.com/national-security/2026/12/15/boost-ai-capacity-pentagon-requests-50-billion-computing-power/",
 "outlet": "Washington Post",
-"updated": "2026-12-16T05:28:16.505694+00:00"
+"updated": "2026-12-16T08:27:58.925489+00:00"
 },
 "261215p56": {
 "first_seen": "2026-12-16T05:28:16.505694+00:00",
@@ -6898,18 +6767,26 @@
 {
 "name": "Joe.My.God.",
 "url": "https://www.joemygod.com/2026/12/nvidia-chips-are-powering-chinas-defense-projects/"
+},
+{
+"name": "Hindustan Times",
+"url": "https://www.hindustantimes.com/world-news/chinese-military-sought-nvidia-chips-304-times-in-past-3-years-64-for-restricted-hardware-report-101797402522160.html"
+},
+{
+"name": "Korea JoongAng Daily",
+"url": "https://www.koreajoongangdaily.com/world/chinese-military-sought-nvidia-chips-for-nuclear-and-surveillance-projects-report/13025937"
 }
 ],
 "original": "https://www.cbsnews.com/news/nvidia-ai-chips-china-military/",
 "outlet": "CBS News",
-"updated": "2026-12-16T05:28:16.505694+00:00"
+"updated": "2026-12-16T08:27:58.925489+00:00"
 },
 "261215p57": {
 "first_seen": "2026-12-16T05:28:16.505694+00:00",
 "more": [],
 "original": "https://www.reuters.com/world/china/inspur-linked-firms-shipped-4-billion-servers-bytedance-after-us-blacklist-2026-12-16/",
 "outlet": "Reuters",
-"updated": "2026-12-16T05:28:16.505694+00:00"
+"updated": "2026-12-16T08:27:58.925489+00:00"
 },
 "261215p58": {
 "first_seen": "2026-12-16T05:28:16.505694+00:00",
@@ -6921,7 +6798,7 @@
 ],
 "original": "https://www.wsj.com/tech/new-york-attorney-general-probes-nvidia-over-huangs-affairs-megaspeed-dealings-ca6b499e?st=qChqiV&reflink=desktopwebshare_permalink",
 "outlet": "Wall Street Journal",
-"updated": "2026-12-16T05:28:16.505694+00:00"
+"updated": "2026-12-16T08:27:58.925489+00:00"
 },
 "261215p6": {
 "first_seen": "2026-12-15T08:28:06.570735+00:00",
@@ -7032,7 +6909,65 @@
 "more": [],
 "original": "https://www.theinformation.com/briefings/exclusive-fireworks-nears-32-billion-valuation-round-led-atreides-valor",
 "outlet": "The Information",
-"updated": "2026-12-16T05:28:16.505694+00:00"
+"updated": "2026-12-16T08:27:58.925489+00:00"
+},
+"261216p10": {
+"first_seen": "2026-12-16T08:27:58.925489+00:00",
+"more": [
+{
+"name": "BBC",
+"url": "https://www.bbc.com/news/articles/c804w0xqr0dqo"
+},
+{
+"name": "Reuters",
+"url": "https://economictimes.indiatimes.com/tech/technology/cyberattack-hit-woolworths-wont-resume-online-shopping-until-new-year/articleshow/136781235.cms"
+},
+{
+"name": "Bloomberg",
+"url": "https://www.bloomberg.com/news/articles/2026-12-16/woolworths-says-online-shopping-won-t-be-restored-until-new-year"
+},
+{
+"name": "France 24",
+"url": "https://www.france24.com/en/asia-pacific/20261216-australian-woolworths-says-cyberattack-hit-online-shopping-won-t-be-fixed-until-2027"
+},
+{
+"name": "The Guardian",
+"url": "https://www.theguardian.com/business/2026/dec/16/woolworths-says-online-shopping-wont-return-until-2027-after-cyber-attacks"
+},
+{
+"name": "Forbes Australia",
+"url": "https://www.forbes.com.au/news/national/woolworths-online-shopping-offline-until-new-year/"
+},
+{
+"name": "The West Australian",
+"url": "https://thewest.com.au/business/retail/woolworths-boss-amanda-bardwell-says-online-shopping-wont-be-restored-until-next-year-c-23308305"
+},
+{
+"name": "Associated Press",
+"url": "https://apnews.com/article/woolworths-cyberattack-bunnings-australia-customer-data-hackers-40cfabe0729ebd9aa6aef460ac64d43b"
+},
+{
+"name": "The West Australian",
+"url": "https://thewest.com.au/business/woolworths-faces-850m-loss-as-cyber-attack-freezes-online-shopping-and-voucher-redemptions-c-23306715"
+}
+],
+"original": "https://www.reuters.com/world/asia-pacific/australias-woolworths-delays-online-shopping-restart-until-2027-after-2026-12-16/",
+"outlet": "Reuters",
+"updated": "2026-12-16T08:27:58.925489+00:00"
+},
+"261216p11": {
+"first_seen": "2026-12-16T08:27:58.925489+00:00",
+"more": [],
+"original": "https://www.ft.com/content/99631668-7f06-4f27-bd8b-0abb12a5d867",
+"outlet": "Financial Times",
+"updated": "2026-12-16T08:27:58.925489+00:00"
+},
+"261216p12": {
+"first_seen": "2026-12-16T08:27:58.925489+00:00",
+"more": [],
+"original": "https://www.bloomberg.com/news/articles/2026-12-16/trump-warns-against-pushing-jensen-huang-s-chip-genius-to-china",
+"outlet": "Bloomberg",
+"updated": "2026-12-16T08:27:58.925489+00:00"
 },
 "261216p2": {
 "first_seen": "2026-12-16T05:28:16.505694+00:00",
@@ -7076,10 +7011,201 @@
 {
 "name": "Security Boulevard",
 "url": "https://securityboulevard.com/2026/12/update-your-iphone-and-android-now-whatsapp-is-forcing-iphone-updates-as-web-attacks-spread/"
+},
+{
+"name": "Financial Express",
+"url": "https://www.financialexpress.com/life/technology-meta-muse-launches-in-india-is-it-the-ai-agent-for-you-4411576/"
+},
+{
+"name": "Business Standard",
+"url": "https://www.business-standard.com/technology/tech-news/meta-launches-muse-ai-agent-in-india-what-it-can-do-subscription-plans-126121600360_1.html"
+},
+{
+"name": "Reuters",
+"url": "https://www.reuters.com/world/india/meta-launches-muse-ai-agent-india-days-after-booting-rival-agents-off-whatsapp-2026-12-16/"
+},
+{
+"name": "The Hindu",
+"url": "https://www.thehindu.com/sci-tech/technology/metas-muse-ai-comes-to-india-via-app-and-whatsapp/article71821121.ece"
+},
+{
+"name": "MediaNama",
+"url": "https://www.medianama.com/2026/12/223-meta-muse-ai-agent-india-whatsapp-competition-concerns/"
+},
+{
+"name": "Livemint",
+"url": "https://www.livemint.com/ai/meta-launches-muse-ai-in-india-how-to-order-food-book-tickets-and-plan-holidays-on-whatsapp-11797401215278.html"
+},
+{
+"name": "Unite.AI",
+"url": "https://www.unite.ai/meta-launches-muse-ai-agent-in-india-with-whatsapp-access/"
+},
+{
+"name": "Inc42",
+"url": "https://inc42.com/buzz/meta-brings-ai-agent-muse-to-india-after-blocking-rivals-on-whatsapp/"
+},
+{
+"name": "AIM",
+"url": "https://analyticsindiamag.com/ai-news/metas-muse-arrives-in-india-after-whatsapp-restricts-rival-ai-agents"
+},
+{
+"name": "The Hindu BusinessLine",
+"url": "https://www.thehindubusinessline.com/info-tech/meta-launches-muse-in-india/article71821131.ece"
+},
+{
+"name": "Telecompaper",
+"url": "https://www.telecompaper.com/news/meta-launches-muse-personal-ai-agent-in-india--1592042"
 }
 ],
 "original": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
 "outlet": "TechCrunch",
-"updated": "2026-12-16T05:28:16.505694+00:00"
+"updated": "2026-12-16T08:27:58.925489+00:00"
+},
+"261216p3": {
+"first_seen": "2026-12-16T08:27:58.925489+00:00",
+"more": [
+{
+"name": "Korea JoongAng Daily",
+"url": "https://www.koreajoongangdaily.com/korea/korea-among-10-markets-under-us-congressional-scrutiny-over-suspected-nvidia-chip-diversion-to-china/13026029"
+},
+{
+"name": "DealStreetAsia",
+"url": "https://www.dealstreetasia.com/stories/vantage-malaysia-market-beyond-504070/"
+}
+],
+"original": "https://www.bloomberg.com/news/articles/2026-12-15/us-computer-exports-to-southeast-asia-surged-before-latest-curbs?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzM3NDA1OSwiZXhwIjoxNzk3OTc4ODU5LCJhcnRpY2xlSWQiOiJUUFVDTVlUOU5KTFUwMCIsImJjb25uZWN0SWQiOiI2ODY0RjREM0JBOUI0NzRBQjVERkJDNTUyQjA0M0YxQyJ9.fKrvnefjKFXW-3HC6p9z7dUiC-hAhpzmqLW-QLB3YXI",
+"outlet": "Bloomberg",
+"updated": "2026-12-16T08:27:58.925489+00:00"
+},
+"261216p4": {
+"first_seen": "2026-12-16T08:27:58.925489+00:00",
+"more": [
+{
+"name": "The Information",
+"url": "https://www.theinformation.com/articles/tiktoks-china-ties-back-spotlight"
+}
+],
+"original": "https://www.bloomberg.com/news/articles/2026-12-15/lawmakers-challenge-tiktok-us-on-bytedance-relationship",
+"outlet": "Bloomberg",
+"updated": "2026-12-16T08:27:58.925489+00:00"
+},
+"261216p5": {
+"first_seen": "2026-12-16T08:27:58.925489+00:00",
+"more": [
+{
+"name": "Hugging Face",
+"url": "https://huggingface.co/blog/kobe0938/introducing-manifest"
+},
+{
+"name": "a16z",
+"url": "https://www.a16z.news/p/investing-in-manifest"
+},
+{
+"name": "Digg",
+"url": "https://digg.com/ai/4gtt3ngn"
+}
+],
+"original": "https://x.com/manifesthq/status/2132898323409646062",
+"outlet": "@manifesthq",
+"updated": "2026-12-16T08:27:58.925489+00:00"
+},
+"261216p6": {
+"first_seen": "2026-12-16T08:27:58.925489+00:00",
+"more": [
+{
+"name": "CNBC",
+"url": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html"
+},
+{
+"name": "Dow Jones Newswires",
+"url": "https://www.morningstar.com/news/dow-jones/2026121648/china-us-agree-to-cooperate-on-semiconductors-state-media-says"
+},
+{
+"name": "Seoul Economic Daily",
+"url": "https://en.sedaily.com/world/2026/12/16/trump-says-us-willing-to-export-more-chips-to-china-1"
+},
+{
+"name": "Hürriyet Daily News",
+"url": "https://www.hurriyetdailynews.com/xi-trump-agree-to-cooperate-in-semiconductor-sector-chinese-state-media-230619"
+},
+{
+"name": "New York Times",
+"url": "https://www.nytimes.com/2026/12/15/us/politics/trump-xi-china-detente-artificial-intelligence.html"
+}
+],
+"original": "https://www.bloomberg.com/news/articles/2026-12-16/china-says-trump-vowed-to-cooperate-on-chips-during-xi-dinner",
+"outlet": "Bloomberg",
+"updated": "2026-12-16T08:27:58.925489+00:00"
+},
+"261216p7": {
+"first_seen": "2026-12-16T08:27:58.925489+00:00",
+"more": [
+{
+"name": "Bloomberg",
+"url": "https://www.bloomberg.com/news/articles/2026-12-16/nvidia-chip-smuggling-into-china-how-it-works"
+}
+],
+"original": "https://www.ft.com/content/00e1b0e3-8b59-4d4b-8d4c-5c09c3a7ee01",
+"outlet": "Financial Times",
+"updated": "2026-12-16T08:27:58.925489+00:00"
+},
+"261216p8": {
+"first_seen": "2026-12-16T08:27:58.925489+00:00",
+"more": [
+{
+"name": "Fortune",
+"url": "https://fortune.com/2026/12/16/openai-skydive-voice-computing-earbuds-headphone/"
+},
+{
+"name": "The Register",
+"url": "https://www.theregister.com/ai-and-ml/2026/12/15/pack-a-parachute-openai-skydive-aims-to-get-you-jumping-into-agentic-pc-ops/5316574"
+},
+{
+"name": "OpenAI",
+"url": "https://openai.com/index/meet-skydive/"
+},
+{
+"name": "Hürriyet Daily News",
+"url": "https://www.hurriyetdailynews.com/openai-unveils-tool-that-lets-users-control-computers-by-voice-230613"
+},
+{
+"name": "Tech Times",
+"url": "https://www.techtimes.com/articles/332579/20261215/openai-introduces-skydive-control-your-mac-hands-free-chatgpt-voice.htm"
+},
+{
+"name": "Axios",
+"url": "https://www.axios.com/2026/12/15/openai-skydive-review-future-computing"
+},
+{
+"name": "Barron's Online",
+"url": "https://www.barrons.com/articles/openai-skydive-artificial-intelligence-macos-a64175da"
+},
+{
+"name": "Business Insider",
+"url": "https://www.businessinsider.com/openai-skydive-office-work-remote-2026-12"
+},
+{
+"name": "The Indian Express",
+"url": "https://indianexpress.com/article/technology/artificial-intelligence/meet-skydive-openai-ai-agent-explained-11005976/"
+},
+{
+"name": "CNBC",
+"url": "https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html"
+},
+{
+"name": "MacStories",
+"url": "https://www.macstories.net/stories/openais-skydive-redefines-computer-use-again/"
+}
+],
+"original": "https://www.platformer.news/openais-skydive-feels-like-the-future/",
+"outlet": "Platformer",
+"updated": "2026-12-16T08:27:58.925489+00:00"
+},
+"261216p9": {
+"first_seen": "2026-12-16T08:27:58.925489+00:00",
+"more": [],
+"original": "https://www.ft.com/content/d526e272-17b4-45c4-9ec2-408da36caf53",
+"outlet": "Financial Times",
+"updated": "2026-12-16T08:27:58.925489+00:00"
 }
 }
