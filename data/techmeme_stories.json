@@ -7267,7 +7267,7 @@
 ],
 "original": "https://www.businessinsider.com/jeff-deans-discovery-loop-closing-in-on-22-billion-valuation-2026-12",
 "outlet": "Business Insider",
-"updated": "2026-12-16T23:27:20.781249+00:00"
+"updated": "2026-12-17T02:27:12.149857+00:00"
 },
 "261216p15": {
 "first_seen": "2026-12-16T11:27:22.038677+00:00",
@@ -7359,11 +7359,51 @@
 {
 "name": "ABC News",
 "url": "https://abcnews.com/video/138969666/"
+},
+{
+"name": "Gizmodo",
+"url": "https://gizmodo.com/meta-will-soon-limit-teens-to-two-hours-of-social-media-daily-2000853460"
+},
+{
+"name": "21 Alive News",
+"url": "https://www.21alivenews.com/2026/12/17/meta-rolls-out-teen-safety-features-instagram-facebook/"
+},
+{
+"name": "Phandroid",
+"url": "https://phandroid.com/2026/12/16/meta-launches-new-instagram-limits-with-more-coming-soon/"
+},
+{
+"name": "Tubefilter",
+"url": "https://www.tubefilter.com/2026/12/16/meta-teen-safety-settlement-youtube-tiktok/"
+},
+{
+"name": "Agence France-Presse",
+"url": "https://www.dailymail.com/wires/afp/article-16375597/Facebook-Instagram-roll-features-aimed-limiting-teen-use.html"
+},
+{
+"name": "PhoneArena",
+"url": "https://www.phonearena.com/news/us-teens-face-new-instagram-facebook-restrictions_id185624"
+},
+{
+"name": "Newser",
+"url": "https://www.newser.com/story/401789/meta-adds-teen-screen-limits-after-18b-us-settlement.html"
+},
+{
+"name": "PCMag",
+"url": "https://uk.pcmag.com/social-media/169064/sorry-kids-meta-is-cracking-down-on-the-late-night-scrolling"
+},
+{
+"name": "ABC7",
+"url": "https://abc7news.com/story/instagram-facebook-add-new-safety-features-teens-what-know/20168800/"
+},
+{
+"name": "Digital Trends",
+"url": "https://www.digitaltrends.com/social-media/instagram-and-facebook-introduce-new-teen-protections-encouraging-tiktok-and-youtube-to-join-the-initiative/"
 }
 ],
 "original": "https://www.axios.com/2026/12/16/meta-teen-safety-tools-rivals",
 "outlet": "Axios",
-"updated": "2026-12-16T23:27:20.781249+00:00"
+"updated": "2026-12-17T02:27:12.149857+00:00"
 },
 "261216p16": {
 "first_seen": "2026-12-16T11:27:22.038677+00:00",
@@ -7470,7 +7510,7 @@
 ],
 "original": "https://openai.com/signals/enterprise-data/",
 "outlet": "OpenAI",
-"updated": "2026-12-16T23:27:20.781249+00:00"
+"updated": "2026-12-17T02:27:12.149857+00:00"
 },
 "261216p19": {
 "first_seen": "2026-12-16T14:28:16.502932+00:00",
@@ -7510,11 +7550,15 @@
 {
 "name": "Decrypt",
 "url": "https://decrypt.co/385260/reading-lips-guessing-pins-gpt-6-3-astra-getting-creepy"
+},
+{
+"name": "AppleInsider",
+"url": "https://appleinsider.com/articles/26/12/17/entering-your-passcode-in-public-may-be-less-safe-thanks-to-ai"
 }
 ],
 "original": "https://x.com/intelligence_ai/status/2132995321836052915",
 "outlet": "@intelligence_ai",
-"updated": "2026-12-16T23:27:20.781249+00:00"
+"updated": "2026-12-17T02:27:12.149857+00:00"
 },
 "261216p2": {
 "first_seen": "2026-12-16T05:28:16.505694+00:00",
@@ -7698,11 +7742,19 @@
 {
 "name": "Slate",
 "url": "https://slate.com/news-and-politics/2026/12/nvidia-howard-lutnick-senate-congress-questions.html"
+},
+{
+"name": "The Japan Times",
+"url": "https://www.japantimes.co.jp/news/2026/12/17/world/politics/lutnick-lfg-hearing-us-chip-curbs/"
+},
+{
+"name": "Daily Mail",
+"url": "https://www.dailymail.com/news/article-16368461/tim-scott-trump-howard-lutnick.html"
 }
 ],
 "original": "https://www.wsj.com/politics/policy/lutnicks-enemies-turn-the-screws-ahead-of-high-stakes-congressional-hearing-ceef64d8?st=6cNMR4&reflink=desktopwebshare_permalink",
 "outlet": "Wall Street Journal",
-"updated": "2026-12-16T23:27:20.781249+00:00"
+"updated": "2026-12-17T02:27:12.149857+00:00"
 },
 "261216p21": {
 "first_seen": "2026-12-16T14:28:16.502932+00:00",
@@ -7774,11 +7826,55 @@
 {
 "name": "The Hill",
 "url": "https://thehill.com/homenews/administration/6285602-lutnick-financial-times-retraction-samsung/"
+},
+{
+"name": "CNBC",
+"url": "https://www.cnbc.com/2026/12/17/samsung-stake-us-korea-denial.html"
+},
+{
+"name": "Bloomberg",
+"url": "https://www.bloomberg.com/news/videos/2026-12-17/lutnick-strikes-combative-tone-ahead-of-hearing-video"
+},
+{
+"name": "The Hill",
+"url": "https://thehill.com/policy/technology/6286359-lutnick-defiant-chip-controls-senate-banking-hearing/"
+},
+{
+"name": "Vanity Fair",
+"url": "https://www.vanityfair.com/story/howard-lutnick-cz-cantor-fitzgerald"
+},
+{
+"name": "Bloomberg",
+"url": "https://www.bloomberg.com/graphics/2026-lutnicks-nvidia-key-events/"
+},
+{
+"name": "NBC News",
+"url": "https://www.nbcnews.com/business/economy/lutnick-senate-hearing-commerce-nvidia-scandal-rcna615008"
+},
+{
+"name": "New York Times",
+"url": "https://www.nytimes.com/2026/12/16/us/politics/lutnick-republicans-senate.html"
+},
+{
+"name": "The Daily Wire",
+"url": "https://www.dailywire.com/news/lutnicks-commerce-department-touts-major-samsung-deal-ahead-of-nvidia-hearings"
+},
+{
+"name": "NewsMax.com",
+"url": "https://www.newsmax.com/newsfront/howard-lutnick-financial-times-samsung/2026/12/16/id/1279817/"
+},
+{
+"name": "CNBC",
+"url": "https://www.cnbc.com/2026/12/16/howard-lutnick-testimony-senate-nvidia-chips.html"
+},
+{
+"name": "The Asia Business Daily",
+"url": "https://www.asiae.co.kr/en/article/2026121705435785368"
 }
 ],
-"original": "https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b",
+"original": "https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b?accessToken=zwAAAaKBXq7Ykc9xE_T3fkFJP9O-aiClOHi8aw.MEUCICAWRUdI2dHsjQ6qFD4m_zlzHglQx8ESb3HM-qistPHOAiEAlcmAG2_DuM1zkt8vjaGgHcRYohRNl5YP8uE8_oBAs-8&sharetype=gift&token=94947730-cdc9-43fc-91da-dadd33dfad82&syn-25a6b1a6=1",
 "outlet": "Financial Times",
-"updated": "2026-12-16T23:27:20.781249+00:00"
+"updated": "2026-12-17T02:27:12.149857+00:00"
 },
 "261216p22": {
 "first_seen": "2026-12-16T14:28:16.502932+00:00",
@@ -7838,7 +7934,7 @@
 ],
 "original": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/",
 "outlet": "Wired",
-"updated": "2026-12-16T23:27:20.781249+00:00"
+"updated": "2026-12-17T02:27:12.149857+00:00"
 },
 "261216p24": {
 "first_seen": "2026-12-16T14:28:16.502932+00:00",
@@ -7978,11 +8074,23 @@
 {
 "name": "ABC",
 "url": "https://www.abc.net.au/news/2026-12-17/us-states-sue-ai-giants-over-high-risk-models/107509656"
+},
+{
+"name": "living more whole",
+"url": "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy"
+},
+{
+"name": "TechCrunch",
+"url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
+},
+{
+"name": "The Hollywood Reporter",
+"url": "https://www.hollywoodreporter.com/business/digital/states-sue-ag-ai-companies-why-1236778944/"
 }
 ],
 "original": "https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html?unlocked_article_code=1.YVE.h_oJ.3KVLEMxCn8M8&smid=url-share",
 "outlet": "New York Times",
-"updated": "2026-12-16T23:27:20.781249+00:00"
+"updated": "2026-12-17T02:27:12.149857+00:00"
 },
 "261216p25": {
 "first_seen": "2026-12-16T14:28:16.502932+00:00",
@@ -8034,11 +8142,19 @@
 {
 "name": "Axios",
 "url": "https://www.axios.com/pro/enterprise-software-deals/2026/12/16/cyera-cyberstarts-20b-valuation"
+},
+{
+"name": "SiliconANGLE",
+"url": "https://siliconangle.com/2026/12/16/cyera-closes-1b-investment-to-enhance-its-ai-cybersecurity-capabilities/"
+},
+{
+"name": "FinSMEs",
+"url": "https://www.finsmes.com/2026/12/cyera-raises-1-billion-in-series-h-funding.html"
 }
 ],
 "original": "http://www.forbes.com/sites/rashishrivastava/2026/12/16/meet-the-new-billionaires-guarding-corporate-secrets-from-ai/",
 "outlet": "Forbes",
-"updated": "2026-12-16T23:27:20.781249+00:00"
+"updated": "2026-12-17T02:27:12.149857+00:00"
 },
 "261216p26": {
 "first_seen": "2026-12-16T14:28:16.502932+00:00",
@@ -8226,11 +8342,15 @@
 {
 "name": "Fox News",
 "url": "https://www.foxnews.com/video/6409810908112"
+},
+{
+"name": "One America News Network",
+"url": "https://www.oann.com/newsroom/calif-authorities-recover-over-200m-in-stolen-nvidia-chips-arrest-2-illegal-alien-suspects-from-india/"
 }
 ],
 "original": "https://www.nytimes.com/2026/12/16/us/california-nvidia-stolen-chips.html?unlocked_article_code=1.YVE.fVdn.C18O4ua-NDQM&smid=url-share",
 "outlet": "New York Times",
-"updated": "2026-12-16T23:27:20.781249+00:00"
+"updated": "2026-12-17T02:27:12.149857+00:00"
 },
 "261216p27": {
 "first_seen": "2026-12-16T14:28:16.502932+00:00",
@@ -8246,7 +8366,7 @@
 ],
 "original": "https://openintelligence.foundation/protect-open-models/",
 "outlet": "The Open Intelligence Foundation",
-"updated": "2026-12-16T23:27:20.781249+00:00"
+"updated": "2026-12-17T02:27:12.149857+00:00"
 },
 "261216p28": {
 "first_seen": "2026-12-16T14:28:16.502932+00:00",
@@ -8290,7 +8410,7 @@
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-16/ramp-hits-78-billion-valuation-in-coatue-led-funding-round",
 "outlet": "Bloomberg",
-"updated": "2026-12-16T23:27:20.781249+00:00"
+"updated": "2026-12-17T02:27:12.149857+00:00"
 },
 "261216p29": {
 "first_seen": "2026-12-16T14:28:16.502932+00:00",
@@ -8342,11 +8462,15 @@
 {
 "name": "Inc",
 "url": "https://www.inc.com/moses-jeanfrancois/databricks-now-worth-236-billion-dollars/91456814"
+},
+{
+"name": "SiliconANGLE",
+"url": "https://siliconangle.com/2026/12/16/databricks-raises-4b-following-latest-revenue-growth-milestone/"
 }
 ],
 "original": "https://www.wsj.com/cio-journal/databricks-hits-236-billion-valuation-with-new-investment-9e4978c1?st=kR2HXs&reflink=desktopwebshare_permalink",
 "outlet": "Wall Street Journal",
-"updated": "2026-12-16T23:27:20.781249+00:00"
+"updated": "2026-12-17T02:27:12.149857+00:00"
 },
 "261216p3": {
 "first_seen": "2026-12-16T08:27:58.925489+00:00",
@@ -8501,11 +8625,15 @@
 {
 "name": "Inven Global",
 "url": "https://www.invenglobal.com/articles/30087/ea-to-join-saudi-pifs-new-savvy-entertainment-with-andrew-wilson-as-ceo"
+},
+{
+"name": "Reuters",
+"url": "https://www.dealstreetasia.com/stories/saudi-wealth-fund-pif-launches-video-game-giant-combining-ea-and-savvy-504248/"
 }
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-16/saudi-s-pif-to-unite-ea-and-savvy-to-create-video-game-giant",
 "outlet": "Bloomberg",
-"updated": "2026-12-16T23:27:20.781249+00:00"
+"updated": "2026-12-17T02:27:12.149857+00:00"
 },
 "261216p32": {
 "first_seen": "2026-12-16T14:28:16.502932+00:00",
@@ -8533,11 +8661,15 @@
 {
 "name": "Platformer",
 "url": "https://www.platformer.news/openais-skydive-feels-like-the-future/"
+},
+{
+"name": "Daring Fireball",
+"url": "https://daringfireball.net/linked/2026/12/16/johnson-skydive"
 }
 ],
 "original": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
 "outlet": "The Verge",
-"updated": "2026-12-16T20:27:16.846290+00:00"
+"updated": "2026-12-17T02:27:12.149857+00:00"
 },
 "261216p33": {
 "first_seen": "2026-12-16T14:28:16.502932+00:00",
@@ -8641,11 +8773,15 @@
 {
 "name": "CNBC",
 "url": "https://www.cnbc.com/2026/12/16/howard-lutnick-testimony-senate-nvidia-chips.html"
+},
+{
+"name": "New York Post",
+"url": "https://nypost.com/2026/12/16/us-news/gop-sharpens-knives-ahead-of-howard-lutnick-senate-hearing-over-ai-chip-loopholes-that-enriched-china/"
 }
 ],
 "original": "https://www.theinformation.com/articles/lutnicks-ai-gatekeeping-faces-senate-scrutiny-week",
 "outlet": "The Information",
-"updated": "2026-12-16T23:27:20.781249+00:00"
+"updated": "2026-12-17T02:27:12.149857+00:00"
 },
 "261216p35": {
 "first_seen": "2026-12-16T14:28:16.502932+00:00",
@@ -8681,7 +8817,7 @@
 ],
 "original": "https://blog.cloudflare.com/radar-2026-year-in-review/",
 "outlet": "Cloudflare",
-"updated": "2026-12-16T23:27:20.781249+00:00"
+"updated": "2026-12-17T02:27:12.149857+00:00"
 },
 "261216p36": {
 "first_seen": "2026-12-16T14:28:16.502932+00:00",
@@ -8689,11 +8825,19 @@
 {
 "name": "CNN",
 "url": "https://www.cnn.com/2026/12/16/asia/china-xi-trump-ai-chips-intl"
+},
+{
+"name": "Bloomberg Law",
+"url": "https://news.bloomberglaw.com/tech-and-telecom-law/us-policy-on-chip-exports-taiwan-unchanged-official-says"
+},
+{
+"name": "The Guardian",
+"url": "https://www.theguardian.com/world/2026/dec/16/trump-xi-g20-miami-ai-safety-guardrails-china"
 }
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-16/china-s-xi-finds-opening-among-us-allies-in-strategy-to-shape-ai-rules",
 "outlet": "Bloomberg",
-"updated": "2026-12-16T20:27:16.846290+00:00"
+"updated": "2026-12-17T02:27:12.149857+00:00"
 },
 "261216p37": {
 "first_seen": "2026-12-16T14:28:16.502932+00:00",
@@ -8865,7 +9009,7 @@
 ],
 "original": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
 "outlet": "Apple",
-"updated": "2026-12-16T23:27:20.781249+00:00"
+"updated": "2026-12-17T02:27:12.149857+00:00"
 },
 "261216p38": {
 "first_seen": "2026-12-16T17:27:40.657780+00:00",
@@ -8933,11 +9077,23 @@
 {
 "name": "WeRSM",
 "url": "https://wersm.com/adobe-generative-ai-off-switch-photoshop-lightroom/"
+},
+{
+"name": "CNET",
+"url": "https://www.cnet.com/tech/generative-ai-adobe-added-off-switch-photoshop-and-lightroom/"
+},
+{
+"name": "MacRumors",
+"url": "https://www.macrumors.com/2026/12/16/adobe-disable-generative-ai/"
+},
+{
+"name": "Phandroid",
+"url": "https://phandroid.com/2026/12/16/adobe-now-lets-you-turn-off-generative-ai-in-photoshop-and-lightroom/"
 }
 ],
 "original": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
 "outlet": "TechCrunch",
-"updated": "2026-12-16T23:27:20.781249+00:00"
+"updated": "2026-12-17T02:27:12.149857+00:00"
 },
 "261216p39": {
 "first_seen": "2026-12-16T23:27:20.781249+00:00",
@@ -8949,7 +9105,7 @@
 ],
 "original": "https://www.axios.com/pro/enterprise-software-deals/2026/12/16/launchpoint-creator-marketing",
 "outlet": "Axios",
-"updated": "2026-12-16T23:27:20.781249+00:00"
+"updated": "2026-12-17T02:27:12.149857+00:00"
 },
 "261216p4": {
 "first_seen": "2026-12-16T08:27:58.925489+00:00",
@@ -9029,11 +9185,15 @@
 {
 "name": "Canadian Ad Insider",
 "url": "https://canadianadinsider.com/2026/12/16/applovin-makes-1-5-billion-offer-to-buy-criteo/"
+},
+{
+"name": "Storyboard18",
+"url": "https://www.storyboard18.com/digital/applovin-makes-1-5-billion-dollar-offer-to-acquire-criteo-ws-l-116934.htm"
 }
 ],
 "original": "https://www.reuters.com/legal/transactional/applovin-offers-about-15-billion-french-adtech-firm-criteo-2026-12-16/",
 "outlet": "Reuters",
-"updated": "2026-12-16T23:27:20.781249+00:00"
+"updated": "2026-12-17T02:27:12.149857+00:00"
 },
 "261216p41": {
 "first_seen": "2026-12-16T17:27:40.657780+00:00",
@@ -9049,7 +9209,7 @@
 ],
 "original": "https://www.wsj.com/tech/ai/ai-job-market-3f8b974b?st=fGJcMC",
 "outlet": "Wall Street Journal",
-"updated": "2026-12-16T23:27:20.781249+00:00"
+"updated": "2026-12-17T02:27:12.149857+00:00"
 },
 "261216p42": {
 "first_seen": "2026-12-16T17:27:40.657780+00:00",
@@ -9081,11 +9241,15 @@
 {
 "name": "Forbes",
 "url": "https://www.forbes.com/sites/alisondurkee/2026/12/16/jensen-huang-reportedly-disclosed-more-affairs-to-congress-billionaires-wife-could-get-half-their-100-billion-fortune-in-a-divorce/"
+},
+{
+"name": "Techstrong.ai",
+"url": "https://techstrong.ai/articles/nvidia-ceo-jensen-huang-disclosed-additional-affairs-with-foreign-nationals-in-classified-hearing/"
 }
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-16/nvidia-promotes-healthcare-executive-after-huang-affair-with-vp",
 "outlet": "Bloomberg",
-"updated": "2026-12-16T23:27:20.781249+00:00"
+"updated": "2026-12-17T02:27:12.149857+00:00"
 },
 "261216p43": {
 "first_seen": "2026-12-16T17:27:40.657780+00:00",
@@ -9097,7 +9261,7 @@
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-16/openai-says-more-websites-grant-access-to-chatgpt-ai-agents",
 "outlet": "Bloomberg",
-"updated": "2026-12-16T23:27:20.781249+00:00"
+"updated": "2026-12-17T02:27:12.149857+00:00"
 },
 "261216p44": {
 "first_seen": "2026-12-16T17:27:40.657780+00:00",
@@ -9109,11 +9273,15 @@
 {
 "name": "Cautious Optimism",
 "url": "https://www.cautiousoptimism.news/skydive-is-the-white-collar-work-threat-we-thought-we-faced-before"
+},
+{
+"name": "Unite.AI",
+"url": "https://www.unite.ai/replit-acquires-cline-to-expand-enterprise-ai-deployment-options/"
 }
 ],
 "original": "https://www.theinformation.com/articles/replit-buys-small-coding-rival-paying-6-5-million-per-employee",
 "outlet": "The Information",
-"updated": "2026-12-16T23:27:20.781249+00:00"
+"updated": "2026-12-17T02:27:12.149857+00:00"
 },
 "261216p45": {
 "first_seen": "2026-12-16T17:27:40.657780+00:00",
@@ -9212,11 +9380,15 @@
 {
 "name": "The Asia Business Daily",
 "url": "https://www.asiae.co.kr/en/article/2026121704504873120"
+},
+{
+"name": "Korea JoongAng Daily",
+"url": "https://www.koreajoongangdaily.com/business/samsung-boosts-us-chip-bet-to-133-billion-plans-3-more-taylor-fabs/13027417"
 }
 ],
 "original": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html",
 "outlet": "CNBC",
-"updated": "2026-12-16T23:27:20.781249+00:00"
+"updated": "2026-12-17T02:27:12.149857+00:00"
 },
 "261216p48": {
 "first_seen": "2026-12-16T17:27:40.657780+00:00",
@@ -9323,7 +9495,7 @@
 ],
 "original": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
 "outlet": "Google",
-"updated": "2026-12-16T23:27:20.781249+00:00"
+"updated": "2026-12-17T02:27:12.149857+00:00"
 },
 "261216p5": {
 "first_seen": "2026-12-16T08:27:58.925489+00:00",
@@ -9355,7 +9527,7 @@
 ],
 "original": "https://venturebeat.com/security/google-unveils-gemini-titanium-a-cybersecurity-ai-model-that-found-more-than-100-critical-vulnerabilities-in-48-hours",
 "outlet": "VentureBeat",
-"updated": "2026-12-16T23:27:20.781249+00:00"
+"updated": "2026-12-17T02:27:12.149857+00:00"
 },
 "261216p51": {
 "first_seen": "2026-12-16T17:27:40.657780+00:00",
@@ -9651,11 +9823,47 @@
 {
 "name": "City of New York",
 "url": "https://council.nyc.gov/press/2026/12/16/3443/"
+},
+{
+"name": "SiliconANGLE",
+"url": "https://siliconangle.com/2026/12/16/google-settles-with-ftc-for-1b-allowing-students-to-turn-off-ai-mode-in-schools/"
+},
+{
+"name": "Daily Kos",
+"url": "https://www.dailykos.com/stories/2026/12/16/800143135/tech/google-loses-battle-force-ai-on-kids/"
+},
+{
+"name": "CNET",
+"url": "https://www.cnet.com/tech/services-and-software/google-ftc-settlement-schools-opt-out-ai-search/"
+},
+{
+"name": "iClarified",
+"url": "https://www.iclarified.com/104532/google-agrees-to-1-billion-ftc-settlement-over-gemini-for-kids"
+},
+{
+"name": "NPR",
+"url": "https://www.npr.org/2026/12/16/nx-s1-6081521/google-will-let-parents-schools-turn-off-ai-in-search-as-part-of-1-billion-ftc-deal"
+},
+{
+"name": "Yahoo Finance",
+"url": "https://finance.yahoo.com/technology/ai/articles/google-pay-1-billion-let-195926308.html"
+},
+{
+"name": "K-12 Dive",
+"url": "https://www.k12dive.com/news/schools-and-parents-can-turn-off-ai-in-google-search-under-1b-settlement/886084/"
+},
+{
+"name": "NZ Herald",
+"url": "https://www.nzherald.co.nz/business/google-to-pay-us1-billion-penalty-let-schools-turn-off-ai-search-features/N7SNZG7BHVE4HCWINGXZIPAU7I/"
+},
+{
+"name": "RTL Today",
+"url": "https://today.rtl.lu/news/world/google-to-pay-1-bn-penalty-let-schools-turn-off-ai-search-features-1065547095"
 }
 ],
 "original": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
 "outlet": "Reuters",
-"updated": "2026-12-16T23:27:20.781249+00:00"
+"updated": "2026-12-17T02:27:12.149857+00:00"
 },
 "261216p52": {
 "first_seen": "2026-12-16T17:27:40.657780+00:00",
@@ -9691,11 +9899,15 @@
 {
 "name": "RuntimeWire",
 "url": "https://runtimewire.com/article/arm-anthropic-model-hardware-standard-physical-ai"
+},
+{
+"name": "The New Stack",
+"url": "https://thenewstack.io/anthropic-arm-hardware-standard/"
 }
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-16/anthropic-arm-partner-on-standard-for-ai-to-operate-devices?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzQzNzc0NiwiZXhwIjoxNzk4MDQyNTQ2LCJhcnRpY2xlSWQiOiJUUTRBMURLSVAzSjUwMCIsImJjb25uZWN0SWQiOiI4OUM4OTNDMDhGOTQ0NThDQkQwQTQyREY1RDFCOTY0QyJ9.eOFJ1J69aX13-n-L82dJdSKSPxbAZworhAMEuTdqlhg",
 "outlet": "Bloomberg",
-"updated": "2026-12-16T23:27:20.781249+00:00"
+"updated": "2026-12-17T02:27:12.149857+00:00"
 },
 "261216p53": {
 "first_seen": "2026-12-16T17:27:40.657780+00:00",
@@ -9751,11 +9963,19 @@
 {
 "name": "ZeroHedge News",
 "url": "https://www.zerohedge.com/technology/nvidias-500-billion-chip-financing-platform-finally-finds-taker-anthropic-seeks-17"
+},
+{
+"name": "New York Post",
+"url": "https://nypost.com/2026/12/16/business/anthropic-in-talks-to-raise-17b-to-buy-nvidia-chips/"
+},
+{
+"name": "International Business Times",
+"url": "https://www.ibtimes.com/us-markets-tech-rebound-micron-apple-memory-deal-3810984"
 }
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-16/goldman-apollo-weigh-17-billion-chip-debt-deal-for-anthropic?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzQzOTM0OSwiZXhwIjoxNzk4MDQ0MTQ5LCJhcnRpY2xlSWQiOiJUUTVCM01LSzNOWUEwMCIsImJjb25uZWN0SWQiOiI4OUM4OTNDMDhGOTQ0NThDQkQwQTQyREY1RDFCOTY0QyJ9.7jWWTPt7h0mgLpt0GrqC36zdFo0jSMZ64kc6FweM9ss",
 "outlet": "Bloomberg",
-"updated": "2026-12-16T23:27:20.781249+00:00"
+"updated": "2026-12-17T02:27:12.149857+00:00"
 },
 "261216p54": {
 "first_seen": "2026-12-16T17:27:40.657780+00:00",
@@ -9775,11 +9995,23 @@
 {
 "name": "The Atlantic",
 "url": "https://www.theatlantic.com/national-security/2026/12/howard-lutnick-china-nvidia-commerce/689795/"
+},
+{
+"name": "Wall Street Journal",
+"url": "https://www.wsj.com/opinion/chip-exports-restrictions-congress-nvidia-b11d9c73?st=96CSYY"
+},
+{
+"name": "Council on Foreign Relations",
+"url": "https://www.cfr.org/articles/how-china-obtained-billions-of-dollars-of-export-controlled-ai-chips-and-how-to-stop-it"
+},
+{
+"name": "Raw Story",
+"url": "https://www.rawstory.com/howard-lutnick-nvidia-2678751372/"
 }
 ],
-"original": "https://www.washingtonpost.com/business/2026/12/16/inside-commerce-dept-it-fast-tracked-nvidia-while-delaying-others/",
+"original": "https://www.washingtonpost.com/business/2026/12/16/inside-commerce-dept-it-fast-tracked-nvidia-while-delaying-others/?pwapi_token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWFzb24iOiJnaWZ0IiwibmJmIjoxNzk3Mzk3MjAwLCJpc3MiOiJzdWJzY3JpcHRpb25zIiwiZXhwIjoxNzk4Nzc5NTk5LCJpYXQiOjE3OTczOTcyMDAsImp0aSI6IjQ0MzVkMTcyLTFjN2EtNDA0Ni04ZjA1LTY1ZmUyMWQ2MGY5MiIsInVybCI6Imh0dHBzOi8vd3d3Lndhc2hpbmd0b25wb3N0LmNvbS9idXNpbmVzcy8yMDI2LzEyLzE2L2luc2lkZS1jb21tZXJjZS1kZXB0LWl0LWZhc3QtdHJhY2tlZC1udmlkaWEtd2hpbGUtZGVsYXlpbmctb3RoZXJzLyJ9.K27jeeAUDKyLnbkfqBFW25Inxgc_WUyTwAI1lSJGUqk",
 "outlet": "Washington Post",
-"updated": "2026-12-16T23:27:20.781249+00:00"
+"updated": "2026-12-17T02:27:12.149857+00:00"
 },
 "261216p55": {
 "first_seen": "2026-12-16T17:27:40.657780+00:00",
@@ -9827,11 +10059,23 @@
 {
 "name": "The Daily Caller",
 "url": "https://dailycaller.com/2026/12/16/department-of-justice-artificial-in-telligence-cyberattack-gambit-security"
+},
+{
+"name": "Associated Press",
+"url": "https://thehill.com/newsletters/technology/6286431-lutnick-plays-defense-in-preparation-for-senate-hearing/"
+},
+{
+"name": "Washington Examiner",
+"url": "https://www.washingtonexaminer.com/policy/technology/4836997/doj-ai-cyberattack-microsoft-systems/"
+},
+{
+"name": "Security Affairs",
+"url": "https://securityaffairs.com/205755/hacking/ai-powered-attack-reportedly-breached-us-justice-department-exploiting-nemesiis-flaw.html"
 }
 ],
 "original": "http://www.forbes.com/sites/thomasbrewster/2026/12/16/justice-department-hit-in-massive-ai-powered-cyberattack-wave/",
 "outlet": "Forbes",
-"updated": "2026-12-16T23:27:20.781249+00:00"
+"updated": "2026-12-17T02:27:12.149857+00:00"
 },
 "261216p56": {
 "first_seen": "2026-12-16T17:27:40.657780+00:00",
@@ -9843,11 +10087,15 @@
 {
 "name": "PYMNTS.com",
 "url": "https://www.pymnts.com/news/investment-tracker/ipo/2026/openai-weighs-february-filing-launch-spring-ipo/"
+},
+{
+"name": "AfroTech",
+"url": "https://afrotech.com/openai-skydive-controlled-tech-ipo"
 }
 ],
 "original": "https://www.theinformation.com/articles/openai-executives-discussed-springtime-ipo",
 "outlet": "The Information",
-"updated": "2026-12-16T23:27:20.781249+00:00"
+"updated": "2026-12-17T02:27:12.149857+00:00"
 },
 "261216p57": {
 "first_seen": "2026-12-16T20:27:16.846290+00:00",
@@ -9855,11 +10103,19 @@
 {
 "name": "Unite.AI",
 "url": "https://www.unite.ai/pi-1-puts-robot-actions-at-the-center-of-foundation-model-training/"
+},
+{
+"name": "Reuters",
+"url": "https://www.reuters.com/technology/physical-intelligence-launches-new-model-after-raising-15-billion-new-round-2026-12-16/"
+},
+{
+"name": "Unite.AI",
+"url": "https://www.unite.ai/physical-intelligence-raises-more-than-1-5b-at-20-6b-valuation/"
 }
 ],
 "original": "https://www.pi.website/blog/pi1",
 "outlet": "Physical Intelligence",
-"updated": "2026-12-16T23:27:20.781249+00:00"
+"updated": "2026-12-17T02:27:12.149857+00:00"
 },
 "261216p58": {
 "first_seen": "2026-12-16T20:27:16.846290+00:00",
@@ -9923,11 +10179,27 @@
 {
 "name": "NewsMax.com",
 "url": "https://www.newsmax.com/newsfront/hakeem-jeffries-ai-regulation/2026/12/16/id/1279801/"
+},
+{
+"name": "NewsMax.com",
+"url": "https://www.newsmax.com/newsfront/scott-bessent-ai-regulations-china/2026/12/16/id/1279830/"
+},
+{
+"name": "The Deep View",
+"url": "https://www.thedeepview.com/articles/ai-regulation-is-becoming-a-battle-of-incentives"
+},
+{
+"name": "Politico",
+"url": "https://www.politico.com/news/2026/12/16/house-democrats-release-principles-for-regulating-ai-01214787"
+},
+{
+"name": "Roll Call",
+"url": "http://www.rollcall.com/2026/12/16/jeffries-unveils-democrats-ai-bill-of-rights-framework"
 }
 ],
 "original": "https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html",
 "outlet": "CNBC",
-"updated": "2026-12-16T23:27:20.781249+00:00"
+"updated": "2026-12-17T02:27:12.149857+00:00"
 },
 "261216p59": {
 "first_seen": "2026-12-16T20:27:16.846290+00:00",
@@ -10003,11 +10275,19 @@
 {
 "name": "iPhone in Canada",
 "url": "https://www.iphoneincanada.ca/2026/12/16/apple-vision-pro-sales-scaled-back-canada/"
+},
+{
+"name": "TechCrunch",
+"url": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/"
+},
+{
+"name": "Reuters",
+"url": "https://finance.yahoo.com/technology/articles/apple-vision-pro-feels-dead-012521917.html"
 }
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-16/apple-vision-pro-headset-out-of-stock-at-99-of-apple-stores-for-online-pickup?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzQ0NDAyMiwiZXhwIjoxNzk4MDQ4ODIyLCJhcnRpY2xlSWQiOiJUUTIxSEVLSzNOWTkwMCIsImJjb25uZWN0SWQiOiJDNEVEQ0FFMUZBMDU0MEJFQTI0QTlGMjExQzFFOTA4MCJ9.3_Z_Ft0clYgU2AyHoFBYWwzajW6FJQRF26IbUIPlvLA",
 "outlet": "Bloomberg",
-"updated": "2026-12-16T23:27:20.781249+00:00"
+"updated": "2026-12-17T02:27:12.149857+00:00"
 },
 "261216p6": {
 "first_seen": "2026-12-16T08:27:58.925489+00:00",
@@ -10115,11 +10395,15 @@
 {
 "name": "iThinkDifferent",
 "url": "https://www.ithinkdiff.com/sign-in-with-claude-plugins-beta/"
+},
+{
+"name": "RuntimeWire",
+"url": "https://runtimewire.com/article/zapier-vercel-and-20-more-apps-now-let-users-sign-in-with-claude"
 }
 ],
 "original": "https://claude.com/resources/articles/connect-plugins-with-claude-account",
 "outlet": "Claude",
-"updated": "2026-12-16T23:27:20.781249+00:00"
+"updated": "2026-12-17T02:27:12.149857+00:00"
 },
 "261216p61": {
 "first_seen": "2026-12-16T20:27:16.846290+00:00",
@@ -10131,11 +10415,15 @@
 {
 "name": "Fortune",
 "url": "https://fortune.com/2026/12/16/physical-intelligence-unveils-a-new-robot-brain-as-openais-skydive-fuels-talk-of-a-chatgpt-moment-for-robotics/"
+},
+{
+"name": "SiliconANGLE",
+"url": "https://siliconangle.com/2026/12/16/physical-intelligence-a-startup-building-ai-brains-for-real-world-robots-raises-1-5b-in-funding/"
 }
 ],
 "original": "https://www.forbes.com/sites/annatong/2026/12/16/robot-startup-physical-intelligence-raises-15-billion-at-206-billion-valuation/",
 "outlet": "Forbes",
-"updated": "2026-12-16T23:27:20.781249+00:00"
+"updated": "2026-12-17T02:27:12.149857+00:00"
 },
 "261216p62": {
 "first_seen": "2026-12-16T23:27:20.781249+00:00",
@@ -10163,11 +10451,19 @@
 {
 "name": "AI Studio",
 "url": "https://aistudio.google.com/docs/models/gemini-live-1"
+},
+{
+"name": "The New Stack",
+"url": "https://thenewstack.io/gemini-live-duplex-voice/"
+},
+{
+"name": "TestingCatalog AI News",
+"url": "https://www.testingcatalog.com/google-releases-gemini-live-duplex-1-and-gemini-live-1/"
 }
 ],
 "original": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
 "outlet": "Google",
-"updated": "2026-12-16T23:27:20.781249+00:00"
+"updated": "2026-12-17T02:27:12.149857+00:00"
 },
 "261216p63": {
 "first_seen": "2026-12-16T23:27:20.781249+00:00",
@@ -10202,11 +10498,15 @@
 {
 "name": "CNET",
 "url": "https://www.cnet.com/tech/mobile/meta-muse-ai-agent-glasses-beta/"
+},
+{
+"name": "PYMNTS.com",
+"url": "https://www.pymnts.com/news/wearables/2026/meta-begins-rolling-out-personal-ai-agent-muse-on-glasses/"
 }
 ],
 "original": "https://www.engadget.com/2348587/muse-is-starting-to-roll-out-to-meta-smart-glasses/",
 "outlet": "Engadget",
-"updated": "2026-12-16T23:27:20.781249+00:00"
+"updated": "2026-12-17T02:27:12.149857+00:00"
 },
 "261216p65": {
 "first_seen": "2026-12-16T23:27:20.781249+00:00",
@@ -10222,7 +10522,7 @@
 ],
 "original": "https://cyberinsider.com/annas-archive-shuts-down-following-suspected-enforcement-action/",
 "outlet": "CyberInsider",
-"updated": "2026-12-16T23:27:20.781249+00:00"
+"updated": "2026-12-17T02:27:12.149857+00:00"
 },
 "261216p66": {
 "first_seen": "2026-12-16T23:27:20.781249+00:00",
@@ -10242,11 +10542,15 @@
 {
 "name": "Unite.AI",
 "url": "https://www.unite.ai/spacex-reportedly-turns-to-broadcom-for-in-house-ai-chip/"
+},
+{
+"name": "Bloomberg",
+"url": "https://www.bloomberg.com/news/articles/2026-12-16/spacex-developing-an-in-house-ai-chip-with-broadcom-reuters-mxqn24wi"
 }
 ],
 "original": "https://www.reuters.com/business/media-telecom/spacex-developing-in-house-ai-chip-with-broadcom-sources-say-2026-12-16/",
 "outlet": "Reuters",
-"updated": "2026-12-16T23:27:20.781249+00:00"
+"updated": "2026-12-17T02:27:12.149857+00:00"
 },
 "261216p67": {
 "first_seen": "2026-12-16T23:27:20.781249+00:00",
@@ -10262,11 +10566,15 @@
 {
 "name": "TestingCatalog AI News",
 "url": "https://www.testingcatalog.com/meta-releases-muse-image-2-and-muse-video-2-on-muse-and-apis/"
+},
+{
+"name": "RuntimeWire",
+"url": "https://runtimewire.com/article/meta-s-muse-video-2-creates-clips-with-sound-up-to-30-seconds"
 }
 ],
 "original": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
 "outlet": "Meta Newsroom",
-"updated": "2026-12-16T23:27:20.781249+00:00"
+"updated": "2026-12-17T02:27:12.149857+00:00"
 },
 "261216p68": {
 "first_seen": "2026-12-16T23:27:20.781249+00:00",
@@ -10278,7 +10586,23 @@
 ],
 "original": "https://www.theinformation.com/articles/meta-roll-ai-token-budgets-january-rein-costs",
 "outlet": "The Information",
-"updated": "2026-12-16T23:27:20.781249+00:00"
+"updated": "2026-12-17T02:27:12.149857+00:00"
+},
+"261216p69": {
+"first_seen": "2026-12-17T02:27:12.149857+00:00",
+"more": [
+{
+"name": "Unite.AI",
+"url": "https://www.unite.ai/character-ai-wins-court-approval-for-app-sale-despite-higher-bid/"
+},
+{
+"name": "Inc.com",
+"url": "https://www.inc.com/sam-blum/character-ai-bankruptcy-sale-advances-amid-fresh-concerns-over-minors-chat-data/91446221"
+}
+],
+"original": "https://www.reuters.com/legal/government/characterai-gets-court-approval-sell-its-business-25-million-2026-12-16/",
+"outlet": "Reuters",
+"updated": "2026-12-17T02:27:12.149857+00:00"
 },
 "261216p7": {
 "first_seen": "2026-12-16T08:27:58.925489+00:00",
@@ -10299,6 +10623,78 @@
 "original": "https://www.ft.com/content/00e1b0e3-8b59-4d4b-8d4c-5c09c3a7ee01",
 "outlet": "Financial Times",
 "updated": "2026-12-16T20:27:16.846290+00:00"
+},
+"261216p70": {
+"first_seen": "2026-12-17T02:27:12.149857+00:00",
+"more": [
+{
+"name": "CNBC",
+"url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html"
+},
+{
+"name": "Bloomberg Law",
+"url": "https://news.bloomberglaw.com/tech-and-telecom-law/openai-microsoft-sued-again-by-news-outlets-over-ai-training"
+},
+{
+"name": "Hindustan Times",
+"url": "https://www.hindustantimes.com/world-news/us-news/president-donald-trump-says-amazon-microsoft-can-sign-white-house-accord-on-super-intelligence-101797471821810.html"
+},
+{
+"name": "Washington Examiner",
+"url": "https://www.washingtonexaminer.com/news/white-house/4837113/trump-amazon-microsoft-sign-white-house-ai-accord/"
+},
+{
+"name": "NewsMax.com",
+"url": "https://www.newsmax.com/newsfront/super-intelligence-donald-trump-microsoft/2026/12/16/id/1279829/"
+},
+{
+"name": "Anadolu Ajansı …",
+"url": "https://aa.com.tr/en/americas/trump-says-amazon-microsoft-to-join-white-house-ai-accord/4162084"
+}
+],
+"original": "https://www.reuters.com/business/retail-consumer/trump-says-amazon-microsoft-will-be-allowed-sign-white-house-accord-2026-12-17/",
+"outlet": "Reuters",
+"updated": "2026-12-17T02:27:12.149857+00:00"
+},
+"261216p71": {
+"first_seen": "2026-12-17T02:27:12.149857+00:00",
+"more": [
+{
+"name": "Barron's Online",
+"url": "https://www.barrons.com/articles/nvidia-chip-smuggling-conflicts-lutnick-testifies-57292a4e"
+},
+{
+"name": "Newsmax",
+"url": "https://www.newsmax.com/us/state-dept-warned-of-massive-nvidia-chip-smuggling-to-china/2026/12/16/id/1279818/"
+}
+],
+"original": "https://www.cbsnews.com/news/state-department-warning-nvidia-chips-industrial-scale-diversion/",
+"outlet": "CBS News",
+"updated": "2026-12-17T02:27:12.149857+00:00"
+},
+"261216p72": {
+"first_seen": "2026-12-17T02:27:12.149857+00:00",
+"more": [
+{
+"name": "Raw Story",
+"url": "https://www.rawstory.com/howard-lutnick-2678757424/"
+},
+{
+"name": "RTL Today",
+"url": "https://today.rtl.lu/news/world/us-commerce-chief-lutnick-faces-senate-grilling-over-nvidia-scandal-960628436"
+},
+{
+"name": "Newsmax",
+"url": "https://www.newsmax.com/us/lutnick-faces-senate-grilling-over-missed-nvidia-chip-warnings/2026/12/16/id/1279824/"
+},
+{
+"name": "New York Times",
+"url": "https://www.nytimes.com/2026/12/16/opinion/howard-lutnick-nvidia-hearing.html"
+}
+],
+"original": "https://www.wsj.com/politics/national-security/missed-warnings-and-lax-oversight-put-lutnick-in-the-hot-seat-8e63f9db?st=G5vPwT&reflink=desktopwebshare_permalink",
+"outlet": "Wall Street Journal",
+"updated": "2026-12-17T02:27:12.149857+00:00"
 },
 "261216p8": {
 "first_seen": "2026-12-16T08:27:58.925489+00:00",
