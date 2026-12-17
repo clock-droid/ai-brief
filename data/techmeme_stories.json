@@ -1,420 +1,4 @@
 {
-"261213p24": {
-"first_seen": "2026-12-14T05:28:04.321007+00:00",
-"more": [
-{
-"name": "Beacon Photonics",
-"url": "https://www.beaconphotonics.com/news/beacon-photonics-raises-20-million"
-}
-],
-"original": "https://siliconangle.com/2026/12/08/beacon-photonics-shines-with-20m-in-seed-funding-to-build-chip-scale-lasers-for-ai-and-quantum-computers/",
-"outlet": "SiliconANGLE",
-"updated": "2026-12-14T17:27:41.155450+00:00"
-},
-"261213p25": {
-"first_seen": "2026-12-14T05:28:04.321007+00:00",
-"more": [
-{
-"name": "FinSMEs",
-"url": "https://www.finsmes.com/2026/12/opmed-raises-30m-in-series-b-funding.html"
-},
-{
-"name": "Unite.AI",
-"url": "https://www.unite.ai/opmed-30-million-series-b-hospital-scheduling/"
-},
-{
-"name": "The Next Web",
-"url": "https://thenextweb.com/news/opmed-30m-series-b-hospital-ai-agents"
-}
-],
-"original": "https://www.calcalistech.com/ctechnews/article/hkjjotsxxl",
-"outlet": "CTech",
-"updated": "2026-12-14T14:27:13.361970+00:00"
-},
-"261213p26": {
-"first_seen": "2026-12-14T05:28:04.321007+00:00",
-"more": [
-{
-"name": "BBC",
-"url": "https://www.bbc.com/news/articles/cr0qjxl5dkwdo"
-},
-{
-"name": "CBS News",
-"url": "https://www.cbsnews.com/video/dario-amodei-anthropic-ai-60-minutes-video-2026-12-13/"
-},
-{
-"name": "Ziarul Bursa",
-"url": "https://www.bursa.ro/anthropic-warns-of-increasing-catastrophic8221-risks-associated-with-artificial-intelligence-01093160"
-},
-{
-"name": "Security Affairs",
-"url": "https://securityaffairs.com/205366/ai/anthropic-warns-that-ai-research-automation-risks-are-becoming-harder-to-assess.html"
-},
-{
-"name": "Proactive",
-"url": "https://www.proactiveinvestors.com/companies/news/1103472/anthropic-boss-says-the-industry-does-not-know-how-ai-models-work-1103472.html"
-},
-{
-"name": "American Greatness",
-"url": "https://amgreatness.com/2026/12/14/dario-amodei-the-altruist-who-knows-best/"
-},
-{
-"name": "AzerNews",
-"url": "https://www.azernews.az/region/269189.html"
-},
-{
-"name": "Unite.AI",
-"url": "https://www.unite.ai/amodei-says-no-anthropic-model-is-too-dangerous-to-release/"
-},
-{
-"name": "Fox Business",
-"url": "https://www.foxbusiness.com/fox-news-tech/anthropic-details-safety-risks-unreleased-model-7-ceo-says-no-current-models-too-risky-release"
-},
-{
-"name": "The Independent",
-"url": "https://www.the-independent.com/tech/anthropic-human-speed-amodei-share-price-b3102207.html"
-},
-{
-"name": "Benzinga",
-"url": "https://finance.yahoo.com/technology/ai/articles/anthropic-ceo-dario-amodei-says-072921853.html"
-},
-{
-"name": "Newsmax",
-"url": "https://www.newsmax.com/us/anthropic-ai-artificial-intelligence/2026/12/14/id/1279492/"
-}
-],
-"original": "https://www.bloomberg.com/news/articles/2026-12-14/anthropic-ceo-says-none-of-its-models-too-dangerous-to-release",
-"outlet": "Bloomberg",
-"updated": "2026-12-14T23:27:10.552679+00:00"
-},
-"261213p27": {
-"first_seen": "2026-12-14T05:28:04.321007+00:00",
-"more": [
-{
-"name": "Tapstitch",
-"url": "https://www.prnewswire.com/news-releases/tapstitch-raises-42m-in-series-a-funding-surpasses-150m-in-annualized-revenue-302961637.html"
-},
-{
-"name": "The SaaS News",
-"url": "https://www.thesaasnews.com/news/tapstitch-raises-42m-series-a/"
-},
-{
-"name": "VC News Daily",
-"url": "https://vcnewsdaily.com/tapstitch/venture-capital-funding/bhyrjmpwrk"
-},
-{
-"name": "FinSMEs",
-"url": "https://www.finsmes.com/2026/12/tapstitch-raises-42m-in-series-a-funding.html"
-}
-],
-"original": "https://ventureburn.com/tapstitch-raises-42m-fashion-on-demand/",
-"outlet": "Ventureburn",
-"updated": "2026-12-14T17:27:41.155450+00:00"
-},
-"261213p28": {
-"first_seen": "2026-12-14T05:28:04.321007+00:00",
-"more": [
-{
-"name": "Barrett Media",
-"url": "https://barrettmedia.com/2026/12/14/dario-amodei-60-minutes-ai-takeaways-media/"
-},
-{
-"name": "Mediaite",
-"url": "https://www.mediaite.com/media/tv/60-minutes-ross-douthat-asks-anthropic-ceo-dario-amodei-if-ai-industry-is-committing-treason-against-the-human-race/"
-},
-{
-"name": "Sulat AI & Tech News",
-"url": "https://news.sulat.com/2026/12/14/amodei-60-minutes/"
-},
-{
-"name": "Forbes",
-"url": "https://www.forbes.com/sites/siladityaray/2026/12/14/anthropic-ceo-says-risk-of-ai-wiping-out-humanity-is-much-lower-than-10/"
-},
-{
-"name": "RealClearPolitics",
-"url": "https://www.realclearpolitics.com/technology/video/anthropics-dario-amodei-on-building-ai-more-like-growing-a-plant-than-designing-a-bridge-2026-12-13"
-},
-{
-"name": "60 Minutes on YouTube",
-"url": "https://www.youtube.com/watch?v=drOg1MMECHI"
-},
-{
-"name": "Axios",
-"url": "https://www.axios.com/2026/12/14/cryptographers-open-letter-openai-anthropic"
-},
-{
-"name": "Wccftech",
-"url": "https://wccftech.com/anthropics-dario-amodei-says-nvidias-jensen-huang-fundamentally-misunderstands-ai-risks-warns-chinese-models-could-break-internet-encryption-within-12-months/"
-},
-{
-"name": "The Indian Express",
-"url": "https://indianexpress.com/article/technology/artificial-intelligence/dario-amodei-60-minutes-interview-dangerous-ai-china-highlights-11005232/"
-},
-{
-"name": "Washington Examiner",
-"url": "https://www.washingtonexaminer.com/policy/technology/4833048/anthropic-ceo-dario-amodei-rejects-ai-extinction-prediction/"
-},
-{
-"name": "CNBC",
-"url": "https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html"
-},
-{
-"name": "The Coin Republic",
-"url": "https://www.thecoinrepublic.com/2026/12/14/ai-news-anthropic-ceo-warns-china-could-build-an-ai-powered-surveillance-state/"
-},
-{
-"name": "Yahoo Finance",
-"url": "https://finance.yahoo.com/technology/article/anthropic-stock-falls-ahead-of-lockup-release-as-openai-closes-the-gap-130400671.html"
-},
-{
-"name": "Mediaite",
-"url": "https://www.mediaite.com/media/tv/anthropic-chief-dario-amodei-declares-we-dont-know-how-ai-models-work-in-stunning-60-minutes-moment/"
-},
-{
-"name": "Tom's Hardware",
-"url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-ceo-dario-amodei-says-the-risk-of-human-extinction-from-ai-is-actually-much-lower-than-10-percent-but-warns-ai-is-still-unpredictable-claims-rival-tech-leaders-treat-safety-like-a-simple-bug-to-fix-and-calls-for-regulatory-speed-limit"
-},
-{
-"name": "Quartz",
-"url": "https://qz.com/anthropic-amodei-nobody-knows-ai-models-work-121426"
-},
-{
-"name": "Key Context",
-"url": "https://taekim.substack.com/p/anthropics-dario-amodei-5-most-interesting"
-},
-{
-"name": "The Neuron",
-"url": "https://www.theneuron.ai/news/dario-amodei-60-minutes-interview/"
-},
-{
-"name": "Implicator.ai",
-"url": "https://www.implicator.ai/amodei-60-minutes-model-7-risk-report/"
-},
-{
-"name": "The Daily Caller",
-"url": "https://dailycaller.com/2026/12/14/tech-oligarch-forgot-about-his-companys-rogue-model-during-60-minutes-interview"
-},
-{
-"name": "Yahoo Finance",
-"url": "https://finance.yahoo.com/technology/article/anthropic-stock-rises-ahead-of-lockup-release-as-openai-closes-the-gap-151358335.html"
-},
-{
-"name": "The Pomp Letter",
-"url": "https://pomp.substack.com/p/my-takeaways-from-dario-amodeis-60"
-},
-{
-"name": "Business Insider",
-"url": "https://www.businessinsider.com/takeaways-from-anthropic-ceo-dario-amodei-60-minutes-interview-2026-12"
-},
-{
-"name": "Gizmodo",
-"url": "https://gizmodo.com/dario-amodei-says-ai-didnt-break-encryption-it-was-already-broken-2000852413"
-},
-{
-"name": "USA Today",
-"url": "https://www.usatoday.com/story/tech/2026/12/14/dario-amodei-ai-systems-60-minutes/93231360007/"
-},
-{
-"name": "Inc",
-"url": "https://www.inc.com/kit-eaton/anthropic-dario-amodei-60-minutes-ai-warning/91451113"
-},
-{
-"name": "Bloomberg",
-"url": "https://www.bloomberg.com/news/videos/2026-12-14/amodei-calls-for-us-ai-lead-as-safety-debate-intensifies-video"
-},
-{
-"name": "New York Post",
-"url": "https://nypost.com/2026/12/14/business/anthropics-dario-amodei-warns-of-ai-snowball-effect/"
-},
-{
-"name": "Fortune",
-"url": "https://fortune.com/2026/12/14/dario-amodei-60-minutes-dont-know-how-ai-works-sam-altman-sundar-pichai/"
-},
-{
-"name": "naked capitalism",
-"url": "https://www.nakedcapitalism.com/2026/12/anthropic-dario-amodei-media-blitz-60-minutes-time.html"
-},
-{
-"name": "Reason",
-"url": "https://reason.com/2026/12/14/senators-want-the-commerce-department-to-decide-which-ai-models-get-released/"
-},
-{
-"name": "The Daily Wire",
-"url": "https://www.dailywire.com/news/anthropic-ceo-on-his-companys-ai-models-we-dont-know-how-they-work"
-},
-{
-"name": "Seoul Economic Daily",
-"url": "https://en.sedaily.com/world/2026/12/15/anthropic-ceo-rejects-ai-doom-scenario-sees-extinction-risk"
-},
-{
-"name": "BBC",
-"url": "https://www.bbc.com/news/articles/cr0qjxl5dkwdo"
-},
-{
-"name": "Newser",
-"url": "https://www.newser.com/story/401620/anthropic-ceo-were-not-sure-how-ai-models-work.html"
-},
-{
-"name": "CBS News",
-"url": "https://www.cbsnews.com/news/9-takeaways-anthropic-ceo-dario-amodeis-60-minutes-interview/"
-}
-],
-"original": "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/",
-"outlet": "CBS News",
-"updated": "2026-12-15T02:28:18.780039+00:00"
-},
-"261213p29": {
-"first_seen": "2026-12-14T05:28:04.321007+00:00",
-"more": [
-{
-"name": "CNBC",
-"url": "https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html"
-},
-{
-"name": "Agence France-Presse",
-"url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-ceo-dario-amodei-warns-we-dont-know-how-ai-models-work/articleshow/136714236.cms"
-},
-{
-"name": "Bloomberg Law",
-"url": "https://news.bloomberglaw.com/tech-and-telecom-law/anthropic-ceo-says-none-of-its-models-too-dangerous-to-release"
-},
-{
-"name": "RealClearPolitics",
-"url": "https://www.realclearpolitics.com/technology/video/anthropics-dario-amodei-on-building-ai-more-like-growing-a-plant-than-designing-a-bridge-2026-12-13"
-},
-{
-"name": "Unite.AI",
-"url": "https://www.unite.ai/amodei-says-no-anthropic-model-is-too-dangerous-to-release/"
-},
-{
-"name": "Storyboard18",
-"url": "https://www.storyboard18.com/brand-makers/anthropic-ceo-dario-amodei-turns-to-claude-for-business-advice-says-final-decisions-must-remain-human-116696.htm"
-},
-{
-"name": "Barron's Online",
-"url": "https://www.barrons.com/articles/anthropic-ceo-amodei-60-minutes-5325e29a"
-},
-{
-"name": "Moneycontrol",
-"url": "https://www.moneycontrol.com/technology/anthropic-ceo-dario-amodei-says-he-seeks-claude-s-advice-but-ai-must-not-take-away-human-agency-article-14102515.html"
-},
-{
-"name": "Digital Trends",
-"url": "https://www.digitaltrends.com/computing/claude-secretly-overruled-a-human-and-anthropics-safety-systems-never-noticed/"
-},
-{
-"name": "Bitcoin News",
-"url": "https://news.bitcoin.com/technology/dario-amodei-60-minutes-codes-never-secure-pompliano-hayes/"
-},
-{
-"name": "Nairametrics",
-"url": "https://nairametrics.com/2026/12/14/anthropic-ceo-raises-concerns-over-ai-safety-admits-developers-dont-understand-models/"
-},
-{
-"name": "Anadolu Ajansı …",
-"url": "https://www.aa.com.tr/en/world/we-don-t-know-how-they-work-anthropic-ceo-says-of-advanced-ai-models/4157991"
-},
-{
-"name": "TechCrunch",
-"url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
-},
-{
-"name": "The Neuron",
-"url": "https://www.theneuron.ai/newsletter/claude-users-want-safer-ai/"
-},
-{
-"name": "Mediaite",
-"url": "https://www.mediaite.com/media/tv/60-minutes-ross-douthat-asks-anthropic-ceo-dario-amodei-if-ai-industry-is-committing-treason-against-the-human-race/"
-},
-{
-"name": "Newser",
-"url": "https://www.newser.com/story/401620/anthropic-ceo-were-not-sure-how-ai-models-work.html"
-},
-{
-"name": "Mediaite",
-"url": "https://www.mediaite.com/media/tv/anthropic-chief-dario-amodei-declares-we-dont-know-how-ai-models-work-in-stunning-60-minutes-moment/"
-}
-],
-"original": "https://www.cbsnews.com/news/9-takeaways-anthropic-ceo-dario-amodeis-60-minutes-interview/",
-"outlet": "CBS News",
-"updated": "2026-12-14T23:27:10.552679+00:00"
-},
-"261213p30": {
-"first_seen": "2026-12-14T05:28:04.321007+00:00",
-"more": [
-{
-"name": "Pulse 2.0",
-"url": "https://pulse2.com/litellm-raises-24-7-million-led-by-kleiner-perkins-to-expand-enterprise-ai-gateway/"
-},
-{
-"name": "FinSMEs",
-"url": "https://www.finsmes.com/2026/12/litellm-raises-24-7m-in-funding.html"
-},
-{
-"name": "LiteLLM Blog",
-"url": "https://www.litellm.ai/blog?post=series-a-and-platform-teams"
-},
-{
-"name": "Help Net Security",
-"url": "https://www.helpnetsecurity.com/2026/12/14/litellm-24-7-million-funding/"
-}
-],
-"original": "https://www.axios.com/pro/all-deals/2026/12/08/litellm-24-million-ai-auto-routing",
-"outlet": "Axios",
-"updated": "2026-12-14T17:27:41.155450+00:00"
-},
-"261213p31": {
-"first_seen": "2026-12-14T05:28:04.321007+00:00",
-"more": [
-{
-"name": "Perimeter Compute",
-"url": "https://www.prnewswire.com/news-releases/perimeter-compute-raises-41m-to-turn-stranded-building-power-into-ai-compute-302962380.html"
-},
-{
-"name": "FinSMEs",
-"url": "https://www.finsmes.com/2026/12/perimeter-compute-raises-41m-in-seed-funding.html"
-},
-{
-"name": "Unite.AI",
-"url": "https://www.unite.ai/perimeter-compute-raises-41m-seed-to-deploy-ai-inference-hubs/"
-},
-{
-"name": "VC News Daily",
-"url": "https://vcnewsdaily.com/perimeter-compute/venture-capital-funding/xzdznqlnlc"
-}
-],
-"original": "https://ventureburn.com/perimeter-compute-raises-41m-ai-inference/",
-"outlet": "Ventureburn",
-"updated": "2026-12-14T17:27:41.155450+00:00"
-},
-"261214p1": {
-"first_seen": "2026-12-14T05:28:04.321007+00:00",
-"more": [
-{
-"name": "Pulse 2.0",
-"url": "https://pulse2.com/nventr-profile-jito-chadha-interview/"
-},
-{
-"name": "AIM",
-"url": "https://analyticsindiamag.com/ai-features/enterprise-ai-agents-had-their-breakout-year-now-comes-the-hard-part"
-},
-{
-"name": "Ascertain",
-"url": "https://www.prnewswire.com/news-releases/ascertain-announces-24-million-investment-to-scale-agentic-ai-platform-and-expand-commercial-deployments-302963409.html"
-},
-{
-"name": "The SaaS News",
-"url": "https://www.thesaasnews.com/news/setpoint-raises-330m-growth-capital/"
-},
-{
-"name": "Blockchain.News",
-"url": "https://blockchain.news/news/harvey-agentic-ai-legal-operations-2026"
-}
-],
-"original": "https://www.fiercehealthcare.com/ai-and-machine-learning/ascertain-lands-24m-scale-agentic-ai-healthcare-administrative-work",
-"outlet": "Fierce Healthcare",
-"updated": "2026-12-14T17:27:41.155450+00:00"
-},
 "261214p10": {
 "first_seen": "2026-12-14T11:27:55.359017+00:00",
 "more": [
@@ -7967,11 +7551,19 @@
 {
 "name": "Truth on the Market",
 "url": "https://truthonthemarket.com/2026/12/16/exhibit-ai-when-a-safety-test-becomes-evidence-against-the-lab-that-ran-it/"
+},
+{
+"name": "Rhode Island Attorney General's Office",
+"url": "https://riag.ri.gov/ai"
+},
+{
+"name": "Rhode Island Attorney General's Office",
+"url": "https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent"
 }
 ],
 "original": "https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html?unlocked_article_code=1.YVE.h_oJ.3KVLEMxCn8M8&smid=url-share",
 "outlet": "New York Times",
-"updated": "2026-12-17T05:27:50.843035+00:00"
+"updated": "2026-12-17T08:27:45.787737+00:00"
 },
 "261216p25": {
 "first_seen": "2026-12-16T14:28:16.502932+00:00",
@@ -8522,11 +8114,27 @@
 {
 "name": "Immigration Analytics",
 "url": "https://immigration-analytics.com/2026/12/16/ea-savvy-entertainment-h-1b/"
+},
+{
+"name": "Public Investment Fund",
+"url": "https://www.pif.gov.sa/en/news-and-insights/press-releases/2026/pif-announces-savvy-entertainment-with-andrew-wilson-named-chief-executive-officer/"
+},
+{
+"name": "Wccftech",
+"url": "https://wccftech.com/pif-moves-ea-into-savvy-entertainment-55-billion-buyout/"
+},
+{
+"name": "80 Level",
+"url": "https://80.lv/articles/ea-savvy-games-group-join-to-form-savvy-entertainment"
+},
+{
+"name": "Press Start",
+"url": "https://press-start.com.au/news/2026/12/17/ea-will-merge-with-saudi-arabias-savvy-games-group-to-form-new-company/"
 }
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-16/saudi-s-pif-to-unite-ea-and-savvy-to-create-video-game-giant",
 "outlet": "Bloomberg",
-"updated": "2026-12-17T05:27:50.843035+00:00"
+"updated": "2026-12-17T08:27:45.787737+00:00"
 },
 "261216p32": {
 "first_seen": "2026-12-16T14:28:16.502932+00:00",
@@ -8906,11 +8514,15 @@
 {
 "name": "SiliconANGLE",
 "url": "https://siliconangle.com/2026/12/16/apple-inks-8-5b-deal-with-micron-to-buy-its-american-made-memory-chips/"
+},
+{
+"name": "GSMArena.com",
+"url": "https://www.gsmarena.com/apple_turns_to_micron_for_americanmade_memory-news-75943.php"
 }
 ],
 "original": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
 "outlet": "Apple",
-"updated": "2026-12-17T05:27:50.843035+00:00"
+"updated": "2026-12-17T08:27:45.787737+00:00"
 },
 "261216p38": {
 "first_seen": "2026-12-16T17:27:40.657780+00:00",
@@ -8990,11 +8602,15 @@
 {
 "name": "Phandroid",
 "url": "https://phandroid.com/2026/12/16/adobe-now-lets-you-turn-off-generative-ai-in-photoshop-and-lightroom/"
+},
+{
+"name": "iThinkDifferent",
+"url": "https://www.ithinkdiff.com/adobe-turn-off-generative-ai-photoshop-lightroom/"
 }
 ],
 "original": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
 "outlet": "TechCrunch",
-"updated": "2026-12-17T05:27:50.843035+00:00"
+"updated": "2026-12-17T08:27:45.787737+00:00"
 },
 "261216p39": {
 "first_seen": "2026-12-16T23:27:20.781249+00:00",
@@ -9162,11 +8778,15 @@
 {
 "name": "PYMNTS.com",
 "url": "http://www.pymnts.com/news/artificial-intelligence/2026/openai-gets-more-websites-to-permit-ai-agent-access/"
+},
+{
+"name": "Help Net Security",
+"url": "https://www.helpnetsecurity.com/2026/12/17/beware-ai-agent-data-sharing/"
 }
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-16/openai-says-more-websites-grant-access-to-chatgpt-ai-agents",
 "outlet": "Bloomberg",
-"updated": "2026-12-17T05:27:50.843035+00:00"
+"updated": "2026-12-17T08:27:45.787737+00:00"
 },
 "261216p44": {
 "first_seen": "2026-12-16T17:27:40.657780+00:00",
@@ -9293,11 +8913,23 @@
 {
 "name": "The Daily Wire",
 "url": "https://www.dailywire.com/news/lutnicks-commerce-department-touts-major-samsung-deal-ahead-of-nvidia-hearings"
+},
+{
+"name": "Korea JoongAng Daily",
+"url": "https://www.koreajoongangdaily.com/business/samsung-commits-133-billion-to-texas-chip-expansion-as-tsmc-tesla-ramp-up-competition/13027722"
+},
+{
+"name": "MoneyToday",
+"url": "https://www.mt.co.kr/en/industry/2026/12/17/2026121714182115563"
+},
+{
+"name": "The Korea Herald",
+"url": "https://www.koreaherald.com/article/10972847"
 }
 ],
 "original": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html",
 "outlet": "CNBC",
-"updated": "2026-12-17T05:27:50.843035+00:00"
+"updated": "2026-12-17T08:27:45.787737+00:00"
 },
 "261216p48": {
 "first_seen": "2026-12-16T17:27:40.657780+00:00",
@@ -9428,11 +9060,35 @@
 {
 "name": "Seoul Economic Daily",
 "url": "https://en.sedaily.com/business/2026/12/17/google-launches-security-focused-ai-titanium-finds-100"
+},
+{
+"name": "Business Standard",
+"url": "https://www.business-standard.com/technology/tech-news/google-releases-gemini-titanium-model-to-take-on-gpt-astra-claude-mythos-126121700286_1.html"
+},
+{
+"name": "The Economic Times",
+"url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/google-rolls-out-gemini-titanium-as-ai-driven-cyber-threats-raise-security-concerns/articleshow/136810957.cms"
+},
+{
+"name": "Cyber Security News",
+"url": "https://cybersecuritynews.com/gemini-titanium-uncover-100-zero-day/"
+},
+{
+"name": "AIM",
+"url": "https://analyticsindiamag.com/ai-news/google-launches-gemini-titanium-to-outsmart-cybercriminals"
+},
+{
+"name": "Implicator.ai",
+"url": "https://www.implicator.ai/google-gemini-titanium-vetted-defenders/"
+},
+{
+"name": "The Neuron",
+"url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-17-2026/"
 }
 ],
 "original": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
 "outlet": "Google",
-"updated": "2026-12-17T05:27:50.843035+00:00"
+"updated": "2026-12-17T08:27:45.787737+00:00"
 },
 "261216p5": {
 "first_seen": "2026-12-16T08:27:58.925489+00:00",
@@ -9464,11 +9120,23 @@
 {
 "name": "Livemint",
 "url": "https://www.livemint.com/ai/google-launches-titanium-ai-model-for-cybersecurity-claims-it-uncovered-over-100-zero-day-vulnerabilities-in-48-hours-11797476676883.html"
+},
+{
+"name": "Wall Street Journal",
+"url": "https://www.wsj.com/tech/ai/google-rolls-out-new-gemini-cybersecurity-model-to-select-cyber-partners-1b5d6353"
+},
+{
+"name": "Business Today",
+"url": "https://www.businesstoday.in/technology/news/story/googles-new-gemini-titanium-is-our-new-frontier-cybersecurity-model-says-sundar-pichai-573907-2026-12-17"
+},
+{
+"name": "Security Boulevard",
+"url": "https://securityboulevard.com/2026/12/google-debuts-gemini-titanium-a-restricted-cybersecurity-ai-model-distributed-through-wiz/"
 }
 ],
 "original": "https://venturebeat.com/security/google-unveils-gemini-titanium-a-cybersecurity-ai-model-that-found-more-than-100-critical-vulnerabilities-in-48-hours",
 "outlet": "VentureBeat",
-"updated": "2026-12-17T05:27:50.843035+00:00"
+"updated": "2026-12-17T08:27:45.787737+00:00"
 },
 "261216p51": {
 "first_seen": "2026-12-16T17:27:40.657780+00:00",
@@ -9824,11 +9492,35 @@
 {
 "name": "PCMag",
 "url": "https://uk.pcmag.com/ai/169069/google-to-let-schools-opt-out-of-ai-search-it-just-needed-a-1-billion-push"
+},
+{
+"name": "Silicon UK",
+"url": "https://www.silicon.co.uk/e-regulation/legal/google-ai-schools-632714"
+},
+{
+"name": "Ukrainian National News",
+"url": "https://unn.ua/en/news/google-to-pay-dollar1-billion-and-allow-schools-to-turn-off-ai-mode"
+},
+{
+"name": "Türkiye Today",
+"url": "https://www.turkiyetoday.com/business/google-to-pay-1b-and-let-schools-switch-off-ai-search-3234694"
+},
+{
+"name": "Implicator.ai",
+"url": "https://www.implicator.ai/google-ftc-1-billion-schools-ai-free-search/"
+},
+{
+"name": "Seoul Economic Daily",
+"url": "https://en.sedaily.com/world/2026/12/17/google-fined-1-billion-over-ai-defaults-on-childrens"
+},
+{
+"name": "Digital Trends",
+"url": "https://www.digitaltrends.com/computing/it-only-took-a-1-billion-ftc-fine-for-google-to-suddenly-hear-schools-on-ai/"
 }
 ],
 "original": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
 "outlet": "Reuters",
-"updated": "2026-12-17T05:27:50.843035+00:00"
+"updated": "2026-12-17T08:27:45.787737+00:00"
 },
 "261216p52": {
 "first_seen": "2026-12-16T17:27:40.657780+00:00",
@@ -9868,11 +9560,19 @@
 {
 "name": "The New Stack",
 "url": "https://thenewstack.io/anthropic-arm-hardware-standard/"
+},
+{
+"name": "Electronics Weekly",
+"url": "https://www.electronicsweekly.com/news/business/anthropic-arm-standardising-on-mhs-open-source-agents-for-hardware-2026-12/"
+},
+{
+"name": "AIM",
+"url": "https://analyticsindiamag.com/ai-news/arm-anthropic-expand-ai-standard-for-robotics-and-industrial-automation"
 }
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-16/anthropic-arm-partner-on-standard-for-ai-to-operate-devices?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzQzNzc0NiwiZXhwIjoxNzk4MDQyNTQ2LCJhcnRpY2xlSWQiOiJUUTRBMURLSVAzSjUwMCIsImJjb25uZWN0SWQiOiI4OUM4OTNDMDhGOTQ0NThDQkQwQTQyREY1RDFCOTY0QyJ9.eOFJ1J69aX13-n-L82dJdSKSPxbAZworhAMEuTdqlhg",
 "outlet": "Bloomberg",
-"updated": "2026-12-17T05:27:50.843035+00:00"
+"updated": "2026-12-17T08:27:45.787737+00:00"
 },
 "261216p53": {
 "first_seen": "2026-12-16T17:27:40.657780+00:00",
@@ -9940,11 +9640,15 @@
 {
 "name": "Reuters",
 "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/anthropic-eyes-17-billion-debt-for-nvidia-chips/articleshow/136807497.cms"
+},
+{
+"name": "Reuters",
+"url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-eyes-17-billion-debt-for-nvidia-chips/articleshow/136812605.cms"
 }
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-16/goldman-apollo-weigh-17-billion-chip-debt-deal-for-anthropic?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzQzOTM0OSwiZXhwIjoxNzk4MDQ0MTQ5LCJhcnRpY2xlSWQiOiJUUTVCM01LSzNOWUEwMCIsImJjb25uZWN0SWQiOiI4OUM4OTNDMDhGOTQ0NThDQkQwQTQyREY1RDFCOTY0QyJ9.7jWWTPt7h0mgLpt0GrqC36zdFo0jSMZ64kc6FweM9ss",
 "outlet": "Bloomberg",
-"updated": "2026-12-17T05:27:50.843035+00:00"
+"updated": "2026-12-17T08:27:45.787737+00:00"
 },
 "261216p54": {
 "first_seen": "2026-12-16T17:27:40.657780+00:00",
@@ -9976,11 +9680,31 @@
 {
 "name": "Raw Story",
 "url": "https://www.rawstory.com/howard-lutnick-nvidia-2678751372/"
+},
+{
+"name": "South China Morning Post",
+"url": "https://www.scmp.com/tech/tech-war/article/3378428/trumps-willingness-sell-china-more-chips-raises-questions-over-paused-nvidia-shipments"
+},
+{
+"name": "Letters from an American",
+"url": "https://heathercoxrichardson.substack.com/p/december-16-2026"
+},
+{
+"name": "Wall Street Journal",
+"url": "https://www.wsj.com/politics/policy/lutnicks-enemies-turn-the-screws-ahead-of-high-stakes-congressional-hearing-ceef64d8?st=6cNMR4&reflink=desktopwebshare_permalink"
+},
+{
+"name": "The Information",
+"url": "https://www.theinformation.com/articles/lutnicks-ai-gatekeeping-faces-senate-scrutiny-week"
+},
+{
+"name": "Financial Times",
+"url": "https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b?accessToken=zwAAAaKBXq7Ykc9xE_T3fkFJP9O-aiClOHi8aw.MEUCICAWRUdI2dHsjQ6qFD4m_zlzHglQx8ESb3HM-qistPHOAiEAlcmAG2_DuM1zkt8vjaGgHcRYohRNl5YP8uE8_oBAs-8&sharetype=gift&token=94947730-cdc9-43fc-91da-dadd33dfad82&syn-25a6b1a6=1"
 }
 ],
 "original": "https://www.washingtonpost.com/business/2026/12/16/inside-commerce-dept-it-fast-tracked-nvidia-while-delaying-others/?pwapi_token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWFzb24iOiJnaWZ0IiwibmJmIjoxNzk3Mzk3MjAwLCJpc3MiOiJzdWJzY3JpcHRpb25zIiwiZXhwIjoxNzk4Nzc5NTk5LCJpYXQiOjE3OTczOTcyMDAsImp0aSI6IjQ0MzVkMTcyLTFjN2EtNDA0Ni04ZjA1LTY1ZmUyMWQ2MGY5MiIsInVybCI6Imh0dHBzOi8vd3d3Lndhc2hpbmd0b25wb3N0LmNvbS9idXNpbmVzcy8yMDI2LzEyLzE2L2luc2lkZS1jb21tZXJjZS1kZXB0LWl0LWZhc3QtdHJhY2tlZC1udmlkaWEtd2hpbGUtZGVsYXlpbmctb3RoZXJzLyJ9.K27jeeAUDKyLnbkfqBFW25Inxgc_WUyTwAI1lSJGUqk",
 "outlet": "Washington Post",
-"updated": "2026-12-17T05:27:50.843035+00:00"
+"updated": "2026-12-17T08:27:45.787737+00:00"
 },
 "261216p55": {
 "first_seen": "2026-12-16T17:27:40.657780+00:00",
@@ -10048,11 +9772,19 @@
 {
 "name": "Bitcoin Magazine",
 "url": "https://bitcoinmagazine.com/news/justice-department-emergency-alert-system"
+},
+{
+"name": "Silicon UK",
+"url": "https://www.silicon.co.uk/cybersecurity/justice-department-hack-632717"
+},
+{
+"name": "The Hacker News",
+"url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html"
 }
 ],
 "original": "http://www.forbes.com/sites/thomasbrewster/2026/12/16/justice-department-hit-in-massive-ai-powered-cyberattack-wave/",
 "outlet": "Forbes",
-"updated": "2026-12-17T05:27:50.843035+00:00"
+"updated": "2026-12-17T08:27:45.787737+00:00"
 },
 "261216p56": {
 "first_seen": "2026-12-16T17:27:40.657780+00:00",
@@ -10072,7 +9804,7 @@
 ],
 "original": "https://www.theinformation.com/articles/openai-executives-discussed-springtime-ipo",
 "outlet": "The Information",
-"updated": "2026-12-17T05:27:50.843035+00:00"
+"updated": "2026-12-17T08:27:45.787737+00:00"
 },
 "261216p57": {
 "first_seen": "2026-12-16T20:27:16.846290+00:00",
@@ -10096,7 +9828,7 @@
 ],
 "original": "https://www.pi.website/blog/pi1",
 "outlet": "Physical Intelligence",
-"updated": "2026-12-17T05:27:50.843035+00:00"
+"updated": "2026-12-17T08:27:45.787737+00:00"
 },
 "261216p58": {
 "first_seen": "2026-12-16T20:27:16.846290+00:00",
@@ -10180,7 +9912,7 @@
 ],
 "original": "https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html",
 "outlet": "CNBC",
-"updated": "2026-12-17T05:27:50.843035+00:00"
+"updated": "2026-12-17T08:27:45.787737+00:00"
 },
 "261216p59": {
 "first_seen": "2026-12-16T20:27:16.846290+00:00",
@@ -10268,11 +10000,15 @@
 {
 "name": "The Apple Post",
 "url": "https://www.theapplepost.com/2026/12/17/74943/is-apple-vision-pro-being-discontinued-what-existing-owners-need-to-know/"
+},
+{
+"name": "Digit",
+"url": "https://www.digit.in/features/wearable-devices/apple-is-reportedly-winding-down-vision-pro-as-john-ternus-shifts-focus-to-smart-glasses-and-ai.html"
 }
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-16/apple-vision-pro-headset-out-of-stock-at-99-of-apple-stores-for-online-pickup?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzQ0NDAyMiwiZXhwIjoxNzk4MDQ4ODIyLCJhcnRpY2xlSWQiOiJUUTIxSEVLSzNOWTkwMCIsImJjb25uZWN0SWQiOiJDNEVEQ0FFMUZBMDU0MEJFQTI0QTlGMjExQzFFOTA4MCJ9.3_Z_Ft0clYgU2AyHoFBYWwzajW6FJQRF26IbUIPlvLA",
 "outlet": "Bloomberg",
-"updated": "2026-12-17T05:27:50.843035+00:00"
+"updated": "2026-12-17T08:27:45.787737+00:00"
 },
 "261216p6": {
 "first_seen": "2026-12-16T08:27:58.925489+00:00",
@@ -10388,7 +10124,7 @@
 ],
 "original": "https://claude.com/resources/articles/connect-plugins-with-claude-account",
 "outlet": "Claude",
-"updated": "2026-12-17T05:27:50.843035+00:00"
+"updated": "2026-12-17T08:27:45.787737+00:00"
 },
 "261216p61": {
 "first_seen": "2026-12-16T20:27:16.846290+00:00",
@@ -10408,11 +10144,15 @@
 {
 "name": "Unite.AI",
 "url": "https://www.unite.ai/pi-1-puts-robot-actions-at-the-center-of-foundation-model-training/"
+},
+{
+"name": "Seoul Economic Daily",
+"url": "https://en.sedaily.com/business/2026/12/17/robots-that-think-and-cook-us-startup-valued-at-278"
 }
 ],
 "original": "https://www.forbes.com/sites/annatong/2026/12/16/robot-startup-physical-intelligence-raises-15-billion-at-206-billion-valuation/",
 "outlet": "Forbes",
-"updated": "2026-12-17T05:27:50.843035+00:00"
+"updated": "2026-12-17T08:27:45.787737+00:00"
 },
 "261216p62": {
 "first_seen": "2026-12-16T23:27:20.781249+00:00",
@@ -10448,11 +10188,15 @@
 {
 "name": "TestingCatalog AI News",
 "url": "https://www.testingcatalog.com/google-releases-gemini-live-duplex-1-and-gemini-live-1/"
+},
+{
+"name": "Business Standard",
+"url": "https://www.business-standard.com/technology/tech-news/google-adds-agentic-capabilities-to-gemini-live-with-new-models-what-s-new-126121700363_1.html"
 }
 ],
 "original": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
 "outlet": "Google",
-"updated": "2026-12-17T05:27:50.843035+00:00"
+"updated": "2026-12-17T08:27:45.787737+00:00"
 },
 "261216p63": {
 "first_seen": "2026-12-16T23:27:20.781249+00:00",
@@ -10464,7 +10208,7 @@
 ],
 "original": "https://x.com/artificialanlys/status/2133291149771334036",
 "outlet": "@artificialanlys",
-"updated": "2026-12-17T05:27:50.843035+00:00"
+"updated": "2026-12-17T08:27:45.787737+00:00"
 },
 "261216p64": {
 "first_seen": "2026-12-16T23:27:20.781249+00:00",
@@ -10500,11 +10244,19 @@
 {
 "name": "WeRSM",
 "url": "https://wersm.com/meta-muse-ai-agent-ray-ban-smart-glasses/"
+},
+{
+"name": "Digit",
+"url": "https://www.digit.in/features/wearable-devices/meta-muse-ai-is-coming-to-smart-glasses-supported-models-features-and-how-to-enable-it.html"
+},
+{
+"name": "The Indian Express",
+"url": "https://indianexpress.com/article/technology/tech-news-technology/metas-muse-ai-agent-arrives-on-smart-glasses-but-theres-a-catch-11009447/"
 }
 ],
 "original": "https://www.engadget.com/2348587/muse-is-starting-to-roll-out-to-meta-smart-glasses/",
 "outlet": "Engadget",
-"updated": "2026-12-17T05:27:50.843035+00:00"
+"updated": "2026-12-17T08:27:45.787737+00:00"
 },
 "261216p65": {
 "first_seen": "2026-12-16T23:27:20.781249+00:00",
@@ -10520,7 +10272,7 @@
 ],
 "original": "https://cyberinsider.com/annas-archive-shuts-down-following-suspected-enforcement-action/",
 "outlet": "CyberInsider",
-"updated": "2026-12-17T05:27:50.843035+00:00"
+"updated": "2026-12-17T08:27:45.787737+00:00"
 },
 "261216p66": {
 "first_seen": "2026-12-16T23:27:20.781249+00:00",
@@ -10548,11 +10300,15 @@
 {
 "name": "Seoul Economic Daily",
 "url": "https://en.sedaily.com/world/2026/12/17/musk-moves-to-cut-nvidia-reliance-with-broadcom-ai-chip"
+},
+{
+"name": "Implicator.ai",
+"url": "https://www.implicator.ai/sources-spacex-developing-ai-chip-broadcom-made-tsmc-not/"
 }
 ],
 "original": "https://www.reuters.com/business/media-telecom/spacex-developing-in-house-ai-chip-with-broadcom-sources-say-2026-12-16/",
 "outlet": "Reuters",
-"updated": "2026-12-17T05:27:50.843035+00:00"
+"updated": "2026-12-17T08:27:45.787737+00:00"
 },
 "261216p67": {
 "first_seen": "2026-12-16T23:27:20.781249+00:00",
@@ -10596,11 +10352,15 @@
 {
 "name": "The Neuron",
 "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-17-2026/"
+},
+{
+"name": "Livemint",
+"url": "https://www.livemint.com/ai/metas-muse-can-create-30-second-ai-videos-edit-videos-and-work-with-smart-glasses-key-features-explained-11797485611399.html"
 }
 ],
 "original": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
 "outlet": "Meta Newsroom",
-"updated": "2026-12-17T05:27:50.843035+00:00"
+"updated": "2026-12-17T08:27:45.787737+00:00"
 },
 "261216p68": {
 "first_seen": "2026-12-16T23:27:20.781249+00:00",
@@ -10612,11 +10372,15 @@
 {
 "name": "Reuters",
 "url": "https://economictimes.indiatimes.com/tech/technology/meta-bringing-ai-token-budgets-in-january-to-rein-in-costs/articleshow/136808696.cms"
+},
+{
+"name": "Digit",
+"url": "https://www.digit.in/news/general/meta-wants-to-limit-ai-usage-for-employees-will-put-usage-cap-from-next-month-here-is-why.html"
 }
 ],
 "original": "https://www.theinformation.com/articles/meta-roll-ai-token-budgets-january-rein-costs",
 "outlet": "The Information",
-"updated": "2026-12-17T05:27:50.843035+00:00"
+"updated": "2026-12-17T08:27:45.787737+00:00"
 },
 "261216p69": {
 "first_seen": "2026-12-17T02:27:12.149857+00:00",
@@ -10628,11 +10392,15 @@
 {
 "name": "Inc.com",
 "url": "https://www.inc.com/sam-blum/character-ai-bankruptcy-sale-advances-amid-fresh-concerns-over-minors-chat-data/91446221"
+},
+{
+"name": "AIM",
+"url": "https://analyticsindiamag.com/ai-news/characterais-25-million-bankruptcy-sale-gets-court-nod-despite-data-concerns"
 }
 ],
 "original": "https://www.reuters.com/legal/government/characterai-gets-court-approval-sell-its-business-25-million-2026-12-16/",
 "outlet": "Reuters",
-"updated": "2026-12-17T05:27:50.843035+00:00"
+"updated": "2026-12-17T08:27:45.787737+00:00"
 },
 "261216p7": {
 "first_seen": "2026-12-16T08:27:58.925489+00:00",
@@ -10684,11 +10452,15 @@
 {
 "name": "Business Today",
 "url": "https://www.businesstoday.in/technology/story/us-launches-si-workforce-hub-with-openai-google-microsoft-what-it-says-about-ai-jobs-573859-2026-12-17"
+},
+{
+"name": "Trump's Truth",
+"url": "https://www.trumpstruth.org/statuses/43965"
 }
 ],
 "original": "https://www.reuters.com/business/retail-consumer/trump-says-amazon-microsoft-will-be-allowed-sign-white-house-accord-2026-12-17/",
 "outlet": "Reuters",
-"updated": "2026-12-17T05:27:50.843035+00:00"
+"updated": "2026-12-17T08:27:45.787737+00:00"
 },
 "261216p71": {
 "first_seen": "2026-12-17T02:27:12.149857+00:00",
@@ -10720,7 +10492,7 @@
 ],
 "original": "https://www.cbsnews.com/news/state-department-warning-nvidia-chips-industrial-scale-diversion/",
 "outlet": "CBS News",
-"updated": "2026-12-17T05:27:50.843035+00:00"
+"updated": "2026-12-17T08:27:45.787737+00:00"
 },
 "261216p72": {
 "first_seen": "2026-12-17T02:27:12.149857+00:00",
@@ -10760,7 +10532,7 @@
 ],
 "original": "https://www.wsj.com/politics/national-security/missed-warnings-and-lax-oversight-put-lutnick-in-the-hot-seat-8e63f9db?st=G5vPwT&reflink=desktopwebshare_permalink",
 "outlet": "Wall Street Journal",
-"updated": "2026-12-17T05:27:50.843035+00:00"
+"updated": "2026-12-17T08:27:45.787737+00:00"
 },
 "261216p73": {
 "first_seen": "2026-12-17T05:27:50.843035+00:00",
@@ -10772,7 +10544,7 @@
 ],
 "original": "https://www.nytimes.com/2026/12/16/business/resy-service-disruption-suspicious-activity.html",
 "outlet": "New York Times",
-"updated": "2026-12-17T05:27:50.843035+00:00"
+"updated": "2026-12-17T08:27:45.787737+00:00"
 },
 "261216p74": {
 "first_seen": "2026-12-17T05:27:50.843035+00:00",
@@ -10784,18 +10556,26 @@
 {
 "name": "Business Wire",
 "url": "https://www.businesswire.com/news/home/20261216506929/en/Coinflow-Raises-%2442M-Strategic-Round-as-It-Expands-Global-Payments-Infrastructure"
+},
+{
+"name": "The SaaS News",
+"url": "https://www.thesaasnews.com/news/coinflow-raises-42m-strategic-round/"
+},
+{
+"name": "CoinGape",
+"url": "https://coingape.com/triple-as-eric-barber-on-stablecoin-adoption-cross-border-payments-and-the-future-of-global-finance/"
 }
 ],
 "original": "https://fortune.com/2026/12/16/stablecoin-startup-coinflow-42-million-payouts-for-agent-shopping/",
 "outlet": "Fortune",
-"updated": "2026-12-17T05:27:50.843035+00:00"
+"updated": "2026-12-17T08:27:45.787737+00:00"
 },
 "261216p75": {
 "first_seen": "2026-12-17T05:27:50.843035+00:00",
 "more": [],
 "original": "https://www.theatlantic.com/ideas/2026/12/pangram-ai-literature-denial/689790/?gift=Afjo8ZWiYsxozi9wkwT7E17ChZGkAE9VDiikrwkNp9g&utm_source=copy-link&utm_medium=social&utm_campaign=share",
 "outlet": "The Atlantic",
-"updated": "2026-12-17T05:27:50.843035+00:00"
+"updated": "2026-12-17T08:27:45.787737+00:00"
 },
 "261216p76": {
 "first_seen": "2026-12-17T05:27:50.843035+00:00",
@@ -10803,11 +10583,15 @@
 {
 "name": "Reuters",
 "url": "https://www.reuters.com/technology/anthropic-halts-work-with-ai-data-startup-mercor-after-cyberattack-forbes-2026-12-17/"
+},
+{
+"name": "Reuters",
+"url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-halts-work-with-ai-data-startup-mercor-after-cyberattack/articleshow/136807995.cms"
 }
 ],
 "original": "https://www.forbes.com/sites/richardnieva/2026/12/16/mercor-anthropic/",
 "outlet": "Forbes",
-"updated": "2026-12-17T05:27:50.843035+00:00"
+"updated": "2026-12-17T08:27:45.787737+00:00"
 },
 "261216p77": {
 "first_seen": "2026-12-17T05:27:50.843035+00:00",
@@ -10891,7 +10675,7 @@
 ],
 "original": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
 "outlet": "TechCrunch",
-"updated": "2026-12-17T05:27:50.843035+00:00"
+"updated": "2026-12-17T08:27:45.787737+00:00"
 },
 "261216p78": {
 "first_seen": "2026-12-17T05:27:50.843035+00:00",
@@ -10899,18 +10683,22 @@
 {
 "name": "iClarified",
 "url": "https://www.iclarified.com/104529/x-money-opens-to-free-accounts-in-the-us"
+},
+{
+"name": "GSMArena.com",
+"url": "https://www.gsmarena.com/elon_musks_x_money_is_now_available_to_everyone_in_the_us_with_apple_pay_support-news-75944.php"
 }
 ],
 "original": "https://9to5mac.com/2026/12/16/x-money-all-us-users-apple-pay/",
 "outlet": "9to5Mac",
-"updated": "2026-12-17T05:27:50.843035+00:00"
+"updated": "2026-12-17T08:27:45.787737+00:00"
 },
 "261216p79": {
 "first_seen": "2026-12-17T05:27:50.843035+00:00",
 "more": [],
-"original": "https://www.bloomberg.com/news/articles/2026-12-17/google-went-hardcore-in-bringing-ai-to-kids-documents-show",
+"original": "https://www.bloomberg.com/news/articles/2026-12-17/google-went-hardcore-in-bringing-ai-to-kids-documents-show?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzQ3OTgyNCwiZXhwIjoxNzk4MDg0NjI0LCJhcnRpY2xlSWQiOiJUUTYwTDVSS1YyVFgwMCIsImJjb25uZWN0SWQiOiIxMEJDQkE5REUzM0U0M0M0ODBBNzNCMjFFQzdGQ0Q2RiJ9.i365qKrEfxsY8yKDNZOzWAH6U0n6doNgbmioovyeqT0",
 "outlet": "Bloomberg",
-"updated": "2026-12-17T05:27:50.843035+00:00"
+"updated": "2026-12-17T08:27:45.787737+00:00"
 },
 "261216p8": {
 "first_seen": "2026-12-16T08:27:58.925489+00:00",
@@ -11011,5 +10799,195 @@
 "original": "https://www.ft.com/content/d526e272-17b4-45c4-9ec2-408da36caf53",
 "outlet": "Financial Times",
 "updated": "2026-12-16T20:27:16.846290+00:00"
+},
+"261217p1": {
+"first_seen": "2026-12-17T08:27:45.787737+00:00",
+"more": [],
+"original": "https://www.ft.com/content/7ec715e0-e1f3-42d4-89d1-d5ee9f63baa0",
+"outlet": "Financial Times",
+"updated": "2026-12-17T08:27:45.787737+00:00"
+},
+"261217p10": {
+"first_seen": "2026-12-17T08:27:45.787737+00:00",
+"more": [
+{
+"name": "iThinkDifferent",
+"url": "https://www.ithinkdiff.com/states-sue-ai-companies-high-risk-ai-lawsuit/"
+},
+{
+"name": "Breitbart",
+"url": "https://www.breitbart.com/tech/2026/12/16/imperiling-the-safety-of-our-residents-state-attorneys-general-suing-top-u-s-chinese-ai-companies/"
+}
+],
+"original": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+"outlet": "TechCrunch",
+"updated": "2026-12-17T08:27:45.787737+00:00"
+},
+"261217p11": {
+"first_seen": "2026-12-17T08:27:45.787737+00:00",
+"more": [
+{
+"name": "Latitude Media",
+"url": "https://www.latitudemedia.com/news/nscale-is-pausing-its-neocloud-bid-what-does-that-mean-for-the-market/"
+}
+],
+"original": "https://www.ft.com/content/c414dcd8-6714-4ddd-94d1-30a7db3d9157",
+"outlet": "Financial Times",
+"updated": "2026-12-17T08:27:45.787737+00:00"
+},
+"261217p12": {
+"first_seen": "2026-12-17T08:27:45.787737+00:00",
+"more": [],
+"original": "https://www.nytimes.com/2026/12/16/technology/hackers-ai-cyberattack-ransom.html?unlocked_article_code=1.YVE.cFun.kKdA6MSeNXIC&smid=nytcore-ios-share",
+"outlet": "New York Times",
+"updated": "2026-12-17T08:27:45.787737+00:00"
+},
+"261217p13": {
+"first_seen": "2026-12-17T08:27:45.787737+00:00",
+"more": [],
+"original": "https://resobscura.substack.com/p/finding-shakespeare-in-a-haystack",
+"outlet": "Res Obscura",
+"updated": "2026-12-17T08:27:45.787737+00:00"
+},
+"261217p2": {
+"first_seen": "2026-12-17T08:27:45.787737+00:00",
+"more": [
+{
+"name": "Associated Press",
+"url": "https://apnews.com/article/pjm-states-data-centers-power-electricity-transmission-outages-e7c300d2645e4e9cbeaa42231fc68a00"
+},
+{
+"name": "Unite.AI",
+"url": "https://www.unite.ai/pjm-proposes-delaying-capacity-auction-amid-ai-data-center-demand/"
+}
+],
+"original": "https://www.bloomberg.com/news/articles/2026-12-16/pjm-grid-proposes-canceling-may-2027-capacity-auction",
+"outlet": "Bloomberg",
+"updated": "2026-12-17T08:27:45.787737+00:00"
+},
+"261217p3": {
+"first_seen": "2026-12-17T08:27:45.787737+00:00",
+"more": [
+{
+"name": "Fortune India",
+"url": "https://www.fortuneindia.com/markets/yatra-online-shares-jump-10-as-ixigo-to-acquire-up-to-6266-stake-in-1081-crore-all-cash-deal/175820"
+},
+{
+"name": "Entrackr",
+"url": "https://entrackr.com/snippets/ixigo-to-acquire-controlling-stake-in-yatra-online-for-up-to-rs-1081-cr-12909473"
+},
+{
+"name": "Skift",
+"url": "https://skift.com/2026/12/14/ixigo-to-buy-control-of-yatra-in-bid-for-indias-corporate-travel-market/"
+},
+{
+"name": "VCCircle",
+"url": "https://www.vccircle.com/prosusbacked-ixigo-to-buy-controlling-stake-in-yatra"
+},
+{
+"name": "Storyboard18",
+"url": "https://www.storyboard18.com/brand-marketing/ixigo-to-acquire-controlling-stake-in-yatra-for-up-to-%E2%82%B91081-crore-ai-corporate-travel-in-focus-ws-l-116788.htm"
+},
+{
+"name": "Inc42",
+"url": "https://inc42.com/buzz/ixigo-to-acquire-majority-stake-in-yatra-india-for-up-to-%E2%82%B91408-cr/"
+},
+{
+"name": "MediaNama",
+"url": "https://www.medianama.com/2026/12/223-ixigo-acquire-majority-stake-yatra/"
+},
+{
+"name": "Inc42",
+"url": "https://inc42.com/buzz/yatra-to-delist-from-nasdaq-after-ixigo-acquisition/"
+},
+{
+"name": "Inc42",
+"url": "https://inc42.com/buzz/yatra-shares-zoom-9-7-after-ixigo-signs-majority-acquisition-deal/"
+}
+],
+"original": "https://www.reuters.com/world/india/travel-agency-yatra-sell-controlling-stake-india-unit-ixigo-2026-12-14/",
+"outlet": "Reuters",
+"updated": "2026-12-17T08:27:45.787737+00:00"
+},
+"261217p4": {
+"first_seen": "2026-12-17T08:27:45.787737+00:00",
+"more": [],
+"original": "https://www.ft.com/content/265a0e68-8330-4d88-839a-99dd73fff373",
+"outlet": "Financial Times",
+"updated": "2026-12-17T08:27:45.787737+00:00"
+},
+"261217p5": {
+"first_seen": "2026-12-17T08:27:45.787737+00:00",
+"more": [
+{
+"name": "Yahoo Finance",
+"url": "https://finance.yahoo.com/markets/article/lutnick-points-fingers-as-he-prepares-for-senate-grilling-on-thursday-204153957.html"
+},
+{
+"name": "The Japan Times",
+"url": "https://www.japantimes.co.jp/news/2026/12/17/world/politics/lutnick-lfg-hearing-us-chip-curbs/"
+},
+{
+"name": "Politico",
+"url": "https://www.politico.com/f/?id=000001a2-825e-d657-abae-e65eac050000"
+},
+{
+"name": "The Hill",
+"url": "https://thehill.com/policy/technology/6286359-lutnick-defiant-chip-controls-senate-banking-hearing/"
+},
+{
+"name": "CNBC",
+"url": "https://www.cnbc.com/2026/12/16/howard-lutnick-testimony-senate-nvidia-chips.html"
+}
+],
+"original": "https://www.politico.com/live-updates/2026/12/16/congress/howard-lutnick-testimony-senate-hearing-01217462",
+"outlet": "Politico",
+"updated": "2026-12-17T08:27:45.787737+00:00"
+},
+"261217p6": {
+"first_seen": "2026-12-17T08:27:45.787737+00:00",
+"more": [
+{
+"name": "VC Cafe",
+"url": "https://www.vccafe.com/agentic-protectionism/"
+},
+{
+"name": "Google Workspace",
+"url": "https://workspace.google.com/terms/ai-tools/"
+},
+{
+"name": "Google for Developers",
+"url": "https://developers.google.com/workspace/guides/quota-usage-tiers"
+}
+],
+"original": "https://www.androidauthority.com/google-ai-agent-rules-gmail-drive-mcp-30-day-limit-3747088/",
+"outlet": "Android Authority",
+"updated": "2026-12-17T08:27:45.787737+00:00"
+},
+"261217p7": {
+"first_seen": "2026-12-17T08:27:45.787737+00:00",
+"more": [],
+"original": "https://asia.nikkei.com/business/china-tech/china-s-cxmt-to-buy-3-stake-in-telecom-supplier-zte",
+"outlet": "Nikkei Asia",
+"updated": "2026-12-17T08:27:45.787737+00:00"
+},
+"261217p8": {
+"first_seen": "2026-12-17T08:27:45.787737+00:00",
+"more": [
+{
+"name": "The Daily Wire",
+"url": "https://www.dailywire.com/news/lutnicks-commerce-department-touts-major-samsung-deal-ahead-of-nvidia-hearings"
+}
+],
+"original": "https://www.cnbc.com/2026/12/17/samsung-stake-us-korea-denial.html",
+"outlet": "CNBC",
+"updated": "2026-12-17T08:27:45.787737+00:00"
+},
+"261217p9": {
+"first_seen": "2026-12-17T08:27:45.787737+00:00",
+"more": [],
+"original": "https://asia.nikkei.com/business/tech/semiconductors/intel-works-with-japan-s-toray-to-solve-chip-packaging-bottleneck",
+"outlet": "Nikkei Asia",
+"updated": "2026-12-17T08:27:45.787737+00:00"
 }
 }
