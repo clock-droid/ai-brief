@@ -7897,7 +7897,7 @@
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-17/google-went-hardcore-in-bringing-ai-to-kids-documents-show?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzQ3OTgyNCwiZXhwIjoxNzk4MDg0NjI0LCJhcnRpY2xlSWQiOiJUUTYwTDVSS1YyVFgwMCIsImJjb25uZWN0SWQiOiIxMEJDQkE5REUzM0U0M0M0ODBBNzNCMjFFQzdGQ0Q2RiJ9.i365qKrEfxsY8yKDNZOzWAH6U0n6doNgbmioovyeqT0",
 "outlet": "Bloomberg",
-"updated": "2026-12-17T23:27:18.983324+00:00"
+"updated": "2026-12-18T02:26:57.892729+00:00"
 },
 "261216p8": {
 "first_seen": "2026-12-16T08:27:58.925489+00:00",
@@ -8005,11 +8005,15 @@
 {
 "name": "Livemint",
 "url": "https://www.livemint.com/companies/news/founder-mode-on-sergey-brin-steps-up-on-ai-as-hassabis-steps-aside-top-talent-exits-in-google-s-205bn-spending-year-11797509231345.html"
+},
+{
+"name": "WeRSM",
+"url": "https://wersm.com/artists-creative-control-generative-ai-tools/"
 }
 ],
 "original": "https://www.ft.com/content/7ec715e0-e1f3-42d4-89d1-d5ee9f63baa0",
 "outlet": "Financial Times",
-"updated": "2026-12-17T23:27:18.983324+00:00"
+"updated": "2026-12-18T02:26:57.892729+00:00"
 },
 "261217p10": {
 "first_seen": "2026-12-17T08:27:45.787737+00:00",
@@ -8224,7 +8228,7 @@
 "more": [],
 "original": "https://www.bloomberg.com/news/articles/2026-12-17/minimax-s-new-model-sparks-valuation-rethink-with-130-rally",
 "outlet": "Bloomberg",
-"updated": "2026-12-17T23:27:18.983324+00:00"
+"updated": "2026-12-18T02:26:57.892729+00:00"
 },
 "261217p19": {
 "first_seen": "2026-12-17T11:27:33.886273+00:00",
@@ -8444,11 +8448,15 @@
 {
 "name": "Courthouse News Service",
 "url": "https://www.courthousenews.com/like-a-slot-machine-eu-fines-tiktok-2b-over-addictive-design/"
+},
+{
+"name": "SmartCompany",
+"url": "https://www.smartcompany.com.au/information-technology/eu-hits-tiktok-with-record-3-1-billion-fine-addictive-design/"
 }
 ],
 "original": "https://www.independent.ie/business/tiktok-hit-with-record-1.9bn-eu-fine-for-slot-machine-style-addictive-algorithms/a/166353153.html",
 "outlet": "Irish Independent",
-"updated": "2026-12-17T23:27:18.983324+00:00"
+"updated": "2026-12-18T02:26:57.892729+00:00"
 },
 "261217p2": {
 "first_seen": "2026-12-17T08:27:45.787737+00:00",
@@ -8512,7 +8520,7 @@
 ],
 "original": "https://www.ft.com/content/aa0e90d2-8ab7-462c-8989-cec716f91d23",
 "outlet": "Financial Times",
-"updated": "2026-12-17T23:27:18.983324+00:00"
+"updated": "2026-12-18T02:26:57.892729+00:00"
 },
 "261217p21": {
 "first_seen": "2026-12-17T14:27:33.707052+00:00",
@@ -8552,7 +8560,7 @@
 ],
 "original": "https://www.reuters.com/world/music-labels-seek-overturn-openais-landmark-court-win-india-2026-12-17/",
 "outlet": "Reuters",
-"updated": "2026-12-17T23:27:18.983324+00:00"
+"updated": "2026-12-18T02:26:57.892729+00:00"
 },
 "261217p22": {
 "first_seen": "2026-12-17T14:27:33.707052+00:00",
@@ -8588,7 +8596,7 @@
 ],
 "original": "https://www.nytimes.com/2026/12/17/us/politics/nvidia-secretive-influence-campaign.html?unlocked_article_code=1.YlE.-jG3.Y84Qg3CfHkSH&smid=url-share",
 "outlet": "New York Times",
-"updated": "2026-12-17T23:27:18.983324+00:00"
+"updated": "2026-12-18T02:26:57.892729+00:00"
 },
 "261217p23": {
 "first_seen": "2026-12-17T14:27:33.707052+00:00",
@@ -8616,11 +8624,27 @@
 {
 "name": "MacDailyNews",
 "url": "https://macdailynews.com/2026/12/17/iphone-assembler-foxconn-dismisses-subsidiary-staff-over-alleged-nvidia-chip-smuggling-into-china/"
+},
+{
+"name": "Nikkei Asia",
+"url": "https://asia.nikkei.com/business/technology/artificial-intelligence/foxconn-says-nvidia-ai-chips-stolen-in-taiwan"
+},
+{
+"name": "iThinkDifferent",
+"url": "https://www.ithinkdiff.com/foxconn-fires-staff-nvidia-chip-theft-taiwan/"
+},
+{
+"name": "Tom's Hardware",
+"url": "https://www.tomshardware.com/tech-industry/semiconductors/foxconn-fires-subsidiary-employees-for-stealing-nvidia-b200-gpus-ingrasys-workers-accused-of-lifting-hundreds-of-chips-and-selling-them-in-china"
+},
+{
+"name": "Reuters",
+"url": "https://www.reuters.com/world/asia-pacific/foxconn-cooperating-with-police-after-reported-nvidia-chip-theft-taiwan-2026-12-17/"
 }
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-17/hon-hai-dismisses-staff-who-allegedly-sold-nvidia-chips-to-china",
 "outlet": "Bloomberg",
-"updated": "2026-12-17T23:27:18.983324+00:00"
+"updated": "2026-12-18T02:26:57.892729+00:00"
 },
 "261217p25": {
 "first_seen": "2026-12-17T14:27:33.707052+00:00",
@@ -8696,7 +8720,7 @@
 ],
 "original": "https://www.wired.com/story/a-malicious-friend-request-could-hack-wechat-accounts-with-zero-clicks/",
 "outlet": "Wired",
-"updated": "2026-12-17T23:27:18.983324+00:00"
+"updated": "2026-12-18T02:26:57.892729+00:00"
 },
 "261217p27": {
 "first_seen": "2026-12-17T14:27:33.707052+00:00",
@@ -8712,7 +8736,7 @@
 ],
 "original": "https://stratechery.com/2026/an-interview-with-amazon-ceo-andy-jassy-about-ai-investment-and-agentic-commerce/",
 "outlet": "Stratechery",
-"updated": "2026-12-17T23:27:18.983324+00:00"
+"updated": "2026-12-18T02:26:57.892729+00:00"
 },
 "261217p28": {
 "first_seen": "2026-12-17T14:27:33.707052+00:00",
@@ -8728,7 +8752,7 @@
 ],
 "original": "https://www.nytimes.com/2026/12/17/arts/sophie-rain-onlyfans-ai-sex-bots.html?unlocked_article_code=1.YlE.mHrn.mXtdxEf1tGQq&smid=url-share",
 "outlet": "New York Times",
-"updated": "2026-12-17T23:27:18.983324+00:00"
+"updated": "2026-12-18T02:26:57.892729+00:00"
 },
 "261217p29": {
 "first_seen": "2026-12-17T14:27:33.707052+00:00",
@@ -8892,7 +8916,7 @@
 ],
 "original": "https://www.wsj.com/us-news/law/innocent-people-are-getting-arrested-because-of-ai-facial-recognition-flaws-0f123f34?st=3igSLc&reflink=desktopwebshare_permalink",
 "outlet": "Wall Street Journal",
-"updated": "2026-12-17T23:27:18.983324+00:00"
+"updated": "2026-12-18T02:26:57.892729+00:00"
 },
 "261217p31": {
 "first_seen": "2026-12-17T14:27:33.707052+00:00",
@@ -8928,11 +8952,19 @@
 {
 "name": "RespawnFirst",
 "url": "https://respawnfirst.com/chinas-ai-giants-are-trying-to-back-out-of-samsung-and-sk-hynix-memory-deal/"
+},
+{
+"name": "Korea JoongAng Daily",
+"url": "https://www.koreajoongangdaily.com/business/samsung-sk-hynix-stocks-dip-as-micron-signals-cracks-in-nand-demand/13029336"
+},
+{
+"name": "Seoul Economic Daily",
+"url": "https://en.sedaily.com/finance/2026/12/18/samsung-bets-130-trillion-won-on-taylor-plant-to-lead"
 }
 ],
 "original": "https://www.theinformation.com/articles/chinas-ai-giants-push-shrink-memory-chip-deals-samsung-sk-hynix",
 "outlet": "The Information",
-"updated": "2026-12-17T23:27:18.983324+00:00"
+"updated": "2026-12-18T02:26:57.892729+00:00"
 },
 "261217p32": {
 "first_seen": "2026-12-17T14:27:33.707052+00:00",
@@ -9156,11 +9188,91 @@
 {
 "name": "Nextgov/FCW",
 "url": "https://www.nextgov.com/policy/2026/12/lutnick-defends-commerces-chip-export-controls-senators-question-nvidia-oversight/417872/"
+},
+{
+"name": "New York Times",
+"url": "https://www.nytimes.com/2026/12/17/technology/howard-lutnick-megaspeed-nvidia-testimony-takeaways.html"
+},
+{
+"name": "Barron's Online",
+"url": "https://www.barrons.com/articles/stocks-today-ai-bounce-indexes-higher-e02ccc5a"
+},
+{
+"name": "Gizmodo",
+"url": "https://gizmodo.com/nvidias-board-chair-and-directors-summoned-for-public-senate-hearing-and-its-stock-price-is-soaring-2000853962"
+},
+{
+"name": "Wired",
+"url": "https://www.wired.com/story/howard-lutnick-tells-senators-the-nvidia-scandal-is-everyones-fault-but-his-own/"
+},
+{
+"name": "CBS News",
+"url": "https://www.cbsnews.com/news/breaking-down-lutnicks-claims-during-his-congressional-testimony-on-nvidia-chip-scandal/"
+},
+{
+"name": "Decrypt",
+"url": "https://decrypt.co/385333/senate-panel-threatens-nvidia-board-testify-ai-chip-exports-china"
+},
+{
+"name": "Associated Press",
+"url": "https://www.dw.com/en/us-commerce-chief-howard-lutnick-denies-criticism-over-nvidia-scandal/a-80260301"
+},
+{
+"name": "New York Post",
+"url": "https://nypost.com/2026/12/17/us-news/howard-lutnick-passes-the-buck-denies-blame-for-nvidia-ai-chip-scandal/"
+},
+{
+"name": "Washington Post",
+"url": "https://www.washingtonpost.com/opinions/2026/12/17/lutnicks-testimony-exposes-trump-team-divisions-over-chip-controls/"
+},
+{
+"name": "Slate",
+"url": "https://slate.com/news-and-politics/2026/12/howard-lutnick-nvidia-senate-testimony-fail.html"
+},
+{
+"name": "Roll Call",
+"url": "https://rollcall.com/2026/12/17/additional-nvidia-commerce-officials-summoned-for-hearings"
+},
+{
+"name": "The Hill",
+"url": "https://thehill.com/policy/technology/6287582-senate-requests-nvidia-testimony/"
+},
+{
+"name": "Alabama Daily News",
+"url": "https://aldailynews.com/britt-presses-lutnick-on-china-getting-a-hold-of-powerful-ai-chips/"
+},
+{
+"name": "The Wire China",
+"url": "https://www.thewirechina.com/2026/12/17/aivres-systems-the-ghost-at-the-lutnick-hearing/"
+},
+{
+"name": "Democrats",
+"url": "https://democrats.org/lutnick-put-u-s-national-security-at-risk-as-his-family-firm-made-money-from-nvidia/"
+},
+{
+"name": "New Republic",
+"url": "https://newrepublic.com/post/219157/howard-lutnick-elizabeth-warren-nvidia-questions"
+},
+{
+"name": "Mother Jones",
+"url": "https://www.motherjones.com/politics/2026/12/lutnick-is-apparently-okay-with-nvidia-policing-itself/"
+},
+{
+"name": "Deseret News",
+"url": "https://www.deseret.com/politics/2026/12/17/commerce-secretary-howard-lutnick-testifies-before-senate-banking-committee-amid-nvidia-fallout-scandal/"
+},
+{
+"name": "Politico",
+"url": "https://www.politico.com/news/2026/12/17/lutnick-testimony-nvidia-01218584"
+},
+{
+"name": "Financial Times",
+"url": "https://www.ft.com/content/4a7b60ce-8637-4c85-abb7-44bde0c1fb9f"
 }
 ],
 "original": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html",
 "outlet": "CNBC",
-"updated": "2026-12-17T23:27:18.983324+00:00"
+"updated": "2026-12-18T02:26:57.892729+00:00"
 },
 "261217p33": {
 "first_seen": "2026-12-17T17:27:19.590866+00:00",
@@ -9212,7 +9324,7 @@
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-17/-grand-theft-auto-vi-and-zelda-fuel-31-game-spending",
 "outlet": "Bloomberg",
-"updated": "2026-12-17T23:27:18.983324+00:00"
+"updated": "2026-12-18T02:26:57.892729+00:00"
 },
 "261217p34": {
 "first_seen": "2026-12-17T17:27:19.590866+00:00",
@@ -9372,11 +9484,19 @@
 {
 "name": "NBC Bay Area",
 "url": "https://www.nbcbayarea.com/news/national-international/howard-lutnick-senate-hearing-nvidia-chips-china-export-controls/4192453/"
+},
+{
+"name": "Bloomberg",
+"url": "https://www.bloomberg.com/news/articles/2026-12-17/lutnick-says-nvidia-risks-penalties-huang-affair-merits-probe"
+},
+{
+"name": "Associated Press",
+"url": "https://www.csmonitor.com/USA/Politics/2026/1217/lutnick-commerce-nvidia-chips-china-hearing"
 }
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-17/alice-huang-to-be-indicted-very-soon-lutnick-tells-senate",
 "outlet": "Bloomberg",
-"updated": "2026-12-17T23:27:18.983324+00:00"
+"updated": "2026-12-18T02:26:57.892729+00:00"
 },
 "261217p35": {
 "first_seen": "2026-12-17T17:27:19.590866+00:00",
@@ -9436,11 +9556,27 @@
 {
 "name": "Wall Street Journal",
 "url": "https://www.wsj.com/politics/five-key-takeaways-from-lutnicks-fiery-senate-hearing-1f88b7e7"
+},
+{
+"name": "The Daily Beast",
+"url": "https://www.thedailybeast.com/maga-south-carolina-senator-tim-scott-joins-gop-pile-on-over-howard-lutnick"
+},
+{
+"name": "Reuters",
+"url": "https://www.reuters.com/legal/government/four-takeaways-commerce-secretary-lutnicks-testimony-nvidia-2026-12-17/"
+},
+{
+"name": "The Bulwark",
+"url": "https://www.thebulwark.com/p/howard-lutnick-throws-the-entire"
+},
+{
+"name": "New York Post",
+"url": "https://nypost.com/2026/12/17/us-news/senate-calling-scott-bessent-us-trade-rep-jamieson-greer-to-testify-after-lutnick-testimony/"
 }
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-17/lutnick-defends-record-on-chip-controls-to-start-senate-hearing",
 "outlet": "Bloomberg",
-"updated": "2026-12-17T23:27:18.983324+00:00"
+"updated": "2026-12-18T02:26:57.892729+00:00"
 },
 "261217p36": {
 "first_seen": "2026-12-17T17:27:19.590866+00:00",
@@ -9448,11 +9584,19 @@
 {
 "name": "Unite.AI",
 "url": "https://www.unite.ai/crux-raises-100m-series-c-to-expand-its-energy-finance-platform/"
+},
+{
+"name": "Crux",
+"url": "https://www.crux.com/blog/what-our-100-million-series-c-means-for-crux-clients"
+},
+{
+"name": "SiliconANGLE",
+"url": "https://siliconangle.com/2026/12/17/infrastructure-financing-startup-crux-raises-100m-in-funding/"
 }
 ],
 "original": "https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout/",
 "outlet": "TechCrunch",
-"updated": "2026-12-17T23:27:18.983324+00:00"
+"updated": "2026-12-18T02:26:57.892729+00:00"
 },
 "261217p37": {
 "first_seen": "2026-12-17T17:27:19.590866+00:00",
@@ -9488,11 +9632,15 @@
 {
 "name": "Ars Technica",
 "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/"
+},
+{
+"name": "SiliconANGLE",
+"url": "https://siliconangle.com/2026/12/17/release-of-openais-upcoming-ai-smart-speaker-reportedly-pushed-back/"
 }
 ],
 "original": "https://www.theinformation.com/articles/openai-device-timeline-slips-company-looks-corporate-uses",
 "outlet": "The Information",
-"updated": "2026-12-17T23:27:18.983324+00:00"
+"updated": "2026-12-18T02:26:57.892729+00:00"
 },
 "261217p38": {
 "first_seen": "2026-12-17T17:27:19.590866+00:00",
@@ -9548,11 +9696,27 @@
 {
 "name": "Seoul Economic Daily",
 "url": "https://en.sedaily.com/world/2026/12/18/micron-to-build-first-home-soil-hbm-plant-in-new-york"
+},
+{
+"name": "SiliconANGLE",
+"url": "https://siliconangle.com/2026/12/17/micron-to-build-us-high-bandwidth-memory-packaging-facility-for-25b/"
+},
+{
+"name": "Motley Fool",
+"url": "https://www.fool.com/investing/2026/12/17/why-wolfspeed-stock-just-jumped/"
+},
+{
+"name": "Wolfspeed",
+"url": "https://www.businesswire.com/news/home/20261217179487/en/"
+},
+{
+"name": "Pulse 2.0",
+"url": "https://pulse2.com/micron-plans-25-billion-advanced-packaging-site-in-marcy-new-york-for-high-bandwidth-memory/"
 }
 ],
 "original": "https://www.reuters.com/technology/micron-plans-25-billion-us-chip-packaging-site-new-york-2026-12-17/",
 "outlet": "Reuters",
-"updated": "2026-12-17T23:27:18.983324+00:00"
+"updated": "2026-12-18T02:26:57.892729+00:00"
 },
 "261217p39": {
 "first_seen": "2026-12-17T17:27:19.590866+00:00",
@@ -9580,7 +9744,7 @@
 ],
 "original": "https://resiliencemedia.co/londons-vertical-exits-stealth-with-15m-to-build-ai-teammates-for-engineers/",
 "outlet": "Resilience Media",
-"updated": "2026-12-17T23:27:18.983324+00:00"
+"updated": "2026-12-18T02:26:57.892729+00:00"
 },
 "261217p4": {
 "first_seen": "2026-12-17T08:27:45.787737+00:00",
@@ -9704,11 +9868,83 @@
 {
 "name": "New Republic",
 "url": "https://newrepublic.com/post/219157/howard-lutnick-elizabeth-warren-nvidia-questions"
+},
+{
+"name": "Bloomberg",
+"url": "https://www.bloomberg.com/news/articles/2026-12-17/nvidia-board-top-attorney-summoned-by-us-senators-to-testify"
+},
+{
+"name": "TechCrunch",
+"url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/"
+},
+{
+"name": "Tom's Hardware",
+"url": "https://www.tomshardware.com/tech-industry/policy/lutnick-says-smuggled-nvidia-chips-went-from-dell-and-supermicro-to-china-commerce-secretary-tells-senators-that-chips-likely-did-not-go-directly-from-nvidia-to-megaspeed"
+},
+{
+"name": "New Republic",
+"url": "https://newrepublic.com/post/219172/howard-lutnick-blame-everyone-else-nvidia-chips"
+},
+{
+"name": "CBS News",
+"url": "https://www.cbsnews.com/sanfrancisco/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/"
+},
+{
+"name": "Legal Insurrection",
+"url": "https://legalinsurrection.com/2026/12/senators-slam-lutnicks-attempts-to-shift-blame-in-nvidia-chip-scandal/"
+},
+{
+"name": "NTD",
+"url": "https://www.ntd.com/key-takeaways-from-lutnicks-senate-hearing-on-nvidia-chips-and-china_1191886.html"
+},
+{
+"name": "Nikkei Asia",
+"url": "https://asia.nikkei.com/business/tech/semiconductors/us-eyes-new-chip-tracking-rules-within-weeks-lutnick-says"
+},
+{
+"name": "New York Times",
+"url": "https://www.nytimes.com/2026/12/17/business/dealbook/lutnick-testimony-congress.html"
+},
+{
+"name": "Barron's Online",
+"url": "https://www.barrons.com/articles/nvidia-howard-lutnick-congress-chips-trade-china-df07ae12"
+},
+{
+"name": "Washington Examiner",
+"url": "https://www.washingtonexaminer.com/opinion/4837831/howard-lutnick-trump-administration-nvidia-defense/"
+},
+{
+"name": "The Spectator",
+"url": "https://spectator.com/article/its-time-for-trump-to-dump-lutnick/?edition=us"
+},
+{
+"name": "ABC",
+"url": "https://www.abc.net.au/news/2026-12-18/howard-lutnick-gives-evidence-at-nvidia-hearing-congress/107141342"
+},
+{
+"name": "PCMag",
+"url": "https://uk.pcmag.com/ai/169078/us-to-indict-chinese-woman-nvidia-ceo-had-an-affair-with-soon-lutnick-says"
+},
+{
+"name": "Rolling Stone",
+"url": "https://www.rollingstone.com/politics/politics-news/howard-lutnick-senate-hearing-nvidia-scandal-1235678462/"
+},
+{
+"name": "Politico",
+"url": "https://www.politico.com/live-updates/2026/12/17/congress/senators-lutnick-nvidia-sales-ban-commerce-megaspeed-01217918"
+},
+{
+"name": "Reuters",
+"url": "https://www.reuters.com/world/china/nvidia-shares-jump-as-lutnick-defends-china-chip-controls-2026-12-17/"
+},
+{
+"name": "The Hill",
+"url": "https://thehill.com/homenews/administration/6287604-lutnick-expects-alice-huang-indictment/"
 }
 ],
 "original": "https://www.axios.com/2026/12/17/nvidia-congress-commerce-howard-lutnick",
 "outlet": "Axios",
-"updated": "2026-12-17T23:27:18.983324+00:00"
+"updated": "2026-12-18T02:26:57.892729+00:00"
 },
 "261217p41": {
 "first_seen": "2026-12-17T17:27:19.590866+00:00",
@@ -9744,7 +9980,7 @@
 ],
 "original": "https://www.theverge.com/entertainment/1058193/spotify-local-files-streaming-sharing",
 "outlet": "The Verge",
-"updated": "2026-12-17T23:27:18.983324+00:00"
+"updated": "2026-12-18T02:26:57.892729+00:00"
 },
 "261217p42": {
 "first_seen": "2026-12-17T17:27:19.590866+00:00",
@@ -9856,11 +10092,35 @@
 {
 "name": "Capital Brief",
 "url": "https://www.capitalbrief.com/newsletter/lutnick-blames-trump-officials-for-slow-nvidia-chip-crackdown-60173a54-de5c-457c-87c2-0ebd4eed0876/"
+},
+{
+"name": "SiliconANGLE",
+"url": "https://siliconangle.com/2026/12/17/lawmakers-press-howard-lutnick-over-failures-to-prevent-nvidia-chip-smuggling-calling-for-his-resignation/"
+},
+{
+"name": "Raw Story",
+"url": "https://www.rawstory.com/howard-lutnick-2678769639/"
+},
+{
+"name": "New York Post",
+"url": "https://nypost.com/2026/12/17/opinion/lutnicks-blame-game-and-senators-empty-fury-caused-nothing-on-chinas-nvidia-chips-to-be-answered/"
+},
+{
+"name": "The Hill",
+"url": "https://thehill.com/homenews/administration/6289629-senate-hears-lutnick-nvidia-chip-smuggling/"
+},
+{
+"name": "The Asia Business Daily",
+"url": "https://www.asiae.co.kr/en/article/2026121808573839847"
+},
+{
+"name": "Daily Mail",
+"url": "https://www.dailymail.com/opinion/us/article-16378311/howard-lutnick-nvidia-huang-senate-testimony-mark-halperin.html"
 }
 ],
 "original": "https://www.nytimes.com/2026/12/17/technology/lutnick-blame-bessent-nvidia-chips.html?unlocked_article_code=1.YlE.zM8d.7Wmbb1QfKqlO&smid=url-share",
 "outlet": "New York Times",
-"updated": "2026-12-17T23:27:18.983324+00:00"
+"updated": "2026-12-18T02:26:57.892729+00:00"
 },
 "261217p43": {
 "first_seen": "2026-12-17T17:27:19.590866+00:00",
@@ -9876,11 +10136,19 @@
 {
 "name": "Pulse 2.0",
 "url": "https://pulse2.com/ellipsis-health-raises-70-million-series-b-to-build-ai-clinical-operating-system/"
+},
+{
+"name": "Ellipsis Health",
+"url": "https://www.businesswire.com/news/home/20261217064709/en/Ellipsis-Health-Raises-%2470-Million-Series-B-to-Build-the-AI-Clinical-Operating-System-for-Continuous-Care"
+},
+{
+"name": "SiliconANGLE",
+"url": "https://siliconangle.com/2026/12/17/healthcare-ai-startup-ellipsis-health-raises-70m-for-its-sage-care-manager/"
 }
 ],
 "original": "https://www.axios.com/pro/health-tech-deals/2026/12/17/ellipsis-70m-series-b",
 "outlet": "Axios",
-"updated": "2026-12-17T23:27:18.983324+00:00"
+"updated": "2026-12-18T02:26:57.892729+00:00"
 },
 "261217p44": {
 "first_seen": "2026-12-17T20:27:02.052408+00:00",
@@ -9900,7 +10168,7 @@
 ],
 "original": "https://www.reuters.com/world/us-appeals-court-overturns-525-million-patent-verdict-against-amazon-2026-12-17/",
 "outlet": "Reuters",
-"updated": "2026-12-17T23:27:18.983324+00:00"
+"updated": "2026-12-18T02:26:57.892729+00:00"
 },
 "261217p45": {
 "first_seen": "2026-12-17T20:27:02.052408+00:00",
@@ -9948,11 +10216,23 @@
 {
 "name": "Mashable",
 "url": "https://mashable.com/tech/anthropic-claude-conjectures-biology-grants"
+},
+{
+"name": "Macau Business",
+"url": "https://macaubusiness.com/anthropic-offers-100-mn-in-grants-to-help-prove-hundreds-of-biology-conjectures/"
+},
+{
+"name": "The Neuron",
+"url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-18-2026/"
+},
+{
+"name": "HotAir",
+"url": "https://hotair.com/john-s-2/2026/12/17/has-claude-revolutionized-the-study-of-dna-n3822013"
 }
 ],
 "original": "https://www.anthropic.com/conjectures",
 "outlet": "Anthropic",
-"updated": "2026-12-17T23:27:18.983324+00:00"
+"updated": "2026-12-18T02:26:57.892729+00:00"
 },
 "261217p46": {
 "first_seen": "2026-12-17T20:27:02.052408+00:00",
@@ -10072,11 +10352,19 @@
 {
 "name": "One America News Network",
 "url": "https://www.oann.com/newsroom/lutnick-i-expect-fmr-megaspeed-exec-alice-huang-to-be-indicted-very-soon/"
+},
+{
+"name": "Associated Press",
+"url": "https://apnews.com/live/trump-lutnick-nvidia-politics-updates-12-17-2026"
+},
+{
+"name": "New York Post",
+"url": "https://nypost.com/2026/12/17/us-news/jensen-huangs-chinese-mistress-reported-spy-to-be-indicted-very-soon-lutnick-claims-during-house-grilling/"
 }
 ],
 "original": "https://www.axios.com/2026/12/17/blanche-alice-huang-indictment-lutnick-testimony",
 "outlet": "Axios",
-"updated": "2026-12-17T23:27:18.983324+00:00"
+"updated": "2026-12-18T02:26:57.892729+00:00"
 },
 "261217p47": {
 "first_seen": "2026-12-17T20:27:02.052408+00:00",
@@ -10092,7 +10380,7 @@
 ],
 "original": "https://www.theinformation.com/articles/microsoft-withheld-copilot-figure-seat-growth-slowed-sharply",
 "outlet": "The Information",
-"updated": "2026-12-17T23:27:18.983324+00:00"
+"updated": "2026-12-18T02:26:57.892729+00:00"
 },
 "261217p48": {
 "first_seen": "2026-12-17T20:27:02.052408+00:00",
@@ -10104,7 +10392,7 @@
 ],
 "original": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
 "outlet": "TechCrunch",
-"updated": "2026-12-17T23:27:18.983324+00:00"
+"updated": "2026-12-18T02:26:57.892729+00:00"
 },
 "261217p49": {
 "first_seen": "2026-12-17T20:27:02.052408+00:00",
@@ -10144,7 +10432,7 @@
 ],
 "original": "https://thenewstack.io/meta-muse-realtime-voice/",
 "outlet": "The New Stack",
-"updated": "2026-12-17T23:27:18.983324+00:00"
+"updated": "2026-12-18T02:26:57.892729+00:00"
 },
 "261217p5": {
 "first_seen": "2026-12-17T08:27:45.787737+00:00",
@@ -10220,11 +10508,15 @@
 {
 "name": "ZeroHedge News",
 "url": "https://www.zerohedge.com/markets/bank-landlord-nvidia-now-wants-own-chips-rent-them-its-customers-and-keep-first-5-hour"
+},
+{
+"name": "TechRadar",
+"url": "https://www.techradar.com/pro/nvidia-will-halt-gpu-sales-to-some-regional-cloud-providers-as-jensen-huang-says-chipmaker-will-instead-provide-integrated-computer-systems"
 }
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-17/nvidia-proposes-new-revenue-sharing-terms-to-cloud-providers",
 "outlet": "Bloomberg",
-"updated": "2026-12-17T23:27:18.983324+00:00"
+"updated": "2026-12-18T02:26:57.892729+00:00"
 },
 "261217p51": {
 "first_seen": "2026-12-17T20:27:02.052408+00:00",
@@ -10264,7 +10556,7 @@
 ],
 "original": "https://mistral.ai/news/mistral-5/",
 "outlet": "Mistral Blog",
-"updated": "2026-12-17T23:27:18.983324+00:00"
+"updated": "2026-12-18T02:26:57.892729+00:00"
 },
 "261217p52": {
 "first_seen": "2026-12-17T20:27:02.052408+00:00",
@@ -10312,11 +10604,23 @@
 {
 "name": "iClarified",
 "url": "https://www.iclarified.com/104580/claude-adds-dictation-across-mac-apps-and-live-translation-on-iphone"
+},
+{
+"name": "SiliconANGLE",
+"url": "https://siliconangle.com/2026/12/17/anthropics-claude-gets-dictation-support-with-quick-write/"
+},
+{
+"name": "MacRumors",
+"url": "https://www.macrumors.com/2026/12/17/anthropic-claude-quick-write/"
+},
+{
+"name": "Chrome Unboxed",
+"url": "https://chromeunboxed.com/googlebook-just-got-a-massive-desktop-app-upgrade-with-the-new-apps-lab-preview/"
 }
 ],
 "original": "https://claude.com/resources/articles/talk-instead-of-type",
 "outlet": "Claude",
-"updated": "2026-12-17T23:27:18.983324+00:00"
+"updated": "2026-12-18T02:26:57.892729+00:00"
 },
 "261217p53": {
 "first_seen": "2026-12-17T20:27:02.052408+00:00",
@@ -10368,7 +10672,7 @@
 ],
 "original": "https://cnn.com/2026/12/17/investing/dow-nvidia-lutnick-stocks",
 "outlet": "CNN",
-"updated": "2026-12-17T23:27:18.983324+00:00"
+"updated": "2026-12-18T02:26:57.892729+00:00"
 },
 "261217p54": {
 "first_seen": "2026-12-17T20:27:02.052408+00:00",
@@ -10384,7 +10688,7 @@
 ],
 "original": "https://www.theinformation.com/articles/meta-plans-enterprise-version-muse-assistant-first-half-2027",
 "outlet": "The Information",
-"updated": "2026-12-17T23:27:18.983324+00:00"
+"updated": "2026-12-18T02:26:57.892729+00:00"
 },
 "261217p55": {
 "first_seen": "2026-12-17T20:27:02.052408+00:00",
@@ -10440,11 +10744,15 @@
 {
 "name": "Unite.AI",
 "url": "https://www.unite.ai/gpt-6-3-astra-reconstructs-unseen-writing-in-mixed-privacy-tests/"
+},
+{
+"name": "Business Today",
+"url": "https://www.businesstoday.in/technology/news/story/from-reconstructing-shredded-jeffrey-epstein-documents-to-detecting-passwords-from-hand-movements-heres-what-openais-astra-6-3-can-do-574037-2026-12-18"
 }
 ],
 "original": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
 "outlet": "The Verge",
-"updated": "2026-12-17T23:27:18.983324+00:00"
+"updated": "2026-12-18T02:26:57.892729+00:00"
 },
 "261217p56": {
 "first_seen": "2026-12-17T20:27:02.052408+00:00",
@@ -10468,7 +10776,7 @@
 ],
 "original": "https://www.wsj.com/business/telecom/at-t-to-pay-59-million-to-settle-allegations-it-failed-to-protect-customer-data-f5ec1254",
 "outlet": "Wall Street Journal",
-"updated": "2026-12-17T23:27:18.983324+00:00"
+"updated": "2026-12-18T02:26:57.892729+00:00"
 },
 "261217p57": {
 "first_seen": "2026-12-17T23:27:18.983324+00:00",
@@ -10488,7 +10796,7 @@
 ],
 "original": "https://www.calcalistech.com/ctechnews/article/t29mbzsst",
 "outlet": "CTech",
-"updated": "2026-12-17T23:27:18.983324+00:00"
+"updated": "2026-12-18T02:26:57.892729+00:00"
 },
 "261217p58": {
 "first_seen": "2026-12-17T23:27:18.983324+00:00",
@@ -10512,7 +10820,7 @@
 ],
 "original": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
 "outlet": "Perplexity",
-"updated": "2026-12-17T23:27:18.983324+00:00"
+"updated": "2026-12-18T02:26:57.892729+00:00"
 },
 "261217p59": {
 "first_seen": "2026-12-17T23:27:18.983324+00:00",
@@ -10524,11 +10832,51 @@
 {
 "name": "Wall Street Journal",
 "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-17-2026/card/-earnings-snippet-micron-stock-slips-afterhours-TNbxWgOPjSkqWPMGX1ge"
+},
+{
+"name": "Micron",
+"url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx"
+},
+{
+"name": "MarketWatch",
+"url": "https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f"
+},
+{
+"name": "Motley Fool",
+"url": "https://www.fool.com/investing/2026/12/17/micron-ceo-sanjay-mehrotra-just-delivered-fantastic-news-to-shareholders-but-the-stock-is-down-anyway/"
+},
+{
+"name": "Reuters",
+"url": "https://www.reuters.com/business/retail-consumer/micron-forecasts-second-quarter-revenue-above-estimates-steady-memory-chip-2026-12-17/"
+},
+{
+"name": "Bloomberg",
+"url": "https://www.bloomberg.com/news/articles/2026-12-17/micron-outlook-underwhelms-investors-after-ai-fueled-stock-rally"
+},
+{
+"name": "Wall Street Journal",
+"url": "https://www.wsj.com/business/earnings/micron-revenue-growth-soars-buyback-authorization-boosted-by-36-bill-a03d785e"
+},
+{
+"name": "Unite.AI",
+"url": "https://www.unite.ai/micron-posts-record-quarter-as-ai-demand-lifts-memory-sales/"
+},
+{
+"name": "ZeroHedge News",
+"url": "https://www.zerohedge.com/markets/micron-slides-despite-record-quarter-and-another-36-billion-buybacks-beats-keep-getting"
+},
+{
+"name": "Yahoo Finance",
+"url": "https://finance.yahoo.com/markets/stocks/article/micron-stock-falls-despite-handily-topping-estimates-amid-high-expectations-212103405.html"
+},
+{
+"name": "Barron's Online",
+"url": "https://www.barrons.com/articles/micron-technology-earnings-stock-price-6d6b6ed0"
 }
 ],
 "original": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
 "outlet": "CNBC",
-"updated": "2026-12-17T23:27:18.983324+00:00"
+"updated": "2026-12-18T02:26:57.892729+00:00"
 },
 "261217p6": {
 "first_seen": "2026-12-17T08:27:45.787737+00:00",
@@ -10612,11 +10960,19 @@
 {
 "name": "GeekWire",
 "url": "https://www.geekwire.com/2026/andy-jassy-says-amazon-will-likely-move-delivery-operations-out-of-nyc-if-bill-passes/"
+},
+{
+"name": "The Verge",
+"url": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon"
+},
+{
+"name": "One America News Network",
+"url": "https://www.oann.com/newsroom/amazon-5k-people-will-lose-their-jobs-if-mamdani-backed-bill-passes-in-nyc/"
 }
 ],
 "original": "https://www.businessinsider.com/amazon-new-york-delivery-workers-bill-mamdani-2026-12",
 "outlet": "Business Insider",
-"updated": "2026-12-17T23:27:18.983324+00:00"
+"updated": "2026-12-18T02:26:57.892729+00:00"
 },
 "261217p61": {
 "first_seen": "2026-12-17T23:27:18.983324+00:00",
@@ -10628,7 +10984,7 @@
 ],
 "original": "https://www.reuters.com/world/lutnick-says-chip-tracking-requirement-works-2026-12-17/",
 "outlet": "Reuters",
-"updated": "2026-12-17T23:27:18.983324+00:00"
+"updated": "2026-12-18T02:26:57.892729+00:00"
 },
 "261217p62": {
 "first_seen": "2026-12-17T23:27:18.983324+00:00",
@@ -10660,11 +11016,111 @@
 {
 "name": "Yahoo Finance",
 "url": "https://finance.yahoo.com/markets/crypto/articles/jack-dorseys-block-pay-nearly-224113468.html"
+},
+{
+"name": "Newser",
+"url": "https://www.newser.com/story/401883/block-to-pay-nearly-1b-over-cash-app-money-laundering.html"
+},
+{
+"name": "Cointelegraph",
+"url": "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures"
 }
 ],
 "original": "https://www.reuters.com/legal/government/payments-firm-block-agrees-964-million-us-settlement-over-cash-app-2026-12-17/",
 "outlet": "Reuters",
-"updated": "2026-12-17T23:27:18.983324+00:00"
+"updated": "2026-12-18T02:26:57.892729+00:00"
+},
+"261217p63": {
+"first_seen": "2026-12-18T02:26:57.892729+00:00",
+"more": [
+{
+"name": "TechCrunch",
+"url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/"
+},
+{
+"name": "Bloomberg",
+"url": "https://www.bloomberg.com/news/articles/2026-12-17/musk-s-grok-accused-in-suit-of-coaching-user-s-betting-suicide"
+},
+{
+"name": "Reuters",
+"url": "https://www.reuters.com/legal/government/musk-spacex-sued-over-claims-groks-advice-pushed-man-into-gambling-debt-suicide-2026-12-17/"
+},
+{
+"name": "CNBC",
+"url": "https://www.cnbc.com/2026/12/17/musk-spacexsi-gambling-suicide-lawsuit.html"
+},
+{
+"name": "NewsMax.com",
+"url": "https://www.newsmax.com/newsfront/musk-lawsuit-suicide/2026/12/17/id/1279973/"
+},
+{
+"name": "TMZ.com",
+"url": "https://www.tmz.com/2026/12/17/elon-musk-sued-over-grok-suicide-instructions/"
+},
+{
+"name": "Baller Alert",
+"url": "https://balleralert.com/grok-lawsuit-elon-musk-suicide-gambling/"
+},
+{
+"name": "Newser",
+"url": "https://www.newser.com/story/401870/family-sues-spacex-says-grok-fueled-gambling-suicide.html"
+},
+{
+"name": "Reality Tea",
+"url": "https://www.realitytea.com/2026/12/17/elon-musk-grok-suicide-wrongful-death-lawsuit/"
+}
+],
+"original": "https://www.wsj.com/tech/ai/grok-lawsuit-sports-betting-suicide-aa135c9d?st=4cKQwz&reflink=desktopwebshare_permalink",
+"outlet": "Wall Street Journal",
+"updated": "2026-12-18T02:26:57.892729+00:00"
+},
+"261217p64": {
+"first_seen": "2026-12-18T02:26:57.892729+00:00",
+"more": [
+{
+"name": "TechCrunch",
+"url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
+},
+{
+"name": "RuntimeWire",
+"url": "https://runtimewire.com/article/inkling-can-search-and-build-while-it-keeps-listening-and-talking"
+},
+{
+"name": "Unite.AI",
+"url": "https://www.unite.ai/thinking-machines-lab-launches-inkling-interaction-for-real-time-ai/"
+}
+],
+"original": "https://thinkingmachines.ai/news/inkling-interaction/",
+"outlet": "Thinking Machines Lab",
+"updated": "2026-12-18T02:26:57.892729+00:00"
+},
+"261217p65": {
+"first_seen": "2026-12-18T02:26:57.892729+00:00",
+"more": [
+{
+"name": "NewsMax.com",
+"url": "https://www.newsmax.com/us/ai-fueled-cyberattacks-put-us-banking-system-on-high-alert/2026/12/17/id/1279983/"
+}
+],
+"original": "https://www.wsj.com/finance/banking/banks-facing-ai-fueled-cyberattacks-suspected-from-china-state-actors-043d9930?st=ytPCYW&reflink=desktopwebshare_permalink",
+"outlet": "Wall Street Journal",
+"updated": "2026-12-18T02:26:57.892729+00:00"
+},
+"261217p66": {
+"first_seen": "2026-12-18T02:26:57.892729+00:00",
+"more": [
+{
+"name": "Unite.AI",
+"url": "https://www.unite.ai/ftc-and-doj-set-merger-reporting-test-for-reverse-acquihires/"
+},
+{
+"name": "Investing.com",
+"url": "https://finance.yahoo.com/technology/ai/articles/ftc-doj-tighten-antitrust-oversight-225350075.html"
+}
+],
+"original": "https://www.bloomberg.com/news/articles/2026-12-17/-acquihire-deals-must-face-antitrust-scrutiny-us-agencies-say",
+"outlet": "Bloomberg",
+"updated": "2026-12-18T02:26:57.892729+00:00"
 },
 "261217p7": {
 "first_seen": "2026-12-17T08:27:45.787737+00:00",
