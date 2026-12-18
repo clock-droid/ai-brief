@@ -1,13 +1,13 @@
 ---
-title: "미국 정부 'AI 해킹' 정리: 실업급여에서 연방기관 80곳까지 (12월 15일 15시 기준)"
+title: "미국 정부 'AI 해킹' 정리: 실업급여에서 연방기관·대형은행까지 (12월 18일 15시 기준)"
 date: 2026-12-12T09:00:00+09:00
-updated: 2026-12-15T15:00:00+09:00
+updated: 2026-12-18T15:00:00+09:00
 category: society
 format: 정리
 summary:
   - "12월 4일 시작된 공격이 9일까지 최소 17개 주 실업급여 시스템에 닿았고, 11일 메릴랜드가 처음 비상사태를 선포했어요. 같은 날 트럼프 대통령은 각서 NSPM-19로 연방기관에 30일·90일·180일·12개월 마감의 점검·보수를 지시했어요."
   - "14일에는 8일 패치된 IIS 결함 '네메시스'를 악용한 공격이 NASA·에너지부·특허상표청 등 연방·주·지방 정부기관 80곳 넘게 겨냥했다는 로이터 보도가 나왔어요. 공격자들은 AI 해킹 도구 '아텍스'로 공격을 자동화했다고 해요."
-  - "실업급여 공격과 네메시스 공격이 같은 세력인지, 배후가 누구인지, 피해 규모는 아직 확인되지 않았어요."
+  - "17일 WSJ는 미국 대형은행들도 아텍스가 쓰인 AI 공격에 경계를 높였고 중국 등 국가 배후 세력을 의심한다고 보도했어요. 재무부 금융범죄단속네트워크(FinCEN)도 침입을 당했다가 공격자를 몰아냈다고 밝혔어요. 공격들이 같은 세력인지, 피해 규모는 아직 확인되지 않았어요."
 sources:
   - name: AP — AI attacks hit at least 17 states' unemployment systems, source says
     url: https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e
@@ -39,6 +39,9 @@ sources:
   - name: OpenAI — Scaling a coordinated response to critical vulnerabilities
     url: https://openai.com/index/vulnerability-response-with-ai
     published: 2026-12-08T18:00:00+00:00
+  - name: Gizmodo — U.S. Bankers Rattled by Wave of AI Agent-Powered, Self-Directing Cyberattacks (WSJ 인용)
+    url: https://gizmodo.com/u-s-bankers-rattled-by-wave-of-ai-agent-powered-self-directing-cyberattacks-2000854089
+    published: 2026-12-18T04:10:00+00:00
   - name: Nextgov/FCW — Artex and other AI hacking tools are giving government defenders less time to react
     url: https://www.nextgov.com/cybersecurity/2026/12/artex-and-other-ai-hacking-tools-are-giving-government-defenders-less-time-react/417500/
     published: 2026-12-02
@@ -93,3 +96,15 @@ AI타임스가 전한 로이터 보도로는 공격자들이 AI 해킹 도구 '�
 **12월 15일 15시 기준 현황**
 
 정부를 겨냥한 공격은 이제 두 갈래로 확인돼요. 하나는 4일 시작된 주정부 실업급여·행정 시스템 공격, 다른 하나는 8일 패치된 IIS 결함을 악용한 연방·주·지방 기관 공격이에요. 두 공격이 같은 세력인지, 배후가 누구인지, 실업급여 쪽에서 AI가 실제로 어떤 역할을 했는지는 여전히 확인되지 않았어요. 네메시스 공격 원문(폴리티코)은 이 환경에서 열리지 않아, 로이터를 인용한 AI타임스 보도와 Techmeme 헤드라인으로 확인했어요.
+
+## 12월 18일 15시
+
+과녁이 금융권으로 넓어졌어요. 월스트리트저널(WSJ)은 17일 미국 대형 은행들이 최근 AI로 속도와 정교함을 끌어올린 공격에 놀라 경계를 높였고, 중국 등 국가와 연결된 세력이 배후일 가능성이 높다고 자체 판단했다고 보도했어요(카드: 2026-12-18-1500-banks-ai-cyberattacks-artex). 공격은 주로 기반 시설을 노렸고, 미국 금융 시스템의 방어를 파악하거나 교란하려는 목적으로 보인다고 해요.
+
+여기서도 연방기관 공격에 쓰였다는 '아텍스(Artex)'가 등장해요. 기즈모도가 전한 WSJ 보도로는 은행 공격 상당수가 아텍스를 썼고, FBI는 이 도구를 "공격자들이 무기화한 에이전트 플랫폼"이라고 불렀어요. 15시 기준에 적은 주정부·연방기관 공격에 이어, 같은 도구가 세 번째 영역에서 확인된 셈이에요.
+
+정부 쪽 새 사실도 둘 있어요. 재무부 산하 금융범죄단속네트워크(FinCEN)가 최근 침입을 당했고, 공격자를 시스템에서 몰아냈다고 WSJ에 밝혔어요. 통화감독청(OCC)은 은행들의 IT·보안 실태를 묻는 정보 요청을 검토했지만 시장을 놀라게 할 수 있다는 우려로 내지 않았다고 해요. 은행들은 돈을 더 쓰는 쪽으로 대응하고 있는데요. JP모건 CFO 제러미 바넘(Jeremy Barnum)은 보안 지출이 "사실상 제약이 없다"고 했고, 키뱅크 CEO는 보안 책임자에게 "무제한 예산"을 줬다고 말했어요.
+
+**12월 18일 15시 기준 현황**
+
+AI 해킹 도구가 쓰였다고 보도된 공격은 이제 세 갈래예요. 4일 시작된 주정부 실업급여·행정 시스템 공격, 8일 패치된 IIS 결함을 악용한 연방·주·지방 기관 공격, 그리고 대형 은행 기반 시설을 노린 공격이에요. 은행 공격의 배후는 은행들의 자체 판단일 뿐 정부의 공식 지목은 없고, 공격받은 은행 이름과 피해 규모도 나오지 않았어요. 세 공격이 같은 세력인지도 확인되지 않았어요. 은행 공격 원문(WSJ)은 유료라 기즈모도 보도로 확인했어요.
