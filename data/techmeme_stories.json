@@ -1,148 +1,4 @@
 {
-"261214p56": {
-"first_seen": "2026-12-15T05:27:43.805845+00:00",
-"more": [
-{
-"name": "Reuters",
-"url": "https://www.reuters.com/legal/government/us-space-energy-patent-agencies-hit-by-new-ai-hacking-wave-data-shows-2026-12-14/"
-},
-{
-"name": "Associated Press",
-"url": "https://economictimes.indiatimes.com/tech/technology/hackers-exploited-microsoft-flaw-to-target-federal-state-and-local-agencies-security-firms-say/articleshow/136744801.cms"
-},
-{
-"name": "Digit",
-"url": "https://www.digit.in/news/general/nasa-and-us-patent-office-among-agencies-hit-by-ai-powered-cyberattack-exploiting-microsoft-flaw-report.html"
-},
-{
-"name": "CNET",
-"url": "https://www.cnet.com/tech/ai-driven-cyberattacks-government-agencies-world-leaders-g20-warnings/"
-},
-{
-"name": "The Register",
-"url": "https://www.theregister.com/cyber-crime/2026/12/14/chinese-speaking-cyberattackers-targeted-nasa-doe-other-agencies-using-artex-kit-and-nemesiis-flaw/5316528"
-},
-{
-"name": "Security Affairs",
-"url": "https://securityaffairs.com/205495/security/hackers-exploit-microsoft-iis-flaw-to-target-hundreds-of-government-agencies-including-nasa-and-energy-department.html"
-},
-{
-"name": "Inc",
-"url": "https://www.inc.com/chloe-aiello/hackers-are-exploiting-a-microsoft-flaw-at-unprecedented-speed-nasa-is-one-of-more-than-80-victims/91451222"
-},
-{
-"name": "Insurance Business",
-"url": "https://www.insurancebusinessmag.com/us/news/cyber/chinesespeaking-aiassisted-hackers-breach-nasa-energy-department-and-dozens-of-public-agencies-601047.aspx"
-},
-{
-"name": "Legal Insurrection",
-"url": "https://legalinsurrection.com/2026/12/suspected-chinese-hackers-target-nasa-in-sweeping-ai-powered-cyberattack/"
-},
-{
-"name": "Seoul Economic Daily",
-"url": "https://en.sedaily.com/world/2026/12/15/microsoft-software-flaw-breaches-nasa-us-energy-department"
-},
-{
-"name": "Business Standard",
-"url": "https://www.business-standard.com/technology/tech-news/hackers-exploit-microsoft-software-flaw-to-target-us-govt-agencies-126121500089_1.html"
-},
-{
-"name": "Infrawatch",
-"url": "https://infrawatch.com/blog/artex-us-government-servers-nemesiis"
-},
-{
-"name": "International Business Times",
-"url": "https://www.ibtimes.com/ai-hackers-microsoft-iis-breach-us-government-agencies-3810858"
-},
-{
-"name": "SOCRadar",
-"url": "https://socradar.io/blog/global-nemesiis-campaign-cve-2026-142748/"
-},
-{
-"name": "The Rage",
-"url": "https://www.therage.co/french-treasury-80-us-government-systems-hacked/"
-},
-{
-"name": "Digit",
-"url": "https://www.digit.in/features/general/microsoft-iis-flaw-explained-how-hackers-breached-us-govt-agencies.html"
-},
-{
-"name": "KDFX-TV",
-"url": "https://kesq.com/news/national-politics/cnn-us-politics/2026/12/14/chinese-speaking-hackers-used-ai-to-breach-80-different-us-government-websites-in-hours-researchers-say/"
-},
-{
-"name": "FOX 10 Phoenix",
-"url": "https://www.fox10phoenix.com/news/nasa-federal-agencies-cyberattack-campaign"
-},
-{
-"name": "ZDNET",
-"url": "https://www.zdnet.com/innovation/us-government-ai-attack-microsoft-iis-vulnerability-nasa/"
-},
-{
-"name": "Joe.My.God.",
-"url": "https://www.joemygod.com/2026/12/politico-chinese-hackers-hit-80-us-govt-agencies/"
-},
-{
-"name": "Forbes",
-"url": "https://www.forbes.com/sites/ronschmelzer/2026/12/15/ai-cyberattacks-are-bringing-government-services-to-a-standstill/"
-},
-{
-"name": "Wall Street Journal",
-"url": "https://www.wsj.com/cio-journal/openai-makes-pivotal-bet-on-voice-interface-b5714abd"
-}
-],
-"original": "https://www.politico.com/news/2026/12/14/hackers-microsoft-nemesiis-vulnerability-01210254",
-"outlet": "Politico",
-"updated": "2026-12-15T23:27:22.200353+00:00"
-},
-"261215p1": {
-"first_seen": "2026-12-15T05:27:43.805845+00:00",
-"more": [
-{
-"name": "NextDraft",
-"url": "https://managingeditor.substack.com/p/now-youre-cooking"
-},
-{
-"name": "Media Nation",
-"url": "https://dankennedy.net/2026/12/15/a-few-thoughts-about-that-times-tech-bro-piece-and-the-fraught-ethics-of-undercover-reporting/"
-},
-{
-"name": "The Decoder",
-"url": "https://the-decoder.com/this-developer-got-a-real-college-diploma-while-an-ai-agent-handled-his-coursework-and-exams/"
-},
-{
-"name": "Futurism",
-"url": "https://futurism.com/future-society/man-graduates-degrees-ai-agent"
-},
-{
-"name": "Forbes",
-"url": "https://www.forbes.com/sites/lisachambers/2026/12/15/21000-starbucks-workers-earned-free-online-degrees-whats-the-payoff/"
-},
-{
-"name": "AfroTech",
-"url": "https://afrotech.com/software-engineer-says-ai-agent-completed-his-associate-degree"
-},
-{
-"name": "Entrepreneur",
-"url": "https://www.entrepreneur.com/building-a-business/universities-are-losing-their-overseas-customers-heres-what-every-founder-should-learn-from-it"
-},
-{
-"name": "Newser",
-"url": "https://www.newser.com/story/401708/he-got-a-college-degree-but-ai-did-all-the-work.html"
-},
-{
-"name": "The Daily Caller",
-"url": "https://dailycaller.com/2026/12/15/tech-bro-demonstrates-the-asininity-of-your-online-associates-degree"
-},
-{
-"name": "Inc.com",
-"url": "https://www.inc.com/sage-swaby/he-tried-to-prove-college-is-broken-with-a-bot-his-professor-says-he-missed-the-point-entirely/91451782"
-}
-],
-"original": "https://www.nytimes.com/interactive/2026/12/14/opinion/ai-college-education.html?unlocked_article_code=1.X1E.kFaJ.fjq4FQa3ZPuX",
-"outlet": "New York Times",
-"updated": "2026-12-15T23:27:22.200353+00:00"
-},
 "261215p10": {
 "first_seen": "2026-12-15T11:27:32.143566+00:00",
 "more": [
@@ -8356,7 +8212,7 @@
 ],
 "original": "https://www.independent.ie/business/tiktok-hit-with-record-1.9bn-eu-fine-for-slot-machine-style-addictive-algorithms/a/166353153.html",
 "outlet": "Irish Independent",
-"updated": "2026-12-18T05:27:08.397553+00:00"
+"updated": "2026-12-18T08:27:04.415174+00:00"
 },
 "261217p2": {
 "first_seen": "2026-12-17T08:27:45.787737+00:00",
@@ -8420,7 +8276,7 @@
 ],
 "original": "https://www.ft.com/content/aa0e90d2-8ab7-462c-8989-cec716f91d23",
 "outlet": "Financial Times",
-"updated": "2026-12-18T05:27:08.397553+00:00"
+"updated": "2026-12-18T08:27:04.415174+00:00"
 },
 "261217p21": {
 "first_seen": "2026-12-17T14:27:33.707052+00:00",
@@ -8496,7 +8352,7 @@
 ],
 "original": "https://www.nytimes.com/2026/12/17/us/politics/nvidia-secretive-influence-campaign.html?unlocked_article_code=1.YlE.-jG3.Y84Qg3CfHkSH&smid=url-share",
 "outlet": "New York Times",
-"updated": "2026-12-18T05:27:08.397553+00:00"
+"updated": "2026-12-18T08:27:04.415174+00:00"
 },
 "261217p23": {
 "first_seen": "2026-12-17T14:27:33.707052+00:00",
@@ -8620,7 +8476,7 @@
 ],
 "original": "https://www.wired.com/story/a-malicious-friend-request-could-hack-wechat-accounts-with-zero-clicks/",
 "outlet": "Wired",
-"updated": "2026-12-18T05:27:08.397553+00:00"
+"updated": "2026-12-18T08:27:04.415174+00:00"
 },
 "261217p27": {
 "first_seen": "2026-12-17T14:27:33.707052+00:00",
@@ -8860,11 +8716,15 @@
 {
 "name": "Seoul Economic Daily",
 "url": "https://en.sedaily.com/finance/2026/12/18/samsung-bets-130-trillion-won-on-taylor-plant-to-lead"
+},
+{
+"name": "The Asia Business Daily",
+"url": "https://www.asiae.co.kr/en/article/2026121814511452917"
 }
 ],
 "original": "https://www.theinformation.com/articles/chinas-ai-giants-push-shrink-memory-chip-deals-samsung-sk-hynix",
 "outlet": "The Information",
-"updated": "2026-12-18T05:27:08.397553+00:00"
+"updated": "2026-12-18T08:27:04.415174+00:00"
 },
 "261217p32": {
 "first_seen": "2026-12-17T14:27:33.707052+00:00",
@@ -9180,11 +9040,19 @@
 {
 "name": "Reuters",
 "url": "https://www.reuters.com/business/us-senate-panel-seek-testimony-nvidia-board-chair-directors-aide-says-2026-12-17/"
+},
+{
+"name": "New York Times",
+"url": "https://www.nytimes.com/2026/12/17/technology/lutnick-testimony-nvidia-chip-sales-china.html"
+},
+{
+"name": "Chip Briefing",
+"url": "https://chipbriefing.substack.com/p/daily-congress-grills-lutnick"
 }
 ],
 "original": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html",
 "outlet": "CNBC",
-"updated": "2026-12-18T05:27:08.397553+00:00"
+"updated": "2026-12-18T08:27:04.415174+00:00"
 },
 "261217p33": {
 "first_seen": "2026-12-17T17:27:19.590866+00:00",
@@ -9244,7 +9112,7 @@
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-17/-grand-theft-auto-vi-and-zelda-fuel-31-game-spending",
 "outlet": "Bloomberg",
-"updated": "2026-12-18T05:27:08.397553+00:00"
+"updated": "2026-12-18T08:27:04.415174+00:00"
 },
 "261217p34": {
 "first_seen": "2026-12-17T17:27:19.590866+00:00",
@@ -9420,11 +9288,15 @@
 {
 "name": "The Daily Wire",
 "url": "https://www.dailywire.com/news/key-moments-from-howard-lutnicks-capitol-hill-grilling"
+},
+{
+"name": "Seoul Economic Daily",
+"url": "https://en.sedaily.com/world/2026/12/18/lutnick-alice-huang-to-be-charged-soon-jensen-huang-faces"
 }
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-17/alice-huang-to-be-indicted-very-soon-lutnick-tells-senate",
 "outlet": "Bloomberg",
-"updated": "2026-12-18T05:27:08.397553+00:00"
+"updated": "2026-12-18T08:27:04.415174+00:00"
 },
 "261217p35": {
 "first_seen": "2026-12-17T17:27:19.590866+00:00",
@@ -9520,11 +9392,15 @@
 {
 "name": "SiliconANGLE",
 "url": "https://siliconangle.com/2026/12/17/infrastructure-financing-startup-crux-raises-100m-in-funding/"
+},
+{
+"name": "The SaaS News",
+"url": "https://www.thesaasnews.com/news/crux-raises-100m-series-c/"
 }
 ],
 "original": "https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout/",
 "outlet": "TechCrunch",
-"updated": "2026-12-18T05:27:08.397553+00:00"
+"updated": "2026-12-18T08:27:04.415174+00:00"
 },
 "261217p37": {
 "first_seen": "2026-12-17T17:27:19.590866+00:00",
@@ -9568,7 +9444,7 @@
 ],
 "original": "https://www.theinformation.com/articles/openai-device-timeline-slips-company-looks-corporate-uses",
 "outlet": "The Information",
-"updated": "2026-12-18T05:27:08.397553+00:00"
+"updated": "2026-12-18T08:27:04.415174+00:00"
 },
 "261217p38": {
 "first_seen": "2026-12-17T17:27:19.590866+00:00",
@@ -9648,7 +9524,7 @@
 ],
 "original": "https://www.reuters.com/technology/micron-plans-25-billion-us-chip-packaging-site-new-york-2026-12-17/",
 "outlet": "Reuters",
-"updated": "2026-12-18T05:27:08.397553+00:00"
+"updated": "2026-12-18T08:27:04.415174+00:00"
 },
 "261217p39": {
 "first_seen": "2026-12-17T17:27:19.590866+00:00",
@@ -9676,7 +9552,7 @@
 ],
 "original": "https://resiliencemedia.co/londons-vertical-exits-stealth-with-15m-to-build-ai-teammates-for-engineers/",
 "outlet": "Resilience Media",
-"updated": "2026-12-18T05:27:08.397553+00:00"
+"updated": "2026-12-18T08:27:04.415174+00:00"
 },
 "261217p4": {
 "first_seen": "2026-12-17T08:27:45.787737+00:00",
@@ -9892,11 +9768,23 @@
 {
 "name": "Politico",
 "url": "https://www.politico.com/news/2026/12/17/lutnick-commerce-senate-nvidia-hearing-china-chips-republican-01218454"
+},
+{
+"name": "Mashable",
+"url": "https://mashable.com/tech/howard-lutnick-nvidia-hearing-congress-testimony"
+},
+{
+"name": "Silicon UK",
+"url": "https://www.silicon.co.uk/e-regulation/legal/lutnick-congress-632733"
+},
+{
+"name": "Atlanta Black Star",
+"url": "https://atlantablackstar.com/2026/12/17/lutnick-forced-to-eat-his-own-words/"
 }
 ],
 "original": "https://www.axios.com/2026/12/17/nvidia-congress-commerce-howard-lutnick",
 "outlet": "Axios",
-"updated": "2026-12-18T05:27:08.397553+00:00"
+"updated": "2026-12-18T08:27:04.415174+00:00"
 },
 "261217p41": {
 "first_seen": "2026-12-17T17:27:19.590866+00:00",
@@ -9936,7 +9824,7 @@
 ],
 "original": "https://www.theverge.com/entertainment/1058193/spotify-local-files-streaming-sharing",
 "outlet": "The Verge",
-"updated": "2026-12-18T05:27:08.397553+00:00"
+"updated": "2026-12-18T08:27:04.415174+00:00"
 },
 "261217p42": {
 "first_seen": "2026-12-17T17:27:19.590866+00:00",
@@ -10088,11 +9976,23 @@
 {
 "name": "The Daily Beast",
 "url": "https://www.thedailybeast.com/trump-goon-howard-lutnick-gets-righteous-mauling-over-sex-mad-ceo-jensen-huang"
+},
+{
+"name": "South China Morning Post",
+"url": "https://www.scmp.com/tech/tech-war/article/3378577/rift-erupts-washington-over-decision-spare-chinas-deepseek-cxmt-blacklist"
+},
+{
+"name": "Associated Press",
+"url": "https://www.sfchronicle.com/news/article/lawmakers-from-both-parties-scrutinize-u-s-22587215.php"
+},
+{
+"name": "صوت …",
+"url": "https://www.voiceofemirates.com/en/science-and-tech/2026/12/18/trump-praises-commerce-secretary-howard-lutnicks-defense-before-congress-regarding-the-nvidia-chip-crisis/"
 }
 ],
 "original": "https://www.nytimes.com/2026/12/17/technology/lutnick-blame-bessent-nvidia-chips.html?unlocked_article_code=1.YlE.zM8d.7Wmbb1QfKqlO&smid=url-share",
 "outlet": "New York Times",
-"updated": "2026-12-18T05:27:08.397553+00:00"
+"updated": "2026-12-18T08:27:04.415174+00:00"
 },
 "261217p43": {
 "first_seen": "2026-12-17T17:27:19.590866+00:00",
@@ -10120,11 +10020,15 @@
 {
 "name": "WOWTALE",
 "url": "https://en.wowtale.net/2026/12/18/236552/"
+},
+{
+"name": "The SaaS News",
+"url": "https://www.thesaasnews.com/news/ellipsis-health-raises-70m-series-b/"
 }
 ],
 "original": "https://www.axios.com/pro/health-tech-deals/2026/12/17/ellipsis-70m-series-b",
 "outlet": "Axios",
-"updated": "2026-12-18T05:27:08.397553+00:00"
+"updated": "2026-12-18T08:27:04.415174+00:00"
 },
 "261217p44": {
 "first_seen": "2026-12-17T20:27:02.052408+00:00",
@@ -10204,11 +10108,15 @@
 {
 "name": "HotAir",
 "url": "https://hotair.com/john-s-2/2026/12/17/has-claude-revolutionized-the-study-of-dna-n3822013"
+},
+{
+"name": "Trak.in",
+"url": "https://trak.in/stories/anthropic-offers-100-million-grants-claude-biology-conjectures/"
 }
 ],
 "original": "https://www.anthropic.com/conjectures",
 "outlet": "Anthropic",
-"updated": "2026-12-18T05:27:08.397553+00:00"
+"updated": "2026-12-18T08:27:04.415174+00:00"
 },
 "261217p46": {
 "first_seen": "2026-12-17T20:27:02.052408+00:00",
@@ -10336,11 +10244,15 @@
 {
 "name": "New York Post",
 "url": "https://nypost.com/2026/12/17/us-news/jensen-huangs-chinese-mistress-reported-spy-to-be-indicted-very-soon-lutnick-claims-during-house-grilling/"
+},
+{
+"name": "New York Times",
+"url": "https://www.nytimes.com/2026/12/17/us/politics/alice-huang-indictment-nvidia-lutnick-blanche.html"
 }
 ],
 "original": "https://www.axios.com/2026/12/17/blanche-alice-huang-indictment-lutnick-testimony",
 "outlet": "Axios",
-"updated": "2026-12-18T05:27:08.397553+00:00"
+"updated": "2026-12-18T08:27:04.415174+00:00"
 },
 "261217p47": {
 "first_seen": "2026-12-17T20:27:02.052408+00:00",
@@ -10360,7 +10272,7 @@
 ],
 "original": "https://www.theinformation.com/articles/microsoft-withheld-copilot-figure-seat-growth-slowed-sharply",
 "outlet": "The Information",
-"updated": "2026-12-18T05:27:08.397553+00:00"
+"updated": "2026-12-18T08:27:04.415174+00:00"
 },
 "261217p48": {
 "first_seen": "2026-12-17T20:27:02.052408+00:00",
@@ -10372,7 +10284,7 @@
 ],
 "original": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
 "outlet": "TechCrunch",
-"updated": "2026-12-18T05:27:08.397553+00:00"
+"updated": "2026-12-18T08:27:04.415174+00:00"
 },
 "261217p49": {
 "first_seen": "2026-12-17T20:27:02.052408+00:00",
@@ -10408,11 +10320,15 @@
 {
 "name": "SiliconANGLE",
 "url": "https://siliconangle.com/2026/12/17/meta-launches-muse-realtime-voice-speech-model/"
+},
+{
+"name": "The Hindu",
+"url": "https://www.thehindu.com/sci-tech/technology/google-launches-gemini-live-1-and-gemini-live-duplex-1/article71830141.ece"
 }
 ],
 "original": "https://thenewstack.io/meta-muse-realtime-voice/",
 "outlet": "The New Stack",
-"updated": "2026-12-18T05:27:08.397553+00:00"
+"updated": "2026-12-18T08:27:04.415174+00:00"
 },
 "261217p5": {
 "first_seen": "2026-12-17T08:27:45.787737+00:00",
@@ -10496,7 +10412,7 @@
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-17/nvidia-proposes-new-revenue-sharing-terms-to-cloud-providers",
 "outlet": "Bloomberg",
-"updated": "2026-12-18T05:27:08.397553+00:00"
+"updated": "2026-12-18T08:27:04.415174+00:00"
 },
 "261217p51": {
 "first_seen": "2026-12-17T20:27:02.052408+00:00",
@@ -10540,11 +10456,15 @@
 {
 "name": "The Neuron",
 "url": "https://www.theneuron.ai/news/mistral-5-nano-flash-powerful-ai-lower-costs/"
+},
+{
+"name": "AIM",
+"url": "https://analyticsindiamag.com/ai-news/mistral-5-is-europes-answer-to-deepseek-qwen-and-kimi"
 }
 ],
 "original": "https://mistral.ai/news/mistral-5/",
 "outlet": "Mistral Blog",
-"updated": "2026-12-18T05:27:08.397553+00:00"
+"updated": "2026-12-18T08:27:04.415174+00:00"
 },
 "261217p52": {
 "first_seen": "2026-12-17T20:27:02.052408+00:00",
@@ -10604,11 +10524,15 @@
 {
 "name": "Chrome Unboxed",
 "url": "https://chromeunboxed.com/googlebook-just-got-a-massive-desktop-app-upgrade-with-the-new-apps-lab-preview/"
+},
+{
+"name": "AIM",
+"url": "https://analyticsindiamag.com/ai-news/anthropic-brings-voice-dictation-and-live-translation-to-claude-desktop-app"
 }
 ],
 "original": "https://claude.com/resources/articles/talk-instead-of-type",
 "outlet": "Claude",
-"updated": "2026-12-18T05:27:08.397553+00:00"
+"updated": "2026-12-18T08:27:04.415174+00:00"
 },
 "261217p53": {
 "first_seen": "2026-12-17T20:27:02.052408+00:00",
@@ -10664,7 +10588,7 @@
 ],
 "original": "https://cnn.com/2026/12/17/investing/dow-nvidia-lutnick-stocks",
 "outlet": "CNN",
-"updated": "2026-12-18T05:27:08.397553+00:00"
+"updated": "2026-12-18T08:27:04.415174+00:00"
 },
 "261217p54": {
 "first_seen": "2026-12-17T20:27:02.052408+00:00",
@@ -10684,7 +10608,7 @@
 ],
 "original": "https://www.theinformation.com/articles/meta-plans-enterprise-version-muse-assistant-first-half-2027",
 "outlet": "The Information",
-"updated": "2026-12-18T05:27:08.397553+00:00"
+"updated": "2026-12-18T08:27:04.415174+00:00"
 },
 "261217p55": {
 "first_seen": "2026-12-17T20:27:02.052408+00:00",
@@ -10744,11 +10668,15 @@
 {
 "name": "Business Today",
 "url": "https://www.businesstoday.in/technology/news/story/from-reconstructing-shredded-jeffrey-epstein-documents-to-detecting-passwords-from-hand-movements-heres-what-openais-astra-6-3-can-do-574037-2026-12-18"
+},
+{
+"name": "Tom's Guide",
+"url": "https://www.tomsguide.com/ai/chatgpt/openai-admits-new-gpt-6-3-astra-continues-more-often-when-it-is-expected-to-stop-and-chatgpt-can-reportedly-read-shredded-documents-and-guess-phone-pins"
 }
 ],
 "original": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
 "outlet": "The Verge",
-"updated": "2026-12-18T05:27:08.397553+00:00"
+"updated": "2026-12-18T08:27:04.415174+00:00"
 },
 "261217p56": {
 "first_seen": "2026-12-17T20:27:02.052408+00:00",
@@ -10776,7 +10704,7 @@
 ],
 "original": "https://www.wsj.com/business/telecom/at-t-to-pay-59-million-to-settle-allegations-it-failed-to-protect-customer-data-f5ec1254",
 "outlet": "Wall Street Journal",
-"updated": "2026-12-18T05:27:08.397553+00:00"
+"updated": "2026-12-18T08:27:04.415174+00:00"
 },
 "261217p57": {
 "first_seen": "2026-12-17T23:27:18.983324+00:00",
@@ -10800,7 +10728,7 @@
 ],
 "original": "https://www.calcalistech.com/ctechnews/article/t29mbzsst",
 "outlet": "CTech",
-"updated": "2026-12-18T05:27:08.397553+00:00"
+"updated": "2026-12-18T08:27:04.415174+00:00"
 },
 "261217p58": {
 "first_seen": "2026-12-17T23:27:18.983324+00:00",
@@ -10832,7 +10760,7 @@
 ],
 "original": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
 "outlet": "Perplexity",
-"updated": "2026-12-18T05:27:08.397553+00:00"
+"updated": "2026-12-18T08:27:04.415174+00:00"
 },
 "261217p59": {
 "first_seen": "2026-12-17T23:27:18.983324+00:00",
@@ -10888,11 +10816,19 @@
 {
 "name": "Implicator.ai",
 "url": "https://www.implicator.ai/micron-reports-q1-revenue-up-366-yoy-63-61b-above-62-12b-est/"
+},
+{
+"name": "Bloomberg",
+"url": "https://www.bloomberg.com/news/articles/2026-12-18/emerging-market-stocks-rise-boosting-hopes-for-year-end-rally"
+},
+{
+"name": "Forbes Middle East",
+"url": "https://www.forbesmiddleeast.com/innovation/artificial-intelligence-machine-learning/micron-technology-inc-reports-record-results-for-the-first-quarter-of-fiscal-2027"
 }
 ],
 "original": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
 "outlet": "CNBC",
-"updated": "2026-12-18T05:27:08.397553+00:00"
+"updated": "2026-12-18T08:27:04.415174+00:00"
 },
 "261217p6": {
 "first_seen": "2026-12-17T08:27:45.787737+00:00",
@@ -10984,11 +10920,23 @@
 {
 "name": "One America News Network",
 "url": "https://www.oann.com/newsroom/amazon-5k-people-will-lose-their-jobs-if-mamdani-backed-bill-passes-in-nyc/"
+},
+{
+"name": "Daily Mail",
+"url": "https://www.dailymail.com/news/article-16378707/NYC-passes-Amazon-delivery-bill-warning.html"
+},
+{
+"name": "Trak.in",
+"url": "https://trak.in/stories/nyc-delivery-protection-act-amazon-fedex-contractor-model/"
+},
+{
+"name": "Supply Chain Dive",
+"url": "https://www.supplychaindive.com/news/new-york-city-passes-bill-tightening-oversight-on-amazon-delivery-model/886050/"
 }
 ],
 "original": "https://www.businessinsider.com/amazon-new-york-delivery-workers-bill-mamdani-2026-12",
 "outlet": "Business Insider",
-"updated": "2026-12-18T05:27:08.397553+00:00"
+"updated": "2026-12-18T08:27:04.415174+00:00"
 },
 "261217p61": {
 "first_seen": "2026-12-17T23:27:18.983324+00:00",
@@ -11000,7 +10948,7 @@
 ],
 "original": "https://www.reuters.com/world/lutnick-says-chip-tracking-requirement-works-2026-12-17/",
 "outlet": "Reuters",
-"updated": "2026-12-18T05:27:08.397553+00:00"
+"updated": "2026-12-18T08:27:04.415174+00:00"
 },
 "261217p62": {
 "first_seen": "2026-12-17T23:27:18.983324+00:00",
@@ -11052,11 +11000,23 @@
 {
 "name": "Implicator.ai",
 "url": "https://www.implicator.ai/block-admits-cash-app-overruled-compliance-staff/"
+},
+{
+"name": "Block",
+"url": "https://block.xyz/inside/moving-forward-reaching-a-resolution-with-the-doj"
+},
+{
+"name": "The Block",
+"url": "https://www.theblock.co/news/regulation/2026-12-18-jack-dorsey-block-settle-charges-456074"
+},
+{
+"name": "crypto.news",
+"url": "https://crypto.news/jack-dorseys-block-agrees-to-964m-u-s-penalty-over-cash-app-compliance-failures/"
 }
 ],
 "original": "https://www.reuters.com/legal/government/payments-firm-block-agrees-964-million-us-settlement-over-cash-app-2026-12-17/",
 "outlet": "Reuters",
-"updated": "2026-12-18T05:27:08.397553+00:00"
+"updated": "2026-12-18T08:27:04.415174+00:00"
 },
 "261217p63": {
 "first_seen": "2026-12-18T02:26:57.892729+00:00",
@@ -11100,11 +11060,19 @@
 {
 "name": "Courthouse News Service",
 "url": "https://www.courthousenews.com/musks-grok-accused-of-fueling-mans-gambling-addiction-before-guiding-his-suicide/"
+},
+{
+"name": "Sky News",
+"url": "https://news.sky.com/story/musk-sued-amid-claims-grok-ai-bot-coached-man-about-suicide-13625173"
+},
+{
+"name": "Trak.in",
+"url": "https://trak.in/stories/elon-musk-spacex-sued-over-grok-gambling-debt-suicide-claims/"
 }
 ],
 "original": "https://www.wsj.com/tech/ai/grok-lawsuit-sports-betting-suicide-aa135c9d?st=4cKQwz&reflink=desktopwebshare_permalink",
 "outlet": "Wall Street Journal",
-"updated": "2026-12-18T05:27:08.397553+00:00"
+"updated": "2026-12-18T08:27:04.415174+00:00"
 },
 "261217p64": {
 "first_seen": "2026-12-18T02:26:57.892729+00:00",
@@ -11132,11 +11100,15 @@
 {
 "name": "TestingCatalog AI News",
 "url": "https://www.testingcatalog.com/thinking-machines-opens-inkling-interaction-playground/"
+},
+{
+"name": "WOWTALE",
+"url": "https://en.wowtale.net/2026/12/18/236560/"
 }
 ],
 "original": "https://thinkingmachines.ai/news/inkling-interaction/",
 "outlet": "Thinking Machines Lab",
-"updated": "2026-12-18T05:27:08.397553+00:00"
+"updated": "2026-12-18T08:27:04.415174+00:00"
 },
 "261217p65": {
 "first_seen": "2026-12-18T02:26:57.892729+00:00",
@@ -11152,11 +11124,19 @@
 {
 "name": "Implicator.ai",
 "url": "https://www.implicator.ai/banks-suspect-china-ai-fueled-cyberattacks/"
+},
+{
+"name": "Digit",
+"url": "https://www.digit.in/news/general/us-banks-on-alert-as-ai-fueled-cyberattacks-surge-suspect-china-and-other-state-backed-hackers.html"
+},
+{
+"name": "Dow Jones Newswires",
+"url": "https://www.morningstar.com/news/dow-jones/2026121820/dow-jones-top-financial-services-headlines-at-12-am-et-banks-facing-ai-fueled-cyberattacks-suspected-from-china-state-actors-how"
 }
 ],
 "original": "https://www.wsj.com/finance/banking/banks-facing-ai-fueled-cyberattacks-suspected-from-china-state-actors-043d9930?st=ytPCYW&reflink=desktopwebshare_permalink",
 "outlet": "Wall Street Journal",
-"updated": "2026-12-18T05:27:08.397553+00:00"
+"updated": "2026-12-18T08:27:04.415174+00:00"
 },
 "261217p66": {
 "first_seen": "2026-12-18T02:26:57.892729+00:00",
@@ -11172,7 +11152,7 @@
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-17/-acquihire-deals-must-face-antitrust-scrutiny-us-agencies-say",
 "outlet": "Bloomberg",
-"updated": "2026-12-18T05:27:08.397553+00:00"
+"updated": "2026-12-18T08:27:04.415174+00:00"
 },
 "261217p67": {
 "first_seen": "2026-12-18T05:27:08.397553+00:00",
@@ -11184,7 +11164,7 @@
 ],
 "original": "https://www.theblock.co/news/business/2026-12-17-binance-post-quantum-plan-infrastructure-upgrades-wallet-migration-10m-funding-456008",
 "outlet": "The Block",
-"updated": "2026-12-18T05:27:08.397553+00:00"
+"updated": "2026-12-18T08:27:04.415174+00:00"
 },
 "261217p68": {
 "first_seen": "2026-12-18T05:27:08.397553+00:00",
@@ -11200,7 +11180,7 @@
 ],
 "original": "https://www.bbc.com/news/articles/c6eq4d5x02y2o",
 "outlet": "BBC",
-"updated": "2026-12-18T05:27:08.397553+00:00"
+"updated": "2026-12-18T08:27:04.415174+00:00"
 },
 "261217p69": {
 "first_seen": "2026-12-18T05:27:08.397553+00:00",
@@ -11220,7 +11200,7 @@
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-18/how-one-obscure-hack-compromised-long-list-of-australian-brands",
 "outlet": "Bloomberg",
-"updated": "2026-12-18T05:27:08.397553+00:00"
+"updated": "2026-12-18T08:27:04.415174+00:00"
 },
 "261217p7": {
 "first_seen": "2026-12-17T08:27:45.787737+00:00",
@@ -11247,5 +11227,104 @@
 "original": "https://asia.nikkei.com/business/tech/semiconductors/intel-works-with-japan-s-toray-to-solve-chip-packaging-bottleneck",
 "outlet": "Nikkei Asia",
 "updated": "2026-12-17T14:27:33.707052+00:00"
+},
+"261218p1": {
+"first_seen": "2026-12-18T08:27:04.415174+00:00",
+"more": [
+{
+"name": "Unite.AI",
+"url": "https://www.unite.ai/lionsbot-raises-us-84-4m-series-b2-to-broaden-cleaning-robot-range/"
+}
+],
+"original": "https://www.dealstreetasia.com/stories/lionsbot-series-b2-round-504418/",
+"outlet": "DealStreetAsia",
+"updated": "2026-12-18T08:27:04.415174+00:00"
+},
+"261218p2": {
+"first_seen": "2026-12-18T08:27:04.415174+00:00",
+"more": [
+{
+"name": "Dow Jones Newswires",
+"url": "https://www.morningstar.com/news/dow-jones/2026121711060/gi-partners-to-sell-aras-to-japans-renesas-for-225-billion"
+}
+],
+"original": "https://www.bloomberg.com/news/articles/2026-12-18/japan-s-renesas-to-buy-us-software-firm-aras-for-2-25-billion",
+"outlet": "Bloomberg",
+"updated": "2026-12-18T08:27:04.415174+00:00"
+},
+"261218p3": {
+"first_seen": "2026-12-18T08:27:04.415174+00:00",
+"more": [
+{
+"name": "Unite.AI",
+"url": "https://www.unite.ai/huaweis-planned-ai-chip-expansion-faces-memory-supply-constraints/"
+}
+],
+"original": "https://www.reuters.com/world/china/huawei-targets-over-2-million-ai-chips-2027-memory-shortage-threatens-goal-2026-12-18/",
+"outlet": "Reuters",
+"updated": "2026-12-18T08:27:04.415174+00:00"
+},
+"261218p4": {
+"first_seen": "2026-12-18T08:27:04.415174+00:00",
+"more": [
+{
+"name": "The Verge",
+"url": "https://www.theverge.com/tech/1057988/google-is-limiting-search-results-for-users-who-arent-signed-in"
+},
+{
+"name": "Android Authority",
+"url": "https://www.androidauthority.com/google-search-account-comment-3747661/"
+},
+{
+"name": "Business Today",
+"url": "https://www.businesstoday.in/technology/news/story/google-search-asks-you-to-sign-in-after-30-results-what-happens-if-you-dont-574168-2026-12-18"
+},
+{
+"name": "Android Police",
+"url": "https://www.androidpolice.com/google-is-ending-unrestricted-anonymous-search-after-decades/"
+},
+{
+"name": "The Hindu",
+"url": "https://www.thehindu.com/sci-tech/technology/google-makes-users-sign-in-to-view-more-search-results/article71829851.ece"
+},
+{
+"name": "Inc",
+"url": "https://www.inc.com/chloe-aiello/google-search-now-stops-signed-out-users-after-3-pages-theres-1-exception/91457521"
+},
+{
+"name": "Scoop",
+"url": "https://www.scoop.co.nz/stories/BU2612/S00232/should-you-hire-an-seo-in-2027-a-google-best-practice-guide.htm"
+},
+{
+"name": "CNET",
+"url": "https://www.cnet.com/tech/services-and-software/google-search-restricted-login/"
+},
+{
+"name": "Pixel Envy",
+"url": "https://pxlnv.com/linklog/google-search-login-required/"
+}
+],
+"original": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
+"outlet": "Search Engine Roundtable",
+"updated": "2026-12-18T08:27:04.415174+00:00"
+},
+"261218p5": {
+"first_seen": "2026-12-18T08:27:04.415174+00:00",
+"more": [
+{
+"name": "Fortune India",
+"url": "https://www.fortuneindia.com/business-news/black-box-bags-140-mn-add-on-order-from-us-hyperscaler-to-hire-400-people-in-texas/176613"
+}
+],
+"original": "https://www.bloomberg.com/news/articles/2026-12-18/black-box-extends-rally-on-140-million-texas-data-center-order",
+"outlet": "Bloomberg",
+"updated": "2026-12-18T08:27:04.415174+00:00"
+},
+"261218p6": {
+"first_seen": "2026-12-18T08:27:04.415174+00:00",
+"more": [],
+"original": "https://www.bloomberg.com/news/articles/2026-12-18/singapore-banks-suffer-44-billion-rout-as-ai-lending-fears-grow",
+"outlet": "Bloomberg",
+"updated": "2026-12-18T08:27:04.415174+00:00"
 }
 }
