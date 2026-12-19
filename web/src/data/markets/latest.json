@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T20:45+09:00",
+ "generated_at": "2026-12-19T23:27+09:00",
  "groups": {
   "valuation": "밸류에이션",
   "index": "지수",
@@ -380,7 +380,12 @@
  ],
  "failures": [
   {
-   "key": "sp500_drawdown",
+   "key": "ndx_drawdown",
+   "error": "HTTPError: HTTP Error 403: Forbidden",
+   "kept_previous_asof": "2026-12-18"
+  },
+  {
+   "key": "vix",
    "error": "HTTPError: HTTP Error 403: Forbidden",
    "kept_previous_asof": "2026-12-17"
   },
@@ -390,12 +395,17 @@
    "kept_previous_asof": "2026-12-17"
   },
   {
-   "key": "us10y",
+   "key": "real10y",
    "error": "HTTPError: HTTP Error 403: Forbidden",
    "kept_previous_asof": "2026-12-17"
   },
   {
-   "key": "real10y",
+   "key": "curve_2s10s",
+   "error": "HTTPError: HTTP Error 403: Forbidden",
+   "kept_previous_asof": "2026-12-18"
+  },
+  {
+   "key": "fed_funds",
    "error": "HTTPError: HTTP Error 403: Forbidden",
    "kept_previous_asof": "2026-12-17"
   }
