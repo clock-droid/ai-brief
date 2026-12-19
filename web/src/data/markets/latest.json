@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T14:27+09:00",
+ "generated_at": "2026-12-19T17:27+09:00",
  "groups": {
   "valuation": "밸류에이션",
   "index": "지수",
@@ -391,6 +391,11 @@
   },
   {
    "key": "vix",
+   "error": "HTTPError: HTTP Error 403: Forbidden",
+   "kept_previous_asof": "2026-12-17"
+  },
+  {
+   "key": "baa_spread",
    "error": "HTTPError: HTTP Error 403: Forbidden",
    "kept_previous_asof": "2026-12-17"
   },

@@ -1,13 +1,13 @@
 ---
-title: "미국 정부 'AI 해킹' 정리: 실업급여에서 연방기관·대형은행까지 (12월 18일 15시 기준)"
+title: "미국 'AI 해킹' 정리: 실업급여에서 연방기관·대형은행·보험까지 (12월 19일 18시 기준)"
 date: 2026-12-12T09:00:00+09:00
-updated: 2026-12-18T15:00:00+09:00
+updated: 2026-12-19T18:00:00+09:00
 category: society
 format: 정리
 summary:
-  - "12월 4일 시작된 공격이 9일까지 최소 17개 주 실업급여 시스템에 닿았고, 11일 메릴랜드가 처음 비상사태를 선포했어요. 같은 날 트럼프 대통령은 각서 NSPM-19로 연방기관에 30일·90일·180일·12개월 마감의 점검·보수를 지시했어요."
   - "14일에는 8일 패치된 IIS 결함 '네메시스'를 악용한 공격이 NASA·에너지부·특허상표청 등 연방·주·지방 정부기관 80곳 넘게 겨냥했다는 로이터 보도가 나왔어요. 공격자들은 AI 해킹 도구 '아텍스'로 공격을 자동화했다고 해요."
-  - "17일 WSJ는 미국 대형은행들도 아텍스가 쓰인 AI 공격에 경계를 높였고 중국 등 국가 배후 세력을 의심한다고 보도했어요. 재무부 금융범죄단속네트워크(FinCEN)도 침입을 당했다가 공격자를 몰아냈다고 밝혔어요. 공격들이 같은 세력인지, 피해 규모는 아직 확인되지 않았어요."
+  - "17일 WSJ는 미국 대형은행들도 아텍스가 쓰인 AI 공격에 경계를 높였고 중국 등 국가 배후 세력을 의심한다고 보도했어요. 18일엔 실업급여 기관 피해가 40곳 가까이로 늘었다는 WSJ 보도가 나왔어요."
+  - "피해는 보험 청구로도 드러나요. 보험중개사 마시는 지난주 미국 사이버 보험 청구 141건을 받아 지난해 주간 평균(13건)의 10배를 넘었고, 재보험사들은 내년 1월 요율 인상을 예고했어요. 공격들이 같은 세력인지, 전체 피해 규모는 아직 확인되지 않았어요."
 sources:
   - name: AP — AI attacks hit at least 17 states' unemployment systems, source says
     url: https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e
@@ -45,6 +45,21 @@ sources:
   - name: Nextgov/FCW — Artex and other AI hacking tools are giving government defenders less time to react
     url: https://www.nextgov.com/cybersecurity/2026/12/artex-and-other-ai-hacking-tools-are-giving-government-defenders-less-time-react/417500/
     published: 2026-12-02
+  - name: Techmeme — WSJ 헤드라인 (Cyberattacks affect nearly 40 state unemployment offices)
+    url: https://www.techmeme.com/261218/p14#a261218p14
+    published: 2026-12-18T14:02:19+00:00
+  - name: "Insurance Business — 141 claims in one week: AI cyberattacks push US insurance market to breaking point"
+    url: https://www.insurancebusinessmag.com/us/news/cyber/141-claims-in-one-week-ai-cyberattacks-push-us-insurance-market-to-breaking-point-601667.aspx
+    published: 2026-12-18
+  - name: Techmeme — FT 헤드라인 (Marsh received 141 US cyber insurance claims last week)
+    url: https://www.techmeme.com/261219/p1#a261219p1
+    published: 2026-12-19T05:50:00+00:00
+  - name: Techmeme — WSJ 헤드라인 (CrowdStrike says AI-assisted hacks surged 91x from July to November)
+    url: https://www.techmeme.com/261219/p2#a261219p2
+    published: 2026-12-19T05:55:14+00:00
+  - name: TechCrunch — Allstate finally admits massive tech outage was caused by AI-driven cyberattacks
+    url: https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/
+    published: 2026-12-15T23:48:00+00:00
 ---
 
 12월 첫 주부터 미국 여러 주의 행정 시스템이 잇달아 공격받고 멈췄어요. 처음엔 실업급여 사이트 몇 곳의 장애로 보였지만, 일주일 만에 주정부 비상사태와 대통령 지시로 커졌는데요. 지금까지 나온 보도를 날짜순으로 묶었어요. 여기서 'AI 해킹'은 정부 관계자와 주지사의 설명이고, AI가 공격에서 정확히 무슨 일을 했는지는 아직 공개되지 않았어요.
@@ -108,3 +123,16 @@ AI타임스가 전한 로이터 보도로는 공격자들이 AI 해킹 도구 '�
 **12월 18일 15시 기준 현황**
 
 AI 해킹 도구가 쓰였다고 보도된 공격은 이제 세 갈래예요. 4일 시작된 주정부 실업급여·행정 시스템 공격, 8일 패치된 IIS 결함을 악용한 연방·주·지방 기관 공격, 그리고 대형 은행 기반 시설을 노린 공격이에요. 은행 공격의 배후는 은행들의 자체 판단일 뿐 정부의 공식 지목은 없고, 공격받은 은행 이름과 피해 규모도 나오지 않았어요. 세 공격이 같은 세력인지도 확인되지 않았어요. 은행 공격 원문(WSJ)은 유료라 기즈모도 보도로 확인했어요.
+
+## 12월 19일 18시
+
+실업급여 쪽 피해가 커졌어요. 월스트리트저널(WSJ)은 18일 소식통을 인용해 AI와 연관된 공격이 주 실업급여 기관 40곳 가까이에 영향을 줬고, 일부 주는 수만 명에게 지급을 멈춰야 했다고 보도했어요(카드: 2026-12-19-0000-unemployment-attacks-40-states). 9일 AP가 전한 "최소 17개 주"에서 열흘 새 두 배 넘게 늘어난 숫자예요. 다만 이 보도는 Techmeme 헤드라인으로만 확인했고, 어느 주인지와 'AI 연계'가 무슨 뜻인지는 나오지 않았어요.
+
+정부 밖 피해는 보험 청구로 드러나고 있어요. 세계 최대 보험중개사 마시(Marsh)는 지난주 미국에서 사이버 보험 청구 141건을 받았는데, 지난해 주간 평균(13건)의 10배가 넘어요(카드: 2026-12-19-1800-marsh-cyber-claims-10x). 인슈어런스비즈니스는 11월 초부터 NRG에너지·메트라이프·아테네·도어대시·반스앤노블이 직간접 공격을 받았다고 공시했다고 전했어요. 보험사 올스테이트는 15일 SEC 공시에서 11월 18일부터 이어진 장애가 "AI 기반 사이버 공격"으로 보인다고 밝혔고요(카드: 2026-12-17-1500-allstate-ai-cyberattack-8k). 2024년 초부터 내리던 사이버 보험료는 이제 오르기 시작했고, 재보험사들은 내년 1월 갱신에서 요율 인상과 보장 축소를 예고했어요.
+
+공격 수도 숫자로 나왔어요. WSJ는 보안업체 크라우드스트라이크(CrowdStrike) 집계를 인용해 AI의 도움을 받은 해킹이 7월부터 11월까지 91배 늘었다고 전했어요. 같은 보도는 일부 CEO가 해커와의 협상가를 고용하고 핵심 기록을 종이로 출력해 두기 시작했다고 했어요. 다만 이 대목은 WSJ 원문(유료)을 열지 못해 Techmeme 헤드라인 기준이에요.
+
+**12월 19일 18시 기준 현황**
+
+AI 해킹 도구가 쓰였다고 보도된 공격은 주정부 실업급여·행정 시스템(40곳 가까이), IIS 결함을 악용한 연방·주·지방 기관(80곳 넘게), 대형 은행 기반 시설 세 갈래이고, 민간 기업 피해는 보험 청구 급증으로 확인되고 있어요. 세 공격이 같은 세력인지, 배후가 누구인지, 전체 피해액은 여전히 확인되지 않았어요. 보험 숫자는 마시·에이온 같은 중개사의 자체 집계라 시장 전체를 대표한다고 보긴 어려워요.
+
