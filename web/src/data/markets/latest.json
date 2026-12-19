@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T11:42+09:00",
+ "generated_at": "2026-12-19T14:27+09:00",
  "groups": {
   "valuation": "밸류에이션",
   "index": "지수",
@@ -201,8 +201,8 @@
    "group": "risk",
    "label": "회사채 가산금리 (Baa − 10년물)",
    "unit": "%p",
-   "value": 1.65,
-   "asof": "2026-12-16",
+   "value": 1.59,
+   "asof": "2026-12-17",
    "refs": [
     {
      "label": "1986년 이후 평균",
@@ -395,9 +395,9 @@
    "kept_previous_asof": "2026-12-17"
   },
   {
-   "key": "baa_spread",
+   "key": "real10y",
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "kept_previous_asof": "2026-12-16"
+   "kept_previous_asof": "2026-12-17"
   },
   {
    "key": "curve_2s10s",
