@@ -1,360 +1,4 @@
 {
-"261216p39": {
-"first_seen": "2026-12-16T23:27:20.781249+00:00",
-"more": [
-{
-"name": "Pulse 2.0",
-"url": "https://pulse2.com/launchpoint-raises-series-a-to-scale-ai-powered-creator-marketing-platform/"
-}
-],
-"original": "https://www.axios.com/pro/enterprise-software-deals/2026/12/16/launchpoint-creator-marketing",
-"outlet": "Axios",
-"updated": "2026-12-17T05:27:50.843035+00:00"
-},
-"261216p62": {
-"first_seen": "2026-12-16T23:27:20.781249+00:00",
-"more": [
-{
-"name": "9to5Google",
-"url": "https://9to5google.com/2026/12/16/gemini-live-duplex-1/"
-},
-{
-"name": "Blockchain.News",
-"url": "https://blockchain.news/news/google-gemini-live-1-duplex-1-launch"
-},
-{
-"name": "Digital Trends",
-"url": "https://www.digitaltrends.com/computing/google-gemini-live-1-voice-upgrade/"
-},
-{
-"name": "The Rundown AI",
-"url": "https://www.therundown.ai/tools/gemini-live-duplex-1"
-},
-{
-"name": "AI Studio",
-"url": "https://aistudio.google.com/docs/models/gemini-live-duplex-1"
-},
-{
-"name": "AI Studio",
-"url": "https://aistudio.google.com/docs/models/gemini-live-1"
-},
-{
-"name": "The New Stack",
-"url": "https://thenewstack.io/gemini-live-duplex-voice/"
-},
-{
-"name": "TestingCatalog AI News",
-"url": "https://www.testingcatalog.com/google-releases-gemini-live-duplex-1-and-gemini-live-1/"
-},
-{
-"name": "Business Standard",
-"url": "https://www.business-standard.com/technology/tech-news/google-adds-agentic-capabilities-to-gemini-live-with-new-models-what-s-new-126121700363_1.html"
-},
-{
-"name": "NPowerUser",
-"url": "https://nokiapoweruser.com/google-gemini-live-duplex-1-live-1-ai-voice-models/"
-},
-{
-"name": "WeRSM",
-"url": "https://wersm.com/google-gemini-live-duplex-1-models/"
-},
-{
-"name": "Windows Report",
-"url": "https://windowsreport.com/google-launches-gemini-live-1-and-live-duplex-1-with-more-natural-conversations/"
-},
-{
-"name": "The Decoder",
-"url": "https://the-decoder.com/google-releases-gemini-live-1-and-gemini-live-duplex-1-for-voice-and-video-conversations/"
-},
-{
-"name": "Digit",
-"url": "https://www.digit.in/news/general/google-launches-gemini-live-1-and-live-duplex-1-ai-models-with-real-time-audio-and-video-conversations-check-details.html"
-},
-{
-"name": "SiliconANGLE",
-"url": "https://siliconangle.com/2026/12/16/google-launches-gemini-titanium-cybersecurity-model-and-two-new-gemini-live-voice-models/"
-},
-{
-"name": "The Rundown AI",
-"url": "https://www.therundown.ai/articles/four-states-sue-ai-labs-over-safety-risks"
-},
-{
-"name": "The Neuron",
-"url": "https://www.theneuron.ai/newsletter/google-s-cyber-ai-found-100-zero-days-in-48-hours/"
-}
-],
-"original": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-"outlet": "Google",
-"updated": "2026-12-17T17:27:19.590866+00:00"
-},
-"261216p63": {
-"first_seen": "2026-12-16T23:27:20.781249+00:00",
-"more": [
-{
-"name": "Digit",
-"url": "https://www.digit.in/news/general/google-launches-gemini-live-1-and-live-duplex-1-ai-models-with-real-time-audio-and-video-conversations-check-details.html"
-}
-],
-"original": "https://x.com/artificialanlys/status/2133291149771334036",
-"outlet": "@artificialanlys",
-"updated": "2026-12-17T11:27:33.886273+00:00"
-},
-"261216p64": {
-"first_seen": "2026-12-16T23:27:20.781249+00:00",
-"more": [
-{
-"name": "The Verge",
-"url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse"
-},
-{
-"name": "TechCrunch",
-"url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/"
-},
-{
-"name": "9to5Google",
-"url": "https://9to5google.com/2026/12/16/muse-is-finally-rolling-out-to-meta-ai-glasses-and-its-giving-meta-ai-a-big-upgrade/"
-},
-{
-"name": "Digital Trends",
-"url": "https://www.digitaltrends.com/wearables/metas-muse-ai-agent-has-arrived-on-its-smart-glasses-though-with-a-few-trade-offs-for-now/"
-},
-{
-"name": "BGR",
-"url": "https://www.bgr.com/2348741/htc-vive-eagle-smart-glasses-review/"
-},
-{
-"name": "CNET",
-"url": "https://www.cnet.com/tech/mobile/meta-muse-ai-agent-glasses-beta/"
-},
-{
-"name": "PYMNTS.com",
-"url": "https://www.pymnts.com/news/wearables/2026/meta-begins-rolling-out-personal-ai-agent-muse-on-glasses/"
-},
-{
-"name": "WeRSM",
-"url": "https://wersm.com/meta-muse-ai-agent-ray-ban-smart-glasses/"
-},
-{
-"name": "Digit",
-"url": "https://www.digit.in/features/wearable-devices/meta-muse-ai-is-coming-to-smart-glasses-supported-models-features-and-how-to-enable-it.html"
-},
-{
-"name": "The Indian Express",
-"url": "https://indianexpress.com/article/technology/tech-news-technology/metas-muse-ai-agent-arrives-on-smart-glasses-but-theres-a-catch-11009447/"
-},
-{
-"name": "T3",
-"url": "https://www.t3.com/tech/ai/your-ray-ban-meta-smart-glasses-just-got-a-major-update-although-its-usefulness-is-debatable-at-present"
-},
-{
-"name": "TechCity",
-"url": "https://www.techcityng.com/muse-on-meta-glasses/"
-},
-{
-"name": "Phandroid",
-"url": "https://phandroid.com/2026/12/17/muse-is-rolling-out-to-metas-ai-glasses-but-youll-have-to-give-up-meta-ai-to-use-it/"
-},
-{
-"name": "Wall Street Journal",
-"url": "https://www.wsj.com/tech/personal-tech/three-things-i-learned-living-with-ai-devices-7b91dbcc"
-}
-],
-"original": "https://www.engadget.com/2348587/muse-is-starting-to-roll-out-to-meta-smart-glasses/",
-"outlet": "Engadget",
-"updated": "2026-12-17T14:27:33.707052+00:00"
-},
-"261216p65": {
-"first_seen": "2026-12-16T23:27:20.781249+00:00",
-"more": [
-{
-"name": "TorrentFreak",
-"url": "https://torrentfreak.com/annas-archive-shuts-down-following-apparent-enforcement-action/"
-},
-{
-"name": "Digital Music News",
-"url": "https://www.digitalmusicnews.com/2026/12/16/annas-archive-enforcement-action/"
-},
-{
-"name": "MediaNama",
-"url": "https://www.medianama.com/2026/12/223-annas-archive-servers-locked-out-enforcement-action/"
-},
-{
-"name": "Engadget",
-"url": "https://www.engadget.com/2348992/shadow-library-search-engine-annas-archive-goes-offline-after-an-apparent-enforcement-action/"
-}
-],
-"original": "https://cyberinsider.com/annas-archive-shuts-down-following-suspected-enforcement-action/",
-"outlet": "CyberInsider",
-"updated": "2026-12-17T14:27:33.707052+00:00"
-},
-"261216p66": {
-"first_seen": "2026-12-16T23:27:20.781249+00:00",
-"more": [
-{
-"name": "Barron's Online",
-"url": "https://www.barrons.com/articles/spacex-broadcom-nvidia-chips-ai-tech-6daf6161"
-},
-{
-"name": "The Information",
-"url": "https://www.theinformation.com/briefings/spacex-working-nvidia-alternative-broadcom"
-},
-{
-"name": "Yahoo Finance",
-"url": "https://finance.yahoo.com/markets/stocks/article/half-of-broadcoms-revenue-came-from-five-customers-last-year-223714136.html"
-},
-{
-"name": "Unite.AI",
-"url": "https://www.unite.ai/spacex-reportedly-turns-to-broadcom-for-in-house-ai-chip/"
-},
-{
-"name": "Bloomberg",
-"url": "https://www.bloomberg.com/news/articles/2026-12-16/spacex-developing-an-in-house-ai-chip-with-broadcom-reuters-mxqn24wi"
-},
-{
-"name": "Seoul Economic Daily",
-"url": "https://en.sedaily.com/world/2026/12/17/musk-moves-to-cut-nvidia-reliance-with-broadcom-ai-chip"
-},
-{
-"name": "Implicator.ai",
-"url": "https://www.implicator.ai/sources-spacex-developing-ai-chip-broadcom-made-tsmc-not/"
-},
-{
-"name": "Bloomberg Law",
-"url": "https://news.bloomberglaw.com/tech-and-telecom-law/musk-denies-report-spacex-is-developing-ai-chip-with-broadcom"
-},
-{
-"name": "Motley Fool",
-"url": "https://www.fool.com/investing/2026/12/17/spacex-is-reportedly-building-an-ai-chip-with-broadcom-elon-musk-says-that-s-not-true-is-broadcom-stock-a-buy/"
-},
-{
-"name": "The Coin Republic",
-"url": "https://www.thecoinrepublic.com/2026/12/17/spcx-stock-jumps-to-around-150-as-elon-musk-denies-spacex-ai-chip-deal-with-broa/"
-},
-{
-"name": "Yahoo Finance",
-"url": "https://finance.yahoo.com/technology/article/musk-disputes-spacex-chip-report-as-broadcoms-top-5-customers-drive-half-its-sales-131215034.html"
-},
-{
-"name": "24/7 Wall St.",
-"url": "https://finance.yahoo.com/technology/ai/articles/spacex-wants-own-ai-chip-125210386.html"
-},
-{
-"name": "Morningstar",
-"url": "https://www.morningstar.com/stocks/broadcom-earnings-review-strong-ai-chip-growth-drives-2027-guidance-higher"
-}
-],
-"original": "https://www.reuters.com/business/media-telecom/spacex-developing-in-house-ai-chip-with-broadcom-sources-say-2026-12-16/",
-"outlet": "Reuters",
-"updated": "2026-12-17T14:27:33.707052+00:00"
-},
-"261216p67": {
-"first_seen": "2026-12-16T23:27:20.781249+00:00",
-"more": [
-{
-"name": "Meta AI Research",
-"url": "https://research.meta.ai/blog/muse-video2-and-image2"
-},
-{
-"name": "The Verge",
-"url": "https://www.theverge.com/ai-artificial-intelligence/1057864/meta-says-its-new-muse-video-2-model-can-generate-and-edit-multiple-clips-from-one-prompt"
-},
-{
-"name": "TestingCatalog AI News",
-"url": "https://www.testingcatalog.com/meta-releases-muse-image-2-and-muse-video-2-on-muse-and-apis/"
-},
-{
-"name": "RuntimeWire",
-"url": "https://runtimewire.com/article/meta-s-muse-video-2-creates-clips-with-sound-up-to-30-seconds"
-},
-{
-"name": "Moneycontrol",
-"url": "https://www.moneycontrol.com/technology/meta-expands-muse-ai-with-longer-video-generation-brings-tools-to-instagram-and-whatsapp-article-14105844.html"
-},
-{
-"name": "VentureBeat",
-"url": "https://venturebeat.com/technology/metas-muse-video-2-overtakes-google-as-the-highest-scoring-ai-video-model-globally-offering-30-second-clips-for-2-40"
-},
-{
-"name": "Digit",
-"url": "https://www.digit.in/news/general/meta-launches-muse-image-2-and-video-2-ai-models-30-second-videos-to-improved-realism-check-all-enhancements.html"
-},
-{
-"name": "TechCrunch",
-"url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/"
-},
-{
-"name": "Digital Trends",
-"url": "https://www.digitaltrends.com/computing/muse-video-2-turns-rough-ideas-into-polished-videos-you-can-keep-refining-with-muse/"
-},
-{
-"name": "The Neuron",
-"url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-17-2026/"
-},
-{
-"name": "Livemint",
-"url": "https://www.livemint.com/ai/metas-muse-can-create-30-second-ai-videos-edit-videos-and-work-with-smart-glasses-key-features-explained-11797485611399.html"
-},
-{
-"name": "The Decoder",
-"url": "https://the-decoder.com/meta-launches-muse-video-2-and-muse-image-2-ai-models/"
-},
-{
-"name": "Mashable",
-"url": "https://mashable.com/tech/meta-muse-image-videos"
-},
-{
-"name": "CineD",
-"url": "https://www.cined.com/meta-muse-video-2-multi-shot-ai-video-with-sound-tops-text-to-video-rankings/"
-},
-{
-"name": "TechCity",
-"url": "https://www.techcityng.com/meta-muse-video-2/"
-},
-{
-"name": "Ukrainian National News",
-"url": "https://unn.ua/en/news/metas-muse-ai-agent-now-creates-images-and-videos"
-},
-{
-"name": "iPhone in Canada",
-"url": "https://www.iphoneincanada.ca/2026/12/17/meta-muse-image-video-2/"
-},
-{
-"name": "Windows Report",
-"url": "https://windowsreport.com/meta-upgrades-muse-with-image-2-and-video-2-models-and-brings-ai-image-and-video-creation-to-whatsapp-and-instagram/"
-},
-{
-"name": "WinBuzzer",
-"url": "https://winbuzzer.com/2026/12/17/metas-muse-video-2-beats-google-in-ai-video-preference-tests-xcxwbn/"
-}
-],
-"original": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
-"outlet": "Meta Newsroom",
-"updated": "2026-12-17T17:27:19.590866+00:00"
-},
-"261216p68": {
-"first_seen": "2026-12-16T23:27:20.781249+00:00",
-"more": [
-{
-"name": "Reuters",
-"url": "https://www.reuters.com/technology/meta-bringing-ai-token-budgets-january-rein-costs-information-reports-2026-12-16/"
-},
-{
-"name": "Reuters",
-"url": "https://economictimes.indiatimes.com/tech/technology/meta-bringing-ai-token-budgets-in-january-to-rein-in-costs/articleshow/136808696.cms"
-},
-{
-"name": "Digit",
-"url": "https://www.digit.in/news/general/meta-wants-to-limit-ai-usage-for-employees-will-put-usage-cap-from-next-month-here-is-why.html"
-},
-{
-"name": "The Indian Express",
-"url": "https://indianexpress.com/article/technology/tech-news-technology/meta-employees-monthly-ai-token-budgets-rising-costs-report-11009979/"
-}
-],
-"original": "https://www.theinformation.com/articles/meta-roll-ai-token-budgets-january-rein-costs",
-"outlet": "The Information",
-"updated": "2026-12-17T11:27:33.886273+00:00"
-},
 "261216p69": {
 "first_seen": "2026-12-17T02:27:12.149857+00:00",
 "more": [
@@ -5521,11 +5165,19 @@
 {
 "name": "The Deep View",
 "url": "https://www.thedeepview.com/articles/google-s-helium-brings-upgrades-to-everyday-ai"
+},
+{
+"name": "WeRSM",
+"url": "https://wersm.com/google-gemini-helium-fast-efficient-ai-model/"
+},
+{
+"name": "SiliconANGLE",
+"url": "https://siliconangle.com/2026/12/18/foundation-friday-google-openai-and-meta-release-new-ai-models/"
 }
 ],
 "original": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
 "outlet": "CNBC",
-"updated": "2026-12-19T23:26:51.980972+00:00"
+"updated": "2026-12-20T02:26:53.702316+00:00"
 },
 "261218p19": {
 "first_seen": "2026-12-18T17:26:59.122452+00:00",
@@ -6190,7 +5842,7 @@
 ],
 "original": "https://cyberscoop.com/microsoft-accelerates-post-quantum-cryptography-2027-linux-foundation/",
 "outlet": "CyberScoop",
-"updated": "2026-12-19T23:26:51.980972+00:00"
+"updated": "2026-12-20T02:26:53.702316+00:00"
 },
 "261218p34": {
 "first_seen": "2026-12-18T23:26:52.195261+00:00",
@@ -6257,7 +5909,7 @@
 ],
 "original": "https://thenewstack.io/meta-muse-glimmer-1-5-local/",
 "outlet": "The New Stack",
-"updated": "2026-12-19T23:26:51.980972+00:00"
+"updated": "2026-12-20T02:26:53.702316+00:00"
 },
 "261218p36": {
 "first_seen": "2026-12-18T23:26:52.195261+00:00",
@@ -7004,11 +6656,15 @@
 {
 "name": "ZeroHedge News",
 "url": "https://www.zerohedge.com/ai/terrible-misanthropic-backlash-erupts-next-claude-will-refuse-help-anyone-pretrain-llms-except"
+},
+{
+"name": "iClarified",
+"url": "https://www.iclarified.com/104628/anthropic-says-next-claude-opus-will-block-llm-pretraining-research"
 }
 ],
 "original": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
 "outlet": "Anthropic",
-"updated": "2026-12-19T23:26:51.980972+00:00"
+"updated": "2026-12-20T02:26:53.702316+00:00"
 },
 "261218p47": {
 "first_seen": "2026-12-19T05:27:17.986032+00:00",
@@ -7048,7 +6704,7 @@
 ],
 "original": "https://openai.com/index/human-oversight-of-ai-research",
 "outlet": "OpenAI",
-"updated": "2026-12-19T23:26:51.980972+00:00"
+"updated": "2026-12-20T02:26:53.702316+00:00"
 },
 "261218p48": {
 "first_seen": "2026-12-19T05:27:17.986032+00:00",
@@ -7136,11 +6792,15 @@
 {
 "name": "RADAR",
 "url": "https://radaronline.com/p/trumps-faa-chief-control-ai-whistleblower-technology-planes-dangerous-routes/"
+},
+{
+"name": "Breitbart",
+"url": "https://www.breitbart.com/tech/2026/12/19/report-faa-considers-using-ai-for-some-air-traffic-controller-duties/"
 }
 ],
 "original": "https://www.nytimes.com/2026/12/18/business/air-traffic-controllers-artificial-intelligence.html?unlocked_article_code=1.ZFE.kJH1.BmbvHsGkeM42&smid=url-share",
 "outlet": "New York Times",
-"updated": "2026-12-19T23:26:51.980972+00:00"
+"updated": "2026-12-20T02:26:53.702316+00:00"
 },
 "261218p5": {
 "first_seen": "2026-12-18T08:27:04.415174+00:00",
@@ -7315,14 +6975,14 @@
 ],
 "original": "https://www.chainalysis.com/blog/2027-crypto-crime-report-stolen-funds/",
 "outlet": "Chainalysis",
-"updated": "2026-12-19T23:26:51.980972+00:00"
+"updated": "2026-12-20T02:26:53.702316+00:00"
 },
 "261219p11": {
 "first_seen": "2026-12-19T17:26:49.110170+00:00",
 "more": [],
 "original": "https://www.ft.com/content/c95a7bdb-4f0d-4bc4-a3bb-4d0b9cf41b2e",
 "outlet": "Financial Times",
-"updated": "2026-12-19T23:26:51.980972+00:00"
+"updated": "2026-12-20T02:26:53.702316+00:00"
 },
 "261219p12": {
 "first_seen": "2026-12-19T17:26:49.110170+00:00",
@@ -7342,7 +7002,7 @@
 ],
 "original": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
 "outlet": "Interconnects AI",
-"updated": "2026-12-19T23:26:51.980972+00:00"
+"updated": "2026-12-20T02:26:53.702316+00:00"
 },
 "261219p13": {
 "first_seen": "2026-12-19T20:26:23.261955+00:00",
@@ -7370,7 +7030,7 @@
 ],
 "original": "https://thenewstack.io/anthropic-rattle-verified-language/",
 "outlet": "The New Stack",
-"updated": "2026-12-19T23:26:51.980972+00:00"
+"updated": "2026-12-20T02:26:53.702316+00:00"
 },
 "261219p14": {
 "first_seen": "2026-12-19T23:26:51.980972+00:00",
@@ -7386,14 +7046,46 @@
 ],
 "original": "https://www.wsj.com/tech/amazon-smart-glasses-delivery-packages-christmas-748b00e1?st=3edgtr&reflink=desktopwebshare_permalink",
 "outlet": "Wall Street Journal",
-"updated": "2026-12-19T23:26:51.980972+00:00"
+"updated": "2026-12-20T02:26:53.702316+00:00"
+},
+"261219p15": {
+"first_seen": "2026-12-20T02:26:53.702316+00:00",
+"more": [],
+"original": "https://www.ft.com/content/4f040c0a-2a59-4518-9dad-fa556d015471",
+"outlet": "Financial Times",
+"updated": "2026-12-20T02:26:53.702316+00:00"
+},
+"261219p16": {
+"first_seen": "2026-12-20T02:26:53.702316+00:00",
+"more": [
+{
+"name": "Voice of America",
+"url": "https://www.voanews.com/amp/russian-hacker-sentenced-to-100-months-in-prison-in-the-us/8237669.html"
+},
+{
+"name": "Security Affairs",
+"url": "https://securityaffairs.com/205977/cyber-crime/russian-hacker-sentenced-to-100-months-for-attacks-on-us-and-european-energy-infrastructure.html"
+},
+{
+"name": "Help Net Security",
+"url": "https://www.helpnetsecurity.com/2026/12/18/russian-cybercriminal-scada-attacks/"
+}
+],
+"original": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
+"outlet": "SecurityWeek",
+"updated": "2026-12-20T02:26:53.702316+00:00"
 },
 "261219p2": {
 "first_seen": "2026-12-19T08:27:28.043109+00:00",
-"more": [],
+"more": [
+{
+"name": "Financial Times",
+"url": "https://www.ft.com/content/8989a867-f6e7-4f23-bc87-8c1588f3ee94"
+}
+],
 "original": "https://www.wsj.com/tech/cybersecurity/cyberattacks-are-suddenly-everywhereand-ceos-are-freaking-out-7e3dd131?st=oiByEH&reflink=desktopwebshare_permalink",
 "outlet": "Wall Street Journal",
-"updated": "2026-12-19T23:26:51.980972+00:00"
+"updated": "2026-12-20T02:26:53.702316+00:00"
 },
 "261219p3": {
 "first_seen": "2026-12-19T08:27:28.043109+00:00",
@@ -7405,7 +7097,7 @@
 ],
 "original": "https://www.ft.com/content/c089cba1-d02f-4198-b13a-80534995808b",
 "outlet": "Financial Times",
-"updated": "2026-12-19T23:26:51.980972+00:00"
+"updated": "2026-12-20T02:26:53.702316+00:00"
 },
 "261219p4": {
 "first_seen": "2026-12-19T08:27:28.043109+00:00",
@@ -7417,7 +7109,7 @@
 ],
 "original": "https://www.scmp.com/tech/big-tech/article/3378573/alibabas-happywan-model-powers-ai-revenue-chinese-tech-giant-surpasses-growth-target",
 "outlet": "South China Morning Post",
-"updated": "2026-12-19T23:26:51.980972+00:00"
+"updated": "2026-12-20T02:26:53.702316+00:00"
 },
 "261219p5": {
 "first_seen": "2026-12-19T08:27:28.043109+00:00",
@@ -7429,7 +7121,7 @@
 ],
 "original": "https://www.ft.com/content/162b3a6b-db18-4194-8e7f-29e41be50ebd",
 "outlet": "Financial Times",
-"updated": "2026-12-19T23:26:51.980972+00:00"
+"updated": "2026-12-20T02:26:53.702316+00:00"
 },
 "261219p6": {
 "first_seen": "2026-12-19T08:27:28.043109+00:00",
@@ -7461,14 +7153,14 @@
 ],
 "original": "https://betakit.com/tsx-listed-supply-chain-software-firm-tecsys-to-go-private-in-897-million-deal/",
 "outlet": "BetaKit",
-"updated": "2026-12-19T23:26:51.980972+00:00"
+"updated": "2026-12-20T02:26:53.702316+00:00"
 },
 "261219p7": {
 "first_seen": "2026-12-19T08:27:28.043109+00:00",
 "more": [],
 "original": "https://www.ft.com/content/c8957bce-8be5-4fad-8567-1c4384f098da",
 "outlet": "Financial Times",
-"updated": "2026-12-19T23:26:51.980972+00:00"
+"updated": "2026-12-20T02:26:53.702316+00:00"
 },
 "261219p8": {
 "first_seen": "2026-12-19T08:27:28.043109+00:00",
@@ -7484,7 +7176,7 @@
 ],
 "original": "https://www.nytimes.com/2026/12/18/business/coreweave-ai-debt.html?unlocked_article_code=1.ZFE.LwMm.x94OvLSedHTu&smid=url-share",
 "outlet": "New York Times",
-"updated": "2026-12-19T23:26:51.980972+00:00"
+"updated": "2026-12-20T02:26:53.702316+00:00"
 },
 "261219p9": {
 "first_seen": "2026-12-19T11:27:10.410523+00:00",
@@ -7496,6 +7188,6 @@
 ],
 "original": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
 "outlet": "CNBC",
-"updated": "2026-12-19T23:26:51.980972+00:00"
+"updated": "2026-12-20T02:26:53.702316+00:00"
 }
 }
