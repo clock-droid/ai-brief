@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T02:27+09:00",
+ "generated_at": "2026-12-21T05:27+09:00",
  "groups": {
   "valuation": "밸류에이션",
   "index": "지수",
@@ -385,12 +385,22 @@
    "kept_previous_asof": "2026-12"
   },
   {
+   "key": "sp500_drawdown",
+   "error": "HTTPError: HTTP Error 403: Forbidden",
+   "kept_previous_asof": "2026-12-17"
+  },
+  {
    "key": "ndx_drawdown",
    "error": "HTTPError: HTTP Error 403: Forbidden",
    "kept_previous_asof": "2026-12-18"
   },
   {
    "key": "baa_spread",
+   "error": "HTTPError: HTTP Error 403: Forbidden",
+   "kept_previous_asof": "2026-12-17"
+  },
+  {
+   "key": "real10y",
    "error": "HTTPError: HTTP Error 403: Forbidden",
    "kept_previous_asof": "2026-12-17"
   },
