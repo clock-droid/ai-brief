@@ -2,6 +2,7 @@
 title: "나델라 \"AI가 사이버 공격자 편…연구소는 방어에 힘써야\""
 date: 2026-12-21T03:00:00+09:00
 category: safety
+post: 2026-12-21-0900-nadella-asymmetry-of-fire-summary
 sources:
   - name: The Decoder — Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense
     url: https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/

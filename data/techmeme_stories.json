@@ -1,820 +1,4 @@
 {
-"261217p44": {
-"first_seen": "2026-12-17T20:27:02.052408+00:00",
-"more": [
-{
-"name": "Bloomberg Law",
-"url": "https://news.bloomberglaw.com/tech-and-telecom-law/amazon-web-services-erases-525-million-patent-verdict-on-appeal"
-},
-{
-"name": "ip fray",
-"url": "https://ipfray.com/federal-circuit-vacates-koves-525m-verdict-against-amazon-web-services-damages-retrial-needed-but-patents-must-previously-survive-alice-step-two/"
-},
-{
-"name": "Patently-O",
-"url": "https://patentlyo.com/patent/2026/12/damages-experts-must-explain-the-floor-of-a-bargaining-split-kove-v-aws.html"
-}
-],
-"original": "https://www.reuters.com/world/us-appeals-court-overturns-525-million-patent-verdict-against-amazon-2026-12-17/",
-"outlet": "Reuters",
-"updated": "2026-12-18T05:27:08.397553+00:00"
-},
-"261217p45": {
-"first_seen": "2026-12-17T20:27:02.052408+00:00",
-"more": [
-{
-"name": "Fortune",
-"url": "https://fortune.com/2026/12/17/anthropic-claude-ai-agents-biology-discoveries-conjectures-100-million-grants/"
-},
-{
-"name": "Reuters",
-"url": "https://www.reuters.com/science/anthropic-offers-scientists-up-100-million-grants-test-biology-conjectures-2026-12-17/"
-},
-{
-"name": "Axios",
-"url": "https://www.axios.com/2026/12/17/anthropic-claude-biological-advances-medicine-science"
-},
-{
-"name": "Wired",
-"url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/"
-},
-{
-"name": "Nature",
-"url": "https://www.nature.com/articles/d41586-026-04156-y"
-},
-{
-"name": "Unite.AI",
-"url": "https://www.unite.ai/anthropic-launches-claude-conjectures-with-grants-for-lab-testing/"
-},
-{
-"name": "New York Times",
-"url": "https://www.nytimes.com/2026/12/17/science/anthropic-conjectures-biology-ai.html"
-},
-{
-"name": "Gizmodo",
-"url": "https://gizmodo.com/anthropic-is-betting-100-million-that-ai-can-rewrite-the-rules-of-biology-2000853869"
-},
-{
-"name": "SiliconANGLE",
-"url": "https://siliconangle.com/2026/12/17/anthropic-launches-claude-conjectures-biology-catalog-with-up-to-100m-in-grants/"
-},
-{
-"name": "The Neuron",
-"url": "https://www.theneuron.ai/news/anthropic-claude-conjectures-biology-grants/"
-},
-{
-"name": "Mashable",
-"url": "https://mashable.com/tech/anthropic-claude-conjectures-biology-grants"
-},
-{
-"name": "Macau Business",
-"url": "https://macaubusiness.com/anthropic-offers-100-mn-in-grants-to-help-prove-hundreds-of-biology-conjectures/"
-},
-{
-"name": "The Neuron",
-"url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-18-2026/"
-},
-{
-"name": "HotAir",
-"url": "https://hotair.com/john-s-2/2026/12/17/has-claude-revolutionized-the-study-of-dna-n3822013"
-},
-{
-"name": "Trak.in",
-"url": "https://trak.in/stories/anthropic-offers-100-million-grants-claude-biology-conjectures/"
-},
-{
-"name": "Engadget",
-"url": "https://www.engadget.com/2350237/anthropic-puts-up-100-million-for-scientists-to-test-possible-ai-biology-discoveries/"
-},
-{
-"name": "Decrypt",
-"url": "https://decrypt.co/385368/morning-minute-anthropic-offers-100m-to-test-claudes-biology-ideas"
-},
-{
-"name": "The Verge",
-"url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses"
-},
-{
-"name": "STAT",
-"url": "https://www.statnews.com/2026/12/18/health-news-the-strange-biological-conjectures-made-by-anthropics-ai/"
-},
-{
-"name": "The Rundown AI",
-"url": "https://www.therundown.ai/articles/claude-digs-up-biology-s-hidden-secrets"
-},
-{
-"name": "pharmaphorum",
-"url": "https://pharmaphorum.com/news/anthropic-puts-100m-offer-test-biology-conjectures"
-},
-{
-"name": "The Neuron",
-"url": "https://www.theneuron.ai/newsletter/current-november-19-2026-template-duplicate-dont-replace-d0c090a5c72debed/"
-}
-],
-"original": "https://www.anthropic.com/conjectures",
-"outlet": "Anthropic",
-"updated": "2026-12-18T14:27:00.789640+00:00"
-},
-"261217p46": {
-"first_seen": "2026-12-17T20:27:02.052408+00:00",
-"more": [
-{
-"name": "The Hill",
-"url": "https://thehill.com/homenews/administration/6288399-blanche-lutnick-alice-huang-megaspeed/"
-},
-{
-"name": "Gizmodo",
-"url": "https://gizmodo.com/howard-lutnick-says-suspected-chinese-spy-alice-huang-will-be-indicted-very-very-soon-2000853843"
-},
-{
-"name": "Politico",
-"url": "https://www.politico.com/live-updates/2026/12/17/congress/todd-blanche-howard-lutnick-alice-huang-indictment-01218245"
-},
-{
-"name": "New York Times",
-"url": "https://www.nytimes.com/2026/12/17/technology/alice-huang-kang-wei-indictments-nvidia-lutnick.html"
-},
-{
-"name": "CBS News",
-"url": "https://www.cbsnews.com/news/howard-lutnick-alice-huang-indictment-todd-blanche/"
-},
-{
-"name": "Daily Mail",
-"url": "https://www.dailymail.com/vertical-galleries/article-16378163/Lutnick-says-Alice-Huang-husband-face-imminent-indictment.html"
-},
-{
-"name": "RedState",
-"url": "https://redstate.com/wardclark/2026/12/17/lutnick-says-the-indictments-are-coming-but-apparently-nobody-told-the-attorney-general-n2210589"
-},
-{
-"name": "Talking Points Memo",
-"url": "https://talkingpointsmemo.com/news/lutnick-tells-senate-banking-committee-he-expects-jensen-huang-paramour-alice-huang-to-soon-be-indicted"
-},
-{
-"name": "Breitbart",
-"url": "https://www.breitbart.com/politics/2026/12/17/howard-lutnick-expects-indictment-of-jensen-huangs-mistress-alice-huang-and-her-husband-kang-wei/"
-},
-{
-"name": "New York Post",
-"url": "https://nypost.com/2026/12/17/us-news/ag-todd-blanche-claims-no-knowledge-of-alice-huang-indictment-despite-lutnick-claim/"
-},
-{
-"name": "Reality Tea",
-"url": "https://www.realitytea.com/2026/12/17/jensen-huang-affair-alice-huang-indictment-howard-lutnick/"
-},
-{
-"name": "NBC News",
-"url": "https://www.nbcnews.com/business/corporations/lutnick-says-alice-huang-indictment-coming-soon-charges-not-appear-imm-rcna615186"
-},
-{
-"name": "NewsMax.com",
-"url": "https://www.newsmax.com/newsfront/blanche-lutnick-testimony-alice-huang-indictment/2026/12/17/id/1279912/"
-},
-{
-"name": "Associated Press",
-"url": "https://www.euronews.com/2026/12/17/us-commerce-chief-lutnick-says-alice-huang-will-be-indicted-very-soon"
-},
-{
-"name": "Washington Examiner",
-"url": "https://www.washingtonexaminer.com/news/senate/4837643/lutnick-expect-alice-huang-indicted-very-soon/"
-},
-{
-"name": "TMZ.com",
-"url": "https://www.tmz.com/2026/12/17/howard-lutnick-claims-alice-huang-indictment-coming-soon/"
-},
-{
-"name": "Al Jazeera",
-"url": "https://www.aljazeera.com/economy/2026/12/17/lutnick-says-indictment-of-alice-huang-very-soon-amid-nvidia-chip-scandal"
-},
-{
-"name": "The Washington Sun",
-"url": "https://www.washingtonsun.com/whitehouse/howard-lutnick-nvidia-chips-alice-huang-jensen-huang"
-},
-{
-"name": "Sky News",
-"url": "https://news.sky.com/story/alice-huang-to-be-indicted-in-us-soon-says-trump-official-13624933"
-},
-{
-"name": "Newsweek",
-"url": "https://www.newsweek.com/alice-huang-indicted-nvidia-jensen-huang-lutnick-hearing-12835610"
-},
-{
-"name": "One America News Network",
-"url": "https://www.oann.com/business/lutnick-says-alice-huang-chinese-businesswoman-in-nvidia-scandal-will-soon-be-indicted/"
-},
-{
-"name": "2paragraph News",
-"url": "https://2paragraphs.com/2026/12/lutnick-predicts-alice-huang-indictment-very-very-soon-says-bessent-was-wrong-about-megaspeed/"
-},
-{
-"name": "Daily Kos",
-"url": "https://www.dailykos.com/stories/2026/12/17/800143532/videos/trump-goons-cant-get-their-stories-straight-on-nvidia-scandal/"
-},
-{
-"name": "Associated Press",
-"url": "https://www.csmonitor.com/USA/Politics/2026/1217/lutnick-commerce-nvidia-chips-china-hearing"
-},
-{
-"name": "The Post Millennial",
-"url": "https://thepostmillennial.com/news/howard-lutnick-tells-senate-committee-he-expects-alice-huang-to-be-indicted-very-soon"
-},
-{
-"name": "The Asia Business Daily",
-"url": "https://www.asiae.co.kr/en/article/2026121802005128652"
-},
-{
-"name": "Seoul Economic Daily",
-"url": "https://en.sedaily.com/world/2026/12/18/lutnick-says-alice-huang-faces-charges-soon-jensen-huang"
-},
-{
-"name": "In Business Madison",
-"url": "https://ibmadison.com/lutnick-says-alice-huang-will-soon-be-indicted/"
-},
-{
-"name": "One America News Network",
-"url": "https://www.oann.com/newsroom/lutnick-i-expect-fmr-megaspeed-exec-alice-huang-to-be-indicted-very-soon/"
-},
-{
-"name": "Associated Press",
-"url": "https://apnews.com/live/trump-lutnick-nvidia-politics-updates-12-17-2026"
-},
-{
-"name": "New York Post",
-"url": "https://nypost.com/2026/12/17/us-news/jensen-huangs-chinese-mistress-reported-spy-to-be-indicted-very-soon-lutnick-claims-during-house-grilling/"
-},
-{
-"name": "New York Times",
-"url": "https://www.nytimes.com/2026/12/17/us/politics/alice-huang-indictment-nvidia-lutnick-blanche.html"
-}
-],
-"original": "https://www.axios.com/2026/12/17/blanche-alice-huang-indictment-lutnick-testimony",
-"outlet": "Axios",
-"updated": "2026-12-18T08:27:04.415174+00:00"
-},
-"261217p47": {
-"first_seen": "2026-12-17T20:27:02.052408+00:00",
-"more": [
-{
-"name": "Reuters",
-"url": "https://www.reuters.com/business/microsoft-365-copilot-quarterly-subscriber-growth-slows-sharply-information-2026-12-17/"
-},
-{
-"name": "Seeking Alpha",
-"url": "https://seekingalpha.com/news/4684007-microsoft-copilot-growth-slowed-sharply-in-september-quarter-report"
-},
-{
-"name": "Windows Latest",
-"url": "https://www.windowslatest.com/2026/12/18/should-we-call-our-software-engineers-software-engineers-anymore-a-top-microsoft-exec-says-ai-has-made-the-job-unrecognizable-in-just-a-year/"
-},
-{
-"name": "WinBuzzer",
-"url": "https://winbuzzer.com/2026/12/18/microsoft-365-copilot-subscriber-growth-reportedly-slows-to-15-percent-xcxwbn/"
-}
-],
-"original": "https://www.theinformation.com/articles/microsoft-withheld-copilot-figure-seat-growth-slowed-sharply",
-"outlet": "The Information",
-"updated": "2026-12-18T14:27:00.789640+00:00"
-},
-"261217p48": {
-"first_seen": "2026-12-17T20:27:02.052408+00:00",
-"more": [
-{
-"name": "Unite.AI",
-"url": "https://www.unite.ai/pocket-passes-600-000-device-sales-with-obsess-ai-agent-set-for-ces/"
-}
-],
-"original": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
-"outlet": "TechCrunch",
-"updated": "2026-12-18T14:27:00.789640+00:00"
-},
-"261217p49": {
-"first_seen": "2026-12-17T20:27:02.052408+00:00",
-"more": [
-{
-"name": "Meta AI Research",
-"url": "https://research.meta.ai/blog/muse-realtime-voice"
-},
-{
-"name": "9to5Mac",
-"url": "https://9to5mac.com/2026/12/17/meta-muse-realtime-voice-developers/"
-},
-{
-"name": "TechCrunch",
-"url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/"
-},
-{
-"name": "The Deep View",
-"url": "https://www.thedeepview.com/articles/voice-may-be-meta-s-clearest-shot-at-ai-relevance"
-},
-{
-"name": "NewsBytes",
-"url": "https://www.newsbytesapp.com/news/science/meta-releases-muse-realtime-voice-model-for-app-developers/tldr"
-},
-{
-"name": "iThinkDifferent",
-"url": "https://www.ithinkdiff.com/meta-muse-realtime-voice-api-developers/"
-},
-{
-"name": "TestingCatalog AI News",
-"url": "https://www.testingcatalog.com/meta-releases-muse-realtime-voice-for-developers/"
-},
-{
-"name": "SiliconANGLE",
-"url": "https://siliconangle.com/2026/12/17/meta-launches-muse-realtime-voice-speech-model/"
-},
-{
-"name": "The Hindu",
-"url": "https://www.thehindu.com/sci-tech/technology/google-launches-gemini-live-1-and-gemini-live-duplex-1/article71830141.ece"
-},
-{
-"name": "The Decoder",
-"url": "https://the-decoder.com/metas-new-voice-model-keeps-talking-while-a-text-model-does-the-heavy-lifting/"
-},
-{
-"name": "Tech Times",
-"url": "https://www.techtimes.com/articles/332736/20261218/meta-muse-realtime-voice-api-opens-developers-2-cents-per-minute-bills-silence-reasoning-extra.htm"
-}
-],
-"original": "https://thenewstack.io/meta-muse-realtime-voice/",
-"outlet": "The New Stack",
-"updated": "2026-12-18T17:26:59.122452+00:00"
-},
-"261217p50": {
-"first_seen": "2026-12-17T20:27:02.052408+00:00",
-"more": [
-{
-"name": "Observer",
-"url": "https://observer.com/2026/12/jensen-huangs-plan-would-bar-regional-cloud-firms-from-reselling-nvidia-servers/"
-},
-{
-"name": "ZeroHedge News",
-"url": "https://www.zerohedge.com/markets/bank-landlord-nvidia-now-wants-own-chips-rent-them-its-customers-and-keep-first-5-hour"
-},
-{
-"name": "TechRadar",
-"url": "https://www.techradar.com/pro/nvidia-will-halt-gpu-sales-to-some-regional-cloud-providers-as-jensen-huang-says-chipmaker-will-instead-provide-integrated-computer-systems"
-},
-{
-"name": "New York Times",
-"url": "https://www.nytimes.com/2026/12/17/us/politics/nvidia-secretive-influence-campaign.html?unlocked_article_code=1.YlE.-jG3.Y84Qg3CfHkSH&smid=url-share"
-},
-{
-"name": "Newsweek",
-"url": "https://www.newsweek.com/howard-lutnick-throws-nvidia-ceo-jensen-huang-a-lifeline-12839153"
-},
-{
-"name": "Tom's Hardware",
-"url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-will-charge-usd5-per-gpu-hour-to-rent-ai-servers-to-its-customers-instead-of-selling-them-to-curb-smuggling-to-china-cloud-providers-will-get-a-cut-of-usd3-per-hour-and-profit-sharing-above-usd8-but-nvidia-reportedly-retains-hardware-ownership"
-},
-{
-"name": "DatacenterDynamics",
-"url": "https://www.datacenterdynamics.com/en/news/nvidia-begins-to-lay-out-terms-for-regional-cloud-providers/"
-},
-{
-"name": "Newcomer",
-"url": "https://www.newcomer.co/p/ai-industry-powers-through-nvidia"
-}
-],
-"original": "https://www.bloomberg.com/news/articles/2026-12-17/nvidia-proposes-new-revenue-sharing-terms-to-cloud-providers",
-"outlet": "Bloomberg",
-"updated": "2026-12-18T17:26:59.122452+00:00"
-},
-"261217p51": {
-"first_seen": "2026-12-17T20:27:02.052408+00:00",
-"more": [
-{
-"name": "HuggingNews",
-"url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7"
-},
-{
-"name": "TechCrunch",
-"url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
-},
-{
-"name": "Wired",
-"url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/"
-},
-{
-"name": "Unite.AI",
-"url": "https://www.unite.ai/mistral-ai-releases-two-nemochonk-preview-models-with-1m-token-context/"
-},
-{
-"name": "SiliconANGLE",
-"url": "https://siliconangle.com/2026/12/17/mistral-announces-nano-and-flash-the-first-two-mistral-5-ai-family-models/"
-},
-{
-"name": "Artificial Analysis",
-"url": "https://artificialanalysis.ai/articles/mistral-5-flash-and-nano"
-},
-{
-"name": "Cautious Optimism",
-"url": "https://www.cautiousoptimism.news/down-with-token-taxes"
-},
-{
-"name": "The Next Web",
-"url": "https://thenextweb.com/news/mistral-5-nano-flash-open-weight-nvidia"
-},
-{
-"name": "VentureBeat",
-"url": "https://venturebeat.com/technology/mistral-5-surprises-with-nano-and-flash-models-that-outperform-its-prior-flagship-at-1-11-to-2-5-the-size-and-nano-runs-on-a-single-gpu"
-},
-{
-"name": "The Neuron",
-"url": "https://www.theneuron.ai/news/mistral-5-nano-flash-powerful-ai-lower-costs/"
-},
-{
-"name": "AIM",
-"url": "https://analyticsindiamag.com/ai-news/mistral-5-is-europes-answer-to-deepseek-qwen-and-kimi"
-},
-{
-"name": "Livemint",
-"url": "https://www.livemint.com/ai/mistral-targets-chinas-ai-dominance-with-two-new-models-claims-deepseek-level-performance-11797591553737.html"
-},
-{
-"name": "Ace of Spades HQ",
-"url": "https://acecomments.mu.nu/?post=422648"
-},
-{
-"name": "The Indian Express",
-"url": "https://indianexpress.com/article/technology/artificial-intelligence/mistral-unveils-2-new-ai-models-mistral-5-nano-and-flash-developed-with-nvidia-11011463/"
-},
-{
-"name": "Tom's Hardware",
-"url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/mistral-5-flash-vies-for-the-crown-as-top-open-ai-model-outside-china-with-nvidias-help-smaller-95b-nano-fits-on-a-single-h100-and-beats-mistrals-own-1t-flagship"
-},
-{
-"name": "Artificial Analysis",
-"url": "https://artificialanalysis.ai/models/mistral-5-0-flash"
-},
-{
-"name": "The Decoder",
-"url": "https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china/"
-},
-{
-"name": "Silicon Republic",
-"url": "https://www.siliconrepublic.com/machines/frances-mistral-takes-aim-at-chinese-open-ai-models-with-new-launch"
-},
-{
-"name": "RuntimeWire",
-"url": "https://runtimewire.com/article/mistral-says-smaller-flash-matches-recent-deepseek-glm-and-qwen-models"
-},
-{
-"name": "The French Tech Journal",
-"url": "https://www.frenchtechjournal.com/french-tech-wire-gojiberrys-ai-sold-itself-to-5m-arr-now-its-eyeing-america/"
-},
-{
-"name": "Tech Times",
-"url": "https://www.techtimes.com/articles/332750/20261218/mistral-5-flash-preview-lands-one-point-behind-deepseek-independent-test-similar-task-cost.htm"
-},
-{
-"name": "Instapundit",
-"url": "https://instapundit.com/842722/"
-},
-{
-"name": "Trending Topics",
-"url": "https://www.trendingtopics.eu/mistral-5-nvidia-china-open-weight-models/"
-},
-{
-"name": "Tech in Asia",
-"url": "https://www.techinasia.com/news/mistral-previews-openweight-ai-models-built-nvidia"
-}
-],
-"original": "https://mistral.ai/news/mistral-5/",
-"outlet": "Mistral Blog",
-"updated": "2026-12-18T17:26:59.122452+00:00"
-},
-"261217p52": {
-"first_seen": "2026-12-17T20:27:02.052408+00:00",
-"more": [
-{
-"name": "Engadget",
-"url": "https://www.engadget.com/2349667/anthropic-adds-live-translation-and-more-voice-controls-to-its-ai-chatbot/"
-},
-{
-"name": "9to5Mac",
-"url": "https://9to5mac.com/2026/12/17/claude-dictation-mac-live-translation-iphone/"
-},
-{
-"name": "The Verge",
-"url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation"
-},
-{
-"name": "ZDNET",
-"url": "https://www.zdnet.com/innovation/claude-quick-write-dictation-email-voice/"
-},
-{
-"name": "The Decoder",
-"url": "https://the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app/"
-},
-{
-"name": "Lex on Tech",
-"url": "https://lexontech.org/dictate-anywhere-on-your-mac-with-claudes-new-write-for-me-feature"
-},
-{
-"name": "iThinkDifferent",
-"url": "https://www.ithinkdiff.com/claude-quick-write-dictation-mac-live-translation/"
-},
-{
-"name": "The Deep View",
-"url": "https://www.thedeepview.com/articles/anthropic-gives-claude-a-voice-beyond-the-keyboard"
-},
-{
-"name": "CNET",
-"url": "https://www.cnet.com/tech/services-and-software/anthropic-adds-new-voice-writing-and-task-execution-tools-to-claude/"
-},
-{
-"name": "Digital Trends",
-"url": "https://www.digitaltrends.com/computing/claude-gets-quick-write-letting-users-dictate-directly-into-almost-any-desktop-app/"
-},
-{
-"name": "iClarified",
-"url": "https://www.iclarified.com/104580/claude-adds-dictation-across-mac-apps-and-live-translation-on-iphone"
-},
-{
-"name": "SiliconANGLE",
-"url": "https://siliconangle.com/2026/12/17/anthropics-claude-gets-dictation-support-with-quick-write/"
-},
-{
-"name": "MacRumors",
-"url": "https://www.macrumors.com/2026/12/17/anthropic-claude-quick-write/"
-},
-{
-"name": "Chrome Unboxed",
-"url": "https://chromeunboxed.com/googlebook-just-got-a-massive-desktop-app-upgrade-with-the-new-apps-lab-preview/"
-},
-{
-"name": "AIM",
-"url": "https://analyticsindiamag.com/ai-news/anthropic-brings-voice-dictation-and-live-translation-to-claude-desktop-app"
-},
-{
-"name": "Storyboard18",
-"url": "https://www.storyboard18.com/digital/anthropic-steps-up-claudes-voice-ai-push-days-after-openais-skydive-launch-117025.htm"
-},
-{
-"name": "Digit",
-"url": "https://www.digit.in/news/general/anthropic-claude-ai-now-lets-users-write-and-edit-text-without-typing-gets-more-new-features.html"
-},
-{
-"name": "Forbes",
-"url": "https://www.forbes.com/sites/barrycollins/2026/12/18/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-app/"
-},
-{
-"name": "Cult of Mac",
-"url": "https://www.cultofmac.com/news/claude-brings-free-ai-powered-dictation-almost-every-mac-app"
-},
-{
-"name": "Tom's Guide",
-"url": "https://www.tomsguide.com/ai/claude/anthropics-claude-can-now-write-your-emails-and-run-tasks-by-voice-targeting-chatgpt-gemini-and-boring-busywork"
-},
-{
-"name": "WinBuzzer",
-"url": "https://winbuzzer.com/2026/12/18/claude-adds-voice-dictation-and-drafting-across-desktop-apps-xcxwbn/"
-}
-],
-"original": "https://claude.com/resources/articles/talk-instead-of-type",
-"outlet": "Claude",
-"updated": "2026-12-18T17:26:59.122452+00:00"
-},
-"261217p53": {
-"first_seen": "2026-12-17T20:27:02.052408+00:00",
-"more": [
-{
-"name": "New York Times",
-"url": "https://www.nytimes.com/live/2026/12/17/technology/lutnick-nvidia-huang-senate-testimony"
-},
-{
-"name": "TMZ.com",
-"url": "https://www.tmz.com/2026/12/17/nvidia-investor-talks-jensen-huang-howard-lutnick-testimony/"
-},
-{
-"name": "Bitcoin Magazine",
-"url": "https://bitcoinmagazine.com/markets/bitcoin-price-soars-above-46000"
-},
-{
-"name": "Washington Examiner",
-"url": "https://www.washingtonexaminer.com/news/senate/4838055/howard-lutnick-jensen-huang-should-be-investigated/"
-},
-{
-"name": "WUWM 89.7 FM",
-"url": "https://www.wuwm.com/term/health-science/2026-12-17/commerce-secretary-howard-lutnick-testifies-to-senate-amid-nvidia-scandal"
-},
-{
-"name": "Proactive",
-"url": "https://www.proactiveinvestors.com/companies/news/1103775/nvidia-shares-jump-as-lutnick-testimony-offers-investors-some-reassurance-1103775.html"
-},
-{
-"name": "Raw Story",
-"url": "https://www.rawstory.com/howard-lutnick-jensen-huang-2678765078/"
-},
-{
-"name": "The Federal Examiner",
-"url": "https://thefederalexaminer.com/politics/lutnick-jensen-huang-worthy-of-investigation-banks-senate-banking"
-},
-{
-"name": "Business Insider",
-"url": "https://www.businessinsider.com/howard-lutnick-senate-hearing-reactions-nvidia-china-smart-people-say-2026-12"
-},
-{
-"name": "Reuters",
-"url": "https://nypost.com/2026/12/17/business/nvidia-shares-jump-10-as-howard-lutnick-defends-china-chip-controls-jensen-huang/"
-},
-{
-"name": "KTVZ-TV",
-"url": "https://ktvz.com/money/cnn-business-consumer/2026/12/17/nvidia-catapults-us-stocks-after-lutnick-hearing-provides-no-smoking-gun/"
-},
-{
-"name": "MarketWatch",
-"url": "https://www.marketwatch.com/story/the-two-months-that-could-shape-jensen-huangs-future-at-nvidia-heres-why-lutnicks-testimony-matters-edbdfa92"
-},
-{
-"name": "Vox",
-"url": "https://www.vox.com/the-logoff-newsletter-trump/514839/howard-lutnick-nvidia-testimony-senate"
-},
-{
-"name": "New York Post",
-"url": "https://nypost.com/2026/12/17/business/dow-soars-1000-points-as-investors-rush-back-to-ai-tech-trade-following-lutnicks-defense-of-jensen-huang/"
-},
-{
-"name": "CNBC",
-"url": "https://www.cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html"
-},
-{
-"name": "Euronews",
-"url": "https://www.euronews.com/2026/12/18/nvidia-shares-jump-nearly-12-as-lutnick-says-ceo-jensen-huang-shouldnt-face-charges"
-},
-{
-"name": "Fortune",
-"url": "https://fortune.com/2026/12/18/lutnick-jensen-huang-nvidia-rally-congress-epstein-veto-override-trump/"
-},
-{
-"name": "24/7 Wall St.",
-"url": "https://finance.yahoo.com/markets/stocks/articles/win-jensen-nvidia-says-dan-144955060.html"
-},
-{
-"name": "Euronews",
-"url": "https://finance.yahoo.com/technology/ai/articles/nvidia-shares-jump-nearly-12-113444483.html"
-}
-],
-"original": "https://cnn.com/2026/12/17/investing/dow-nvidia-lutnick-stocks",
-"outlet": "CNN",
-"updated": "2026-12-18T17:26:59.122452+00:00"
-},
-"261217p54": {
-"first_seen": "2026-12-17T20:27:02.052408+00:00",
-"more": [
-{
-"name": "Reuters",
-"url": "https://www.reuters.com/business/meta-plans-enterprise-version-muse-ai-assistant-first-half-2027-information-2026-12-17/"
-},
-{
-"name": "The American Bazaar",
-"url": "https://americanbazaaronline.com/2026/12/17/meta-brings-muse-ai-assistant-to-smart-glasses-but-users-lose-access-to-some-features-494828/"
-},
-{
-"name": "Reuters",
-"url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/meta-plans-enterprise-version-of-muse-ai-assistant-in-first-half-of-2027/articleshow/136838526.cms"
-},
-{
-"name": "Storyboard18",
-"url": "https://www.storyboard18.com/digital/meta-plans-to-launch-enterprise-version-of-muse-ai-assistant-in-2027-ws-l-117018.htm"
-},
-{
-"name": "Semafor",
-"url": "https://www.semafor.com/article/12/18/2026/big-tech-firms-bet-on-widening-ai-agent-use-as-meta-rolls-out-muse-to-enterprise-customers"
-},
-{
-"name": "PYMNTS.com",
-"url": "https://www.pymnts.com/news/artificial-intelligence/2026/meta-targets-big-business-with-2027-muse-for-enterprise-launch/"
-},
-{
-"name": "24/7 Wall St.",
-"url": "https://finance.yahoo.com/technology/ai/articles/meta-2027-ai-plan-leaks-140703749.html"
-}
-],
-"original": "https://www.theinformation.com/articles/meta-plans-enterprise-version-muse-assistant-first-half-2027",
-"outlet": "The Information",
-"updated": "2026-12-18T17:26:59.122452+00:00"
-},
-"261217p55": {
-"first_seen": "2026-12-17T20:27:02.052408+00:00",
-"more": [
-{
-"name": "Tom's Hardware",
-"url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/openais-gpt-6-3-astra-model-can-guess-a-smartphone-password-by-watching-secret-video-input-successful-guess-achieved-in-four-out-of-five-tests-filmed-from-a-macbook-webcam"
-},
-{
-"name": "XDA Developers",
-"url": "https://www.xda-developers.com/someone-used-openai-gpt-6-3-astra-reconstruct-shredded-documents-from-pile-of-cut-up-paper/"
-},
-{
-"name": "Gizmodo",
-"url": "https://gizmodo.com/online-sleuth-starts-reconstructing-shredded-epstein-files-with-chatgpt-6-3-astra-2000853796"
-},
-{
-"name": "thijs.net",
-"url": "https://thijs.net/posts/epstein-files-unshredded"
-},
-{
-"name": "X",
-"url": "https://x.com/i/trending/2133426501303378301"
-},
-{
-"name": "Firstpost",
-"url": "https://www.firstpost.com/tech/openais-gpt-6-3-astra-reconstructs-four-shredded-documents-in-20-minutes-watch-14067042.html"
-},
-{
-"name": "India Today",
-"url": "https://www.indiatoday.in/technology/news/story/chatgpt-can-now-guess-your-phone-password-reconstruct-shredded-documents-3062337-2026-12-16"
-},
-{
-"name": "NDTV Profit",
-"url": "https://www.ndtvprofit.com/technology/shredding-your-documents-may-no-longer-be-enough-openai-s-6-3-astra-rebuilt-them-in-20-mins-12473344"
-},
-{
-"name": "RuntimeWire",
-"url": "https://runtimewire.com/article/gpt-6-3-astra-shredded-documents"
-},
-{
-"name": "The Register",
-"url": "https://www.theregister.com/security/2026/12/17/openais-gpt-63-astra-guesses-iphone-pins-from-videos-of-thumb-movements/5317387"
-},
-{
-"name": "CBS News",
-"url": "https://www.cbsnews.com/news/ai-chatgpt-reconstructs-shredded-epstein-files/"
-},
-{
-"name": "Newsweek",
-"url": "https://www.newsweek.com/student-reassembles-shredded-epstein-documents-with-ai-what-do-they-show-12833855"
-},
-{
-"name": "Unite.AI",
-"url": "https://www.unite.ai/gpt-6-3-astra-reconstructs-unseen-writing-in-mixed-privacy-tests/"
-},
-{
-"name": "Business Today",
-"url": "https://www.businesstoday.in/technology/news/story/from-reconstructing-shredded-jeffrey-epstein-documents-to-detecting-passwords-from-hand-movements-heres-what-openais-astra-6-3-can-do-574037-2026-12-18"
-},
-{
-"name": "Tom's Guide",
-"url": "https://www.tomsguide.com/ai/chatgpt/openai-admits-new-gpt-6-3-astra-continues-more-often-when-it-is-expected-to-stop-and-chatgpt-can-reportedly-read-shredded-documents-and-guess-phone-pins"
-},
-{
-"name": "Hindustan Times",
-"url": "https://www.hindustantimes.com/business/the-curious-case-of-gpt-6-3-astra-s-powers-and-x-s-amateur-surveillance-brigade-101797584423360.html"
-},
-{
-"name": "Financial Express",
-"url": "https://www.financialexpress.com/life/technology-can-gpt-6-3-astra-lip-read-decrypt-passwords-remake-shredded-docs-4414070/"
-},
-{
-"name": "Fortune",
-"url": "https://fortune.com/2026/12/18/openai-researchers-hugging-face-hack-jasmine-wang-tomek-korbak-mikita-balesni-statements/"
-},
-{
-"name": "The Overspill",
-"url": "https://theoverspill.blog/2026/12/18/gpt-astra-lipreading-surveillance-start-up-2809/"
-},
-{
-"name": "USA Today",
-"url": "https://www.usatoday.com/story/tech/2026/12/18/openai-reconstructs-shredded-epstein-files-privacy-risks/93293266007/"
-}
-],
-"original": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
-"outlet": "The Verge",
-"updated": "2026-12-18T17:26:59.122452+00:00"
-},
-"261217p56": {
-"first_seen": "2026-12-17T20:27:02.052408+00:00",
-"more": [
-{
-"name": "Reuters",
-"url": "https://www.reuters.com/world/att-pays-59-million-settle-state-lawsuits-over-data-breaches-2026-12-17/"
-},
-{
-"name": "Bloomberg Law",
-"url": "https://news.bloomberglaw.com/tech-and-telecom-law/at-t-to-pay-59-million-to-settle-states-data-breach-probe"
-},
-{
-"name": "The Hill",
-"url": "https://thehill.com/regulation/court-battles/6289030-att-data-breach-settlement/"
-},
-{
-"name": "Chicago Sun Times",
-"url": "https://chicago.suntimes.com/news/2026/12/17/at-t-settles-data-breach-allegations-for-59-million-3-7-million-coming-to-illinois"
-},
-{
-"name": "PhoneArena",
-"url": "https://www.phonearena.com/news/at-t-data-breach-settlement-will-pay-59-million-to-43-states_id185655"
-},
-{
-"name": "Intelligent CISO",
-"url": "https://www.intelligentciso.com/2026/12/18/att-agrees-us59-million-settlement-over-two-major-data-breaches/"
-}
-],
-"original": "https://www.wsj.com/business/telecom/at-t-to-pay-59-million-to-settle-allegations-it-failed-to-protect-customer-data-f5ec1254",
-"outlet": "Wall Street Journal",
-"updated": "2026-12-18T17:26:59.122452+00:00"
-},
 "261217p57": {
 "first_seen": "2026-12-17T23:27:18.983324+00:00",
 "more": [
@@ -3885,11 +3069,15 @@
 {
 "name": "PCMag",
 "url": "https://uk.pcmag.com/ai/169123/want-to-use-ai-to-build-better-ai-anthropic-clamps-down-on-llm-research"
+},
+{
+"name": "Forbes",
+"url": "https://www.forbes.com/sites/zacharyfolk/2026/12/20/anthropic-facing-backlash-from-other-ai-leaders-after-announcing-new-restrictions/"
 }
 ],
 "original": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
 "outlet": "Interconnects AI",
-"updated": "2026-12-20T20:26:43.639446+00:00"
+"updated": "2026-12-20T23:26:41.047994+00:00"
 },
 "261219p13": {
 "first_seen": "2026-12-19T20:26:23.261955+00:00",
@@ -3917,11 +3105,19 @@
 {
 "name": "The Indian Express",
 "url": "https://indianexpress.com/article/technology/artificial-intelligence/what-is-rattle-anthropic-new-language-ai-coding-11013653/"
+},
+{
+"name": "Help Net Security",
+"url": "https://www.helpnetsecurity.com/2026/12/21/anthropic-rattle-language-available/"
+},
+{
+"name": "Linuxiac",
+"url": "https://linuxiac.com/anthropic-open-sources-rattle-a-rust-like-systems-programming-language/"
 }
 ],
 "original": "https://thenewstack.io/anthropic-rattle-verified-language/",
 "outlet": "The New Stack",
-"updated": "2026-12-20T20:26:43.639446+00:00"
+"updated": "2026-12-20T23:26:41.047994+00:00"
 },
 "261219p14": {
 "first_seen": "2026-12-19T23:26:51.980972+00:00",
@@ -4143,21 +3339,21 @@
 ],
 "original": "https://www.nytimes.com/2026/12/19/nyregion/hochul-ny-surveillance-pricing-ban-veto.html?unlocked_article_code=1.ZVE.fRi_.x7lDGdctypAW&smid=url-share",
 "outlet": "New York Times",
-"updated": "2026-12-20T20:26:43.639446+00:00"
+"updated": "2026-12-20T23:26:41.047994+00:00"
 },
 "261220p10": {
 "first_seen": "2026-12-20T11:27:10.451848+00:00",
 "more": [],
 "original": "https://www.fastcompany.com/91659687/chan-zuckerberg-biohub",
 "outlet": "Fast Company",
-"updated": "2026-12-20T20:26:43.639446+00:00"
+"updated": "2026-12-20T23:26:41.047994+00:00"
 },
 "261220p11": {
 "first_seen": "2026-12-20T17:27:03.450280+00:00",
 "more": [],
 "original": "https://www.ft.com/content/7be3e3f9-4015-4adf-b2e2-fb513081e4b8?accessToken=zwAAAaKTWuR5kc974-P5QBVK39Oy4vtRMIHkuA.MEUCIHLDMyczT9Etnx8niE45wevH5pntRku7oHw9MB1cSHA1AiEA9FuRoSqvdUJVUukiEjVbAUmF9scjvhyESETln8kM4tc&sharetype=gift&token=aa4f5591-b068-4573-808c-a487b3d58aab",
 "outlet": "Financial Times",
-"updated": "2026-12-20T20:26:43.639446+00:00"
+"updated": "2026-12-20T23:26:41.047994+00:00"
 },
 "261220p12": {
 "first_seen": "2026-12-20T17:27:03.450280+00:00",
@@ -4169,7 +3365,7 @@
 ],
 "original": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
 "outlet": "BleepingComputer",
-"updated": "2026-12-20T20:26:43.639446+00:00"
+"updated": "2026-12-20T23:26:41.047994+00:00"
 },
 "261220p13": {
 "first_seen": "2026-12-20T17:27:03.450280+00:00",
@@ -4181,11 +3377,19 @@
 {
 "name": "Reuters",
 "url": "https://www.reuters.com/business/finance/openai-faces-harsher-demands-lenders-ft-reports-2026-12-20/"
+},
+{
+"name": "PYMNTS.com",
+"url": "https://www.pymnts.com/news/artificial-intelligence/2026/openai-lenders-concerned-about-startups-creditworthiness/"
+},
+{
+"name": "Fortune",
+"url": "https://fortune.com/2026/12/20/openai-lending-fundraising-private-capital-equity-issuance-anthropic-ipo/"
 }
 ],
 "original": "https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f",
 "outlet": "Financial Times",
-"updated": "2026-12-20T20:26:43.639446+00:00"
+"updated": "2026-12-20T23:26:41.047994+00:00"
 },
 "261220p14": {
 "first_seen": "2026-12-20T17:27:03.450280+00:00",
@@ -4225,18 +3429,46 @@
 {
 "name": "Townhall",
 "url": "https://townhall.com/news/frank-camp/2026/12/20/after-ndaa-stalls-senate-unanimously-passes-fast-tracked-ai-security-package-n2688399"
+},
+{
+"name": "Semafor",
+"url": "https://www.semafor.com/article/12/20/2026/us-senate-unanimously-passes-bill-tightening-ai-export-controls"
+},
+{
+"name": "TechCrunch",
+"url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"
+},
+{
+"name": "Spokesman.com",
+"url": "https://www.spokesman.com/stories/2026/dec/20/ai-chip-export-controls-pass-us-senate-in-measure-/"
+},
+{
+"name": "SiliconANGLE",
+"url": "https://siliconangle.com/2026/12/20/senate-passes-ai-chip-export-control-package-after-hearings-on-nvidia-chip-smuggling/"
+},
+{
+"name": "The Hill",
+"url": "https://thehill.com/newsletters/this-week-on-the-hill/6292446-house-scheduled-ai-chip-votes/"
+},
+{
+"name": "Ukrainian National News",
+"url": "https://unn.ua/en/news/the-us-senate-passed-export-control-legislation-amid-the-scandal-surrounding-nvidia"
+},
+{
+"name": "Newsmax",
+"url": "https://www.newsmax.com/newsfront/nvidia/2026/12/20/id/1280201/"
 }
 ],
 "original": "https://finance.yahoo.com/markets/article/senate-passes-chip-export-control-legislation-sends-package-to-house-162220496.html",
 "outlet": "Yahoo Finance",
-"updated": "2026-12-20T20:26:43.639446+00:00"
+"updated": "2026-12-20T23:26:41.047994+00:00"
 },
 "261220p15": {
 "first_seen": "2026-12-20T20:26:43.639446+00:00",
 "more": [],
 "original": "https://www.theinformation.com/articles/spacex-struggles-keep-users-locked-grok-ai-coding-tool",
 "outlet": "The Information",
-"updated": "2026-12-20T20:26:43.639446+00:00"
+"updated": "2026-12-20T23:26:41.047994+00:00"
 },
 "261220p16": {
 "first_seen": "2026-12-20T20:26:43.639446+00:00",
@@ -4248,7 +3480,7 @@
 ],
 "original": "https://thenewstack.io/bun-javascript-aot-compiler/",
 "outlet": "The New Stack",
-"updated": "2026-12-20T20:26:43.639446+00:00"
+"updated": "2026-12-20T23:26:41.047994+00:00"
 },
 "261220p17": {
 "first_seen": "2026-12-20T20:26:43.639446+00:00",
@@ -4256,18 +3488,110 @@
 {
 "name": "RuntimeWire",
 "url": "https://runtimewire.com/article/semianalysis-counts-about-4gw-of-inner-mongolia-s-estimated-34gw-data-center"
+},
+{
+"name": "Unite.AI",
+"url": "https://www.unite.ai/semianalysis-estimates-inner-mongolias-34-gw-data-center-pipeline/"
 }
 ],
 "original": "https://newsletter.semianalysis.com/p/chinas-west-texas-inside-inner-mongolias",
 "outlet": "SemiAnalysis",
-"updated": "2026-12-20T20:26:43.639446+00:00"
+"updated": "2026-12-20T23:26:41.047994+00:00"
+},
+"261220p18": {
+"first_seen": "2026-12-20T23:26:41.047994+00:00",
+"more": [
+{
+"name": "MDShare",
+"url": "https://www.mdshare.online/s/9yhwjV1M1Ie1WGbYl_ZIy"
+},
+{
+"name": "Digital Trends",
+"url": "https://www.digitaltrends.com/computing/anthropic-is-limiting-claude-for-research-and-nvidia-and-elon-musk-arent-happy/"
+},
+{
+"name": "TechCrunch",
+"url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
+},
+{
+"name": "Cyber Security News",
+"url": "https://cybersecuritynews.com/anthropic-restricts-claude-ai-research/"
+},
+{
+"name": "iClarified",
+"url": "https://www.iclarified.com/104628/anthropic-says-next-claude-opus-will-block-llm-pretraining-research"
+},
+{
+"name": "ZeroHedge News",
+"url": "https://www.zerohedge.com/ai/terrible-misanthropic-backlash-erupts-next-claude-will-refuse-help-anyone-pretrain-llms-except"
+},
+{
+"name": "Implicator.ai",
+"url": "https://www.implicator.ai/anthropic-blocks-claude-pretraining-research/"
+},
+{
+"name": "AIM",
+"url": "https://analyticsindiamag.com/ai-news/anthropic-wants-to-stop-claude-from-building-better-ai-models"
+},
+{
+"name": "The Decoder",
+"url": "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/"
+},
+{
+"name": "RTHK",
+"url": "https://news.rthk.hk/rthk/en/component/k2/1882141-20261219.htm?spTabChangeable=0"
+},
+{
+"name": "XDA Developers",
+"url": "https://www.xda-developers.com/anthropic-will-block-claude-from-assisting-with-llm-pretraining-starting-with-the-next-opus-model/"
+}
+],
+"original": "https://tej.as/blog/who-controls-ai",
+"outlet": "Tejas's Blog",
+"updated": "2026-12-20T23:26:41.047994+00:00"
+},
+"261220p19": {
+"first_seen": "2026-12-20T23:26:41.047994+00:00",
+"more": [
+{
+"name": "Bloomberg",
+"url": "https://www.bloomberg.com/news/articles/2026-12-20/microsoft-s-nadella-urges-cheap-ai-access-for-cyber-defenders"
+},
+{
+"name": "The Decoder",
+"url": "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/"
+}
+],
+"original": "https://snscratchpad.com/posts/the-asymmetry-of-fire/",
+"outlet": "sn scratchpad",
+"updated": "2026-12-20T23:26:41.047994+00:00"
 },
 "261220p2": {
 "first_seen": "2026-12-20T08:27:04.245293+00:00",
 "more": [],
 "original": "https://www.ft.com/content/274e246e-6a94-4c5a-8bf6-eab10e9294cc",
 "outlet": "Financial Times",
-"updated": "2026-12-20T20:26:43.639446+00:00"
+"updated": "2026-12-20T23:26:41.047994+00:00"
+},
+"261220p20": {
+"first_seen": "2026-12-20T23:26:41.047994+00:00",
+"more": [
+{
+"name": "Breitbart",
+"url": "https://www.breitbart.com/tech/2026/12/20/banks-say-china-other-state-actors-are-behind-ai-powered-wave-of-cyberattacks/"
+},
+{
+"name": "Investing.com",
+"url": "https://finance.yahoo.com/technology/ai/articles/chinese-ai-hacking-tool-fuels-113129085.html"
+},
+{
+"name": "Trak.in",
+"url": "https://trak.in/stories/chinese-ai-hacking-tool-artex-us-government-server-breaches/"
+}
+],
+"original": "https://www.wsj.com/tech/cybersecurity/how-artex-became-the-open-source-weapon-for-global-hackers-543613fc",
+"outlet": "Wall Street Journal",
+"updated": "2026-12-20T23:26:41.047994+00:00"
 },
 "261220p3": {
 "first_seen": "2026-12-20T08:27:04.245293+00:00",
@@ -4307,7 +3631,7 @@
 ],
 "original": "https://www.calcalistech.com/ctechnews/article/46krmv61s",
 "outlet": "CTech",
-"updated": "2026-12-20T20:26:43.639446+00:00"
+"updated": "2026-12-20T23:26:41.047994+00:00"
 },
 "261220p4": {
 "first_seen": "2026-12-20T08:27:04.245293+00:00",
@@ -4319,7 +3643,7 @@
 ],
 "original": "https://asia.nikkei.com/business/tech/semiconductors/kioxia-to-buy-toshiba-s-philippine-ssd-assembly-plant-amid-ai-boom",
 "outlet": "Nikkei Asia",
-"updated": "2026-12-20T20:26:43.639446+00:00"
+"updated": "2026-12-20T23:26:41.047994+00:00"
 },
 "261220p5": {
 "first_seen": "2026-12-20T08:27:04.245293+00:00",
@@ -4331,7 +3655,7 @@
 ],
 "original": "https://www.axios.com/pro/fintech-deals/2026/12/18/sterling-30m-ai-investing",
 "outlet": "Axios",
-"updated": "2026-12-20T20:26:43.639446+00:00"
+"updated": "2026-12-20T23:26:41.047994+00:00"
 },
 "261220p6": {
 "first_seen": "2026-12-20T08:27:04.245293+00:00",
@@ -4343,7 +3667,7 @@
 ],
 "original": "https://asia.nikkei.com/business/technology/artificial-intelligence/softbank-sony-backed-venture-develops-sovereign-physical-ai-models-for-japan",
 "outlet": "Nikkei Asia",
-"updated": "2026-12-20T20:26:43.639446+00:00"
+"updated": "2026-12-20T23:26:41.047994+00:00"
 },
 "261220p7": {
 "first_seen": "2026-12-20T08:27:04.245293+00:00",
@@ -4359,14 +3683,14 @@
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-17/sixth-street-invests-in-broker-free-energy-marketplace-enmacc",
 "outlet": "Bloomberg",
-"updated": "2026-12-20T20:26:43.639446+00:00"
+"updated": "2026-12-20T23:26:41.047994+00:00"
 },
 "261220p8": {
 "first_seen": "2026-12-20T08:27:04.245293+00:00",
 "more": [],
 "original": "https://www.fiercebiotech.com/biotech/nvidia-backed-terray-pulls-157m-fuel-ai-drug-discovery-efforts",
 "outlet": "Fierce Biotech",
-"updated": "2026-12-20T20:26:43.639446+00:00"
+"updated": "2026-12-20T23:26:41.047994+00:00"
 },
 "261220p9": {
 "first_seen": "2026-12-20T08:27:04.245293+00:00",
@@ -4378,6 +3702,6 @@
 ],
 "original": "https://www.ft.com/content/5657c186-1397-478a-9a56-86d09ea0ecbf?accessToken=zwAAAaKSN6_mkc9WV8GGE5dHitOaVobQnqDsvw.MEQCIBSFnrflhOIgmyrVQIqiRPAgWLw4XtrTXhC89HxxowfIAiBovde2lXn1CVwXEpgatyMSoB550OU3BieW0ISwUSVCMQ&sharetype=gift&token=76616871-6eed-4a81-98ed-8667ff2c3400",
 "outlet": "Financial Times",
-"updated": "2026-12-20T20:26:43.639446+00:00"
+"updated": "2026-12-20T23:26:41.047994+00:00"
 }
 }
