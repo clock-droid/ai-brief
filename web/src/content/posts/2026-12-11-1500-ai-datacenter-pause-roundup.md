@@ -3,11 +3,11 @@ title: "AI 데이터센터 공사 잇단 중단, 엔스케일 상장 연기에�
 date: 2026-12-11T15:00:00+09:00
 category: companies
 format: 정리
-updated: 2026-12-15T03:00:00+09:00
+updated: 2026-12-21T21:00:00+09:00
 summary:
   - "12월 3일 엔스케일의 상장 연기 보도 뒤로 애니스케일 인수 철회(9일), 앤트로픽용 웨스트버지니아 공사 중단(9일), 긴급 자금 조달·부지 매각 협의 보도(10일)가 이어졌어요."
   - "10일엔 로완이 텍사스 데이터센터 공사를 멈췄고, ERCOT가 11GW 규모 AI 관련 사업 18건을 미뤘어요. 엔스케일이 돈 문제라면 로완은 전력망 승인 문제예요. 같은 날 ERCOT 보고서로는 연결 대기 429곳 중 286곳이 아직 입주 고객과 계약하지 못했어요."
-  - "14일엔 엔스케일이 공사 자금 대출을 위해 엔비디아에 금융 보증을 요청해 논의해 왔다는 뉴욕타임스 보도가 나왔어요. 엔비디아는 이미 지분 5% 넘게와 8억 6030만 달러 임대 보증을 갖고 있어요."
+  - "14일엔 엔스케일이 엔비디아에 대출 보증을 타진했다는 뉴욕타임스 보도가, 21일엔 공사 중단 며칠 전인 12월 초 모나크 현장에서 철골이 무너졌다는 FT 보도가 나왔어요. 엔스케일은 논평을 거부했어요."
 sources:
   - name: Utility Dive — Most data centers planned for Texas have no end-use customer under contract, ERCOT says
     url: https://www.utilitydive.com/news/most-data-centers-planned-texas-no-end-use-customer-under-contract-ercot/877057/
@@ -68,6 +68,12 @@ sources:
   - name: 아주경제 — 엔비디아는 "GPU 파는 대신 빌려줄게"
     url: https://www.ajunews.com/view/20261214143400085
     published: 2026-12-14T09:05:00+00:00
+  - name: "Techmeme — Sources and drone footage: Nscale suffered a structural collapse at its West Virginia data center, days before it paused the site's construction over financing (Financial Times)"
+    url: https://www.techmeme.com/261221/p14#a261221p14
+    published: 2026-12-21T10:05:01+00:00
+  - name: BusinessCloud — Nscale data centre suffered 'partial collapse' before work stopped
+    url: https://businesscloud.co.uk/news/nscale-data-centre-suffered-partial-collapse-before-work-stopped/
+    published: 2026-12-21T09:23:35+00:00
 ---
 
 AI 데이터센터를 짓던 회사들이 일주일 사이 잇달아 공사를 멈췄어요. 이유는 둘로 갈려요. 엔스케일(Nscale)은 돈이 모자라서, 로완 디지털 인프라스트럭처(Rowan Digital Infrastructure)는 전력망 연결 승인이 멈춰서예요. 여기에 미국 물가와 금리 인상 우려가 겹치면서 11일 아시아 증시까지 흔들렸어요. 이 사이트가 다룬 전개를 순서대로 모았어요. 분석과 전망은 모두 인용한 사람의 말이에요.
@@ -113,3 +119,13 @@ AI 데이터센터를 짓던 회사들이 일주일 사이 잇달아 공사를 �
 **지금 어디까지 왔나 (12월 15일 03시 기준)**
 
 멈춘 대형 공사는 두 곳 그대로예요. 엔스케일의 재개는 엔비디아 보증 협상 결과에 달려 있고, 텍사스 공공시설위원회의 ERCOT 보고서 검토는 17일이에요.
+
+## 12월 21일 21시
+
+8. **FT "모나크 현장, 공사 중단 며칠 전 철골 붕괴"** (12월 21일, FT·BusinessCloud)
+   2번에서 공사를 멈춘 웨스트버지니아 모나크 캠퍼스에서, 중단 며칠 전인 12월 초 강풍 속에 철골 보가 이동식 크레인 운전석을 포함한 공사 장비 위로 무너졌다고 FT가 드론 영상과 소식통을 근거로 보도했어요. 그동안 공개되지 않은 사고이고, 당시 건물엔 사람이 없었으며 엔스케일은 논평을 거부했어요. BusinessCloud는 앤트로픽이 6년 동안 우선 450억 달러를 쓰기로 했지만 일정대로 완공되지 않으면 그 의무가 없다고 전했어요(카드: 2026-12-21-2100-nscale-monarch-collapse).
+   ▶ 2번에서 엔스케일은 중단 이유로 자금 조달만 들었는데, 이 보도로 현장 손상과 복구가 일정의 또 다른 변수로 드러났어요. 그사이 15일엔 아이오닉 디지털과의 합병으로 우회 상장하려던 협상이 무산됐다는 로이터 보도도 있었어요(카드: 2026-12-15-0900-nscale-ionic-merger-talks). FT 원문(유료)은 확인하지 못했고 Techmeme 헤드라인과 BusinessCloud 보도 기준이에요.
+
+**지금 어디까지 왔나 (12월 21일 21시 기준)**
+
+엔스케일 모나크 공사는 멈춘 채이고, 엔스케일은 자금 조달을 2027년 1분기에 마치면 공사를 재개한다는 입장이에요. 붕괴 피해 규모와 엔비디아 보증 협상 결과는 아직 공개되지 않았어요.
