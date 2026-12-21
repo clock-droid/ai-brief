@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T05:27+09:00",
+ "generated_at": "2026-12-22T08:28+09:00",
  "groups": {
   "valuation": "밸류에이션",
   "index": "지수",
@@ -201,8 +201,8 @@
    "group": "risk",
    "label": "회사채 가산금리 (Baa − 10년물)",
    "unit": "%p",
-   "value": 1.59,
-   "asof": "2026-12-17",
+   "value": 1.57,
+   "asof": "2026-12-18",
    "refs": [
     {
      "label": "1986년 이후 평균",
@@ -241,13 +241,13 @@
    "group": "rates",
    "label": "미국 10년물 국채 금리",
    "unit": "%",
-   "value": 4.99,
-   "asof": "2026-12-17",
+   "value": 4.98,
+   "asof": "2026-12-18",
    "refs": [
     {
      "label": "1년 전",
-     "value": 4.16,
-     "date": "2025-12-17"
+     "value": 4.12,
+     "date": "2025-12-18"
     },
     {
      "label": "최근 10년 평균",
@@ -279,13 +279,13 @@
    "group": "rates",
    "label": "10년물 실질금리 (물가연동채)",
    "unit": "%",
-   "value": 2.86,
-   "asof": "2026-12-17",
+   "value": 2.84,
+   "asof": "2026-12-18",
    "refs": [
     {
      "label": "1년 전",
-     "value": 1.92,
-     "date": "2025-12-17"
+     "value": 1.88,
+     "date": "2025-12-18"
     },
     {
      "label": "최근 10년 평균",
@@ -317,13 +317,13 @@
    "group": "rates",
    "label": "장단기 금리차 (10년 − 2년)",
    "unit": "%p",
-   "value": 0.17,
-   "asof": "2026-12-18",
+   "value": 0.16,
+   "asof": "2026-12-21",
    "refs": [
     {
      "label": "1년 전",
-     "value": 0.66,
-     "date": "2025-12-18"
+     "value": 0.68,
+     "date": "2025-12-19"
     },
     {
      "label": "1976년 이후 평균",
@@ -349,12 +349,12 @@
    "label": "연준 기준금리 (실효)",
    "unit": "%",
    "value": 4.14,
-   "asof": "2026-12-17",
+   "asof": "2026-12-18",
    "refs": [
     {
      "label": "1년 전",
      "value": 3.64,
-     "date": "2025-12-17"
+     "date": "2025-12-18"
     },
     {
      "label": "코로나 폭락",
@@ -378,11 +378,5 @@
    "digits": 2
   }
  ],
- "failures": [
-  {
-   "key": "cape",
-   "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>",
-   "kept_previous_asof": "2026-12"
-  }
- ]
+ "failures": []
 }
