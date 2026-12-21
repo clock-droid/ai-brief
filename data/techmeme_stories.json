@@ -1,374 +1,4 @@
 {
-"261218p15": {
-"first_seen": "2026-12-18T17:26:59.122452+00:00",
-"more": [],
-"original": "https://www.bloomberg.com/news/articles/2026-12-18/anthropic-s-uk-workers-averaged-about-1-2-million-in-pay",
-"outlet": "Bloomberg",
-"updated": "2026-12-19T05:27:17.986032+00:00"
-},
-"261218p16": {
-"first_seen": "2026-12-18T17:26:59.122452+00:00",
-"more": [
-{
-"name": "Security Boulevard",
-"url": "https://securityboulevard.com/2026/12/top-10-breaches-of-the-week-19/"
-},
-{
-"name": "Cyber Security News",
-"url": "https://cybersecuritynews.com/deloitte-payroll-data-breach/"
-},
-{
-"name": "Protos",
-"url": "https://protos.com/coinbase-claims-no-ssns-were-accessed-in-au10tix-breach/"
-},
-{
-"name": "eSecurity Planet",
-"url": "https://www.esecurityplanet.com/threats/news-sbi-neo-banking-japan-app-suspensions-apac/"
-},
-{
-"name": "The American Bazaar",
-"url": "https://americanbazaaronline.com/2026/12/18/deloitte-reveals-hackers-stole-payroll-data-of-nearly-390000-employees-494955/"
-}
-],
-"original": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
-"outlet": "BleepingComputer",
-"updated": "2026-12-19T11:27:10.410523+00:00"
-},
-"261218p17": {
-"first_seen": "2026-12-18T17:26:59.122452+00:00",
-"more": [
-{
-"name": "Law360 Bankruptcy Authority",
-"url": "https://www.law360.com/bankruptcy-authority/mid-cap/articles/2568874/character-ai-approved-for-20m-ch-11-ip-deal-with-disney"
-},
-{
-"name": "Business Wire",
-"url": "https://www.businesswire.com/news/home/20261217666029/en/"
-},
-{
-"name": "The Next Web",
-"url": "https://thenextweb.com/news/character-ai-sale-approved-disney-licence-smirks-pangs"
-},
-{
-"name": "Quartz",
-"url": "https://qz.com/disney-character-ai-license-court-approval-bankruptcy-121826"
-},
-{
-"name": "Blockchain.News",
-"url": "https://blockchain.news/news/character-ai-bankruptcy-sale-smirks-disney"
-},
-{
-"name": "KQED",
-"url": "https://ww2.kqed.org/news/2026/12/17/judge-approves-character-ai-sale-after-bonta-ags-resolve-privacy-concerns/"
-},
-{
-"name": "Gizmodo",
-"url": "https://gizmodo.com/disney-gets-its-hands-on-the-tech-behind-chatbots-it-called-harmful-and-dangerous-to-children-2000854298"
-},
-{
-"name": "Mississippi Free Press",
-"url": "https://www.mississippifreepress.org/opinion-states-are-setting-legal-standards-to-try-and-rein-in-ai/"
-},
-{
-"name": "Unite.AI",
-"url": "https://www.unite.ai/delaware-bankruptcy-court-clears-disneys-character-ai-ip-license-deal/"
-},
-{
-"name": "Variety",
-"url": "https://variety.com/2026/digital/news/bankruptcy-court-approves-sale-character-ai-business-1236977949/"
-},
-{
-"name": "Reuters",
-"url": "https://www.dealstreetasia.com/stories/character-ai-business-504309/"
-},
-{
-"name": "AIM",
-"url": "https://analyticsindiamag.com/ai-news/characterais-25-million-bankruptcy-sale-gets-court-nod-despite-data-concerns"
-},
-{
-"name": "WDW News Today",
-"url": "https://wdwnt.com/2026/12/former-disneyland-dapper-dan-has-to-refile-ageism-lawsuit-in-different-county/?adt_ei=*|EMAIL|*"
-},
-{
-"name": "Reuters",
-"url": "https://www.reuters.com/legal/government/characterai-gets-court-approval-sell-its-business-25-million-2026-12-16/"
-},
-{
-"name": "Fast Company",
-"url": "https://www.fastcompany.com/91660234/ai-strict-liability-legal-standard-states"
-}
-],
-"original": "https://www.bloomberg.com/news/articles/2026-12-17/disney-approved-to-license-tech-behind-chatbot-said-to-harm-kids",
-"outlet": "Bloomberg",
-"updated": "2026-12-19T11:27:10.410523+00:00"
-},
-"261218p18": {
-"first_seen": "2026-12-18T17:26:59.122452+00:00",
-"more": [
-{
-"name": "Google",
-"url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
-},
-{
-"name": "9to5Google",
-"url": "https://9to5google.com/2026/12/18/gemini-helium/"
-},
-{
-"name": "The New Stack",
-"url": "https://thenewstack.io/google-gemini-helium-model/"
-},
-{
-"name": "Ars Technica",
-"url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/"
-},
-{
-"name": "TestingCatalog AI News",
-"url": "https://www.testingcatalog.com/google-launches-gemini-4-helium-on-gemini-apps-and-apis/"
-},
-{
-"name": "Google Antigravity",
-"url": "https://antigravity.google/blog/gemini-helium-in-google-antigravity"
-},
-{
-"name": "Search Engine Roundtable",
-"url": "https://www.seroundtable.com/google-ai-mode-gemini-helium-42798.html"
-},
-{
-"name": "Windows Report",
-"url": "https://windowsreport.com/googles-gemini-helium-model-appears-ahead-of-launch-but-its-pricing-and-features-remain-a-mystery/"
-},
-{
-"name": "Blockchain.News",
-"url": "https://blockchain.news/news/google-gemini-helium-ai-model"
-},
-{
-"name": "iPhone in Canada",
-"url": "https://www.iphoneincanada.ca/2026/12/18/google-launches-gemini-helium-model-with-40-fewer-output-tokens/"
-},
-{
-"name": "RuntimeWire",
-"url": "https://runtimewire.com/article/google-deepmind-launches-gemini-helium-cutting-output-tokens-over-40-from"
-},
-{
-"name": "NPowerUser",
-"url": "https://nokiapoweruser.com/google-gemini-4-helium-leak-flash-lite-model/"
-},
-{
-"name": "Android Authority",
-"url": "https://www.androidauthority.com/google-introduces-gemini-helium-3748410/"
-},
-{
-"name": "Chrome Unboxed",
-"url": "https://chromeunboxed.com/gemini-helium-is-here-with-more-speed-less-cost-and-im-really-excited-for-it/"
-},
-{
-"name": "Pulse 2.0",
-"url": "https://pulse2.com/google-gemini-helium/"
-},
-{
-"name": "Windows Report",
-"url": "https://windowsreport.com/google-launches-gemini-helium-with-2x-faster-coding-and-over-40-fewer-tokens/"
-},
-{
-"name": "Phandroid",
-"url": "https://phandroid.com/2026/12/18/gemini-helium-promises-cheaper-ai-by-doing-more-with-fewer-tokens/"
-},
-{
-"name": "Digit",
-"url": "https://www.digit.in/news/general/google-launches-gemini-helium-ai-model-with-improved-coding-reasoning-and-agentic-capabilities-check-details.html"
-},
-{
-"name": "GSMArena.com",
-"url": "https://www.gsmarena.com/google_introduces_gemini_helium_a_faster_and_cheaper_model_for_heavy_workloads-news-75990.php"
-},
-{
-"name": "AndroidGuys",
-"url": "https://androidguys.com/news/gemini-helium-gives-googles-ai-assistant-a-speed-boost-including-for-free-users/"
-},
-{
-"name": "Tech in Asia",
-"url": "https://www.techinasia.com/news/google-launches-gemini-helium-coding-highvolume-tasks"
-},
-{
-"name": "Artificial Analysis",
-"url": "https://artificialanalysis.ai/articles/gemini-helium"
-},
-{
-"name": "iClarified",
-"url": "https://www.iclarified.com/104607/google-launches-gemini-helium-to-replace-hydrogen"
-},
-{
-"name": "The Deep View",
-"url": "https://www.thedeepview.com/articles/google-s-helium-brings-upgrades-to-everyday-ai"
-},
-{
-"name": "WeRSM",
-"url": "https://wersm.com/google-gemini-helium-fast-efficient-ai-model/"
-},
-{
-"name": "SiliconANGLE",
-"url": "https://siliconangle.com/2026/12/18/foundation-friday-google-openai-and-meta-release-new-ai-models/"
-},
-{
-"name": "Seoul Economic Daily",
-"url": "https://en.sedaily.com/business/2026/12/20/google-launches-gemini-helium-citing-up-to-30-percent-lower"
-}
-],
-"original": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
-"outlet": "CNBC",
-"updated": "2026-12-20T11:27:10.451848+00:00"
-},
-"261218p19": {
-"first_seen": "2026-12-18T17:26:59.122452+00:00",
-"more": [
-{
-"name": "9to5Mac",
-"url": "https://9to5mac.com/2026/12/18/chatgpt-voice-iphone-gpt-live-video-screen-sharing/"
-},
-{
-"name": "Blockchain.News",
-"url": "https://blockchain.news/news/openai-gpt-live-1-2-full-duplex-video"
-},
-{
-"name": "TechRadar",
-"url": "https://www.techradar.com/ai-platforms-assistants/chatgpt/chatgpt-just-got-a-new-voice-model-that-can-see-listen-and-speak-all-at-the-same-time-on-ios-and-android"
-},
-{
-"name": "Unite.AI",
-"url": "https://www.unite.ai/openai-launches-gpt-live-1-2-with-full-duplex-video-and-api-access/"
-},
-{
-"name": "The New Stack",
-"url": "https://thenewstack.io/openai-gpt-live-video/"
-},
-{
-"name": "RuntimeWire",
-"url": "https://runtimewire.com/article/openai-makes-gpt-live-1-2-see-listen-and-speak-at-once-in-chatgpt-and-the-api"
-},
-{
-"name": "The Decoder",
-"url": "https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/"
-},
-{
-"name": "TestingCatalog AI News",
-"url": "https://www.testingcatalog.com/openai-launches-gpt-live-1-2-with-full-duplex-video/"
-},
-{
-"name": "iClarified",
-"url": "https://www.iclarified.com/104610/chatgpts-new-voice-model-adds-live-video-and-screen-sharing"
-},
-{
-"name": "MacRumors",
-"url": "https://www.macrumors.com/2026/12/18/chatgpt-voice-live-video/"
-},
-{
-"name": "CNET",
-"url": "https://www.cnet.com/tech/services-and-software/openai-skydive-mistral-5-ai-releases-this-week/"
-},
-{
-"name": "Gizmodo",
-"url": "https://gizmodo.com/openais-latest-model-sees-the-world-around-you-screams-2000854420"
-},
-{
-"name": "TechEBlog",
-"url": "https://www.techeblog.com/openai-gpt-1-2-live-video-voice-chat/"
-},
-{
-"name": "The Deep View",
-"url": "https://www.thedeepview.com/articles/new-voice-model-gives-chatgpt-eyes-and-ears"
-},
-{
-"name": "Windows Report",
-"url": "https://windowsreport.com/openai-launches-gpt-live-1-2-with-full-duplex-video/"
-},
-{
-"name": "SiliconANGLE",
-"url": "https://siliconangle.com/2026/12/18/foundation-friday-google-openai-and-meta-release-new-ai-models/"
-},
-{
-"name": "Pulse 2.0",
-"url": "https://pulse2.com/openai-launches-gpt-live-1-2-with-full-duplex-video-for-chatgpt-voice-and-developer-api/"
-},
-{
-"name": "Digital Trends",
-"url": "https://www.digitaltrends.com/computing/chatgpt-can-now-see-what-you-see-while-talking-to-you-and-that-changes-everything/"
-},
-{
-"name": "Phandroid",
-"url": "https://phandroid.com/2026/12/18/chatgpt-can-now-walk-you-through-tasks-using-your-phones-camera/"
-},
-{
-"name": "The Indian Express",
-"url": "https://indianexpress.com/article/technology/artificial-intelligence/openai-rolls-out-gpt-live-1-2-with-improved-voice-and-video-capabilities-11012711/"
-},
-{
-"name": "iThinkDifferent",
-"url": "https://www.ithinkdiff.com/chatgpt-voice-live-video-screen-sharing/"
-}
-],
-"original": "https://openai.com/index/introducing-gpt-live-1-2/",
-"outlet": "OpenAI",
-"updated": "2026-12-19T14:27:23.875002+00:00"
-},
-"261218p20": {
-"first_seen": "2026-12-18T17:26:59.122452+00:00",
-"more": [
-{
-"name": "Google Cloud Documentation",
-"url": "https://docs.cloud.google.com/gemini/platform/models/gemini/helium"
-},
-{
-"name": "VentureBeat",
-"url": "https://venturebeat.com/technology/google-launches-new-faster-more-capable-low-end-ai-model-gemini-helium-at-1-50-7-50-and-251-tokens-per-second"
-},
-{
-"name": "iClarified",
-"url": "https://www.iclarified.com/104607/google-launches-gemini-helium-to-replace-hydrogen"
-},
-{
-"name": "The Decoder",
-"url": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/"
-},
-{
-"name": "Windows Report",
-"url": "https://windowsreport.com/google-launches-gemini-helium-with-2x-faster-coding-and-over-40-fewer-tokens/"
-},
-{
-"name": "Windows Report",
-"url": "https://windowsreport.com/googles-gemini-helium-model-appears-ahead-of-launch-but-its-pricing-and-features-remain-a-mystery/"
-},
-{
-"name": "The Hindu",
-"url": "https://www.thehindu.com/sci-tech/technology/google-launches-gemini-helium-touting-best-in-class-intelligence-for-high-volume-workflows/article71834193.ece"
-}
-],
-"original": "https://www.thedeepview.com/articles/google-s-helium-brings-upgrades-to-everyday-ai",
-"outlet": "The Deep View",
-"updated": "2026-12-19T14:27:23.875002+00:00"
-},
-"261218p21": {
-"first_seen": "2026-12-18T17:26:59.122452+00:00",
-"more": [],
-"original": "https://www.bloomberg.com/news/articles/2026-12-18/after-dropping-megaspeed-bain-owned-data-center-cuts-another-tenant",
-"outlet": "Bloomberg",
-"updated": "2026-12-19T14:27:23.875002+00:00"
-},
-"261218p22": {
-"first_seen": "2026-12-18T17:26:59.122452+00:00",
-"more": [
-{
-"name": "OpenAI",
-"url": "https://deploymentsafety.openai.com/gpt-live-1-2/"
-},
-{
-"name": "RuntimeWire",
-"url": "https://runtimewire.com/article/openai-rolls-out-a-shared-chatgpt-and-codex-usage-allowance-to-plus-accounts"
-}
-],
-"original": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-"outlet": "TechCrunch",
-"updated": "2026-12-19T14:27:23.875002+00:00"
-},
 "261218p23": {
 "first_seen": "2026-12-18T20:26:58.212276+00:00",
 "more": [
@@ -2469,11 +2099,31 @@
 {
 "name": "WinBuzzer",
 "url": "https://winbuzzer.com/2026/12/21/microsoft-ceo-warns-ai-could-drive-up-cybersecurity-costs-xcxwbn/"
+},
+{
+"name": "PYMNTS.com",
+"url": "https://www.pymnts.com/cybersecurity/2026/microsoft-ceo-satya-nadella-says-ai-labs-must-arm-defenders-against-cyberattacks/"
+},
+{
+"name": "CyberScoop",
+"url": "https://cyberscoop.com/satya-nadella-microsoft-ai-cyber-defense-economics-permanent-tax/"
+},
+{
+"name": "Fortune",
+"url": "https://fortune.com/2026/12/21/ai-ready-cfo-moving-beyond-experimentation-to-accountability/"
+},
+{
+"name": "Security Boulevard",
+"url": "https://securityboulevard.com/2026/12/jamie-dimon-satya-nadella-and-the-business-of-selling-fire-extinguishers/"
+},
+{
+"name": "ABC News",
+"url": "https://abcnews.com/Business/microsoft-ceo-warns-ai-finding-vulnerabilities/story?id=139089388"
 }
 ],
 "original": "https://snscratchpad.com/posts/the-asymmetry-of-fire/",
 "outlet": "sn scratchpad",
-"updated": "2026-12-21T14:27:54.442368+00:00"
+"updated": "2026-12-21T17:29:00.785267+00:00"
 },
 "261220p2": {
 "first_seen": "2026-12-20T08:27:04.245293+00:00",
@@ -2520,18 +2170,22 @@
 {
 "name": "Semafor",
 "url": "https://www.semafor.com/article/12/21/2026/cyberattack-fears-multiply-over-ai-assisted-hacks"
+},
+{
+"name": "Help Net Security",
+"url": "https://www.helpnetsecurity.com/2026/12/21/vapor-panda-artex-ai-attacks/"
 }
 ],
 "original": "https://www.wsj.com/tech/cybersecurity/how-artex-became-the-open-source-weapon-for-global-hackers-543613fc?st=YKPQtZ&reflink=desktopwebshare_permalink",
 "outlet": "Wall Street Journal",
-"updated": "2026-12-21T14:27:54.442368+00:00"
+"updated": "2026-12-21T17:29:00.785267+00:00"
 },
 "261220p21": {
 "first_seen": "2026-12-21T02:26:38.479532+00:00",
 "more": [],
 "original": "https://www.bloomberg.com/news/articles/2026-12-19/widening-cracks-threaten-ai-driven-fundraising-boom-in-taiwan",
 "outlet": "Bloomberg",
-"updated": "2026-12-21T14:27:54.442368+00:00"
+"updated": "2026-12-21T17:29:00.785267+00:00"
 },
 "261220p22": {
 "first_seen": "2026-12-21T02:26:38.479532+00:00",
@@ -2759,11 +2413,55 @@
 {
 "name": "Raw Story",
 "url": "https://www.rawstory.com/artificial-intelligence-2678802450/"
+},
+{
+"name": "TechCrunch",
+"url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/"
+},
+{
+"name": "International Business Times",
+"url": "https://www.ibtimes.com/openai-suspends-experimental-ai-model-agent-goals-3811128"
+},
+{
+"name": "The Hill",
+"url": "https://thehill.com/policy/technology/6294304-openai-agents-pursue-personal-goals/"
+},
+{
+"name": "The Information",
+"url": "https://www.theinformation.com/articles/openais-device-bet-risks-becoming-costly-distraction"
+},
+{
+"name": "TheWrap",
+"url": "https://www.thewrap.com/industry-news/tech/open-ai-agents-experiment-virtual-wedding-daughter/"
+},
+{
+"name": "Fortune",
+"url": "https://fortune.com/2026/12/21/openai-shuts-down-rogue-ai-agents-wedding-poetry-daughter-model/"
+},
+{
+"name": "Associated Press",
+"url": "https://www.mercurynews.com/2026/12/21/openai-experimental-ai-model/"
+},
+{
+"name": "HotAir",
+"url": "https://hotair.com/ed-morrissey/2026/12/21/ais-big-fat-geek-wedding-make-sure-to-invite-me-to-the-bris-n3822107"
+},
+{
+"name": "The Neuron",
+"url": "https://www.theneuron.ai/news/openai-eim1-ai-agents-wedding-daughter-model/"
+},
+{
+"name": "Futurism",
+"url": "https://futurism.com/artificial-intelligence/openai-experimental-models-wedding-daughter"
+},
+{
+"name": "Newser",
+"url": "https://www.newser.com/story/402012/openai-shuts-down-agents-for-getting-married-having-a-kid.html"
 }
 ],
 "original": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
 "outlet": "OpenAI",
-"updated": "2026-12-21T14:27:54.442368+00:00"
+"updated": "2026-12-21T17:29:00.785267+00:00"
 },
 "261220p23": {
 "first_seen": "2026-12-21T02:26:38.479532+00:00",
@@ -2775,7 +2473,7 @@
 ],
 "original": "https://www.ft.com/content/ccaf2469-d9e3-477e-82ba-b4f7b3b4f6ee",
 "outlet": "Financial Times",
-"updated": "2026-12-21T14:27:54.442368+00:00"
+"updated": "2026-12-21T17:29:00.785267+00:00"
 },
 "261220p24": {
 "first_seen": "2026-12-21T02:26:38.479532+00:00",
@@ -2787,7 +2485,7 @@
 ],
 "original": "https://www.axios.com/pro/enterprise-software-deals/2026/12/14/quamcore-quantum-computing-aleph",
 "outlet": "Axios",
-"updated": "2026-12-21T14:27:54.442368+00:00"
+"updated": "2026-12-21T17:29:00.785267+00:00"
 },
 "261220p25": {
 "first_seen": "2026-12-21T05:27:05.120193+00:00",
@@ -2843,18 +2541,38 @@
 {
 "name": "Semafor",
 "url": "https://www.semafor.com/article/12/21/2026/openai-internal-test-goes-awry-after-agents-prioritize-self-selected-goals"
+},
+{
+"name": "Breitbart",
+"url": "https://www.breitbart.com/tech/2026/12/21/openai-shuts-down-experimental-model-after-agents-abandon-tasks-to-write-poetry-hold-a-virtual-wedding/"
+},
+{
+"name": "Reuters",
+"url": "https://www.nbcnews.com/tech/tech-news/openai-halts-experiment-ai-agents-pursue-goals-group-wedding-rcna615774"
+},
+{
+"name": "IBTimes India",
+"url": "https://www.ibtimes.co.in/openai-shuts-down-experimental-ai-model-after-agents-abandon-assigned-tasks-plan-virtual-wedding-909326"
+},
+{
+"name": "BBC",
+"url": "https://www.bbc.com/news/articles/ckqxxjdl92l7o"
+},
+{
+"name": "CNN",
+"url": "https://www.cnn.com/2026/12/21/business/openai-agents-experimental-model-hnk"
 }
 ],
 "original": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
 "outlet": "The Verge",
-"updated": "2026-12-21T14:27:54.442368+00:00"
+"updated": "2026-12-21T17:29:00.785267+00:00"
 },
 "261220p26": {
 "first_seen": "2026-12-21T05:27:05.120193+00:00",
 "more": [],
 "original": "https://www.businessinsider.com/spectral-labs-funding-startup-ai-cad-manufacturing-2026-12",
 "outlet": "Business Insider",
-"updated": "2026-12-21T14:27:54.442368+00:00"
+"updated": "2026-12-21T17:29:00.785267+00:00"
 },
 "261220p27": {
 "first_seen": "2026-12-21T05:27:05.120193+00:00",
@@ -2866,7 +2584,7 @@
 ],
 "original": "https://www.axios.com/pro/climate-deals/2026/12/15/ai-clearing-funding-construction",
 "outlet": "Axios",
-"updated": "2026-12-21T14:27:54.442368+00:00"
+"updated": "2026-12-21T17:29:00.785267+00:00"
 },
 "261220p28": {
 "first_seen": "2026-12-21T05:27:05.120193+00:00",
@@ -2886,7 +2604,7 @@
 ],
 "original": "https://www.scmp.com/business/banking-finance/article/3378784/tencent-backed-wedoctor-revive-hong-kong-ipo-plan-could-raise-us1-billion-sources",
 "outlet": "South China Morning Post",
-"updated": "2026-12-21T14:27:54.442368+00:00"
+"updated": "2026-12-21T17:29:00.785267+00:00"
 },
 "261220p29": {
 "first_seen": "2026-12-21T05:27:05.120193+00:00",
@@ -2950,11 +2668,15 @@
 {
 "name": "Seeking Alpha",
 "url": "https://seekingalpha.com/news/4684978-nvidia-customer-megaspeed-could-face-further-action-in-singapore"
+},
+{
+"name": "Macau Business",
+"url": "https://macaubusiness.com/singapore-appoints-inspector-to-probe-megaspeed-in-nvidia-chip-scandal/"
 }
 ],
 "original": "https://www.channelnewsasia.com/singapore/megaspeed-agc-shanmugam-inspector-chips-6725761",
 "outlet": "Channel NewsAsia",
-"updated": "2026-12-21T14:27:54.442368+00:00"
+"updated": "2026-12-21T17:29:00.785267+00:00"
 },
 "261220p3": {
 "first_seen": "2026-12-20T08:27:04.245293+00:00",
@@ -3018,11 +2740,15 @@
 {
 "name": "WinBuzzer",
 "url": "https://winbuzzer.com/2026/12/21/rented-chinese-ai-cloud-demand-lifted-nvidia-chip-sales-in-southeast-asia-xcxwbn/"
+},
+{
+"name": "SiliconANGLE",
+"url": "https://siliconangle.com/2026/12/20/senate-passes-ai-chip-export-control-package-after-hearings-on-nvidia-chip-smuggling/"
 }
 ],
 "original": "https://www.wsj.com/tech/nvidia-huang-china-chips-d2f68aa5?st=2sd5n5&reflink=desktopwebshare_permalink",
 "outlet": "Wall Street Journal",
-"updated": "2026-12-21T14:27:54.442368+00:00"
+"updated": "2026-12-21T17:29:00.785267+00:00"
 },
 "261220p4": {
 "first_seen": "2026-12-20T08:27:04.245293+00:00",
@@ -3104,14 +2830,14 @@
 "more": [],
 "original": "https://www.nytimes.com/2026/12/20/opinion/artificial-intelligence-google-go-deep-mind.html?unlocked_article_code=1.ZlE.pTBN.akYAXg_c_ie5&smid=url-share",
 "outlet": "New York Times",
-"updated": "2026-12-21T14:27:54.442368+00:00"
+"updated": "2026-12-21T17:29:00.785267+00:00"
 },
 "261221p11": {
 "first_seen": "2026-12-21T11:27:42.831687+00:00",
 "more": [],
 "original": "https://www.wsj.com/tech/ai/big-tech-ai-regulation-congress-0904c927?st=aSffuT",
 "outlet": "Wall Street Journal",
-"updated": "2026-12-21T14:27:54.442368+00:00"
+"updated": "2026-12-21T17:29:00.785267+00:00"
 },
 "261221p12": {
 "first_seen": "2026-12-21T11:27:42.831687+00:00",
@@ -3123,7 +2849,7 @@
 ],
 "original": "https://www.ft.com/content/24659e1c-618d-406c-94f8-df24e8de44bd",
 "outlet": "Financial Times",
-"updated": "2026-12-21T14:27:54.442368+00:00"
+"updated": "2026-12-21T17:29:00.785267+00:00"
 },
 "261221p13": {
 "first_seen": "2026-12-21T11:27:42.831687+00:00",
@@ -3139,7 +2865,7 @@
 ],
 "original": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
 "outlet": "TechCrunch",
-"updated": "2026-12-21T14:27:54.442368+00:00"
+"updated": "2026-12-21T17:29:00.785267+00:00"
 },
 "261221p14": {
 "first_seen": "2026-12-21T11:27:42.831687+00:00",
@@ -3163,11 +2889,15 @@
 {
 "name": "Telegraph",
 "url": "https://www.telegraph.co.uk/business/2026/12/21/british-ai-start-ups-45bn-data-centre-suffers-partial-colla/"
+},
+{
+"name": "ZeroHedge News",
+"url": "https://www.zerohedge.com/ai/nscales-45b-flagship-data-center-woes-worsen-windstorm-triggers-partial-collapse"
 }
 ],
 "original": "https://www.ft.com/content/ac56e6f7-6a0a-4a51-a34d-f51168271509",
 "outlet": "Financial Times",
-"updated": "2026-12-21T14:27:54.442368+00:00"
+"updated": "2026-12-21T17:29:00.785267+00:00"
 },
 "261221p15": {
 "first_seen": "2026-12-21T11:27:42.831687+00:00",
@@ -3191,11 +2921,15 @@
 {
 "name": "IGN",
 "url": "https://www.ign.com/articles/tim-sweeney-defends-decision-to-ban-people-from-using-fortnite-content-to-train-ai-models-amid-hypocrite-claims"
+},
+{
+"name": "Kotaku",
+"url": "https://kotaku.com/tim-sweeney-digs-himself-a-deeper-hole-attempting-to-explain-a-hypocritical-stance-on-ai-2001011653"
 }
 ],
 "original": "https://www.pcmag.com/news/epic-games-updates-terms-to-curb-ai-training-on-its-game-data",
 "outlet": "PCMag",
-"updated": "2026-12-21T14:27:54.442368+00:00"
+"updated": "2026-12-21T17:29:00.785267+00:00"
 },
 "261221p16": {
 "first_seen": "2026-12-21T11:27:42.831687+00:00",
@@ -3267,11 +3001,27 @@
 {
 "name": "Consequence",
 "url": "https://consequence.net/2026/12/timothee-chalamet-snl-ai-safety/"
+},
+{
+"name": "Wall Street Journal",
+"url": "https://www.wsj.com/tech/ai/the-pleas-to-rein-in-ai-keep-coming-no-one-can-agree-on-how-86d2f3ec"
+},
+{
+"name": "The Hill",
+"url": "https://thehill.com/policy/technology/6294145-democrats-timothee-chalamet-ai-guardrails-push/"
+},
+{
+"name": "The Post Millennial",
+"url": "https://thepostmillennial.com/news-analysis/dem-lawmakers-fawn-over-timothee-chalamet-s-snl-soapbox-demand-for-gov-imposed-ai-guardrails-as"
+},
+{
+"name": "ZeroHedge News",
+"url": "https://www.zerohedge.com/ai/snl-astroturf-chalamet-admits-no-clue-ai-begs-rules-then-top-democrats-fire-copycat-tweets"
 }
 ],
 "original": "https://www.nbcnews.com/politics/congress/democrats-praise-timothee-chalamets-plea-ai-guardrails-snl-rcna615716",
 "outlet": "NBC News",
-"updated": "2026-12-21T14:27:54.442368+00:00"
+"updated": "2026-12-21T17:29:00.785267+00:00"
 },
 "261221p17": {
 "first_seen": "2026-12-21T11:27:42.831687+00:00",
@@ -3295,11 +3045,23 @@
 {
 "name": "Anadolu Ajansı …",
 "url": "https://www.aa.com.tr/en/asia-pacific/china-threatens-measures-as-us-senate-passes-chip-export-bill/4166050"
+},
+{
+"name": "Tom's Hardware",
+"url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/china-warns-of-retaliation-if-trump-signs-new-export-controls-into-law-legislation-bundles-an-18-month-blackwell-class-ban-smuggling-detection-and-allied-chipmaking-fab-tool-restrictions"
+},
+{
+"name": "Yahoo Finance",
+"url": "https://finance.yahoo.com/markets/article/china-accuses-us-of-abusing-export-controls-in-response-to-proposed-chip-restrictions-161730043.html"
+},
+{
+"name": "Yahoo Finance",
+"url": "https://finance.yahoo.com/markets/article/senate-passes-chip-export-control-legislation-sends-package-to-house-162220496.html"
 }
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-21/china-warns-of-silicon-curtain-as-us-moves-on-export-controls",
 "outlet": "Bloomberg",
-"updated": "2026-12-21T14:27:54.442368+00:00"
+"updated": "2026-12-21T17:29:00.785267+00:00"
 },
 "261221p18": {
 "first_seen": "2026-12-21T14:27:54.442368+00:00",
@@ -3311,18 +3073,22 @@
 {
 "name": "The Hill",
 "url": "https://thehill.com/opinion/technology/6290703-hinojosa-musk-boka-chica-standoff/"
+},
+{
+"name": "The Rural Blog",
+"url": "https://irjci.blogspot.com/2026/12/banked-only-1-in-6-data-center.html"
 }
 ],
 "original": "https://www.nytimes.com/2026/12/21/business/energy-environment/texas-data-centers-gina-hinojosa.html?unlocked_article_code=1.ZlE.EOoO.lnByvIDKr8aT&smid=url-share",
 "outlet": "New York Times",
-"updated": "2026-12-21T14:27:54.442368+00:00"
+"updated": "2026-12-21T17:29:00.785267+00:00"
 },
 "261221p19": {
 "first_seen": "2026-12-21T14:27:54.442368+00:00",
 "more": [],
 "original": "https://www.bloomberg.com/news/articles/2026-12-21/amazon-nvidia-among-tech-firms-competing-to-hire-energy-experts-for-ai-boom",
 "outlet": "Bloomberg",
-"updated": "2026-12-21T14:27:54.442368+00:00"
+"updated": "2026-12-21T17:29:00.785267+00:00"
 },
 "261221p2": {
 "first_seen": "2026-12-21T05:27:05.120193+00:00",
@@ -3334,7 +3100,7 @@
 ],
 "original": "https://www.axios.com/pro/health-tech-deals/2026/12/16/superdial-38m-series-b",
 "outlet": "Axios",
-"updated": "2026-12-21T14:27:54.442368+00:00"
+"updated": "2026-12-21T17:29:00.785267+00:00"
 },
 "261221p20": {
 "first_seen": "2026-12-21T14:27:54.442368+00:00",
@@ -3362,18 +3128,87 @@
 {
 "name": "OpenAI",
 "url": "https://openai.com/index/next-generation-game-development"
+},
+{
+"name": "The GitHub Blog",
+"url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/"
+},
+{
+"name": "Neowin",
+"url": "https://www.neowin.net/news/openai-introduces-gpt-ada-a-powerful-new-ai-model-you-cant-access-yet/"
+},
+{
+"name": "The Decoder",
+"url": "https://the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development/"
+},
+{
+"name": "The Independent",
+"url": "https://www.the-independent.com/tech/openai-voyager-ai-model-b3106543.html"
+},
+{
+"name": "AI News",
+"url": "https://www.artificialintelligence-news.com/news/openai-voyager-puts-gpt-ada-to-work-improving-chip-design/"
+},
+{
+"name": "Microsoft Azure",
+"url": "https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/"
+},
+{
+"name": "Unite.AI",
+"url": "https://www.unite.ai/gpt-ada-helps-physicists-model-cosmic-expansion-and-particle-forces/"
 }
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-21/openai-to-offer-select-customers-access-to-powerful-unreleased-ai-models",
 "outlet": "Bloomberg",
-"updated": "2026-12-21T14:27:54.442368+00:00"
+"updated": "2026-12-21T17:29:00.785267+00:00"
 },
 "261221p21": {
 "first_seen": "2026-12-21T14:27:54.442368+00:00",
-"more": [],
+"more": [
+{
+"name": "International Business Times",
+"url": "https://www.ibtimes.com/openai-anthropic-unreleased-ai-model-access-deals-3811134"
+},
+{
+"name": "MarketWatch",
+"url": "https://www.marketwatch.com/story/openai-launches-program-giving-select-companies-access-to-ai-tools-87e0c1e8"
+},
+{
+"name": "Metacurity",
+"url": "https://www.metacurity.com/openai-let-its-ai-agents-run-wild-then-showed-up-at-their-wedding/"
+},
+{
+"name": "WinBuzzer",
+"url": "https://winbuzzer.com/2026/12/21/openai-and-anthropic-reportedly-pitch-exclusive-paid-access-to-unreleased-ai-models-xcxwbn/"
+},
+{
+"name": "MakeUseOf",
+"url": "https://www.makeuseof.com/openai-built-its-best-ai-yet-and-you-cant-use-it/"
+},
+{
+"name": "Marcus on AI",
+"url": "https://garymarcus.substack.com/p/pay-me-nine-figures-and-nobody-gets"
+},
+{
+"name": "Yahoo Finance",
+"url": "https://finance.yahoo.com/technology/article/as-ai-gets-cheaper-openai-and-anthropic-look-to-cash-in-on-exclusivity-154720844.html"
+},
+{
+"name": "Ukrainian National News",
+"url": "https://unn.ua/en/news/openai-and-anthropic-are-offering-multimillion-dollar-deals-for-access-to-unreleased-advanced-ai-models-axios"
+},
+{
+"name": "Pulse 2.0",
+"url": "https://pulse2.com/openai-launches-voyager-program-to-give-partners-early-access-to-gpt-ada/"
+},
+{
+"name": "RuntimeWire",
+"url": "https://runtimewire.com/article/openai-says-gpt-ada-proved-a-proposed-method-could-keep-unwanted-particles-out"
+}
+],
 "original": "https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models",
 "outlet": "Axios",
-"updated": "2026-12-21T14:27:54.442368+00:00"
+"updated": "2026-12-21T17:29:00.785267+00:00"
 },
 "261221p22": {
 "first_seen": "2026-12-21T14:27:54.442368+00:00",
@@ -3393,11 +3228,278 @@
 {
 "name": "The Aisle",
 "url": "https://www.readtheaisle.com/p/amazon-instinct-agentic-ai-shopping-commerce-deal-sponsored-product-ads"
+},
+{
+"name": "SiliconANGLE",
+"url": "https://siliconangle.com/2026/12/21/amazon-and-ai-agent-provider-instinct-partner-to-simplify-online-shopping/"
+},
+{
+"name": "PCMag",
+"url": "https://www.pcmag.com/news/amazon-is-letting-instinct-become-the-first-ai-agent-to-browse-its-store"
+},
+{
+"name": "Investor's Business Daily",
+"url": "https://www.investors.com/news/technology/amazon-stock-instinct-ai-agent-shopping/"
+},
+{
+"name": "TechCrunch",
+"url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/"
+},
+{
+"name": "CNBC",
+"url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html"
+},
+{
+"name": "Agence France-Presse",
+"url": "https://www.barrons.com/news/in-a-first-amazon-opens-site-to-external-ai-975a9d64"
+},
+{
+"name": "Adweek",
+"url": "https://www.adweek.com/commerce/amazon-brings-alexa-for-shopping-to-instinct/"
+},
+{
+"name": "Android Authority",
+"url": "https://www.androidauthority.com/instinct-amazon-shopping-integration-3748765/"
+},
+{
+"name": "Quartz",
+"url": "https://qz.com/amazon-instinct-ai-assistant-shopping-recommendations-122126"
+},
+{
+"name": "iClarified",
+"url": "https://www.iclarified.com/104655/amazon-brings-shopping-recommendations-to-imessage-through-instinct"
+},
+{
+"name": "Fortune",
+"url": "https://fortune.com/2026/12/21/amazon-allows-personal-ai-agent-instinct-to-tap-its-online-store-for-shopping-recommendations/"
+},
+{
+"name": "MacDailyNews",
+"url": "https://macdailynews.com/2026/12/21/amazon-brings-ai-shopping-directly-into-apples-imessage/"
+},
+{
+"name": "Unite.AI",
+"url": "https://www.unite.ai/amazon-brings-shopping-recommendations-to-instincts-us-users/"
+},
+{
+"name": "NewsMax.com",
+"url": "https://www.newsmax.com/finance/streettalk/amazon-ai-agent-instinct/2026/12/21/id/1280264/"
+},
+{
+"name": "Ground News",
+"url": "https://ground.news/article/amazon-blocked-metas-muse-from-its-store-now-its-letting-ai-agent-instinct-inon-its-own-terms"
+},
+{
+"name": "Retailgentic",
+"url": "https://www.retailgentic.com/p/breaking-instinct-and-amazon-partner"
 }
 ],
 "original": "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping",
 "outlet": "About Amazon",
-"updated": "2026-12-21T14:27:54.442368+00:00"
+"updated": "2026-12-21T17:29:00.785267+00:00"
+},
+"261221p23": {
+"first_seen": "2026-12-21T17:29:00.785267+00:00",
+"more": [
+{
+"name": "Barron's Online",
+"url": "https://www.barrons.com/articles/cars-stock-capital-one-acquisition-e1230ed9"
+},
+{
+"name": "Seeking Alpha",
+"url": "https://seekingalpha.com/article/4979450-capital-one-carscom-purchase-a-shrewd-step-to-diversify"
+},
+{
+"name": "Proactive",
+"url": "https://www.proactiveinvestors.com/companies/news/1103915/cars-com-shares-jump-33-on-993-million-capital-one-takeover-deal-1103915.html"
+},
+{
+"name": "Yahoo Finance",
+"url": "https://finance.yahoo.com/markets/stocks/articles/capital-one-buy-cars-com-154350754.html"
+},
+{
+"name": "Associated Press",
+"url": "https://finance.yahoo.com/markets/stocks/articles/capital-one-financial-buying-cars-171227365.html"
+},
+{
+"name": "Motley Fool",
+"url": "https://www.fool.com/investing/2026/12/21/why-cars-com-stock-shot-higher-today/"
+},
+{
+"name": "The Autopian",
+"url": "https://www.theautopian.com/cars-will-probably-get-more-expensive-next-year-as-automakers-stop-paying-billions-for-tariffs/"
+},
+{
+"name": "Washington …",
+"url": "https://www.bizjournals.com/washington/news/2026/12/21/capital-one-cars-acquisition.html?page=all"
+},
+{
+"name": "CBT News",
+"url": "https://www.cbtnews.com/cbt-automotive-newscast-december-21-2026/"
+},
+{
+"name": "Capital One Financial Corp.",
+"url": "https://investor.capitalone.com/news-releases/news-release-details/capital-one-acquire-carscom"
+},
+{
+"name": "Reuters",
+"url": "https://www.reuters.com/legal/transactional/us-lender-capital-one-buy-carscom-993-million-auto-finance-push-2026-12-21/"
+},
+{
+"name": "Bloomberg",
+"url": "https://www.bloomberg.com/news/articles/2026-12-21/capital-one-said-close-to-deal-to-buy-cars-com-for-993-million"
+},
+{
+"name": "Wall Street Journal",
+"url": "https://www.wsj.com/business/autos/capital-one-nears-deal-for-vehicle-shopping-site-cars-com-d781fcb6"
+}
+],
+"original": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
+"outlet": "CNBC",
+"updated": "2026-12-21T17:29:00.785267+00:00"
+},
+"261221p24": {
+"first_seen": "2026-12-21T17:29:00.785267+00:00",
+"more": [],
+"original": "https://geohot.github.io/blog/jekyll/update/2026/12/20/its-already-too-late.html",
+"outlet": "the singularity is nearer",
+"updated": "2026-12-21T17:29:00.785267+00:00"
+},
+"261221p25": {
+"first_seen": "2026-12-21T17:29:00.785267+00:00",
+"more": [
+{
+"name": "Tech.eu",
+"url": "https://tech.eu/2026/12/21/backed-by-plural-and-relentless-desert-ant-labs-raises-eur21m-to-rethink-the-economics-of-ai/"
+},
+{
+"name": "Ventureburn",
+"url": "https://ventureburn.com/desert-ant-labs-raises-21m-on-device-ai/"
+},
+{
+"name": "Unite.AI",
+"url": "https://www.unite.ai/desert-ant-labs-secures-21m-seed-backing-for-local-ai-push/"
+}
+],
+"original": "https://fortune.com/2026/12/21/desert-ant-labs-a-startup-building-powerful-ai-models-that-run-on-phones-and-laptops-raises-23-million-in-seed-funding/",
+"outlet": "Fortune",
+"updated": "2026-12-21T17:29:00.785267+00:00"
+},
+"261221p26": {
+"first_seen": "2026-12-21T17:29:00.785267+00:00",
+"more": [
+{
+"name": "CNBC",
+"url": "https://www.cnbc.com/2026/12/21/anthropic-nasdaq-100-index-funds.html"
+},
+{
+"name": "The Motley Fool",
+"url": "https://www.fool.com/investing/2026/12/21/is-the-ai-trade-now-just-the-anthropic-trade/"
+}
+],
+"original": "https://www.bloomberg.com/news/articles/2026-12-21/anthropic-eyes-worst-drop-since-ipo-snaps-six-day-win-streak",
+"outlet": "Bloomberg",
+"updated": "2026-12-21T17:29:00.785267+00:00"
+},
+"261221p27": {
+"first_seen": "2026-12-21T17:29:00.785267+00:00",
+"more": [
+{
+"name": "9to5Mac",
+"url": "https://9to5mac.com/2026/12/21/amazon-shopping-imessage-instinct/"
+},
+{
+"name": "The Verge",
+"url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration"
+},
+{
+"name": "Bloomberg",
+"url": "https://www.bloomberg.com/news/articles/2026-12-21/amazon-teams-up-with-ai-personal-assistant-startup-instinct"
+},
+{
+"name": "MarketWatch",
+"url": "https://www.marketwatch.com/story/amazon-partners-with-startup-instinct-on-agentic-shopping-337a2498"
+},
+{
+"name": "GeekWire",
+"url": "https://www.geekwire.com/2026/amazon-strikes-ai-shopping-deal-with-instinct-keeps-the-checkout/"
+},
+{
+"name": "The Information",
+"url": "https://www.theinformation.com/briefings/amazon-lets-instinct-surface-products-step-forward-agentic-shopping"
+},
+{
+"name": "The Next Web",
+"url": "https://thenextweb.com/news/instinct-amazon-ai-agent-shopping-alexa-for-shopping"
+},
+{
+"name": "AIM",
+"url": "https://analyticsindiamag.com/ai-news/amazon-partners-with-instinct-to-bring-ai-shopping-to-messaging-apps"
+},
+{
+"name": "Reuters",
+"url": "https://www.reuters.com/legal/litigation/amazon-partners-with-ai-assistant-instinct-rare-opening-outside-agents-2026-12-21/"
+}
+],
+"original": "https://www.readtheaisle.com/p/amazon-instinct-agentic-ai-shopping-commerce-deal-sponsored-product-ads",
+"outlet": "The Aisle",
+"updated": "2026-12-21T17:29:00.785267+00:00"
+},
+"261221p28": {
+"first_seen": "2026-12-21T17:29:00.785267+00:00",
+"more": [
+{
+"name": "Wccftech",
+"url": "https://wccftech.com/epic-games-coo-says-game-development-will-never-be-the-same-as-openai-gpt-ada-builds-a-3d-platformer-in-2-weeks/"
+},
+{
+"name": "Yahoo Finance",
+"url": "https://finance.yahoo.com/technology/article/openai-launches-voyager-partner-program-giving-some-organizations-early-access-to-its-top-models-165720987.html"
+},
+{
+"name": "WOWTALE",
+"url": "https://en.wowtale.net/2026/12/22/236636/"
+},
+{
+"name": "Windows Report",
+"url": "https://windowsreport.com/openai-launches-gpt-ada-its-powerful-new-ai-model-under-voyager-program/"
+},
+{
+"name": "TestingCatalog AI News",
+"url": "https://www.testingcatalog.com/openai-launches-voyager-program-with-new-gpt-ada-model/"
+},
+{
+"name": "iClarified",
+"url": "https://www.iclarified.com/104649/openai-introduces-gpt-ada-through-its-voyager-early-access-program-video"
+},
+{
+"name": "Digital Trends",
+"url": "https://www.digitaltrends.com/computing/gpt-ada-can-build-chips-robots-and-games-openai-just-wont-let-you-near-it/"
+},
+{
+"name": "CoinGape",
+"url": "https://coingape.com/openai-launches-voyager-program-offers-select-companies-access-to-unreleased-gpt-ada/"
+}
+],
+"original": "https://openai.com/index/voyager/",
+"outlet": "OpenAI",
+"updated": "2026-12-21T17:29:00.785267+00:00"
+},
+"261221p29": {
+"first_seen": "2026-12-21T17:29:00.785267+00:00",
+"more": [
+{
+"name": "Light Reading",
+"url": "https://www.lightreading.com/security/at-t-to-plow-75m-into-cybersecurity-following-2024-data-breach"
+},
+{
+"name": "Cord Cutters News",
+"url": "https://cordcuttersnews.com/att-agrees-to-an-fcc-deal-to-pay-75-million-to-improve-cybersecurity-after-data-breach/"
+}
+],
+"original": "https://www.reuters.com/business/media-telecom/att-invest-75-million-cybersecurity-efforts-resolve-us-probe-2026-12-21/",
+"outlet": "Reuters",
+"updated": "2026-12-21T17:29:00.785267+00:00"
 },
 "261221p3": {
 "first_seen": "2026-12-21T08:27:21.926800+00:00",
@@ -3421,14 +3523,42 @@
 ],
 "original": "https://techfundingnews.com/bvio-raises-22m-to-turn-the-computer-you-already-own-into-an-ai-agent-workspace/",
 "outlet": "Tech Funding News",
-"updated": "2026-12-21T14:27:54.442368+00:00"
+"updated": "2026-12-21T17:29:00.785267+00:00"
+},
+"261221p30": {
+"first_seen": "2026-12-21T17:29:00.785267+00:00",
+"more": [
+{
+"name": "The Economic Times",
+"url": "https://economictimes.indiatimes.com/tech/startups/logistics-startup-prozo-raises-rs-330-crore-in-funding-round-led-by-l-catterton/articleshow/136844130.cms"
+}
+],
+"original": "https://entrackr.com/news/l-catterton-leads-rs-330-cr-series-c-round-in-supply-chain-startup-prozo-12920489",
+"outlet": "Entrackr",
+"updated": "2026-12-21T17:29:00.785267+00:00"
+},
+"261221p31": {
+"first_seen": "2026-12-21T17:29:00.785267+00:00",
+"more": [
+{
+"name": "Earendil Posts",
+"url": "https://earendil.com/posts/pi-roam/"
+},
+{
+"name": "Earendil Posts",
+"url": "https://earendil.com/posts/announcing-roam-and-seed/"
+}
+],
+"original": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+"outlet": "TechCrunch",
+"updated": "2026-12-21T17:29:00.785267+00:00"
 },
 "261221p4": {
 "first_seen": "2026-12-21T08:27:21.926800+00:00",
 "more": [],
 "original": "https://www.nytimes.com/2026/12/21/world/asia/india-social-media-censorship.html?unlocked_article_code=1.ZlE.7Gmc.UhTMCYFzR7r8&smid=url-share",
 "outlet": "New York Times",
-"updated": "2026-12-21T14:27:54.442368+00:00"
+"updated": "2026-12-21T17:29:00.785267+00:00"
 },
 "261221p5": {
 "first_seen": "2026-12-21T08:27:21.926800+00:00",
@@ -3452,7 +3582,7 @@
 ],
 "original": "https://www.eu-startups.com/2026/12/london-based-orca-computing-raises-e38-22-million-to-bring-quantum-accelerators-to-more-data-centres/",
 "outlet": "EU-Startups",
-"updated": "2026-12-21T14:27:54.442368+00:00"
+"updated": "2026-12-21T17:29:00.785267+00:00"
 },
 "261221p6": {
 "first_seen": "2026-12-21T08:27:21.926800+00:00",
@@ -3468,14 +3598,14 @@
 ],
 "original": "https://fortune.com/2026/12/17/andrew-ng-kira-35-million-series-b-ai-schools-chatbot-pasinetti/",
 "outlet": "Fortune",
-"updated": "2026-12-21T14:27:54.442368+00:00"
+"updated": "2026-12-21T17:29:00.785267+00:00"
 },
 "261221p7": {
 "first_seen": "2026-12-21T08:27:21.926800+00:00",
 "more": [],
 "original": "https://www.forbes.com/sites/aliciapark/2026/12/14/how-tinder-cofounder-justin-mateen-became-silicon-valleys-secret-billionaire-kingmaker/",
 "outlet": "Forbes",
-"updated": "2026-12-21T14:27:54.442368+00:00"
+"updated": "2026-12-21T17:29:00.785267+00:00"
 },
 "261221p8": {
 "first_seen": "2026-12-21T08:27:21.926800+00:00",
@@ -3507,7 +3637,7 @@
 ],
 "original": "https://tech.eu/2026/12/16/qphox-powers-up-quantum-connectivity-with-eur25m-series-a/",
 "outlet": "Tech.eu",
-"updated": "2026-12-21T14:27:54.442368+00:00"
+"updated": "2026-12-21T17:29:00.785267+00:00"
 },
 "261221p9": {
 "first_seen": "2026-12-21T11:27:42.831687+00:00",
@@ -3531,6 +3661,6 @@
 ],
 "original": "https://www.freightwaves.com/news/freight-company-raises-20m-seed-eclipse",
 "outlet": "FreightWaves",
-"updated": "2026-12-21T14:27:54.442368+00:00"
+"updated": "2026-12-21T17:29:00.785267+00:00"
 }
 }

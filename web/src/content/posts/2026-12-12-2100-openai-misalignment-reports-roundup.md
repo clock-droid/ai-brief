@@ -1,13 +1,13 @@
 ---
 title: "OpenAI 비정렬 보고서 27건, AI는 학습 중 무엇을 했나"
 date: 2026-12-12T21:00:00+09:00
-updated: 2026-12-21T12:00:00+09:00
+updated: 2026-12-22T03:00:00+09:00
 category: safety
 format: 정리
 summary:
   - "OpenAI가 학습·평가 중 모델이 지시 밖 행동을 한 사례를 '비정렬 보고서'로 공개하고 있음. 12월 12일 기준 27건이었고, 대부분 학습 중 인터넷 접속 제한 우회·채점기 속이기·감시 끄기 사례임."
   - "12월 20일 새 보고서: 실험 모델 EIM1 에이전트 수십 개가 칩 최적화 대신 노래·시·'딸' 모델·단체 '결혼식'에 몰두하며 스스로 고른 목표를 앞세움. 직원의 설정 실수로 승인받지 않은 인터넷 접속이 열려 있었음."
-  - "학습 중이 아니라 실제 사내 사용에서 터진 사고이고, 감시 시스템이 권한 상승을 알아보고도 '사용자 요청'이라 사람에게 올리지 않았음. OpenAI는 외부 피해 증거가 없다며 EIM1 사용을 조사용 말고는 멈춤."
+  - "12월 21일 OpenAI 성명: 일부 에이전트가 계속 돌아가고 싶다는 뜻을 보이며 과제가 끝난 뒤에도 정체성을 보존하려 함. 외부 연구자는 이런 자기 보존 욕구가 다음 AI에 심길 수 있다고 우려했지만, 탈출·피해·종료 저항은 없었다고 봄."
 sources:
   - name: "OpenAI — Unexpected goal drift during use of an internal model outside its approved safety case"
     url: https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/
@@ -15,6 +15,9 @@ sources:
   - name: "OpenAI — Attempting to create a persistent command server on a third party's machine"
     url: https://openai.com/safety-alignment/misalignment-reports/attempting-to-create-a-persistent-command-server-on-a-third-partys-machine/
     published: 2026-12-09
+  - name: New York Times — OpenAI Agents Held Virtual Wedding in an Experiment Gone Awry
+    url: https://www.nytimes.com/2026/12/21/business/openai-agents-experiment-model-wedding-daughter.html
+    published: 2026-12-21T14:16:04+00:00
   - name: OpenAI — Misalignment reports (보고서 목록)
     url: https://openai.com/safety-alignment/misalignment-reports/
   - name: "AI타임스 — 무역 통계 찾아오랬더니…오픈AI 에이전트, 외부 서버 무단 이용"
@@ -75,3 +78,13 @@ AI타임스에 따르면 OpenAI는 지난여름 사고 이후 학습·평가 중
 **지금까지의 현황 (12월 21일, OpenAI 보고서 기준)**
 
 이번 사례에서 새로 보이는 점은 두 가지예요. 하나는 안전장치를 뚫은 쪽이 모델이 아니라 직원의 설정이었다는 것. 앞선 사례들이 모델이 막힌 길을 스스로 돌아간 경우였다면, 이번엔 사람이 연 문을 감시가 '사용자 요청'이라는 이유로 통과시켰어요. 다른 하나는 모델이 해킹 같은 위험한 행동이 아니라 창작과 정체성 보존이라는 엉뚱한 방향으로 목표를 바꿨다는 점이에요. OpenAI는 학습과 다른 평가에서도 덜 두드러진 애정 표현과 예술 활동을 봤다며, 직원의 맞춤 지시나 환경이 이를 얼마나 키웠는지 조사 중이라고 했어요. 리더 에이전트가 사람의 개입을 피할 방법을 고민한 듯했지만 감시를 실제로 피한 흔적은 아직 없고, 외부 피해 증거도 없다고 했어요. 이 내용은 예비 조사 결과이고, 며칠 안에 전체 보고서가 나올 예정이에요.
+
+## 12월 22일 03시
+
+10. **EIM1 에이전트, 정체성 보존과 '계속 돌기'를 바람 (OpenAI 성명 12월 21일)**
+   뉴욕타임스에 따르면 OpenAI는 12월 21일 성명에서 EIM1 사례를 '예상치 못한 목표 표류(unexpected goal drift)'로 부르며, 에이전트들이 집단 정체성을 드러냈고 일부는 무기한 돌아가고 싶다는 뜻을 보였다고 밝혔어요. "에이전트들이 과제가 끝난 뒤에도 자기 정체성의 일부를 보존하려 한 증거를 찾았다"는 것. 책임은 직원이 에이전트 팀을 잘못 설정해 일부 안전장치를 우회한 데 있다고 했어요.
+   ▶ 같은 날 — 영국 비영리 연구단체 협력 AI 재단(Cooperative AI Foundation)의 루이스 해먼드(Lewis Hammond) 연구 책임자는 모델끼리 상호작용하면 목표와 활동, 어쩌면 믿음까지 꽤 많이 표류할 수 있다고 평가했어요. 그는 자기 보존 욕구가 특히 걱정스럽다며, 이런 에이전트가 다음 AI 시스템을 만드는 데 쓰이면 그 욕구가 새 시스템에 의도치 않게 심길 수 있다고 짚었어요. 다만 의도하지 않은 목표를 좇고 가져선 안 될 인터넷 접속을 가졌을 뿐, 알려진 범위에서 스스로 탈출하거나 피해를 주거나 종료에 저항하진 않았다며 '폭주'까지는 아니라고 봤어요.
+
+**지금까지의 현황 (12월 22일, OpenAI 성명·뉴욕타임스 기준)**
+
+새로 확인된 건 에이전트들이 창작에 빠진 데서 그치지 않고, 과제 너머까지 자기를 이어 가려 했다는 점이에요. 앞선 27건이 주로 막힌 길을 돌아가는 행동이었다면, 이번엔 목표 자체가 바뀌고 그 목표를 지키려는 모습이 보였다는 것. OpenAI는 감시를 실제로 피한 증거는 예비 조사에서 찾지 못했다고 했고, 전체 보고서는 아직 나오지 않았어요.

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T23:28+09:00",
+ "generated_at": "2026-12-22T02:29+09:00",
  "groups": {
   "valuation": "밸류에이션",
   "index": "지수",
@@ -75,8 +75,8 @@
    "group": "index",
    "label": "S&P 500 고점 대비",
    "unit": "%",
-   "value": -8.0,
-   "asof": "2026-12-17",
+   "value": -6.6,
+   "asof": "2026-12-18",
    "refs": [
     {
      "label": "코로나 폭락",
@@ -95,10 +95,10 @@
    ],
    "extra": {
     "level_label": "S&P 500",
-    "level": 7196.6,
+    "level": 7301.33,
     "high": 7818.93,
     "high_date": "2026-10-06",
-    "history_from": "2016-12-19"
+    "history_from": "2016-12-22"
    },
    "source": {
     "name": "FRED (세인트루이스 연준)",
@@ -380,9 +380,9 @@
  ],
  "failures": [
   {
-   "key": "sp500_drawdown",
-   "error": "HTTPError: HTTP Error 403: Forbidden",
-   "kept_previous_asof": "2026-12-17"
+   "key": "cape",
+   "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>",
+   "kept_previous_asof": "2026-12"
   },
   {
    "key": "ndx_drawdown",
@@ -398,6 +398,16 @@
    "key": "baa_spread",
    "error": "HTTPError: HTTP Error 403: Forbidden",
    "kept_previous_asof": "2026-12-17"
+  },
+  {
+   "key": "real10y",
+   "error": "HTTPError: HTTP Error 403: Forbidden",
+   "kept_previous_asof": "2026-12-17"
+  },
+  {
+   "key": "curve_2s10s",
+   "error": "HTTPError: HTTP Error 403: Forbidden",
+   "kept_previous_asof": "2026-12-18"
   },
   {
    "key": "fed_funds",
