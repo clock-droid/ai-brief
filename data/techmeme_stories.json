@@ -1,224 +1,4 @@
 {
-"261220p18": {
-"first_seen": "2026-12-20T23:26:41.047994+00:00",
-"more": [
-{
-"name": "MDShare",
-"url": "https://www.mdshare.online/s/9yhwjV1M1Ie1WGbYl_ZIy"
-},
-{
-"name": "Digital Trends",
-"url": "https://www.digitaltrends.com/computing/anthropic-is-limiting-claude-for-research-and-nvidia-and-elon-musk-arent-happy/"
-},
-{
-"name": "TechCrunch",
-"url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
-},
-{
-"name": "Cyber Security News",
-"url": "https://cybersecuritynews.com/anthropic-restricts-claude-ai-research/"
-},
-{
-"name": "iClarified",
-"url": "https://www.iclarified.com/104628/anthropic-says-next-claude-opus-will-block-llm-pretraining-research"
-},
-{
-"name": "ZeroHedge News",
-"url": "https://www.zerohedge.com/ai/terrible-misanthropic-backlash-erupts-next-claude-will-refuse-help-anyone-pretrain-llms-except"
-},
-{
-"name": "Implicator.ai",
-"url": "https://www.implicator.ai/anthropic-blocks-claude-pretraining-research/"
-},
-{
-"name": "AIM",
-"url": "https://analyticsindiamag.com/ai-news/anthropic-wants-to-stop-claude-from-building-better-ai-models"
-},
-{
-"name": "The Decoder",
-"url": "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/"
-},
-{
-"name": "RTHK",
-"url": "https://news.rthk.hk/rthk/en/component/k2/1882141-20261219.htm?spTabChangeable=0"
-},
-{
-"name": "XDA Developers",
-"url": "https://www.xda-developers.com/anthropic-will-block-claude-from-assisting-with-llm-pretraining-starting-with-the-next-opus-model/"
-},
-{
-"name": "DigiTimes",
-"url": "https://www.digitimes.com/news/a20261221VL201.html"
-},
-{
-"name": "Gizmodo",
-"url": "https://gizmodo.com/some-legitimate-research-will-be-blocked-anthropic-adds-unpopular-new-safegaurd-2000854556"
-}
-],
-"original": "https://tej.as/blog/who-controls-ai",
-"outlet": "Tejas's Blog",
-"updated": "2026-12-21T05:27:05.120193+00:00"
-},
-"261220p19": {
-"first_seen": "2026-12-20T23:26:41.047994+00:00",
-"more": [
-{
-"name": "Bloomberg",
-"url": "https://www.bloomberg.com/news/articles/2026-12-20/microsoft-s-nadella-urges-cheap-ai-access-for-cyber-defenders"
-},
-{
-"name": "The Decoder",
-"url": "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/"
-},
-{
-"name": "Cointelegraph",
-"url": "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers"
-},
-{
-"name": "Business Standard",
-"url": "https://www.business-standard.com/technology/artificial-intelligence/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defence-126122100045_1.html"
-},
-{
-"name": "Business Today",
-"url": "https://www.businesstoday.in/technology/artificial-intelligence/story/ai-can-launch-cyberattacks-in-minutes-microsofts-satya-nadella-warns-of-a-new-security-crisis-574592-2026-12-21"
-},
-{
-"name": "Digit",
-"url": "https://www.digit.in/news/general/satya-nadella-raises-alarm-over-ai-cyberattacks-says-hackers-can-now-execute-nation-state-level-attacks-with-simple-message.html"
-},
-{
-"name": "Fortune India",
-"url": "https://www.fortuneindia.com/technology/satya-nadella-flags-rising-cost-of-ai-cyberattacks-calls-for-cheaper-defence-systems/176985"
-},
-{
-"name": "Windows Latest",
-"url": "https://www.windowslatest.com/2026/12/21/are-we-breaking-more-things-than-were-building-satya-nadella-urges-ai-labs-to-focus-on-defense-not-finding-exploits/"
-},
-{
-"name": "Business Insider",
-"url": "https://www.businessinsider.com/satya-nadella-shares-idea-lowering-the-cost-to-fight-cyberattacks-2026-12"
-},
-{
-"name": "Seeking Alpha",
-"url": "https://seekingalpha.com/news/4684870-microsoft-s-nadella-warns-ai-cyberattacks-threaten-to-impose-permanent-tax-on-global-economy"
-},
-{
-"name": "RTÉ",
-"url": "https://www.rte.ie/news/business/2026/1221/1603613-microsofts-ceo-warns-ai-is-making-cyberattacks-easier/"
-},
-{
-"name": "Wall Street Journal",
-"url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-21-2026/card/-money-quote-microsoft-s-satya-nadella-LysctqR4egC6rprJ9IEz"
-},
-{
-"name": "Windows Report",
-"url": "https://windowsreport.com/satya-nadella-calls-for-faster-cheaper-and-stronger-defenses-as-ai-makes-cyberattacks-harder-to-stop/"
-},
-{
-"name": "The Cyber Express",
-"url": "https://thecyberexpress.com/satya-nadella-ai-cybersecurity-warning/"
-},
-{
-"name": "Reuters",
-"url": "https://www.reuters.com/legal/litigation/microsofts-nadella-warns-ai-is-making-cyberattacks-easier-urges-cheaper-defences-2026-12-21/"
-},
-{
-"name": "CSO",
-"url": "https://www.csoonline.com/article/4263798/nadella-warns-ai-could-impose-a-permanent-tax-on-cyber-defense.html"
-},
-{
-"name": "Infosecurity",
-"url": "https://www.infosecurity-magazine.com/opinions/impact-ai-pressure-cyber-defender/"
-},
-{
-"name": "WinBuzzer",
-"url": "https://winbuzzer.com/2026/12/21/microsoft-ceo-warns-ai-could-drive-up-cybersecurity-costs-xcxwbn/"
-},
-{
-"name": "PYMNTS.com",
-"url": "https://www.pymnts.com/cybersecurity/2026/microsoft-ceo-satya-nadella-says-ai-labs-must-arm-defenders-against-cyberattacks/"
-},
-{
-"name": "CyberScoop",
-"url": "https://cyberscoop.com/satya-nadella-microsoft-ai-cyber-defense-economics-permanent-tax/"
-},
-{
-"name": "Fortune",
-"url": "https://fortune.com/2026/12/21/ai-ready-cfo-moving-beyond-experimentation-to-accountability/"
-},
-{
-"name": "Security Boulevard",
-"url": "https://securityboulevard.com/2026/12/jamie-dimon-satya-nadella-and-the-business-of-selling-fire-extinguishers/"
-},
-{
-"name": "ABC News",
-"url": "https://abcnews.com/Business/microsoft-ceo-warns-ai-finding-vulnerabilities/story?id=139089388"
-},
-{
-"name": "Nationwide Private …",
-"url": "https://kylesinvestigation.com/2026/12/21/microsoft-ceo-satya-nadella-warns-ai-is-finding-vulnerabilities-everywhere/"
-},
-{
-"name": "Associated Press",
-"url": "https://apnews.com/article/satya-nadella-microsoft-ai-criticism-44c3bf347f455001c8d15725333e6984"
-},
-{
-"name": "New York Post",
-"url": "https://nypost.com/2026/12/21/business/microsoft-ceo-satya-nadella-warns-cost-of-defending-against-ai-hackers-could-impose-permanent-tax-on-the-world/"
-}
-],
-"original": "https://snscratchpad.com/posts/the-asymmetry-of-fire/",
-"outlet": "sn scratchpad",
-"updated": "2026-12-21T20:27:15.978443+00:00"
-},
-"261220p20": {
-"first_seen": "2026-12-20T23:26:41.047994+00:00",
-"more": [
-{
-"name": "Breitbart",
-"url": "https://www.breitbart.com/tech/2026/12/20/banks-say-china-other-state-actors-are-behind-ai-powered-wave-of-cyberattacks/"
-},
-{
-"name": "Investing.com",
-"url": "https://finance.yahoo.com/technology/ai/articles/chinese-ai-hacking-tool-fuels-113129085.html"
-},
-{
-"name": "Trak.in",
-"url": "https://trak.in/stories/chinese-ai-hacking-tool-artex-us-government-server-breaches/"
-},
-{
-"name": "PYMNTS.com",
-"url": "https://www.pymnts.com/cybersecurity/2026/ai-powered-cyberattacks-surge-due-to-artex-security-tool/"
-},
-{
-"name": "Seoul Economic Daily",
-"url": "https://en.sedaily.com/world/2026/12/21/ai-hacking-tool-built-for-security-checks-becomes-global"
-},
-{
-"name": "Business Standard",
-"url": "https://www.business-standard.com/technology/artificial-intelligence/what-is-artex-the-ai-hacking-tool-linked-to-global-surge-in-cyberattacks-126122100265_1.html?1797834819"
-},
-{
-"name": "American Greatness",
-"url": "https://amgreatness.com/2026/12/21/big-banks-point-to-china-other-hostile-states-in-ai-fueled-cyberattack-surge/"
-},
-{
-"name": "CRN",
-"url": "https://www.crn.com/news/security/2026/10-biggest-ai-powered-cyberattacks-and-breaches-in-2026"
-},
-{
-"name": "Semafor",
-"url": "https://www.semafor.com/article/12/21/2026/cyberattack-fears-multiply-over-ai-assisted-hacks"
-},
-{
-"name": "Help Net Security",
-"url": "https://www.helpnetsecurity.com/2026/12/21/vapor-panda-artex-ai-attacks/"
-}
-],
-"original": "https://www.wsj.com/tech/cybersecurity/how-artex-became-the-open-source-weapon-for-global-hackers-543613fc?st=YKPQtZ&reflink=desktopwebshare_permalink",
-"outlet": "Wall Street Journal",
-"updated": "2026-12-21T17:29:00.785267+00:00"
-},
 "261220p21": {
 "first_seen": "2026-12-21T02:26:38.479532+00:00",
 "more": [],
@@ -5447,7 +5227,7 @@
 ],
 "original": "https://www.bloomberg.com/news/newsletters/2026-12-22/brian-armstrong-s-hard-truth-about-crypto-doesn-t-go-down-easy",
 "outlet": "Bloomberg",
-"updated": "2026-12-23T20:27:25.900035+00:00"
+"updated": "2026-12-23T23:27:08.575647+00:00"
 },
 "261222p46": {
 "first_seen": "2026-12-22T23:27:28.348311+00:00",
@@ -5874,11 +5654,19 @@
 {
 "name": "The Independent",
 "url": "https://www.the-independent.com/tech/bitcoin-price-anthropic-post-quantum-crypto-b3107447.html"
+},
+{
+"name": "Yahoo Finance",
+"url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-2026-war-cryptography-threats-200102787.html"
+},
+{
+"name": "Coin Edition",
+"url": "https://coinedition.com/xrp-price-prediction-can-xrp-clear-0-80-after-the-anthropic-rally/"
 }
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-22/bitcoin-rallies-after-anthropic-puts-quantum-report-on-github",
 "outlet": "Bloomberg",
-"updated": "2026-12-23T20:27:25.900035+00:00"
+"updated": "2026-12-23T23:27:08.575647+00:00"
 },
 "261222p5": {
 "first_seen": "2026-12-22T11:27:41.748557+00:00",
@@ -5926,11 +5714,15 @@
 {
 "name": "The Status Kuo",
 "url": "https://statuskuo.substack.com/p/the-trumps-thought-their-crypto-payouts"
+},
+{
+"name": "Gizmodo",
+"url": "https://gizmodo.com/the-secret-trail-of-crypto-payments-to-trump-is-finally-coming-into-focus-2000855771"
 }
 ],
 "original": "https://www.propublica.org/article/trump-crypto-transactions-world-liberty-financial",
 "outlet": "ProPublica",
-"updated": "2026-12-23T20:27:25.900035+00:00"
+"updated": "2026-12-23T23:27:08.575647+00:00"
 },
 "261222p51": {
 "first_seen": "2026-12-23T08:27:52.266164+00:00",
@@ -5966,14 +5758,14 @@
 ],
 "original": "https://montanafreepress.org/2026/12/22/montana-attorney-general-seeks-to-route-millions-in-settlement-money-to-scrutinized-nonprofit/",
 "outlet": "Montana Free Press",
-"updated": "2026-12-23T20:27:25.900035+00:00"
+"updated": "2026-12-23T23:27:08.575647+00:00"
 },
 "261222p53": {
 "first_seen": "2026-12-23T08:27:52.266164+00:00",
 "more": [],
 "original": "https://www.wsj.com/tech/the-accidental-detective-who-discovered-banned-nvidia-chips-inside-china-e2f11312?st=mHrJHQ&reflink=desktopwebshare_permalink",
 "outlet": "Wall Street Journal",
-"updated": "2026-12-23T20:27:25.900035+00:00"
+"updated": "2026-12-23T23:27:08.575647+00:00"
 },
 "261222p54": {
 "first_seen": "2026-12-23T08:27:52.266164+00:00",
@@ -6045,11 +5837,15 @@
 {
 "name": "The Hacker News",
 "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html"
+},
+{
+"name": "SiliconANGLE",
+"url": "https://siliconangle.com/2026/12/23/ivanti-takes-two-cloud-services-offline-after-hackers-steal-customer-credentials/"
 }
 ],
 "original": "https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108",
 "outlet": "The Register",
-"updated": "2026-12-23T20:27:25.900035+00:00"
+"updated": "2026-12-23T23:27:08.575647+00:00"
 },
 "261222p6": {
 "first_seen": "2026-12-22T11:27:41.748557+00:00",
@@ -6257,11 +6053,19 @@
 {
 "name": "CSO",
 "url": "https://www.csoonline.com/article/4263346/ai-is-compounding-security-debt-and-orgs-will-pay-for-it-in-breaches.html"
+},
+{
+"name": "Security Affairs",
+"url": "https://securityaffairs.com/206287/ai/anthropic-says-its-oss-scanner-helped-fix-more-than-21000-vulnerabilities.html"
+},
+{
+"name": "The Hacker News",
+"url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html"
 }
 ],
 "original": "https://www.anthropic.com/research/oss-scanner-dec-2026",
 "outlet": "Anthropic",
-"updated": "2026-12-23T20:27:25.900035+00:00"
+"updated": "2026-12-23T23:27:08.575647+00:00"
 },
 "261223p10": {
 "first_seen": "2026-12-23T11:27:33.735570+00:00",
@@ -6313,18 +6117,31 @@
 {
 "name": "Coin Edition",
 "url": "https://coinedition.com/spacexs-250b-nvidia-order-exposes-a-massive-ai-concentration-risk/"
+},
+{
+"name": "The Motley Fool",
+"url": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-nvidia-rises-on-reports-of-usd250-billion-spacex-chip-order/"
+},
+{
+"name": "Chip Briefing",
+"url": "https://chipbriefing.substack.com/p/final-2026-daily-trump-hesitant-to"
 }
 ],
 "original": "https://www.nytimes.com/2026/12/23/business/elon-musk-jensen-huang-nvidia.html?unlocked_article_code=1.aFE.47TW.6K9VZkj_FUt7&smid=url-share",
 "outlet": "New York Times",
-"updated": "2026-12-23T20:27:25.900035+00:00"
+"updated": "2026-12-23T23:27:08.575647+00:00"
 },
 "261223p11": {
 "first_seen": "2026-12-23T11:27:33.735570+00:00",
-"more": [],
+"more": [
+{
+"name": "Semafor",
+"url": "https://www.semafor.com/article/12/23/2026/firms-look-to-cut-down-on-token-spending"
+}
+],
 "original": "https://www.ft.com/content/0698c2d4-97f8-4730-b086-435755c6535b",
 "outlet": "Financial Times",
-"updated": "2026-12-23T20:27:25.900035+00:00"
+"updated": "2026-12-23T23:27:08.575647+00:00"
 },
 "261223p12": {
 "first_seen": "2026-12-23T11:27:33.735570+00:00",
@@ -6348,14 +6165,14 @@
 ],
 "original": "https://www.reuters.com/legal/litigation/us-court-finds-fbi-violated-domestic-surveillance-rules-2026-12-22/",
 "outlet": "Reuters",
-"updated": "2026-12-23T20:27:25.900035+00:00"
+"updated": "2026-12-23T23:27:08.575647+00:00"
 },
 "261223p13": {
 "first_seen": "2026-12-23T11:27:33.735570+00:00",
 "more": [],
 "original": "https://www.forbes.com/sites/willyakowicz/2026/12/22/the-porn-king-sold-pornhub-for-400-million-he-never-let-go/",
 "outlet": "Forbes",
-"updated": "2026-12-23T20:27:25.900035+00:00"
+"updated": "2026-12-23T23:27:08.575647+00:00"
 },
 "261223p14": {
 "first_seen": "2026-12-23T17:28:02.735717+00:00",
@@ -6378,7 +6195,7 @@
 "more": [],
 "original": "https://www.bloomberg.com/news/features/2026-12-23/palantir-faces-rivals-and-mistrust-at-nato-ai-targeting-project?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODAyMzQwOSwiZXhwIjoxNzk4NjI4MjA5LCJhcnRpY2xlSWQiOiJUUUhLU1RLSVVQU0IwMCIsImJjb25uZWN0SWQiOiI3RUQyQkMyREM0OEQ0RTMyQjgzNzQ5MTVDRjJDMUZEMCJ9.kYY5ZDaw9c1ajXbcToYQHVRVAJX6XYSxrQ9yQPI0618",
 "outlet": "Bloomberg",
-"updated": "2026-12-23T20:27:25.900035+00:00"
+"updated": "2026-12-23T23:27:08.575647+00:00"
 },
 "261223p16": {
 "first_seen": "2026-12-23T17:28:02.735717+00:00",
@@ -6402,7 +6219,7 @@
 ],
 "original": "https://www.axios.com/2026/12/23/ai-encryption-survival-clock",
 "outlet": "Axios",
-"updated": "2026-12-23T20:27:25.900035+00:00"
+"updated": "2026-12-23T23:27:08.575647+00:00"
 },
 "261223p17": {
 "first_seen": "2026-12-23T17:28:02.735717+00:00",
@@ -6426,7 +6243,7 @@
 ],
 "original": "https://www.businessinsider.com/silicon-valley-tech-elite-hiring-witches-astrologers-2026-12",
 "outlet": "Business Insider",
-"updated": "2026-12-23T20:27:25.900035+00:00"
+"updated": "2026-12-23T23:27:08.575647+00:00"
 },
 "261223p18": {
 "first_seen": "2026-12-23T17:28:02.735717+00:00",
@@ -6518,11 +6335,39 @@
 {
 "name": "New York Times",
 "url": "https://www.nytimes.com/2026/12/23/business/tahnoon-uae-world-liberty-financial.html?unlocked_article_code=1.aFE.JOMs.DEkiy8luUqKe&smid=nytcore-ios-share"
+},
+{
+"name": "International Business Times",
+"url": "https://www.ibtimes.com/uae-backed-investor-exits-trump-crypto-firm-3811260"
+},
+{
+"name": "The Hill",
+"url": "https://thehill.com/newsletters/technology/6300511-trump-caught-in-chip-fight/"
+},
+{
+"name": "Gizmodo",
+"url": "https://gizmodo.com/uaes-spy-sheikh-gives-away-his-stake-in-trumps-crypto-company-as-democrats-close-in-2000856244"
+},
+{
+"name": "Los Angeles Times",
+"url": "https://www.latimes.com/politics/story/2026-12-23/2-california-nonprofits-will-benefit-as-emirati-investors-exit-trump-crypto-venture"
+},
+{
+"name": "ZeroHedge News",
+"url": "https://www.zerohedge.com/crypto/uaes-spy-sheikh-suddenly-gives-his-secret-500-million-trump-crypto-deal-and-guess-who-gets"
+},
+{
+"name": "Barron's Online",
+"url": "https://www.barrons.com/articles/trump-crypto-uae-tahnoon-40863873"
+},
+{
+"name": "Reuters",
+"url": "https://www.reuters.com/world/middle-east/entity-backed-by-uaes-zayed-al-nahyan-divests-stake-trump-backed-crypto-venture-2026-12-23/"
 }
 ],
 "original": "https://www.wsj.com/politics/policy/emirati-royal-exits-trump-crypto-venture-ahead-of-looming-democratic-probes-c8add0be?st=HaFMJu",
 "outlet": "Wall Street Journal",
-"updated": "2026-12-23T20:27:25.900035+00:00"
+"updated": "2026-12-23T23:27:08.575647+00:00"
 },
 "261223p19": {
 "first_seen": "2026-12-23T17:28:02.735717+00:00",
@@ -6530,11 +6375,15 @@
 {
 "name": "New York Post",
 "url": "https://nypost.com/2026/12/23/business/pwc-boss-downed-whiskey-with-jensen-huang-appeared-to-slur-speech-at-fireside-chat-report/"
+},
+{
+"name": "Gizmodo",
+"url": "https://gizmodo.com/jensen-huang-gives-us-a-timely-reminder-about-drinking-at-work-events-2000856373"
 }
 ],
 "original": "https://www.ft.com/content/ce4a3982-07a0-4d68-9eed-19e109665276",
 "outlet": "Financial Times",
-"updated": "2026-12-23T20:27:25.900035+00:00"
+"updated": "2026-12-23T23:27:08.575647+00:00"
 },
 "261223p2": {
 "first_seen": "2026-12-23T08:27:52.266164+00:00",
@@ -6590,7 +6439,7 @@
 ],
 "original": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
 "outlet": "JFrog Security Research",
-"updated": "2026-12-23T20:27:25.900035+00:00"
+"updated": "2026-12-23T23:27:08.575647+00:00"
 },
 "261223p20": {
 "first_seen": "2026-12-23T17:28:02.735717+00:00",
@@ -6598,11 +6447,15 @@
 {
 "name": "Wall Street Journal",
 "url": "https://www.wsj.com/cmo-today/luxury-toy-cars-turn-toddlers-into-rolling-billboards-for-parents-3b028515"
+},
+{
+"name": "PYMNTS.com",
+"url": "https://www.pymnts.com/smbs/2026/kalshi-pushes-back-bloomberg-businessweek-report-over-small-business-hedging/"
 }
 ],
 "original": "https://www.bloomberg.com/news/features/2026-12-23/kalshi-touted-businesses-that-say-they-never-used-its-prediction-markets?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODAzMjgyNiwiZXhwIjoxNzk4NjM3NjI2LCJhcnRpY2xlSWQiOiJUUUhWWDBOM04wOUUwMCIsImJjb25uZWN0SWQiOiIzN0RFRThFODYyNTc0QzBGQUY2NEU3OUM0QzdFNTk2NSJ9.cxEg5cSkKlmERweqIrXznljwgnCazJzKVbAXWXayXXQ&leadSource=article-gifting",
 "outlet": "Bloomberg",
-"updated": "2026-12-23T20:27:25.900035+00:00"
+"updated": "2026-12-23T23:27:08.575647+00:00"
 },
 "261223p21": {
 "first_seen": "2026-12-23T17:28:02.735717+00:00",
@@ -6630,7 +6483,7 @@
 ],
 "original": "https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war",
 "outlet": "SemiAnalysis",
-"updated": "2026-12-23T20:27:25.900035+00:00"
+"updated": "2026-12-23T23:27:08.575647+00:00"
 },
 "261223p23": {
 "first_seen": "2026-12-23T17:28:02.735717+00:00",
@@ -6638,11 +6491,15 @@
 {
 "name": "Bloomberg",
 "url": "https://www.bloomberg.com/news/features/2026-12-23/nvidia-ceo-jensen-huang-scandal-and-the-legal-fallout-what-to-know"
+},
+{
+"name": "NewsMax.com",
+"url": "https://www.newsmax.com/newsfront/open-source-ai-congress/2026/12/23/id/1280583/"
 }
 ],
 "original": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
 "outlet": "Semafor",
-"updated": "2026-12-23T20:27:25.900035+00:00"
+"updated": "2026-12-23T23:27:08.575647+00:00"
 },
 "261223p24": {
 "first_seen": "2026-12-23T17:28:02.735717+00:00",
@@ -6734,11 +6591,15 @@
 {
 "name": "METR",
 "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/#overview"
+},
+{
+"name": "New York Post",
+"url": "https://nypost.com/2026/12/23/business/anthropic-is-increasingly-run-by-an-army-of-ai-agents-leaving-human-workers-scrambling-to-keep-up-report/"
 }
 ],
 "original": "https://fortune.com/2026/12/23/anthropic-metr-internal-controls-cannot-reliably-prevent-rogue-ai-agents/",
 "outlet": "Fortune",
-"updated": "2026-12-23T20:27:25.900035+00:00"
+"updated": "2026-12-23T23:27:08.575647+00:00"
 },
 "261223p25": {
 "first_seen": "2026-12-23T17:28:02.735717+00:00",
@@ -6782,11 +6643,19 @@
 {
 "name": "The Next Web",
 "url": "https://thenextweb.com/news/metr-anthropic-report-861-staged-rogue-ai-attacks"
+},
+{
+"name": "METR",
+"url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/"
+},
+{
+"name": "Don't Worry About the Vase",
+"url": "https://thezvi.substack.com/p/how-not-to-torture-minds"
 }
 ],
 "original": "https://www.redwoodresearch.org/blog/my-personal-takes-on-metrs-alignment",
 "outlet": "Redwood Research",
-"updated": "2026-12-23T20:27:25.900035+00:00"
+"updated": "2026-12-23T23:27:08.575647+00:00"
 },
 "261223p26": {
 "first_seen": "2026-12-23T17:28:02.735717+00:00",
@@ -6798,7 +6667,7 @@
 ],
 "original": "https://x.com/saprmarks/status/2135505059924656192",
 "outlet": "@saprmarks",
-"updated": "2026-12-23T20:27:25.900035+00:00"
+"updated": "2026-12-23T23:27:08.575647+00:00"
 },
 "261223p27": {
 "first_seen": "2026-12-23T17:28:02.735717+00:00",
@@ -6862,11 +6731,67 @@
 {
 "name": "ZeroHedge News",
 "url": "https://www.zerohedge.com/geopolitical/spacex-fires-back-msms-misinformation-campaign-exposes-extensive-unauthorized-starlink"
+},
+{
+"name": "Associated Press",
+"url": "https://apnews.com/article/spacex-musk-ukraine-drones-speed-restrictions-starlink-starshield-5a5add1d3a101667fc9902d5eb0c78d6"
+},
+{
+"name": "The Information",
+"url": "https://www.theinformation.com/briefings/spacex-says-throttled-starlink-internet-ukraine"
+},
+{
+"name": "BBC",
+"url": "https://www.bbc.com/news/articles/cxyvv777r1rdo"
+},
+{
+"name": "International Business Times",
+"url": "https://www.ibtimes.com/spacex-starlink-starshield-ukraine-support-dispute-3811269"
+},
+{
+"name": "The Hill",
+"url": "https://thehill.com/policy/defense/6300219-spacex-admits-starlink-ukraine-restrictions/"
+},
+{
+"name": "CNN",
+"url": "https://www.cnn.com/2026/12/23/politics/spacex-says-restricted-ukraine-starlink-drones-russia?Date=20261223&Profile=cnnbrk"
+},
+{
+"name": "Radio Free Europe/Radio …",
+"url": "https://www.rferl.org/a/33926764.html"
+},
+{
+"name": "The Sun",
+"url": "https://www.thesun.co.uk/news/41495981/spacex-reveals-ukraine-starlink-freeze/"
+},
+{
+"name": "New York Times",
+"url": "https://www.nytimes.com/2026/12/23/business/spacex-starlink-ukraine-drones.html"
+},
+{
+"name": "Breaking Defense",
+"url": "https://breakingdefense.com/2026/12/spacex-admits-to-slowing-ukrainian-starshield-speeds-citing-contract-violations/"
+},
+{
+"name": "Via Satellite",
+"url": "https://www.satellitetoday.com/government-military/2026/12/23/spacex-confirms-it-slowed-ukraines-starlink-access/"
+},
+{
+"name": "Futurism",
+"url": "https://futurism.com/space/spacex-admits-kneecapped-ukrainian-drones"
+},
+{
+"name": "Bloomberg Law",
+"url": "https://news.bloomberglaw.com/tech-and-telecom-law/spacex-offers-more-details-on-ukraine-starlink-controversy"
+},
+{
+"name": "The Guardian",
+"url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use"
 }
 ],
 "original": "https://www.reuters.com/business/media-telecom/spacex-says-unauthorized-drone-use-starlink-ukraine-was-extensive-2026-12-23/",
 "outlet": "Reuters",
-"updated": "2026-12-23T20:27:25.900035+00:00"
+"updated": "2026-12-23T23:27:08.575647+00:00"
 },
 "261223p28": {
 "first_seen": "2026-12-23T20:27:25.900035+00:00",
@@ -6886,11 +6811,15 @@
 {
 "name": "24/7 Wall St.",
 "url": "https://247wallst.com/investing/2026/12/23/morgan-stanley-calls-disney-stock-ai-safe-as-avengers-doomsday-makes-1-billion-in-6-days/"
+},
+{
+"name": "Telegraph",
+"url": "https://www.telegraph.co.uk/business/2026/12/23/billionaire-eyes-sale-of-sports-streamer-dazn/"
 }
 ],
 "original": "https://www.reuters.com/legal/transactional/sports-streamer-dazn-explores-sale-other-options-sources-say-2026-12-23/",
 "outlet": "Reuters",
-"updated": "2026-12-23T20:27:25.900035+00:00"
+"updated": "2026-12-23T23:27:08.575647+00:00"
 },
 "261223p29": {
 "first_seen": "2026-12-23T20:27:25.900035+00:00",
@@ -6930,11 +6859,23 @@
 {
 "name": "Pulse 2.0",
 "url": "https://pulse2.com/palo-alto-networks-to-acquire-terra-security-to-add-agentic-offensive-security/"
+},
+{
+"name": "The Information",
+"url": "https://www.theinformation.com/briefings/palo-alto-networks-buy-cybersecurity-startup-terra-security"
+},
+{
+"name": "Haaretz",
+"url": "https://www.haaretz.com/israel-news/business/2026-12-24/ty-article/.premium/palo-alto-networks-to-buy-israeli-cyber-startup-in-450-million-plus-deal/000001a2-a383-de81-a5e2-a38b17000000"
+},
+{
+"name": "Jewish Insider",
+"url": "https://jewishinsider.com/2026/12/pro-israel-conservatives-cant-quit-bibi/"
 }
 ],
 "original": "https://www.calcalistech.com/ctechnews/article/cn64e4wv6",
 "outlet": "CTech",
-"updated": "2026-12-23T20:27:25.900035+00:00"
+"updated": "2026-12-23T23:27:08.575647+00:00"
 },
 "261223p3": {
 "first_seen": "2026-12-23T08:27:52.266164+00:00",
@@ -6946,7 +6887,155 @@
 ],
 "original": "https://www.ft.com/content/31fca14e-014f-48c2-b8bf-991e8835bded",
 "outlet": "Financial Times",
-"updated": "2026-12-23T20:27:25.900035+00:00"
+"updated": "2026-12-23T23:27:08.575647+00:00"
+},
+"261223p30": {
+"first_seen": "2026-12-23T23:27:08.575647+00:00",
+"more": [
+{
+"name": "Cloudflare",
+"url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/"
+}
+],
+"original": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+"outlet": "TechCrunch",
+"updated": "2026-12-23T23:27:08.575647+00:00"
+},
+"261223p31": {
+"first_seen": "2026-12-23T23:27:08.575647+00:00",
+"more": [
+{
+"name": "Washington Examiner",
+"url": "https://www.washingtonexaminer.com/policy/technology/4844060/sam-altman-proposes-federal-agency-limit-progress-artificial-intelligence/"
+},
+{
+"name": "TechCrunch",
+"url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+},
+{
+"name": "The Information",
+"url": "https://www.theinformation.com/briefings/sam-altman-proposes-federal-agency-sets-limits-smart-ai-can"
+},
+{
+"name": "Bloomberg Law",
+"url": "https://news.bloomberglaw.com/tech-and-telecom-law/altman-says-industry-would-benefit-from-federal-direction"
+},
+{
+"name": "Inven Global",
+"url": "https://www.invenglobal.com/articles/30428/sam-altman-wants-a-federal-agency-that-could-cap-how-smart-ai-gets"
+},
+{
+"name": "Unite.AI",
+"url": "https://www.unite.ai/sam-altman-proposes-federal-ai-agency-with-capability-limits/"
+},
+{
+"name": "IGN",
+"url": "https://www.ign.com/articles/sam-altman-is-spending-millions-on-doomsday-bunker-but-insists-its-not-to-prepare-for-ai-apocalypse"
+}
+],
+"original": "https://x.com/sama/status/2135841878721589325",
+"outlet": "@sama",
+"updated": "2026-12-23T23:27:08.575647+00:00"
+},
+"261223p32": {
+"first_seen": "2026-12-23T23:27:08.575647+00:00",
+"more": [
+{
+"name": "Ed Zitron's Where's Your Ed At",
+"url": "https://www.wheresyoured.at/the-2026-haters-guide-to-the-ai-bubble/"
+}
+],
+"original": "https://www.theinformation.com/articles/openai-wants-go-public-90-billion-compute-bill-may-force-hand",
+"outlet": "The Information",
+"updated": "2026-12-23T23:27:08.575647+00:00"
+},
+"261223p33": {
+"first_seen": "2026-12-23T23:27:08.575647+00:00",
+"more": [
+{
+"name": "Ars Technica",
+"url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/"
+},
+{
+"name": "The Verge",
+"url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown"
+},
+{
+"name": "The Hill",
+"url": "https://thehill.com/newsletters/defense-national-security/6300629-spacex-responsible-for-ukraine-starlink-restrictions/"
+},
+{
+"name": "Washington Examiner",
+"url": "https://www.washingtonexaminer.com/policy/defense/4843871/spacex-admits-hindering-ukraine-use-starlink-extensive-misuse/"
+},
+{
+"name": "Newser",
+"url": "https://www.newser.com/story/402195/spacex-explains-why-it-throttled-starlink-in-ukraine.html"
+},
+{
+"name": "RuntimeWire",
+"url": "https://runtimewire.com/article/spacex-says-it-bumped-starlink-launches-to-speed-ukraine-s-shift-to-a-pentagon"
+}
+],
+"original": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
+"outlet": "CNBC",
+"updated": "2026-12-23T23:27:08.575647+00:00"
+},
+"261223p34": {
+"first_seen": "2026-12-23T23:27:08.575647+00:00",
+"more": [
+{
+"name": "Gizmodo",
+"url": "https://gizmodo.com/tesla-delivers-exactly-one-cybercab-to-technically-win-bet-with-youtuber-2000856502"
+},
+{
+"name": "The Verge",
+"url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet"
+},
+{
+"name": "Reuters",
+"url": "https://nypost.com/2026/12/23/business/elon-musks-tesla-delivers-first-cybercab-to-private-customer-in-major-milestone/"
+},
+{
+"name": "Electrek",
+"url": "https://electrek.co/2026/12/23/tesla-first-cybercab-delivery-mkbhd-bet-stunt/"
+},
+{
+"name": "Business Insider",
+"url": "https://www.businessinsider.com/tesla-cybercab-first-consumer-delivery-2026-12"
+},
+{
+"name": "TechEBlog",
+"url": "https://www.techeblog.com/tesla-first-private-cybercab-delivery-austin-texas/"
+},
+{
+"name": "TESLARATI",
+"url": "https://www.teslarati.com/tesla-cybercab-drives-itself-owners-house-completing-first-delivery-autonomously/"
+},
+{
+"name": "The Next Web",
+"url": "https://thenextweb.com/news/tesla-cybercab-first-customer-delivery-austin-mkbhd-bet"
+},
+{
+"name": "Yahoo Finance",
+"url": "https://finance.yahoo.com/markets/article/tesla-delivers-first-cybercab-to-private-individual-180521479.html"
+},
+{
+"name": "InsideEVs",
+"url": "https://insideevs.com/news/819963/tesla-delivers-its-first-cybercab/"
+},
+{
+"name": "TESLARATI",
+"url": "https://www.teslarati.com/tesla-cybercab-deliveries-starting-autonomous-vehicle-makes-its-way-first-customer/"
+},
+{
+"name": "RuntimeWire",
+"url": "https://runtimewire.com/article/tesla-says-a-cybercab-was-driving-itself-to-an-austin-buyer"
+}
+],
+"original": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+"outlet": "TechCrunch",
+"updated": "2026-12-23T23:27:08.575647+00:00"
 },
 "261223p4": {
 "first_seen": "2026-12-23T08:27:52.266164+00:00",
@@ -6962,7 +7051,7 @@
 ],
 "original": "https://www.dwarkesh.com/p/sergey-levine-2",
 "outlet": "Dwarkesh Podcast",
-"updated": "2026-12-23T20:27:25.900035+00:00"
+"updated": "2026-12-23T23:27:08.575647+00:00"
 },
 "261223p5": {
 "first_seen": "2026-12-23T11:27:33.735570+00:00",
@@ -6974,7 +7063,7 @@
 ],
 "original": "https://www.ft.com/content/b14798e9-1112-4816-87ae-30bb8eceffdb",
 "outlet": "Financial Times",
-"updated": "2026-12-23T20:27:25.900035+00:00"
+"updated": "2026-12-23T23:27:08.575647+00:00"
 },
 "261223p6": {
 "first_seen": "2026-12-23T11:27:33.735570+00:00",
@@ -6990,7 +7079,7 @@
 ],
 "original": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
 "outlet": "Epoch AI",
-"updated": "2026-12-23T20:27:25.900035+00:00"
+"updated": "2026-12-23T23:27:08.575647+00:00"
 },
 "261223p7": {
 "first_seen": "2026-12-23T11:27:33.735570+00:00",
@@ -7090,11 +7179,51 @@
 {
 "name": "Yahoo Finance",
 "url": "https://finance.yahoo.com/markets/article/rare-earth-stocks-jump-on-prospects-of-us-china-trade-tension-flare-up-143202666.html"
+},
+{
+"name": "MarketWatch",
+"url": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f"
+},
+{
+"name": "Dow Jones Newswires",
+"url": "https://www.morningstar.com/news/marketwatch/20261223257/us-and-china-extend-trade-truce-by-six-months-as-tensions-mount-over-chip-export-bill"
+},
+{
+"name": "RedState",
+"url": "https://redstate.com/wardclark/2026/12/23/chinas-rare-earth-leverage-is-a-reminder-that-national-security-starts-with-a-shovel-n2210815"
+},
+{
+"name": "Los Angeles Times",
+"url": "https://www.latimes.com/politics/story/2026-12-23/la-na-pol-trump-export-control-veto"
+},
+{
+"name": "ZeroHedge News",
+"url": "https://www.zerohedge.com/markets/us-china-extend-trade-truce-july-10-which-means-nothing-if-chip-bill-becomes-law"
+},
+{
+"name": "24/7 Wall St.",
+"url": "https://247wallst.com/investing/2026/12/23/bridgewater-added-to-its-critical-metals-stake-in-the-third-quarter-today-crml-is-soaring-37-as-china-weighs-broader-rare-earth-curbs/"
+},
+{
+"name": "Yahoo Finance",
+"url": "https://finance.yahoo.com/technology/articles/china-eyes-rare-earth-export-200000298.html"
+},
+{
+"name": "Seoul Economic Daily",
+"url": "https://en.sedaily.com/world/2026/12/24/china-weighs-total-rare-earth-export-ban-in-chip-bill"
+},
+{
+"name": "Axios",
+"url": "https://www.axios.com/2026/12/23/trump-china-chips-veto"
+},
+{
+"name": "Wall Street Journal",
+"url": "https://www.wsj.com/politics/policy/trump-expresses-reservations-about-bill-restricting-chip-exports-c634041a?st=hLZRow&reflink=desktopwebshare_permalink"
 }
 ],
 "original": "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/",
 "outlet": "Reuters",
-"updated": "2026-12-23T20:27:25.900035+00:00"
+"updated": "2026-12-23T23:27:08.575647+00:00"
 },
 "261223p8": {
 "first_seen": "2026-12-23T11:27:33.735570+00:00",
@@ -7118,13 +7247,13 @@
 ],
 "original": "https://www.ft.com/content/058e8205-8a60-49b9-9899-e2241c17ff43",
 "outlet": "Financial Times",
-"updated": "2026-12-23T20:27:25.900035+00:00"
+"updated": "2026-12-23T23:27:08.575647+00:00"
 },
 "261223p9": {
 "first_seen": "2026-12-23T11:27:33.735570+00:00",
 "more": [],
 "original": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
 "outlet": "CNBC",
-"updated": "2026-12-23T20:27:25.900035+00:00"
+"updated": "2026-12-23T23:27:08.575647+00:00"
 }
 }
