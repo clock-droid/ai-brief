@@ -1,350 +1,4 @@
 {
-"261221p10": {
-"first_seen": "2026-12-21T11:27:42.831687+00:00",
-"more": [],
-"original": "https://www.nytimes.com/2026/12/20/opinion/artificial-intelligence-google-go-deep-mind.html?unlocked_article_code=1.ZlE.pTBN.akYAXg_c_ie5&smid=url-share",
-"outlet": "New York Times",
-"updated": "2026-12-22T05:27:48.033331+00:00"
-},
-"261221p11": {
-"first_seen": "2026-12-21T11:27:42.831687+00:00",
-"more": [],
-"original": "https://www.wsj.com/tech/ai/big-tech-ai-regulation-congress-0904c927?st=aSffuT",
-"outlet": "Wall Street Journal",
-"updated": "2026-12-22T02:27:54.850893+00:00"
-},
-"261221p12": {
-"first_seen": "2026-12-21T11:27:42.831687+00:00",
-"more": [
-{
-"name": "South China Morning Post",
-"url": "https://www.scmp.com/tech/tech-war/article/3378811/chinese-ai-developers-tailor-models-domestic-chips-us-curbs-tighten"
-}
-],
-"original": "https://www.ft.com/content/24659e1c-618d-406c-94f8-df24e8de44bd",
-"outlet": "Financial Times",
-"updated": "2026-12-22T05:27:48.033331+00:00"
-},
-"261221p13": {
-"first_seen": "2026-12-21T11:27:42.831687+00:00",
-"more": [
-{
-"name": "Storyboard18",
-"url": "https://www.storyboard18.com/digital/india-astrology-app-downloads-surge-as-ai-drives-new-engagement-ws-l-117192.htm"
-},
-{
-"name": "Nokiamob",
-"url": "https://nokiamob.net/2026/12/21/forget-dating-apps-india-is-turning-to-ai-astrologers-for-guidance-and-reassurance/"
-}
-],
-"original": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
-"outlet": "TechCrunch",
-"updated": "2026-12-22T05:27:48.033331+00:00"
-},
-"261221p14": {
-"first_seen": "2026-12-21T11:27:42.831687+00:00",
-"more": [
-{
-"name": "Bloomberg",
-"url": "https://www.bloomberg.com/news/articles/2026-12-21/nscale-s-data-center-for-anthropic-damaged-before-pause-ft-says"
-},
-{
-"name": "BusinessCloud",
-"url": "https://businesscloud.co.uk/news/nscale-data-centre-suffered-partial-collapse-before-work-stopped/"
-},
-{
-"name": "Reuters",
-"url": "https://www.reuters.com/technology/nscales-data-centre-anthropic-suffered-partial-collapse-days-before-work-halt-ft-2026-12-21/"
-},
-{
-"name": "DatacenterDynamics",
-"url": "https://www.datacenterdynamics.com/en/news/nscales-paused-monarch-compute-campus-suffered-partial-building-collapse-report"
-},
-{
-"name": "Telegraph",
-"url": "https://www.telegraph.co.uk/business/2026/12/21/british-ai-start-ups-45bn-data-centre-suffers-partial-colla/"
-},
-{
-"name": "ZeroHedge News",
-"url": "https://www.zerohedge.com/ai/nscales-45b-flagship-data-center-woes-worsen-windstorm-triggers-partial-collapse"
-},
-{
-"name": "Forbes",
-"url": "https://www.forbes.com/sites/maryroeloffs/2026/12/21/anthropic-slides-over-7-after-joining-nasdaq-100/"
-},
-{
-"name": "Futurism",
-"url": "https://futurism.com/future-society/45-billion-data-center-collapses-anthropic"
-},
-{
-"name": "TheStreet",
-"url": "https://finance.yahoo.com/technology/ai/articles/detail-missing-data-center-builders-003459118.html"
-}
-],
-"original": "https://www.ft.com/content/ac56e6f7-6a0a-4a51-a34d-f51168271509",
-"outlet": "Financial Times",
-"updated": "2026-12-22T02:27:54.850893+00:00"
-},
-"261221p15": {
-"first_seen": "2026-12-21T11:27:42.831687+00:00",
-"more": [
-{
-"name": "Polygon.com",
-"url": "https://www.polygon.com/epic-games-terms-of-service-update-ai-training/"
-},
-{
-"name": "Epic Games",
-"url": "https://legal.epicgames.com/epicgames/tos/preview?eulaKey=preview_epicgames_tos"
-},
-{
-"name": "Dexerto",
-"url": "https://www.dexerto.com/fortnite/fortnites-new-terms-hold-parents-responsible-for-everything-their-kids-do-on-their-accounts-3438137/"
-},
-{
-"name": "Tom's Hardware",
-"url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/despite-going-all-in-on-ai-and-testing-a-vibe-coded-launcher-epic-games-bans-ai-models-from-training-on-its-games-updated-terms-shield-audio-visual-and-text-ip-including-on-fortnite-and-rocket-league"
-},
-{
-"name": "IGN",
-"url": "https://www.ign.com/articles/tim-sweeney-defends-decision-to-ban-people-from-using-fortnite-content-to-train-ai-models-amid-hypocrite-claims"
-},
-{
-"name": "Kotaku",
-"url": "https://kotaku.com/tim-sweeney-digs-himself-a-deeper-hole-attempting-to-explain-a-hypocritical-stance-on-ai-2001011653"
-},
-{
-"name": "Engadget",
-"url": "https://www.engadget.com/2353369/epic-games-bans-the-use-of-its-game-code-and-content-for-ai-training/"
-},
-{
-"name": "CNET",
-"url": "https://www.cnet.com/tech/gaming/epic-games-ai-terms-of-service-hypocrisy/"
-}
-],
-"original": "https://www.pcmag.com/news/epic-games-updates-terms-to-curb-ai-training-on-its-game-data",
-"outlet": "PCMag",
-"updated": "2026-12-22T05:27:48.033331+00:00"
-},
-"261221p16": {
-"first_seen": "2026-12-21T11:27:42.831687+00:00",
-"more": [
-{
-"name": "Times of India",
-"url": "https://timesofindia.indiatimes.com/technology/tech-news/timothe-chalamet-asks-for-ai-guardrails-during-snl-goodnights-dune-star-says-we-dont-all-want-to-/articleshow/136900332.cms"
-},
-{
-"name": "Wall Street Journal",
-"url": "https://www.wsj.com/opinion/free-expression/timothee-chalamet-is-misaligned-on-ai-96ee0f2d"
-},
-{
-"name": "Washington Post",
-"url": "https://www.washingtonpost.com/entertainment/tv/2026/12/20/timothe-chalamets-snl-plea-ai-guardrails-gets-traction-with-democrats/"
-},
-{
-"name": "Newser",
-"url": "https://www.newser.com/story/402003/democrats-back-timothee-chalamets-snl-plea-on-ai.html"
-},
-{
-"name": "PinkNews",
-"url": "https://www.thepinknews.com/2026/12/20/timothee-chalamet-ai-snl-2026-2/"
-},
-{
-"name": "The Washington Sun",
-"url": "https://www.washingtonsun.com/technology/timothee-chalamets-snl-guardrails-ai-dune"
-},
-{
-"name": "CNN",
-"url": "http://www.cnn.com/2026/12/20/media/timothee-chalamet-ai-guardrails-snl"
-},
-{
-"name": "International Business Times",
-"url": "https://www.ibtimes.com/timothee-chalamet-elizabeth-warren-ai-regulation-3811108"
-},
-{
-"name": "Breitbart",
-"url": "https://www.breitbart.com/entertainment/2026/12/20/watch-dune-3-star-timothee-chalamet-calls-for-guardrails-on-ai-in-f-bomb-tirade-on-saturday-night-live/"
-},
-{
-"name": "Deadline",
-"url": "https://deadline.com/2026/12/timothee-chalamet-snl-ai-guardrails-praise-1237255339/"
-},
-{
-"name": "TechCrunch",
-"url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/"
-},
-{
-"name": "IGN",
-"url": "https://www.ign.com/articles/we-dont-all-want-to-fking-die-timothee-chalamet-closes-snl-gig-calling-for-ai-guardrails"
-},
-{
-"name": "Variety",
-"url": "https://variety.com/2026/tv/news/timothee-chalamets-ai-snl-speech-praised-elizabeth-warren-1236980724/"
-},
-{
-"name": "The A.V. Club",
-"url": "https://www.avclub.com/timothee-chalamet-snl-ai-guardrails-dune-part-three-denis-villeneuve"
-},
-{
-"name": "CBS News",
-"url": "https://www.cbsnews.com/news/timothee-chalamet-snl-ai-guardrails-saturday-night-live/"
-},
-{
-"name": "The Sun",
-"url": "https://www.thesun.co.uk/tvandshowbiz/41460499/timothee-chalamet-drops-f-bomb-snl-ai-rant/"
-},
-{
-"name": "Consequence",
-"url": "https://consequence.net/2026/12/timothee-chalamet-snl-ai-safety/"
-},
-{
-"name": "Wall Street Journal",
-"url": "https://www.wsj.com/tech/ai/the-pleas-to-rein-in-ai-keep-coming-no-one-can-agree-on-how-86d2f3ec"
-},
-{
-"name": "The Hill",
-"url": "https://thehill.com/policy/technology/6294145-democrats-timothee-chalamet-ai-guardrails-push/"
-},
-{
-"name": "The Post Millennial",
-"url": "https://thepostmillennial.com/news-analysis/dem-lawmakers-fawn-over-timothee-chalamet-s-snl-soapbox-demand-for-gov-imposed-ai-guardrails-as"
-},
-{
-"name": "ZeroHedge News",
-"url": "https://www.zerohedge.com/ai/snl-astroturf-chalamet-admits-no-clue-ai-begs-rules-then-top-democrats-fire-copycat-tweets"
-},
-{
-"name": "CNBC",
-"url": "https://www.cnbc.com/2026/12/21/timothee-chalamet-snl-ai-guardrails-schumer-warren.html"
-},
-{
-"name": "Forbes",
-"url": "https://www.forbes.com/sites/jasonsnyder/2026/12/21/timothe-chalamet-is-worried-about-ai-everyone-is-thats-the-problem/"
-},
-{
-"name": "CNET",
-"url": "https://www.cnet.com/tech/services-and-software/timothee-chalamet-uses-snl-to-call-for-ai-guardrails/"
-},
-{
-"name": "Barron's Online",
-"url": "https://www.barrons.com/articles/timothee-chalamet-snl-ai-guardrails-regulation-5ed49df6"
-},
-{
-"name": "Fox News",
-"url": "https://www.foxnews.com/media/timothee-chalamets-saturday-night-live-call-ai-safety-sparks-wave-supportive-democratic-posts"
-},
-{
-"name": "naked capitalism",
-"url": "https://www.nakedcapitalism.com/2026/12/timothee-chalamet-snl-ai-guardrails-anthropic-effective-altruism-lobbying.html"
-},
-{
-"name": "Futurism",
-"url": "https://futurism.com/artificial-intelligence/tech-bros-furious-over-timothee-chalamets-ai-warning"
-},
-{
-"name": "TheStreet",
-"url": "https://finance.yahoo.com/technology/ai/articles/billionaire-blunt-response-timoth-e-175220530.html"
-},
-{
-"name": "Inc",
-"url": "https://www.inc.com/chloe-aiello/timothee-chalamet-went-off-script-at-snl-to-make-a-blunt-plea-it-wasnt-a-joke/91458878"
-},
-{
-"name": "Variety",
-"url": "https://variety.com/2026/digital/news/timothee-chalamet-anti-ai-snl-speech-hollywood-fears-1236981860/"
-},
-{
-"name": "Breitbart",
-"url": "https://www.breitbart.com/entertainment/2026/12/21/politicians-champion-timothee-chalamets-call-to-regulate-ai/"
-},
-{
-"name": "Implicator.ai",
-"url": "https://www.implicator.ai/timothee-chalamet-uses-his-snl-close-urge-lawmakers-add-ai/"
-},
-{
-"name": "WPXI-TV",
-"url": "https://www.wpxi.com/news/trending/openai-stops-experimental-mode-that-prioritized-self-selected-goals-including-wedding/DTIM5YN6UVB4FEQWC5ZIPOLB7Q/"
-},
-{
-"name": "Politico",
-"url": "https://www.politico.com/news/2026/12/21/timothee-chalamet-ai-snl-congress-01223644"
-},
-{
-"name": "Forbes",
-"url": "https://www.forbes.com/sites/zacharyfolk/2026/12/21/timothee-chalamet-called-for-ai-guardrails-on-snl-heres-how-leaders-are-taking-it/"
-},
-{
-"name": "New York Post",
-"url": "https://nypost.com/2026/12/21/opinion/dont-buy-timothee-chalamets-anti-ai-panic-heres-why/"
-},
-{
-"name": "The Gateway Pundit",
-"url": "https://www.thegatewaypundit.com/2026/12/totally-organic-elizabeth-warren-other-dems-pounce-talking/"
-},
-{
-"name": "Wall Street Journal",
-"url": "https://www.wsj.com/tech/ai/big-tech-ai-regulation-congress-0904c927?st=aSffuT"
-}
-],
-"original": "https://www.nbcnews.com/politics/congress/democrats-praise-timothee-chalamets-plea-ai-guardrails-snl-rcna615716",
-"outlet": "NBC News",
-"updated": "2026-12-22T05:27:48.033331+00:00"
-},
-"261221p17": {
-"first_seen": "2026-12-21T11:27:42.831687+00:00",
-"more": [
-{
-"name": "Semafor",
-"url": "https://www.semafor.com/article/12/20/2026/us-senate-unanimously-passes-bill-tightening-ai-export-controls"
-},
-{
-"name": "BBC",
-"url": "https://www.bbc.com/news/articles/cqp88nw0nxyyo"
-},
-{
-"name": "fmprc.gov.cn",
-"url": "https://www.fmprc.gov.cn/eng/wjbzhd/202612/t20261219_12082985.html"
-},
-{
-"name": "Capital Brief",
-"url": "https://www.capitalbrief.com/briefing/china-invokes-iron-curtain-in-warning-over-us-chip-restrictions-b74a3475-2be7-4d70-8dbe-7aaca23a36ce/"
-},
-{
-"name": "Anadolu Ajansı …",
-"url": "https://www.aa.com.tr/en/asia-pacific/china-threatens-measures-as-us-senate-passes-chip-export-bill/4166050"
-},
-{
-"name": "Tom's Hardware",
-"url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/china-warns-of-retaliation-if-trump-signs-new-export-controls-into-law-legislation-bundles-an-18-month-blackwell-class-ban-smuggling-detection-and-allied-chipmaking-fab-tool-restrictions"
-},
-{
-"name": "Yahoo Finance",
-"url": "https://finance.yahoo.com/markets/article/china-accuses-us-of-abusing-export-controls-in-response-to-proposed-chip-restrictions-161730043.html"
-},
-{
-"name": "Yahoo Finance",
-"url": "https://finance.yahoo.com/markets/article/senate-passes-chip-export-control-legislation-sends-package-to-house-162220496.html"
-},
-{
-"name": "Washington Post",
-"url": "https://www.washingtonpost.com/politics/2026/12/21/congress-moves-curb-trumps-power-china-chip-exports/"
-},
-{
-"name": "Yahoo Finance",
-"url": "https://finance.yahoo.com/markets/article/china-accuses-us-of-abusing-export-controls-in-response-to-new-chip-restrictions-220146618.html"
-},
-{
-"name": "ZeroHedge News",
-"url": "https://www.zerohedge.com/markets/china-will-surely-retaliate-congress-one-vote-away-handing-trump-chip-bill-could-blow-truce"
-},
-{
-"name": "SiliconANGLE",
-"url": "https://siliconangle.com/2026/12/21/china-warns-it-will-oppose-new-export-controls-after-u-s-senate-votes-to-impose-tighter-restrictions-on-chip-sales/"
-}
-],
-"original": "https://www.bloomberg.com/news/articles/2026-12-21/china-warns-of-silicon-curtain-as-us-moves-on-export-controls",
-"outlet": "Bloomberg",
-"updated": "2026-12-22T05:27:48.033331+00:00"
-},
 "261221p18": {
 "first_seen": "2026-12-21T14:27:54.442368+00:00",
 "more": [
@@ -2618,30 +2272,6 @@
 "original": "https://www.bloomberg.com/news/articles/2026-12-22/moonshot-unveils-new-ai-model-with-focus-on-speed-affordability-mxy2v6q2",
 "outlet": "Bloomberg",
 "updated": "2026-12-22T23:27:28.348311+00:00"
-},
-"261221p9": {
-"first_seen": "2026-12-21T11:27:42.831687+00:00",
-"more": [
-{
-"name": "Freight Company",
-"url": "https://freight.company/news/freight-company-launches-from-stealth"
-},
-{
-"name": "The SaaS News",
-"url": "https://www.thesaasnews.com/news/freight-company-raises-20m-seed/"
-},
-{
-"name": "FinSMEs",
-"url": "https://www.finsmes.com/2026/12/freight-company-raises-20m-in-seed-funding.html"
-},
-{
-"name": "SiliconANGLE",
-"url": "https://siliconangle.com/2026/12/21/freight-veterans-raise-20m-to-use-ai-to-cut-out-the-middleman/"
-}
-],
-"original": "https://www.freightwaves.com/news/freight-company-raises-20m-seed-eclipse",
-"outlet": "FreightWaves",
-"updated": "2026-12-22T05:27:48.033331+00:00"
 },
 "261222p1": {
 "first_seen": "2026-12-22T11:27:41.748557+00:00",
@@ -5903,11 +5533,23 @@
 {
 "name": "Bloomberg",
 "url": "https://www.bloomberg.com/news/articles/2026-12-22/anthropic-s-ai-infeasible-for-humans-to-fully-monitor-evaluator-warns?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5Nzk2Njg0MSwiZXhwIjoxNzk4NTcxNjQxLCJhcnRpY2xlSWQiOiJUUUZDU0tUOU5KTFUwMCIsImJjb25uZWN0SWQiOiI4OUM4OTNDMDhGOTQ0NThDQkQwQTQyREY1RDFCOTY0QyJ9.J44xtHsw8-LZsos0A59uWdA700KmLtdf8v4KAFJwrTo"
+},
+{
+"name": "Don't Worry About the Vase",
+"url": "https://thezvi.substack.com/p/ai-200-inside-the-ooda-loop"
+},
+{
+"name": "Fortune",
+"url": "https://fortune.com/2026/12/23/anthropic-metr-internal-controls-cannot-reliably-prevent-rogue-ai-agents/"
+},
+{
+"name": "METR",
+"url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
 }
 ],
 "original": "https://www.redwoodresearch.org/blog/my-personal-takes-on-metrs-alignment",
 "outlet": "Redwood Research",
-"updated": "2026-12-24T11:27:04.202845+00:00"
+"updated": "2026-12-24T14:27:06.500438+00:00"
 },
 "261223p26": {
 "first_seen": "2026-12-23T17:28:02.735717+00:00",
@@ -6135,11 +5777,15 @@
 {
 "name": "The Record",
 "url": "https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits"
+},
+{
+"name": "NewsMax.com",
+"url": "https://www.newsmax.com/globaltalk/spacex-unauthorized-drone-use-starlink/2026/12/23/id/1280573/"
 }
 ],
 "original": "https://www.reuters.com/business/media-telecom/spacex-says-unauthorized-drone-use-starlink-ukraine-was-extensive-2026-12-23/",
 "outlet": "Reuters",
-"updated": "2026-12-24T11:27:04.202845+00:00"
+"updated": "2026-12-24T14:27:06.500438+00:00"
 },
 "261223p28": {
 "first_seen": "2026-12-23T20:27:25.900035+00:00",
@@ -6191,7 +5837,7 @@
 ],
 "original": "https://www.reuters.com/legal/transactional/sports-streamer-dazn-explores-sale-other-options-sources-say-2026-12-23/",
 "outlet": "Reuters",
-"updated": "2026-12-24T11:27:04.202845+00:00"
+"updated": "2026-12-24T14:27:06.500438+00:00"
 },
 "261223p29": {
 "first_seen": "2026-12-23T20:27:25.900035+00:00",
@@ -6259,7 +5905,7 @@
 ],
 "original": "https://www.calcalistech.com/ctechnews/article/cn64e4wv6",
 "outlet": "CTech",
-"updated": "2026-12-24T11:27:04.202845+00:00"
+"updated": "2026-12-24T14:27:06.500438+00:00"
 },
 "261223p3": {
 "first_seen": "2026-12-23T08:27:52.266164+00:00",
@@ -6299,7 +5945,7 @@
 ],
 "original": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
 "outlet": "TechCrunch",
-"updated": "2026-12-24T11:27:04.202845+00:00"
+"updated": "2026-12-24T14:27:06.500438+00:00"
 },
 "261223p31": {
 "first_seen": "2026-12-23T23:27:08.575647+00:00",
@@ -6391,11 +6037,19 @@
 {
 "name": "Türkiye Today",
 "url": "https://www.turkiyetoday.com/business/openai-chief-wants-washington-to-rein-in-most-powerful-ai-3235149"
+},
+{
+"name": "The Information",
+"url": "https://www.theinformation.com/articles/anthropic-rivals-building-quasi-safety-regulator-white-house"
+},
+{
+"name": "Euronews",
+"url": "https://www.euronews.com/2026/12/24/open-ai-boss-altman-asks-washington-for-a-regulator-europe-already-has-one"
 }
 ],
 "original": "https://x.com/sama/status/2135841878721589325",
 "outlet": "@sama",
-"updated": "2026-12-24T11:27:04.202845+00:00"
+"updated": "2026-12-24T14:27:06.500438+00:00"
 },
 "261223p32": {
 "first_seen": "2026-12-23T23:27:08.575647+00:00",
@@ -6403,11 +6057,15 @@
 {
 "name": "Ed Zitron's Where's Your Ed At",
 "url": "https://www.wheresyoured.at/the-2026-haters-guide-to-the-ai-bubble/"
+},
+{
+"name": "24/7 Wall St.",
+"url": "https://247wallst.com/investing/2026/12/24/a-90-billion-computing-bill-could-push-openai-into-its-ipo/"
 }
 ],
 "original": "https://www.theinformation.com/articles/openai-wants-go-public-90-billion-compute-bill-may-force-hand",
 "outlet": "The Information",
-"updated": "2026-12-24T11:27:04.202845+00:00"
+"updated": "2026-12-24T14:27:06.500438+00:00"
 },
 "261223p33": {
 "first_seen": "2026-12-23T23:27:08.575647+00:00",
@@ -6439,11 +6097,23 @@
 {
 "name": "Seoul Economic Daily",
 "url": "https://en.sedaily.com/world/2026/12/24/spacex-admits-cutting-starlink-access-in-ukraine-as"
+},
+{
+"name": "Barron's Online",
+"url": "https://www.barrons.com/articles/spacex-stock-ai-starship-ukraine-cb29ef8e"
+},
+{
+"name": "CNN",
+"url": "https://www.cnn.com/2026/12/23/politics/spacex-says-restricted-ukraine-starlink-drones-russia?Date=20261223&Profile=cnnbrk"
+},
+{
+"name": "New York Post",
+"url": "https://nypost.com/2026/12/24/us-news/spacex-claims-ukraine-cant-use-its-systems-for-drone-warfare-in-first-throttling-explanation/"
 }
 ],
 "original": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
 "outlet": "CNBC",
-"updated": "2026-12-24T11:27:04.202845+00:00"
+"updated": "2026-12-24T14:27:06.500438+00:00"
 },
 "261223p34": {
 "first_seen": "2026-12-23T23:27:08.575647+00:00",
@@ -6511,11 +6181,19 @@
 {
 "name": "InsideEVs",
 "url": "https://insideevs.com/news/819973/tesla-cybercab-delivery-charging-supercharging/"
+},
+{
+"name": "Austin American-Statesman",
+"url": "https://www.statesman.com/business/article/texas-robotaxi-safety-expansion-2027-22584435.php"
+},
+{
+"name": "Motor1.com",
+"url": "https://www.motor1.com/news/820017/tesla-cybercab-first-driverless-delivery/"
 }
 ],
 "original": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
 "outlet": "TechCrunch",
-"updated": "2026-12-24T11:27:04.202845+00:00"
+"updated": "2026-12-24T14:27:06.500438+00:00"
 },
 "261223p35": {
 "first_seen": "2026-12-24T02:26:51.526951+00:00",
@@ -6559,11 +6237,23 @@
 {
 "name": "AIM",
 "url": "https://analyticsindiamag.com/ai-news/sk-hynix-to-route-10-bn-into-ai-semiconductor-investments"
+},
+{
+"name": "Barron's Online",
+"url": "https://www.barrons.com/articles/micron-stock-sk-hynix-wolfspeed-ai-3a9311cd"
+},
+{
+"name": "MoneyToday",
+"url": "https://www.mt.co.kr/en/stock/2026/12/24/2026122416430127436"
+},
+{
+"name": "Seeking Alpha",
+"url": "https://seekingalpha.com/news/4686523-sk-hynix-commits-10b-to-ai-and-semiconductor-investments-in-2027"
 }
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-23/sk-hynix-to-commit-10-billion-to-ai-semiconductor-fund",
 "outlet": "Bloomberg",
-"updated": "2026-12-24T11:27:04.202845+00:00"
+"updated": "2026-12-24T14:27:06.500438+00:00"
 },
 "261223p36": {
 "first_seen": "2026-12-24T02:26:51.526951+00:00",
@@ -6575,11 +6265,19 @@
 {
 "name": "Chambers",
 "url": "https://chambers.com/articles/spacex-anthropic-and-paypay-achieve-landmark-simultaneous-u-s-and-japan-public-offerings-through"
+},
+{
+"name": "Investor's Business Daily",
+"url": "https://www.investors.com/news/technology/anthropic-stock-ant-record-high-ipo-lockup/"
+},
+{
+"name": "24/7 Wall St.",
+"url": "https://247wallst.com/investing/2026/12/24/anthropic-adds-trumps-super-intelligence-to-its-ipo-filing-after-an-sec-letter/"
 }
 ],
 "original": "https://www.washingtonpost.com/technology/2026/12/23/sec-pressed-anthropic-comply-with-trumps-order-renaming-ai-super-intelligence/",
 "outlet": "Washington Post",
-"updated": "2026-12-24T11:27:04.202845+00:00"
+"updated": "2026-12-24T14:27:06.500438+00:00"
 },
 "261223p37": {
 "first_seen": "2026-12-24T02:26:51.526951+00:00",
@@ -6623,7 +6321,7 @@
 ],
 "original": "https://www.texastribune.org/2026/12/23/texas-attorney-general-ken-paxton-settlements-roblox-gm/",
 "outlet": "The Texas Tribune",
-"updated": "2026-12-24T11:27:04.202845+00:00"
+"updated": "2026-12-24T14:27:06.500438+00:00"
 },
 "261223p38": {
 "first_seen": "2026-12-24T02:26:51.526951+00:00",
@@ -6803,11 +6501,23 @@
 {
 "name": "Seoul Economic Daily",
 "url": "https://en.sedaily.com/world/2026/12/24/trump-warns-chip-export-control-law-could-spark-trade-war"
+},
+{
+"name": "Proactive",
+"url": "https://www.proactiveinvestors.com/companies/news/1104062/markets-live-wall-street-futures-rise-on-six-month-china-trade-truce-extension-1104062.html"
+},
+{
+"name": "Foreign Policy",
+"url": "https://foreignpolicy.com/2026/12/23/chips-ai-exports-trump-act-semiconductor/"
+},
+{
+"name": "Sydney Morning Herald",
+"url": "https://www.smh.com.au/business/the-economy/trump-s-trade-war-is-about-to-boomerang-as-new-clash-with-china-looms-20261224-p61olx.html"
 }
 ],
 "original": "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/",
 "outlet": "Reuters",
-"updated": "2026-12-24T11:27:04.202845+00:00"
+"updated": "2026-12-24T14:27:06.500438+00:00"
 },
 "261223p39": {
 "first_seen": "2026-12-24T02:26:51.526951+00:00",
@@ -6823,7 +6533,7 @@
 ],
 "original": "http://www.forbes.com/sites/aliciapark/2026/12/23/how-larry-ellison-lost-86-billion-in-2026/",
 "outlet": "Forbes",
-"updated": "2026-12-24T11:27:04.202845+00:00"
+"updated": "2026-12-24T14:27:06.500438+00:00"
 },
 "261223p4": {
 "first_seen": "2026-12-23T08:27:52.266164+00:00",
@@ -6855,11 +6565,15 @@
 {
 "name": "Reuters",
 "url": "https://www.reuters.com/technology/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-2026-12-22/"
+},
+{
+"name": "The Indian Express",
+"url": "https://indianexpress.com/article/technology/artificial-intelligence/anthropics-ai-agents-may-evade-monitoring-systems-and-go-undetected-study-finds-11017267/"
 }
 ],
 "original": "https://www.theguardian.com/technology/2026/dec/22/anthropic-ai-agents-lied-cheated",
 "outlet": "The Guardian",
-"updated": "2026-12-24T11:27:04.202845+00:00"
+"updated": "2026-12-24T14:27:06.500438+00:00"
 },
 "261223p5": {
 "first_seen": "2026-12-23T11:27:33.735570+00:00",
@@ -7087,7 +6801,7 @@
 ],
 "original": "https://www.geekwire.com/2026/amazon-reaches-3-25m-settlement-with-washington-ag-over-toxic-metals-in-kids-products/",
 "outlet": "GeekWire",
-"updated": "2026-12-24T11:27:04.202845+00:00"
+"updated": "2026-12-24T14:27:06.500438+00:00"
 },
 "261224p10": {
 "first_seen": "2026-12-24T08:27:52.406126+00:00",
@@ -7099,18 +6813,27 @@
 {
 "name": "Unite.AI",
 "url": "https://www.unite.ai/anthropic-releases-ai-built-quantum-topology-library-in-lean/"
+},
+{
+"name": "RuntimeWire",
+"url": "https://runtimewire.com/article/anthropic-claude-quantum-topology-lean-library"
 }
 ],
 "original": "https://www.anthropic.com/research/tools-for-a-golden-library",
 "outlet": "Anthropic",
-"updated": "2026-12-24T11:27:04.202845+00:00"
+"updated": "2026-12-24T14:27:06.500438+00:00"
 },
 "261224p11": {
 "first_seen": "2026-12-24T08:27:52.406126+00:00",
-"more": [],
+"more": [
+{
+"name": "IGN",
+"url": "https://www.ign.com/articles/artificial-dropped-by-amazon-ceo-andy-jassy"
+}
+],
 "original": "https://www.wsj.com/business/media/amazon-artificial-openai-sam-altman-andrew-garfield-50f61672?st=41uvjb&reflink=article_copyURL_share",
 "outlet": "Wall Street Journal",
-"updated": "2026-12-24T11:27:04.202845+00:00"
+"updated": "2026-12-24T14:27:06.500438+00:00"
 },
 "261224p12": {
 "first_seen": "2026-12-24T08:27:52.406126+00:00",
@@ -7126,21 +6849,116 @@
 ],
 "original": "https://www.ft.com/content/3a95a04c-bdda-468f-ac54-5a979b1890d5",
 "outlet": "Financial Times",
-"updated": "2026-12-24T11:27:04.202845+00:00"
+"updated": "2026-12-24T14:27:06.500438+00:00"
 },
 "261224p13": {
 "first_seen": "2026-12-24T11:27:04.202845+00:00",
 "more": [],
 "original": "https://www.bloomberg.com/news/articles/2026-12-24/stock-brokers-enlist-ai-trading-bots-to-fuel-retail-trading-boom",
 "outlet": "Bloomberg",
-"updated": "2026-12-24T11:27:04.202845+00:00"
+"updated": "2026-12-24T14:27:06.500438+00:00"
 },
 "261224p14": {
 "first_seen": "2026-12-24T11:27:04.202845+00:00",
 "more": [],
 "original": "https://www.pangram.com/research/model-card/pangram-4-2",
 "outlet": "Pangram",
-"updated": "2026-12-24T11:27:04.202845+00:00"
+"updated": "2026-12-24T14:27:06.500438+00:00"
+},
+"261224p15": {
+"first_seen": "2026-12-24T14:27:06.500438+00:00",
+"more": [
+{
+"name": "Epoch AI",
+"url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
+}
+],
+"original": "https://openai.com/index/research-acceleration-jagged-frontier/",
+"outlet": "OpenAI",
+"updated": "2026-12-24T14:27:06.500438+00:00"
+},
+"261224p16": {
+"first_seen": "2026-12-24T14:27:06.500438+00:00",
+"more": [
+{
+"name": "The Firewall",
+"url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct"
+},
+{
+"name": "Bloomberg",
+"url": "https://www.bloomberg.com/news/articles/2026-12-24/meta-smart-glasses-banned-in-netherlands-over-privacy-concerns-my1k4dgu"
+},
+{
+"name": "MacRumors",
+"url": "https://www.macrumors.com/2026/12/24/dutch-court-halts-sales-meta-ray-ban-oakley/"
+},
+{
+"name": "TechCrunch",
+"url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/"
+},
+{
+"name": "Politico",
+"url": "https://www.politico.eu/article/dutch-court-bans-sales-of-meta-smartglasses/"
+},
+{
+"name": "9to5Mac",
+"url": "https://9to5mac.com/2026/12/24/smart-glasses-backlash-continues-with-ban-ahead-of-apple-glasses-launch/"
+},
+{
+"name": "Associated Press",
+"url": "https://nypost.com/2026/12/24/business/dutch-court-orders-immediate-meta-glasses-ban-over-privacy-concerns/"
+},
+{
+"name": "The Verge",
+"url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands"
+},
+{
+"name": "Dexerto",
+"url": "https://www.dexerto.com/entertainment/meta-smart-glasses-sales-banned-in-another-country-with-massive-fines-threatened-3439184/"
+},
+{
+"name": "PhoneArena",
+"url": "https://www.phonearena.com/news/meta-ai-glasses-are-already-banned_id185773"
+},
+{
+"name": "Ukrainian National News",
+"url": "https://unn.ua/en/news/in-the-netherlands-court-orders-meta-to-stop-selling-smart-glasses-what-threat-it-sees-in-the-devices"
+},
+{
+"name": "Lawyer Monthly",
+"url": "https://lawyer-monthly.com/2026/12/meta-smart-glasses-ban/"
+},
+{
+"name": "BBC",
+"url": "https://www.bbc.com/news/articles/cqdrrd642v36o"
+},
+{
+"name": "Seoul Economic Daily",
+"url": "https://en.sedaily.com/world/2026/12/24/dutch-court-halts-meta-smart-glasses-sales-over-privacy"
+},
+{
+"name": "nltimes.nl",
+"url": "https://nltimes.nl/2026/12/24/meta-barred-selling-smart-glasses-netherlands-privacy-risks"
+},
+{
+"name": "The Independent",
+"url": "https://www.the-independent.com/tech/meta-glasses-holland-netherlands-ban-b3108107.html"
+},
+{
+"name": "Storyboard18",
+"url": "https://www.storyboard18.com/digital/meta-smart-glasses-face-global-privacy-scrutiny-and-regulatory-action-117401.htm"
+}
+],
+"original": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+"outlet": "Reuters",
+"updated": "2026-12-24T14:27:06.500438+00:00"
+},
+"261224p17": {
+"first_seen": "2026-12-24T14:27:06.500438+00:00",
+"more": [],
+"original": "https://www.theinformation.com/articles/bytedances-former-ai-head-leave-company",
+"outlet": "The Information",
+"updated": "2026-12-24T14:27:06.500438+00:00"
 },
 "261224p2": {
 "first_seen": "2026-12-24T08:27:52.406126+00:00",
@@ -7180,11 +6998,31 @@
 {
 "name": "Seoul Economic Daily",
 "url": "https://en.sedaily.com/world/2026/12/24/singapore-to-charge-megaspeed-on-dec-28-over-nvidia-chip"
+},
+{
+"name": "New York Times",
+"url": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html?unlocked_article_code=1.aVE.ps1j.rsuSLUT0jPVo&smid=url-share"
+},
+{
+"name": "CBS News",
+"url": "https://www.cbsnews.com/news/megaspeed-criminal-charges-singapore-chip-smuggling-probe/"
+},
+{
+"name": "CNN",
+"url": "http://www.cnn.com/2026/12/24/business/megaspeed-criminal-charges-singapore-intl"
+},
+{
+"name": "Wall Street Journal",
+"url": "https://www.wsj.com/world/asia/former-nvidia-partner-megaspeed-faces-criminal-charges-in-singapore-28112c09"
+},
+{
+"name": "New York Times",
+"url": "https://www.nytimes.com/2026/12/24/business/singapore-megaspeed-nvidia.html"
 }
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-24/singapore-to-bring-criminal-charges-in-megaspeed-probe",
 "outlet": "Bloomberg",
-"updated": "2026-12-24T11:27:04.202845+00:00"
+"updated": "2026-12-24T14:27:06.500438+00:00"
 },
 "261224p3": {
 "first_seen": "2026-12-24T08:27:52.406126+00:00",
@@ -7212,18 +7050,26 @@
 {
 "name": "Forbes Middle East",
 "url": "https://www.forbesmiddleeast.com/innovation/artificial-intelligence-machine-learning/openai-to-bring-back-ai-model-behind-agents-wedding-under-tighter-controls"
+},
+{
+"name": "Storyboard18",
+"url": "https://www.storyboard18.com/digital/openai-brings-back-experimental-ai-model-with-stricter-safeguards-after-security-incident-117410.htm"
+},
+{
+"name": "Reuters",
+"url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/openai-says-employee-action-contributed-to-experimental-ai-agents-goals-including-wedding-plans/articleshow/137001245.cms"
 }
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-24/openai-resumes-use-of-experimental-ai-under-stronger-controls",
 "outlet": "Bloomberg",
-"updated": "2026-12-24T11:27:04.202845+00:00"
+"updated": "2026-12-24T14:27:06.500438+00:00"
 },
 "261224p4": {
 "first_seen": "2026-12-24T08:27:52.406126+00:00",
 "more": [],
 "original": "https://www.ft.com/content/a9ea9800-4b1d-4699-aa2f-f788aea577a4",
 "outlet": "Financial Times",
-"updated": "2026-12-24T11:27:04.202845+00:00"
+"updated": "2026-12-24T14:27:06.500438+00:00"
 },
 "261224p5": {
 "first_seen": "2026-12-24T08:27:52.406126+00:00",
@@ -7267,11 +7113,19 @@
 {
 "name": "RTÉ",
 "url": "https://www.rte.ie/news/business/2026/1224/1603991-openai-rogue-agents/"
+},
+{
+"name": "Daily Sabah",
+"url": "https://www.dailysabah.com/business/tech/openai-to-resume-use-of-model-behind-recent-wedding-episode"
+},
+{
+"name": "Forbes Middle East",
+"url": "https://www.forbesmiddleeast.com/innovation/artificial-intelligence-machine-learning/openai-to-bring-back-ai-model-behind-agents-wedding-under-tighter-controls"
 }
 ],
 "original": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
 "outlet": "OpenAI",
-"updated": "2026-12-24T11:27:04.202845+00:00"
+"updated": "2026-12-24T14:27:06.500438+00:00"
 },
 "261224p6": {
 "first_seen": "2026-12-24T08:27:52.406126+00:00",
@@ -7283,7 +7137,7 @@
 ],
 "original": "https://www.businessinsider.com/xerox-stock-soaring-cyberattacks-surge-paper-printing-2026-12",
 "outlet": "Business Insider",
-"updated": "2026-12-24T11:27:04.202845+00:00"
+"updated": "2026-12-24T14:27:06.500438+00:00"
 },
 "261224p7": {
 "first_seen": "2026-12-24T08:27:52.406126+00:00",
@@ -7295,14 +7149,19 @@
 ],
 "original": "https://www.ft.com/content/4d424279-6fb1-4ca0-92f1-57cb9ab4a1ef",
 "outlet": "Financial Times",
-"updated": "2026-12-24T11:27:04.202845+00:00"
+"updated": "2026-12-24T14:27:06.500438+00:00"
 },
 "261224p8": {
 "first_seen": "2026-12-24T08:27:52.406126+00:00",
-"more": [],
+"more": [
+{
+"name": "Security Boulevard",
+"url": "https://securityboulevard.com/2026/12/anthropics-222-cryptography-research-results/"
+}
+],
 "original": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/",
 "outlet": "Symbolic Software",
-"updated": "2026-12-24T11:27:04.202845+00:00"
+"updated": "2026-12-24T14:27:06.500438+00:00"
 },
 "261224p9": {
 "first_seen": "2026-12-24T08:27:52.406126+00:00",
@@ -7334,6 +7193,6 @@
 ],
 "original": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
 "outlet": "Microsoft Security Blog",
-"updated": "2026-12-24T11:27:04.202845+00:00"
+"updated": "2026-12-24T14:27:06.500438+00:00"
 }
 }
