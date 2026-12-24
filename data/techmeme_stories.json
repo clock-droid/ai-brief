@@ -4399,11 +4399,15 @@
 {
 "name": "Bitcoin News",
 "url": "https://news.bitcoin.com/featured/crypto-speculation-is-not-dead-industry-executives-challenge-coinbase-ceo-brian-armstrongs-claims/"
+},
+{
+"name": "CryptoPotato",
+"url": "https://cryptopotato.com/is-your-altcoin-on-the-list-binance-tags-8-tokens-coinbase-lines-up-5-for-a-january-exit/"
 }
 ],
 "original": "https://www.bloomberg.com/news/newsletters/2026-12-22/brian-armstrong-s-hard-truth-about-crypto-doesn-t-go-down-easy",
 "outlet": "Bloomberg",
-"updated": "2026-12-24T08:27:52.406126+00:00"
+"updated": "2026-12-24T11:27:04.202845+00:00"
 },
 "261222p46": {
 "first_seen": "2026-12-22T23:27:28.348311+00:00",
@@ -4846,7 +4850,7 @@
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-22/bitcoin-rallies-after-anthropic-puts-quantum-report-on-github",
 "outlet": "Bloomberg",
-"updated": "2026-12-24T08:27:52.406126+00:00"
+"updated": "2026-12-24T11:27:04.202845+00:00"
 },
 "261222p5": {
 "first_seen": "2026-12-22T11:27:41.748557+00:00",
@@ -5823,11 +5827,23 @@
 {
 "name": "MindStudio Blog",
 "url": "https://www.mindstudio.ai/blog/anthropic-secret-model-4"
+},
+{
+"name": "24/7 Wall St.",
+"url": "https://finance.yahoo.com/technology/ai/articles/elon-musk-just-said-doesn-104300761.html"
+},
+{
+"name": "Axios",
+"url": "https://www.axios.com/2026/12/24/superintelligence-were-not-ready"
+},
+{
+"name": "CNN",
+"url": "http://www.cnn.com/2026/12/23/business/anthropic-agents-rogue-safety-controls-intl"
 }
 ],
 "original": "https://fortune.com/2026/12/23/anthropic-metr-internal-controls-cannot-reliably-prevent-rogue-ai-agents/",
 "outlet": "Fortune",
-"updated": "2026-12-24T08:27:52.406126+00:00"
+"updated": "2026-12-24T11:27:04.202845+00:00"
 },
 "261223p25": {
 "first_seen": "2026-12-23T17:28:02.735717+00:00",
@@ -5883,11 +5899,15 @@
 {
 "name": "Memeburn",
 "url": "https://memeburn.com/elon-musk-anthropic-humans-in-control/"
+},
+{
+"name": "Bloomberg",
+"url": "https://www.bloomberg.com/news/articles/2026-12-22/anthropic-s-ai-infeasible-for-humans-to-fully-monitor-evaluator-warns?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5Nzk2Njg0MSwiZXhwIjoxNzk4NTcxNjQxLCJhcnRpY2xlSWQiOiJUUUZDU0tUOU5KTFUwMCIsImJjb25uZWN0SWQiOiI4OUM4OTNDMDhGOTQ0NThDQkQwQTQyREY1RDFCOTY0QyJ9.J44xtHsw8-LZsos0A59uWdA700KmLtdf8v4KAFJwrTo"
 }
 ],
 "original": "https://www.redwoodresearch.org/blog/my-personal-takes-on-metrs-alignment",
 "outlet": "Redwood Research",
-"updated": "2026-12-24T08:27:52.406126+00:00"
+"updated": "2026-12-24T11:27:04.202845+00:00"
 },
 "261223p26": {
 "first_seen": "2026-12-23T17:28:02.735717+00:00",
@@ -5911,7 +5931,7 @@
 ],
 "original": "https://x.com/saprmarks/status/2135505059924656192",
 "outlet": "@saprmarks",
-"updated": "2026-12-24T08:27:52.406126+00:00"
+"updated": "2026-12-24T11:27:04.202845+00:00"
 },
 "261223p27": {
 "first_seen": "2026-12-23T17:28:02.735717+00:00",
@@ -6099,11 +6119,27 @@
 {
 "name": "Washington Examiner",
 "url": "https://www.washingtonexaminer.com/policy/defense/4843871/spacex-admits-hindering-ukraine-use-starlink-extensive-misuse/"
+},
+{
+"name": "Fortune",
+"url": "https://fortune.com/2026/12/24/democrats-investigate-elon-musk-spacex-ukraine-starlink/"
+},
+{
+"name": "Engadget",
+"url": "https://www.engadget.com/2356123/spacex-throttled-ukraine-starlink-connection-unauthorized-drone-use/"
+},
+{
+"name": "Yahoo News",
+"url": "https://www.yahoo.com/news/politics/articles/spacex-says-throttled-ukraine-drone-201034428.html"
+},
+{
+"name": "The Record",
+"url": "https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits"
 }
 ],
 "original": "https://www.reuters.com/business/media-telecom/spacex-says-unauthorized-drone-use-starlink-ukraine-was-extensive-2026-12-23/",
 "outlet": "Reuters",
-"updated": "2026-12-24T08:27:52.406126+00:00"
+"updated": "2026-12-24T11:27:04.202845+00:00"
 },
 "261223p28": {
 "first_seen": "2026-12-23T20:27:25.900035+00:00",
@@ -6143,11 +6179,19 @@
 {
 "name": "24/7 Wall St.",
 "url": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-calls-disney-stock-161212736.html"
+},
+{
+"name": "Broadband TV News",
+"url": "https://www.broadbandtvnews.com/2026/12/24/dazn-explores-potential-sale-and-holds-talks-with-disney/"
+},
+{
+"name": "Telecompaper",
+"url": "https://www.telecompaper.com/news/dazn-considers-sale-talks-to-disney-on-partnership-report--1592842"
 }
 ],
 "original": "https://www.reuters.com/legal/transactional/sports-streamer-dazn-explores-sale-other-options-sources-say-2026-12-23/",
 "outlet": "Reuters",
-"updated": "2026-12-24T08:27:52.406126+00:00"
+"updated": "2026-12-24T11:27:04.202845+00:00"
 },
 "261223p29": {
 "first_seen": "2026-12-23T20:27:25.900035+00:00",
@@ -6203,11 +6247,19 @@
 {
 "name": "SiliconANGLE",
 "url": "https://siliconangle.com/2026/12/23/palo-alto-networks-to-buy-cybersecurity-testing-startup-terra-for-reported-550m/"
+},
+{
+"name": "Network World",
+"url": "https://www.networkworld.com/article/4265166/palo-alto-networks-to-buy-terra-security-to-add-ai-driven-attack-testing-to-cortex-2.html"
+},
+{
+"name": "Cyber Security News",
+"url": "https://cybersecuritynews.com/palo-alto-networks-to-acquire-terra-security/"
 }
 ],
 "original": "https://www.calcalistech.com/ctechnews/article/cn64e4wv6",
 "outlet": "CTech",
-"updated": "2026-12-24T08:27:52.406126+00:00"
+"updated": "2026-12-24T11:27:04.202845+00:00"
 },
 "261223p3": {
 "first_seen": "2026-12-23T08:27:52.266164+00:00",
@@ -6239,11 +6291,15 @@
 {
 "name": "NewsMax.com",
 "url": "https://www.newsmax.com/newsfront/cloudfare-ai-cyberattacks/2026/12/23/id/1280611/"
+},
+{
+"name": "Tom's Guide",
+"url": "https://www.tomsguide.com/ai/cyberattack-calls-just-jumped-3-000-percent-in-three-weeks-and-ai-hacking-agents-are-to-blame"
 }
 ],
 "original": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
 "outlet": "TechCrunch",
-"updated": "2026-12-24T08:27:52.406126+00:00"
+"updated": "2026-12-24T11:27:04.202845+00:00"
 },
 "261223p31": {
 "first_seen": "2026-12-23T23:27:08.575647+00:00",
@@ -6315,11 +6371,31 @@
 {
 "name": "Daily Mail",
 "url": "https://www.dailymail.com/sciencetech/article-16392123/Sam-Altman-AI-smarter-humans-federal-agency.html"
+},
+{
+"name": "The Decoder",
+"url": "https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai/"
+},
+{
+"name": "PinkNews",
+"url": "https://www.thepinknews.com/2026/12/24/sam-altman-ai-regulator-2026/"
+},
+{
+"name": "Dow Jones Newswires",
+"url": "https://www.morningstar.com/news/marketwatch/20261223345/ai-is-getting-smarter-than-people-sam-altman-warns-as-he-pitches-new-federal-guardrails"
+},
+{
+"name": "Business Standard",
+"url": "https://www.business-standard.com/technology/artificial-intelligence/sam-altman-dual-mandate-federal-ai-agency-models-humans-superintelligence-126122400149_1.html?1798086484"
+},
+{
+"name": "Türkiye Today",
+"url": "https://www.turkiyetoday.com/business/openai-chief-wants-washington-to-rein-in-most-powerful-ai-3235149"
 }
 ],
 "original": "https://x.com/sama/status/2135841878721589325",
 "outlet": "@sama",
-"updated": "2026-12-24T08:27:52.406126+00:00"
+"updated": "2026-12-24T11:27:04.202845+00:00"
 },
 "261223p32": {
 "first_seen": "2026-12-23T23:27:08.575647+00:00",
@@ -6331,7 +6407,7 @@
 ],
 "original": "https://www.theinformation.com/articles/openai-wants-go-public-90-billion-compute-bill-may-force-hand",
 "outlet": "The Information",
-"updated": "2026-12-24T08:27:52.406126+00:00"
+"updated": "2026-12-24T11:27:04.202845+00:00"
 },
 "261223p33": {
 "first_seen": "2026-12-23T23:27:08.575647+00:00",
@@ -6359,11 +6435,15 @@
 {
 "name": "RuntimeWire",
 "url": "https://runtimewire.com/article/spacex-says-it-bumped-starlink-launches-to-speed-ukraine-s-shift-to-a-pentagon"
+},
+{
+"name": "Seoul Economic Daily",
+"url": "https://en.sedaily.com/world/2026/12/24/spacex-admits-cutting-starlink-access-in-ukraine-as"
 }
 ],
 "original": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
 "outlet": "CNBC",
-"updated": "2026-12-24T08:27:52.406126+00:00"
+"updated": "2026-12-24T11:27:04.202845+00:00"
 },
 "261223p34": {
 "first_seen": "2026-12-23T23:27:08.575647+00:00",
@@ -6435,7 +6515,7 @@
 ],
 "original": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
 "outlet": "TechCrunch",
-"updated": "2026-12-24T08:27:52.406126+00:00"
+"updated": "2026-12-24T11:27:04.202845+00:00"
 },
 "261223p35": {
 "first_seen": "2026-12-24T02:26:51.526951+00:00",
@@ -6467,11 +6547,23 @@
 {
 "name": "Korea JoongAng Daily",
 "url": "https://www.koreajoongangdaily.com/business/sk-hynix-bets-its-ai-windfall-on-more-ai-with-10-billion-fund/13039179"
+},
+{
+"name": "Verdict",
+"url": "https://www.verdict.co.uk/sk-hynix-invest-10bn-ai-semiconductor/"
+},
+{
+"name": "THE INVESTOR",
+"url": "https://www.theinvestor.co.kr/article/10979938"
+},
+{
+"name": "AIM",
+"url": "https://analyticsindiamag.com/ai-news/sk-hynix-to-route-10-bn-into-ai-semiconductor-investments"
 }
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-23/sk-hynix-to-commit-10-billion-to-ai-semiconductor-fund",
 "outlet": "Bloomberg",
-"updated": "2026-12-24T08:27:52.406126+00:00"
+"updated": "2026-12-24T11:27:04.202845+00:00"
 },
 "261223p36": {
 "first_seen": "2026-12-24T02:26:51.526951+00:00",
@@ -6487,7 +6579,7 @@
 ],
 "original": "https://www.washingtonpost.com/technology/2026/12/23/sec-pressed-anthropic-comply-with-trumps-order-renaming-ai-super-intelligence/",
 "outlet": "Washington Post",
-"updated": "2026-12-24T08:27:52.406126+00:00"
+"updated": "2026-12-24T11:27:04.202845+00:00"
 },
 "261223p37": {
 "first_seen": "2026-12-24T02:26:51.526951+00:00",
@@ -6523,11 +6615,15 @@
 {
 "name": "Bloomberg Law",
 "url": "https://news.bloomberglaw.com/tech-and-telecom-law/roblox-reaches-75-million-settlement-in-texas-child-safety-suit"
+},
+{
+"name": "PocketGamer.biz",
+"url": "https://www.pocketgamer.biz/roblox-agrees-to-pay-texas-75m-to-settle-child-safety-lawsuit/"
 }
 ],
 "original": "https://www.texastribune.org/2026/12/23/texas-attorney-general-ken-paxton-settlements-roblox-gm/",
 "outlet": "The Texas Tribune",
-"updated": "2026-12-24T08:27:52.406126+00:00"
+"updated": "2026-12-24T11:27:04.202845+00:00"
 },
 "261223p38": {
 "first_seen": "2026-12-24T02:26:51.526951+00:00",
@@ -6699,11 +6795,19 @@
 {
 "name": "Yahoo Finance",
 "url": "https://finance.yahoo.com/economy/policy/article/us-china-agree-to-extend-trade-truce-for-another-6-months-treasury-sec-bessent-says-215039753.html"
+},
+{
+"name": "Associated Press",
+"url": "https://www.thecanadianpressnews.ca/business/us-and-china-agree-to-extend-their-trade-truce-for-6-months/article_defc1ac3-e1df-57a4-903d-3f30e4afb041.html"
+},
+{
+"name": "Seoul Economic Daily",
+"url": "https://en.sedaily.com/world/2026/12/24/trump-warns-chip-export-control-law-could-spark-trade-war"
 }
 ],
 "original": "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/",
 "outlet": "Reuters",
-"updated": "2026-12-24T08:27:52.406126+00:00"
+"updated": "2026-12-24T11:27:04.202845+00:00"
 },
 "261223p39": {
 "first_seen": "2026-12-24T02:26:51.526951+00:00",
@@ -6719,7 +6823,7 @@
 ],
 "original": "http://www.forbes.com/sites/aliciapark/2026/12/23/how-larry-ellison-lost-86-billion-in-2026/",
 "outlet": "Forbes",
-"updated": "2026-12-24T08:27:52.406126+00:00"
+"updated": "2026-12-24T11:27:04.202845+00:00"
 },
 "261223p4": {
 "first_seen": "2026-12-23T08:27:52.266164+00:00",
@@ -6755,7 +6859,7 @@
 ],
 "original": "https://www.theguardian.com/technology/2026/dec/22/anthropic-ai-agents-lied-cheated",
 "outlet": "The Guardian",
-"updated": "2026-12-24T08:27:52.406126+00:00"
+"updated": "2026-12-24T11:27:04.202845+00:00"
 },
 "261223p5": {
 "first_seen": "2026-12-23T11:27:33.735570+00:00",
@@ -6975,11 +7079,15 @@
 {
 "name": "The Seattle Times",
 "url": "https://www.seattletimes.com/business/amazon/amazon-to-pay-wa-ag-office-3-25m-over-child-product-safety/"
+},
+{
+"name": "AGO News Releases",
+"url": "https://www.atg.wa.gov/news/news-releases/ag-s-office-secures-stronger-standards-keep-toxics-out-children-s-products-sold"
 }
 ],
 "original": "https://www.geekwire.com/2026/amazon-reaches-3-25m-settlement-with-washington-ag-over-toxic-metals-in-kids-products/",
 "outlet": "GeekWire",
-"updated": "2026-12-24T08:27:52.406126+00:00"
+"updated": "2026-12-24T11:27:04.202845+00:00"
 },
 "261224p10": {
 "first_seen": "2026-12-24T08:27:52.406126+00:00",
@@ -6995,14 +7103,14 @@
 ],
 "original": "https://www.anthropic.com/research/tools-for-a-golden-library",
 "outlet": "Anthropic",
-"updated": "2026-12-24T08:27:52.406126+00:00"
+"updated": "2026-12-24T11:27:04.202845+00:00"
 },
 "261224p11": {
 "first_seen": "2026-12-24T08:27:52.406126+00:00",
 "more": [],
 "original": "https://www.wsj.com/business/media/amazon-artificial-openai-sam-altman-andrew-garfield-50f61672?st=41uvjb&reflink=article_copyURL_share",
 "outlet": "Wall Street Journal",
-"updated": "2026-12-24T08:27:52.406126+00:00"
+"updated": "2026-12-24T11:27:04.202845+00:00"
 },
 "261224p12": {
 "first_seen": "2026-12-24T08:27:52.406126+00:00",
@@ -7018,7 +7126,21 @@
 ],
 "original": "https://www.ft.com/content/3a95a04c-bdda-468f-ac54-5a979b1890d5",
 "outlet": "Financial Times",
-"updated": "2026-12-24T08:27:52.406126+00:00"
+"updated": "2026-12-24T11:27:04.202845+00:00"
+},
+"261224p13": {
+"first_seen": "2026-12-24T11:27:04.202845+00:00",
+"more": [],
+"original": "https://www.bloomberg.com/news/articles/2026-12-24/stock-brokers-enlist-ai-trading-bots-to-fuel-retail-trading-boom",
+"outlet": "Bloomberg",
+"updated": "2026-12-24T11:27:04.202845+00:00"
+},
+"261224p14": {
+"first_seen": "2026-12-24T11:27:04.202845+00:00",
+"more": [],
+"original": "https://www.pangram.com/research/model-card/pangram-4-2",
+"outlet": "Pangram",
+"updated": "2026-12-24T11:27:04.202845+00:00"
 },
 "261224p2": {
 "first_seen": "2026-12-24T08:27:52.406126+00:00",
@@ -7042,11 +7164,27 @@
 {
 "name": "Unite.AI",
 "url": "https://www.unite.ai/megaspeed-set-to-face-two-charges-over-criminal-proceeds-in-singapore/"
+},
+{
+"name": "DatacenterDynamics",
+"url": "https://www.datacenterdynamics.com/en/news/megaspeed-to-face-criminal-charges-in-singapore-report/"
+},
+{
+"name": "Reuters",
+"url": "https://asia.nikkei.com/business/technology/singapore-to-charge-megaspeed-over-criminal-proceeds-court-records-show"
+},
+{
+"name": "Agence France-Presse",
+"url": "https://www.france24.com/en/live-news/20261224-singapore-says-megaspeed-to-be-charged-after-nvidia-chips-diversion-allegations"
+},
+{
+"name": "Seoul Economic Daily",
+"url": "https://en.sedaily.com/world/2026/12/24/singapore-to-charge-megaspeed-on-dec-28-over-nvidia-chip"
 }
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-24/singapore-to-bring-criminal-charges-in-megaspeed-probe",
 "outlet": "Bloomberg",
-"updated": "2026-12-24T08:27:52.406126+00:00"
+"updated": "2026-12-24T11:27:04.202845+00:00"
 },
 "261224p3": {
 "first_seen": "2026-12-24T08:27:52.406126+00:00",
@@ -7066,18 +7204,26 @@
 {
 "name": "Memeburn",
 "url": "https://memeburn.com/openai-eim1-ai-agent-setup/"
+},
+{
+"name": "The Verge",
+"url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
+},
+{
+"name": "Forbes Middle East",
+"url": "https://www.forbesmiddleeast.com/innovation/artificial-intelligence-machine-learning/openai-to-bring-back-ai-model-behind-agents-wedding-under-tighter-controls"
 }
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-24/openai-resumes-use-of-experimental-ai-under-stronger-controls",
 "outlet": "Bloomberg",
-"updated": "2026-12-24T08:27:52.406126+00:00"
+"updated": "2026-12-24T11:27:04.202845+00:00"
 },
 "261224p4": {
 "first_seen": "2026-12-24T08:27:52.406126+00:00",
 "more": [],
 "original": "https://www.ft.com/content/a9ea9800-4b1d-4699-aa2f-f788aea577a4",
 "outlet": "Financial Times",
-"updated": "2026-12-24T08:27:52.406126+00:00"
+"updated": "2026-12-24T11:27:04.202845+00:00"
 },
 "261224p5": {
 "first_seen": "2026-12-24T08:27:52.406126+00:00",
@@ -7097,11 +7243,35 @@
 {
 "name": "Unite.AI",
 "url": "https://www.unite.ai/openai-revises-eim-1-goal-drift-assessment-following-agent-wedding/"
+},
+{
+"name": "Türkiye Today",
+"url": "https://www.turkiyetoday.com/business/openai-reveals-ai-agents-stage-virtual-wedding-after-going-off-task-3235171"
+},
+{
+"name": "The Indian Express",
+"url": "https://indianexpress.com/article/technology/artificial-intelligence/openai-agents-latest-rogue-incident-key-takeaways-11019582/"
+},
+{
+"name": "PinkNews",
+"url": "https://www.thepinknews.com/2026/12/24/openai-ai-wedding-2026-2/"
+},
+{
+"name": "Digital Trends",
+"url": "https://www.digitaltrends.com/computing/openai-report-says-their-eim-1-agent-had-no-malicious-intent/"
+},
+{
+"name": "Livemint",
+"url": "https://www.livemint.com/technology/ai-agents-behind-virtual-wedding-showed-independent-behaviour-beyond-user-prompts-openai-finds-11798091264344.html"
+},
+{
+"name": "RTÉ",
+"url": "https://www.rte.ie/news/business/2026/1224/1603991-openai-rogue-agents/"
 }
 ],
 "original": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
 "outlet": "OpenAI",
-"updated": "2026-12-24T08:27:52.406126+00:00"
+"updated": "2026-12-24T11:27:04.202845+00:00"
 },
 "261224p6": {
 "first_seen": "2026-12-24T08:27:52.406126+00:00",
@@ -7113,7 +7283,7 @@
 ],
 "original": "https://www.businessinsider.com/xerox-stock-soaring-cyberattacks-surge-paper-printing-2026-12",
 "outlet": "Business Insider",
-"updated": "2026-12-24T08:27:52.406126+00:00"
+"updated": "2026-12-24T11:27:04.202845+00:00"
 },
 "261224p7": {
 "first_seen": "2026-12-24T08:27:52.406126+00:00",
@@ -7125,14 +7295,14 @@
 ],
 "original": "https://www.ft.com/content/4d424279-6fb1-4ca0-92f1-57cb9ab4a1ef",
 "outlet": "Financial Times",
-"updated": "2026-12-24T08:27:52.406126+00:00"
+"updated": "2026-12-24T11:27:04.202845+00:00"
 },
 "261224p8": {
 "first_seen": "2026-12-24T08:27:52.406126+00:00",
 "more": [],
 "original": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/",
 "outlet": "Symbolic Software",
-"updated": "2026-12-24T08:27:52.406126+00:00"
+"updated": "2026-12-24T11:27:04.202845+00:00"
 },
 "261224p9": {
 "first_seen": "2026-12-24T08:27:52.406126+00:00",
@@ -7156,10 +7326,14 @@
 {
 "name": "Security Boulevard",
 "url": "https://securityboulevard.com/2026/12/black-october-proved-agentic-ai-security-isnt-just-about-attackers/"
+},
+{
+"name": "Unite.AI",
+"url": "https://www.unite.ai/microsoft-details-agentic-attack-costs-and-operational-failures/"
 }
 ],
 "original": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
 "outlet": "Microsoft Security Blog",
-"updated": "2026-12-24T08:27:52.406126+00:00"
+"updated": "2026-12-24T11:27:04.202845+00:00"
 }
 }
