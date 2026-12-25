@@ -1,268 +1,4 @@
 {
-"261221p49": {
-"first_seen": "2026-12-22T05:27:48.033331+00:00",
-"more": [
-{
-"name": "Engadget",
-"url": "https://www.engadget.com/2353629/house-votes-in-favor-of-death-bets-act/"
-},
-{
-"name": "USA Today",
-"url": "https://www.usatoday.com/story/news/politics/2026/12/21/death-bets-bill-passes/93340320007/"
-},
-{
-"name": "The Washington Sun",
-"url": "https://www.washingtonsun.com/congress/congress-death-bets-bill-prohibiting-wagers-war-terrorism"
-},
-{
-"name": "Reuters",
-"url": "https://www.reuters.com/legal/government/us-house-adopts-ban-prediction-markets-war-terrorism-2026-12-21/"
-},
-{
-"name": "The Block",
-"url": "https://www.theblock.co/news/regulation/2026-12-21-house-passes-bill-banning-prediction-market-bets-war-death-trump-desk-456425"
-}
-],
-"original": "https://www.bbc.com/news/articles/c6y88941pj2vo",
-"outlet": "BBC",
-"updated": "2026-12-22T14:27:55.026717+00:00"
-},
-"261221p50": {
-"first_seen": "2026-12-22T05:27:48.033331+00:00",
-"more": [
-{
-"name": "GamesBeat",
-"url": "https://gamesbeat.com/ftc-sues-roblox-alleging-it-deceived-parents-about-child-safety/"
-},
-{
-"name": "One America News Network",
-"url": "https://www.oann.com/newsroom/ftc-sues-roblox-alleging-it-misled-parents-on-child-safety/"
-},
-{
-"name": "Bloomberg Law",
-"url": "https://news.bloomberglaw.com/tech-and-telecom-law/ftc-is-suing-roblox-over-claims-parents-were-misled-about-safety"
-},
-{
-"name": "Reuters",
-"url": "https://www.nbcnews.com/tech/tech-news/ftc-suing-roblox-misleading-parents-child-safety-rcna615876"
-},
-{
-"name": "BBC",
-"url": "https://www.bbc.com/news/articles/c6zxxg4n80wvo"
-},
-{
-"name": "Engadget",
-"url": "https://www.engadget.com/2353611/ftc-roblox-lawsuit/"
-},
-{
-"name": "PocketGamer.biz",
-"url": "https://www.pocketgamer.biz/ftc-sues-roblox-over-alleged-deception-about-child-safety/"
-},
-{
-"name": "TechCity",
-"url": "https://www.techcityng.com/roblox-ftc-lawsuit-parental-controls/"
-},
-{
-"name": "Mobilegamer.biz",
-"url": "https://mobilegamer.biz/roblox-has-quietly-published-five-standalone-mobile-games/"
-},
-{
-"name": "Mercury News",
-"url": "https://www.mercurynews.com/2026/12/22/roblox-sued-by-ftc-over-claims-parents-misled-about-safety/"
-},
-{
-"name": "Associated Press",
-"url": "https://apnews.com/article/roblox-federal-trade-commission-ftc-pennsylvania-utah-lawsuit-4af35fed5926734a21ffcd0747815f82"
-},
-{
-"name": "The Record",
-"url": "https://therecord.media/ftc-sues-roblox-arguing-it-failed-to-protect-children"
-},
-{
-"name": "Gizmodo",
-"url": "https://gizmodo.com/ftc-pennsylvania-utah-lawsuit-roblox-child-safety-2000855239"
-},
-{
-"name": "TechCrunch",
-"url": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/"
-},
-{
-"name": "PC Gamer",
-"url": "https://www.pcgamer.com/software/platforms/ftc-sues-roblox-over-empty-promises-about-child-safety/"
-},
-{
-"name": "Mashable",
-"url": "https://mashable.com/tech/ftc-lawsuit-against-roblox-and-ceo"
-},
-{
-"name": "NBC Bay Area",
-"url": "https://www.nbcbayarea.com/news/national-international/ftc-states-lawsuit-roblox-child-safety-concerns/4194315/"
-},
-{
-"name": "Washington Examiner",
-"url": "https://www.washingtonexaminer.com/news/justice/4842571/ftc-utah-pennsylvania-roblox-sued-child-safety/"
-},
-{
-"name": "The Verge",
-"url": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit"
-},
-{
-"name": "Salt Lake Tribune",
-"url": "https://www.sltrib.com/news/politics/2026/12/22/utah-sues-roblox/"
-},
-{
-"name": "USA Today",
-"url": "https://www.usatoday.com/story/life/health-wellness/mental-health/2026/12/22/ftc-sues-roblox-allegedly-misleading-parents-child-safety/93347527007/"
-},
-{
-"name": "24/7 Wall St.",
-"url": "https://247wallst.com/investing/2026/12/22/the-ftc-sues-roblox-and-its-ceo-over-child-safety-whats-at-stake-for-rblx-stock/"
-},
-{
-"name": "Dexerto",
-"url": "https://www.dexerto.com/roblox/roblox-responds-after-being-sued-by-us-government-over-unlawful-conduct-3438776/"
-},
-{
-"name": "Proactive",
-"url": "https://www.proactiveinvestors.com/companies/news/1103982/roblox-sued-by-ftc-over-allegations-it-misled-parents-about-child-safety-1103982.html"
-},
-{
-"name": "Polygon.com",
-"url": "https://www.polygon.com/roblox-lawsuit-ftc-child-safety-predators/"
-},
-{
-"name": "Courthouse News Service",
-"url": "https://www.courthousenews.com/ftc-claims-in-lawsuit-roblox-endangers-children/"
-},
-{
-"name": "24/7 Wall St.",
-"url": "https://finance.yahoo.com/markets/stocks/articles/ftc-sues-roblox-ceo-over-160850082.html"
-},
-{
-"name": "Bloomberg",
-"url": "https://www.bloomberg.com/news/articles/2026-12-21/ftc-is-suing-roblox-over-claims-parents-were-misled-about-safety"
-},
-{
-"name": "Times of India",
-"url": "https://timesofindia.indiatimes.com/technology/gaming/us-government-sues-roblox-and-ceo-david-baszucki-says-gaming-company-made-empty-promises-to-protect-children-gamemaker-hits-back-with-a-reminder-about-/articleshow/136955868.cms"
-},
-{
-"name": "PA Office of Attorney General",
-"url": "https://www.attorneygeneral.gov/taking-action/ag-sunday-joins-coalition-in-lawsuit-against-roblox-regarding-online-gaming-platforms-alleged-failure-to-protect-children-from-predators/"
-},
-{
-"name": "WeRSM",
-"url": "https://wersm.com/ftc-lawsuit-roblox-child-safety-claims/"
-},
-{
-"name": "Tubefilter",
-"url": "https://www.tubefilter.com/2026/12/22/roblox-ftc-lawsuit-child-safety/"
-},
-{
-"name": "Reuters",
-"url": "https://www.yahoo.com/news/videos/ftc-sues-roblox-ceo-over-194100772.html"
-},
-{
-"name": "MLex",
-"url": "https://www.mlex.com/mlex/data-privacy-security/articles/2570194/roblox-ceo-hit-with-suit-by-us-ftc-states-over-kids-safety-privacy-updated-"
-},
-{
-"name": "6abc Philadelphia on YouTube",
-"url": "https://www.youtube.com/watch?v=5B95GJuJPhE"
-},
-{
-"name": "WFAA on YouTube",
-"url": "https://www.youtube.com/watch?v=NW28HxQiJs0"
-},
-{
-"name": "The Washington Examiner on YouTube",
-"url": "https://www.youtube.com/watch?v=d1aN2llu4B8"
-},
-{
-"name": "WHAS11 on YouTube",
-"url": "https://www.youtube.com/watch?v=56isoTRL5uY"
-},
-{
-"name": "Barron's Online",
-"url": "https://www.barrons.com/articles/roblox-stock-ftc-lawsuit-growth-risk-662fc7cf"
-},
-{
-"name": "Quartz",
-"url": "https://qz.com/ftc-roblox-ceo-baszucki-child-safety-lawsuit-122226"
-},
-{
-"name": "ABC News",
-"url": "https://abcnews.com/GMA/News/FTC-sues-roblox-parents-child-safety/story?id=139120121"
-},
-{
-"name": "The Independent",
-"url": "https://www.the-independent.com/bulletin/news/ftc-sues-roblox-child-safety-b3107320.html"
-},
-{
-"name": "NBC Los Angeles",
-"url": "https://www.nbclosangeles.com/news/national-international/ftc-states-lawsuit-roblox-child-safety-concerns/3985408/"
-},
-{
-"name": "MLex",
-"url": "https://www.mlex.com/mlex/data-privacy-security/articles/2570350/us-ftc-sues-roblox-for-putting-children-at-risk"
-},
-{
-"name": "The Hill",
-"url": "https://thehill.com/regulation/court-battles/6297422-ftc-pennsylvania-utah-roblox-lawsuit-safety/"
-},
-{
-"name": "Federal Trade Commission",
-"url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-sue-roblox-putting-children-risk-online-sexual-predation-deceiving-users-about-safety"
-},
-{
-"name": "GamesBeat",
-"url": "https://gamesbeat.com/roblox-ceos-reply-to-ftc-child-safety-lawsuit-dont-push-kids-off-the-safest-platforms/"
-},
-{
-"name": "Silicon UK",
-"url": "https://www.silicon.co.uk/e-marketing/socialmedia/ftc-roblox-632768"
-},
-{
-"name": "Wall Street Journal",
-"url": "https://www.wsj.com/article/ftc-sues-roblox-over-child-safety-parental-controls-aed4e645"
-}
-],
-"original": "https://www.reuters.com/legal/litigation/ftc-suing-roblox-misleading-parents-child-safety-2026-12-21/",
-"outlet": "Reuters",
-"updated": "2026-12-23T08:27:52.266164+00:00"
-},
-"261221p51": {
-"first_seen": "2026-12-22T05:27:48.033331+00:00",
-"more": [
-{
-"name": "MarketWatch",
-"url": "https://www.marketwatch.com/story/china-s-moonshot-ai-launches-cheaper-faster-ai-model-3dc8b903"
-},
-{
-"name": "Kimi",
-"url": "https://www.kimi.ai/blog/kimi-k3-2-flash"
-},
-{
-"name": "Unite.AI",
-"url": "https://www.unite.ai/moonshot-ai-launches-kimi-k3-2-flash-for-high-volume-workloads/"
-},
-{
-"name": "RuntimeWire",
-"url": "https://runtimewire.com/article/kimi-k3-2-flash-matches-k3-1-pro-s-advertised-1-million-token-window"
-},
-{
-"name": "TechNode",
-"url": "https://technode.com/2026/12/21/moonshot-ai-reportedly-begins-testing-kimi-k3-2-flash-with-1-million-token-context-window/"
-},
-{
-"name": "PYMNTS.com",
-"url": "https://www.pymnts.com/news/artificial-intelligence/2026/moonshot-ai-targets-high-volume-business-workloads-with-cheaper-faster-kimi-flash/"
-}
-],
-"original": "https://www.bloomberg.com/news/articles/2026-12-22/moonshot-unveils-new-ai-model-with-focus-on-speed-affordability-mxy2v6q2",
-"outlet": "Bloomberg",
-"updated": "2026-12-22T23:27:28.348311+00:00"
-},
 "261222p1": {
 "first_seen": "2026-12-22T11:27:41.748557+00:00",
 "more": [
@@ -3807,7 +3543,7 @@
 ],
 "original": "https://www.reuters.com/business/media-telecom/spacex-says-unauthorized-drone-use-starlink-ukraine-was-extensive-2026-12-23/",
 "outlet": "Reuters",
-"updated": "2026-12-25T05:27:30.195282+00:00"
+"updated": "2026-12-25T08:26:53.762834+00:00"
 },
 "261223p28": {
 "first_seen": "2026-12-23T20:27:25.900035+00:00",
@@ -4987,7 +4723,7 @@
 ],
 "original": "https://www.wsj.com/business/media/amazon-artificial-openai-sam-altman-andrew-garfield-50f61672?st=41uvjb&reflink=article_copyURL_share",
 "outlet": "Wall Street Journal",
-"updated": "2026-12-25T05:27:30.195282+00:00"
+"updated": "2026-12-25T08:26:53.762834+00:00"
 },
 "261224p12": {
 "first_seen": "2026-12-24T08:27:52.406126+00:00",
@@ -5015,7 +4751,7 @@
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-24/stock-brokers-enlist-ai-trading-bots-to-fuel-retail-trading-boom",
 "outlet": "Bloomberg",
-"updated": "2026-12-25T05:27:30.195282+00:00"
+"updated": "2026-12-25T08:26:53.762834+00:00"
 },
 "261224p14": {
 "first_seen": "2026-12-24T11:27:04.202845+00:00",
@@ -5031,7 +4767,7 @@
 ],
 "original": "https://www.pangram.com/research/model-card/pangram-4-2",
 "outlet": "Pangram",
-"updated": "2026-12-25T05:27:30.195282+00:00"
+"updated": "2026-12-25T08:26:53.762834+00:00"
 },
 "261224p15": {
 "first_seen": "2026-12-24T14:27:06.500438+00:00",
@@ -5043,7 +4779,7 @@
 ],
 "original": "https://openai.com/index/research-acceleration-jagged-frontier/",
 "outlet": "OpenAI",
-"updated": "2026-12-25T05:27:30.195282+00:00"
+"updated": "2026-12-25T08:26:53.762834+00:00"
 },
 "261224p16": {
 "first_seen": "2026-12-24T14:27:06.500438+00:00",
@@ -5239,11 +4975,15 @@
 {
 "name": "ZeroHedge News",
 "url": "https://www.zerohedge.com/technology/dutch-court-bans-meta-smart-glasses-over-personal-privacy-concerns"
+},
+{
+"name": "Storyboard18",
+"url": "https://www.storyboard18.com/brand-makers/netherlands-court-orders-meta-to-halt-smart-glasses-sales-over-privacy-ws-l-117492.htm"
 }
 ],
 "original": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
 "outlet": "Reuters",
-"updated": "2026-12-25T05:27:30.195282+00:00"
+"updated": "2026-12-25T08:26:53.762834+00:00"
 },
 "261224p17": {
 "first_seen": "2026-12-24T14:27:06.500438+00:00",
@@ -5255,7 +4995,7 @@
 ],
 "original": "https://www.theinformation.com/articles/bytedances-former-ai-head-leave-company",
 "outlet": "The Information",
-"updated": "2026-12-25T05:27:30.195282+00:00"
+"updated": "2026-12-25T08:26:53.762834+00:00"
 },
 "261224p18": {
 "first_seen": "2026-12-24T17:27:21.372495+00:00",
@@ -5307,7 +5047,7 @@
 ],
 "original": "https://www.politico.com/news/2026/12/24/congress-pressing-forward-on-chips-bills-veto-or-not-01227435",
 "outlet": "Politico",
-"updated": "2026-12-25T05:27:30.195282+00:00"
+"updated": "2026-12-25T08:26:53.762834+00:00"
 },
 "261224p19": {
 "first_seen": "2026-12-24T17:27:21.372495+00:00",
@@ -5331,11 +5071,23 @@
 {
 "name": "New York Post",
 "url": "https://nypost.com/2026/12/24/business/openai-releases-bizarre-images-created-by-ai-bots-that-got-married-and-had-a-daughter/"
+},
+{
+"name": "Ventureburn",
+"url": "https://ventureburn.com/openai-restarts-ai-model-agents-wedding-goal-drift/"
+},
+{
+"name": "PYMNTS.com",
+"url": "https://www.pymnts.com/news/artificial-intelligence/2026/openai-tightens-controls-after-employee-gives-internal-ai-model-unauthorized-web-access/"
+},
+{
+"name": "Reuters",
+"url": "https://www.reuters.com/business/openai-resumes-internal-experiment-after-agent-incident-2026-12-24/"
 }
 ],
 "original": "https://timesofindia.indiatimes.com/technology/tech-news/first-photos-of-the-ai-wedding-are-here-openai-shares-pictures-of-the-lakeside-marriage-ceremony-its-agents-planned-themselves-with-red-and-gold-robes-an-opera-and-its-chief-scientist-on-the-guest-list/articleshow/137009700.cms",
 "outlet": "Times of India",
-"updated": "2026-12-25T05:27:30.195282+00:00"
+"updated": "2026-12-25T08:26:53.762834+00:00"
 },
 "261224p2": {
 "first_seen": "2026-12-24T08:27:52.406126+00:00",
@@ -5631,7 +5383,7 @@
 ],
 "original": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
 "outlet": "The Hacker News",
-"updated": "2026-12-25T05:27:30.195282+00:00"
+"updated": "2026-12-25T08:26:53.762834+00:00"
 },
 "261224p21": {
 "first_seen": "2026-12-24T20:27:01.662017+00:00",
@@ -5747,11 +5499,15 @@
 {
 "name": "Financial Times",
 "url": "https://www.ft.com/content/4d424279-6fb1-4ca0-92f1-57cb9ab4a1ef"
+},
+{
+"name": "Bloomberg",
+"url": "https://www.bloomberg.com/news/newsletters/2026-12-25/trump-says-he-will-sign-chip-export-control-bill"
 }
 ],
 "original": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312",
 "outlet": "NBC News",
-"updated": "2026-12-25T05:27:30.195282+00:00"
+"updated": "2026-12-25T08:26:53.762834+00:00"
 },
 "261224p22": {
 "first_seen": "2026-12-24T20:27:01.662017+00:00",
@@ -5803,7 +5559,7 @@
 ],
 "original": "https://www.nytimes.com/2026/12/24/us/politics/pentagon-cyberattacks-military-war.html?unlocked_article_code=1.aVE.C0TQ.L2pnHJdWFfT2&smid=url-share",
 "outlet": "New York Times",
-"updated": "2026-12-25T05:27:30.195282+00:00"
+"updated": "2026-12-25T08:26:53.762834+00:00"
 },
 "261224p23": {
 "first_seen": "2026-12-24T20:27:01.662017+00:00",
@@ -5855,7 +5611,7 @@
 ],
 "original": "https://www.nytimes.com/2026/12/24/nyregion/hochul-data-center-deal.html",
 "outlet": "New York Times",
-"updated": "2026-12-25T05:27:30.195282+00:00"
+"updated": "2026-12-25T08:26:53.762834+00:00"
 },
 "261224p24": {
 "first_seen": "2026-12-24T23:26:52.979655+00:00",
@@ -5871,7 +5627,7 @@
 ],
 "original": "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/",
 "outlet": "CyberScoop",
-"updated": "2026-12-25T05:27:30.195282+00:00"
+"updated": "2026-12-25T08:26:53.762834+00:00"
 },
 "261224p25": {
 "first_seen": "2026-12-24T23:26:52.979655+00:00",
@@ -5891,7 +5647,7 @@
 ],
 "original": "https://x.com/ajeya_cotra/status/2135506377087070252",
 "outlet": "@ajeya_cotra",
-"updated": "2026-12-25T05:27:30.195282+00:00"
+"updated": "2026-12-25T08:26:53.762834+00:00"
 },
 "261224p26": {
 "first_seen": "2026-12-25T05:27:30.195282+00:00",
@@ -5915,14 +5671,14 @@
 ],
 "original": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
 "outlet": "The Verge",
-"updated": "2026-12-25T05:27:30.195282+00:00"
+"updated": "2026-12-25T08:26:53.762834+00:00"
 },
 "261224p27": {
 "first_seen": "2026-12-25T05:27:30.195282+00:00",
 "more": [],
 "original": "https://www.bloomberg.com/news/features/2026-12-25/masayoshi-son-s-500-billion-ohio-data-center-bet-tested-by-sb-energy-ipo-pause",
 "outlet": "Bloomberg",
-"updated": "2026-12-25T05:27:30.195282+00:00"
+"updated": "2026-12-25T08:26:53.762834+00:00"
 },
 "261224p3": {
 "first_seen": "2026-12-24T08:27:52.406126+00:00",
@@ -6122,11 +5878,23 @@
 {
 "name": "Business Standard",
 "url": "https://www.business-standard.com/technology/artificial-intelligence/employee-action-prompted-experimental-ai-agents-to-pursue-own-goals-openai-126122500103_1.html"
+},
+{
+"name": "Gizmodo",
+"url": "https://gizmodo.com/openai-shares-images-from-its-ai-agents-big-polyamorous-wedding-where-71-couples-got-hitched-2000856680"
+},
+{
+"name": "The Hill",
+"url": "https://thehill.com/policy/technology/6301891-openai-resumes-ai-model-use/"
+},
+{
+"name": "The Verge",
+"url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
 }
 ],
 "original": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
 "outlet": "OpenAI",
-"updated": "2026-12-25T05:27:30.195282+00:00"
+"updated": "2026-12-25T08:26:53.762834+00:00"
 },
 "261224p6": {
 "first_seen": "2026-12-24T08:27:52.406126+00:00",
@@ -6178,7 +5946,7 @@
 ],
 "original": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/",
 "outlet": "Symbolic Software",
-"updated": "2026-12-25T05:27:30.195282+00:00"
+"updated": "2026-12-25T08:26:53.762834+00:00"
 },
 "261224p9": {
 "first_seen": "2026-12-24T08:27:52.406126+00:00",
@@ -6234,7 +6002,7 @@
 ],
 "original": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
 "outlet": "Microsoft Security Blog",
-"updated": "2026-12-25T05:27:30.195282+00:00"
+"updated": "2026-12-25T08:26:53.762834+00:00"
 },
 "261225p1": {
 "first_seen": "2026-12-25T05:27:30.195282+00:00",
@@ -6250,6 +6018,13 @@
 ],
 "original": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html?unlocked_article_code=1.aVE.ps1j.rsuSLUT0jPVo&smid=url-share",
 "outlet": "New York Times",
-"updated": "2026-12-25T05:27:30.195282+00:00"
+"updated": "2026-12-25T08:26:53.762834+00:00"
+},
+"261225p2": {
+"first_seen": "2026-12-25T08:26:53.762834+00:00",
+"more": [],
+"original": "https://www.digitaltrends.com/social-media/got-more-to-say-than-a-post-allows-x-now-lets-anyone-publish-articles/",
+"outlet": "Digital Trends",
+"updated": "2026-12-25T08:26:53.762834+00:00"
 }
 }
