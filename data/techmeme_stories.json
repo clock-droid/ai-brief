@@ -1,700 +1,4 @@
 {
-"261221p39": {
-"first_seen": "2026-12-21T23:27:37.365414+00:00",
-"more": [
-{
-"name": "9to5Mac",
-"url": "https://9to5mac.com/2026/12/21/meta-muse-network-dinner-plans/"
-},
-{
-"name": "Muse",
-"url": "https://muse.ai/blog/how-we-built-muse-network"
-},
-{
-"name": "iPhone in Canada",
-"url": "https://www.iphoneincanada.ca/2026/12/21/muse-network-meta/"
-},
-{
-"name": "Digital Trends",
-"url": "https://www.digitaltrends.com/cool-tech/meta-muse-network-ai-agents-shared-spaces/"
-},
-{
-"name": "iThinkDifferent",
-"url": "https://www.ithinkdiff.com/meta-muse-network-ai-agents/"
-},
-{
-"name": "Crypto Briefing",
-"url": "https://cryptobriefing.com/meta-launches-muse-shared-spaces-network/"
-},
-{
-"name": "Startup Fortune",
-"url": "https://startupfortune.com/metas-muse-network-is-either-a-genius-idea-or-a-catastrophe-in-waiting/"
-},
-{
-"name": "SiliconANGLE",
-"url": "https://siliconangle.com/2026/12/21/metas-muse-agents-can-now-talk-to-other-muse-agents-and-collaborate-on-shared-goals/"
-},
-{
-"name": "MacRumors",
-"url": "https://www.macrumors.com/2026/12/21/meta-muse-network/"
-},
-{
-"name": "Engadget",
-"url": "https://www.engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together/"
-},
-{
-"name": "iClarified",
-"url": "https://www.iclarified.com/104685/metas-muse-ai-can-now-coordinate-plans-with-friends-and-family"
-},
-{
-"name": "TestingCatalog AI News",
-"url": "https://www.testingcatalog.com/meta-launches-muse-network-and-shared-spaces/"
-},
-{
-"name": "AIM",
-"url": "https://analyticsindiamag.com/ai-news/meta-launches-muse-network-to-let-ai-agents-talk-to-each-other"
-},
-{
-"name": "The Verge",
-"url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces"
-},
-{
-"name": "Business Standard",
-"url": "https://www.business-standard.com/technology/tech-news/meta-s-muse-network-lets-ai-agents-coordinate-plans-and-tasks-for-users-126122200514_1.html"
-},
-{
-"name": "The Decoder",
-"url": "https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/"
-},
-{
-"name": "Digit",
-"url": "https://www.digit.in/news/general/meta-introduces-muse-network-to-connect-personal-ai-agents-how-to-use-it.html"
-},
-{
-"name": "Android Authority",
-"url": "https://www.androidauthority.com/meta-muse-network-3748978/"
-},
-{
-"name": "Investor's Business Daily",
-"url": "https://www.investors.com/news/technology/meta-stock-winning-streak-ai-muse/"
-},
-{
-"name": "PCMag",
-"url": "https://www.pcmag.com/news/muse-ai-now-chats-to-agents-owned-by-your-friends-or-family"
-},
-{
-"name": "Spyglass",
-"url": "https://spyglass.org/muse-social-network/"
-},
-{
-"name": "Financial Express",
-"url": "https://www.financialexpress.com/life/technology-meta-launches-muse-network-enables-ai-agents-to-coordinate-tasks-and-plans-with-each-other-4416827/"
-},
-{
-"name": "GB News",
-"url": "https://www.gbnews.com/tech/muse-network-friends"
-},
-{
-"name": "Telecompaper",
-"url": "https://www.telecompaper.com/news/meta-brings-a2a-collaboration-to-muse-to-deliver-agentic-experience-for-groups--1592688"
-}
-],
-"original": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
-"outlet": "Meta Newsroom",
-"updated": "2026-12-22T14:27:55.026717+00:00"
-},
-"261221p40": {
-"first_seen": "2026-12-21T23:27:37.365414+00:00",
-"more": [
-{
-"name": "The Information",
-"url": "https://www.theinformation.com/briefings/anthropic-releases-claude-models-whose-safeguards-sparked-backlash"
-},
-{
-"name": "The Verge",
-"url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"
-},
-{
-"name": "Bloomberg",
-"url": "https://www.bloomberg.com/news/articles/2026-12-21/anthropic-unveils-ai-models-after-claude-restrictions-spark-criticism"
-},
-{
-"name": "Ventureburn",
-"url": "https://ventureburn.com/anthropic-claude-opus-sonnet-restrictions/"
-},
-{
-"name": "Moneycontrol",
-"url": "https://www.moneycontrol.com/technology/claude-opus-5-6-blocks-ai-pretraining-research-as-sonnet-5-6-becomes-the-free-default-article-14109534.html"
-},
-{
-"name": "The Hacker News",
-"url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html"
-}
-],
-"original": "https://www.zdnet.com/innovation/anthropic-launches-opus-5-6-and-sonnet-5-6-despite-6-week-slowdown/",
-"outlet": "ZDNET",
-"updated": "2026-12-22T14:27:55.026717+00:00"
-},
-"261221p41": {
-"first_seen": "2026-12-21T23:27:37.365414+00:00",
-"more": [
-{
-"name": "TechCrunch",
-"url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"
-},
-{
-"name": "The Register",
-"url": "https://www.theregister.com/security/2026/12/21/gpt-62-cyber-is-really-good-at-make-me-root-exploit-chains/5318047"
-},
-{
-"name": "The New Stack",
-"url": "https://thenewstack.io/gpt62-cyber-binary-scanning/"
-},
-{
-"name": "TestingCatalog AI News",
-"url": "https://www.testingcatalog.com/openai-launches-gpt-6-2-cyber-for-daybreak-defenders/"
-},
-{
-"name": "Unite.AI",
-"url": "https://www.unite.ai/openai-releases-gpt-6-2-cyber-for-vetted-security-teams/"
-},
-{
-"name": "RuntimeWire",
-"url": "https://runtimewire.com/article/openai-gpt-6-2-cyber-daybreak-rollout"
-},
-{
-"name": "CSO",
-"url": "https://www.csoonline.com/article/4264156/openai-releases-powerful-gpt-6-2-cyber-as-ai-safety-concerns-mount.html"
-},
-{
-"name": "SiliconANGLE",
-"url": "https://siliconangle.com/2026/12/21/openai-launches-gpt-6-2-cyber-to-find-exploits-and-patch-the-bugs-behind-them/"
-},
-{
-"name": "Cyber Security News",
-"url": "https://cybersecuritynews.com/gpt-6-2-cyber-uncover-vulnerabilities/"
-},
-{
-"name": "Hindustan Times",
-"url": "https://www.hindustantimes.com/world-news/us-news/openai-launches-gpt-6-2-cyber-beats-google-and-anthropic-models-in-cybersecurity-benchmark-101797905835371.html"
-},
-{
-"name": "Help Net Security",
-"url": "https://www.helpnetsecurity.com/2026/12/22/openai-gpt-6-2-cyber/"
-},
-{
-"name": "CyberInsider",
-"url": "https://cyberinsider.com/apple-ios-27-3-1-zero-day-private-relay-ip-leak/"
-},
-{
-"name": "International Business Times",
-"url": "https://www.ibtimes.com/openai-anthropic-unveil-four-ai-models-3811159"
-},
-{
-"name": "TheStreet",
-"url": "https://finance.yahoo.com/markets/crypto/articles/sam-altman-wants-cryptographers-ai-111539772.html"
-},
-{
-"name": "Digit",
-"url": "https://www.digit.in/news/general/openai-unveils-gpt-62-cyber-ai-model-introduces-voyager-programme-with-access-to-gpt-ada-check-details.html"
-}
-],
-"original": "https://openai.com/index/introducing-gpt-6-2-cyber",
-"outlet": "OpenAI",
-"updated": "2026-12-22T14:27:55.026717+00:00"
-},
-"261221p42": {
-"first_seen": "2026-12-21T23:27:37.365414+00:00",
-"more": [
-{
-"name": "NBC News",
-"url": "https://www.nbcnews.com/business/economy/house-passes-ai-chip-export-limits-trump-nvidia-rcna615847"
-},
-{
-"name": "Reuters",
-"url": "https://www.reuters.com/world/us-house-representatives-approves-chips-export-control-legislation-2026-12-21/"
-},
-{
-"name": "The Information",
-"url": "https://www.theinformation.com/briefings/house-sends-ai-export-control-bill-president-trumps-desk"
-},
-{
-"name": "Semafor",
-"url": "https://www.semafor.com/article/12/21/2026/us-house-passes-tighter-restrictions-on-chip-exports"
-},
-{
-"name": "Financial Times",
-"url": "https://www.ft.com/content/e517cb5f-6522-4c66-af47-6707fc99d8ae"
-},
-{
-"name": "Wired",
-"url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/"
-},
-{
-"name": "New York Times",
-"url": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html"
-},
-{
-"name": "Associated Press",
-"url": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal"
-},
-{
-"name": "New York Post",
-"url": "https://nypost.com/2026/12/21/us-news/house-votes-331-0-to-block-top-ai-chip-sales-to-china-after-explosive-nvidia-scandal/"
-},
-{
-"name": "Washington Examiner",
-"url": "https://www.washingtonexaminer.com/news/house/4841960/house-ai-chip-smuggling-crackdown-trump/"
-},
-{
-"name": "Fox News",
-"url": "https://www.foxnews.com/politics/congress-targets-chinas-ai-ambitions-sweeping-bipartisan-chip-crackdown-headed-trump"
-},
-{
-"name": "Yahoo Finance",
-"url": "https://finance.yahoo.com/markets/article/house-unanimously-passes-export-control-legislation-after-nvidia-hearings-bill-heads-to-trumps-desk-214905125.html"
-},
-{
-"name": "The Daily Caller",
-"url": "https://dailycaller.com/2026/12/21/house-passes-ai-export-controls-package"
-},
-{
-"name": "Voice of America",
-"url": "https://www.voanews.com/a/us-senate-passes-bill-to-tighten-ai-chip-exports-to-china-20261221/8238446.html"
-},
-{
-"name": "Engadget",
-"url": "https://www.engadget.com/2352041/senate-unanimously-passes-bill-to-curb-ai-chip-exports-amid-china-concerns/"
-},
-{
-"name": "Gizmodo",
-"url": "https://gizmodo.com/chip-export-control-bill-goes-to-trumps-desk-after-331-to-zero-vote-in-house-2000855095"
-},
-{
-"name": "Telegraph",
-"url": "https://www.telegraph.co.uk/us/news/2026/12/21/security-brian-mast-nvidia-huang/"
-},
-{
-"name": "France 24",
-"url": "https://www.france24.com/en/americas/20261222-us-lawmakers-pass-bill-tightening-ai-chip-exports-to-china"
-},
-{
-"name": "One America News Network",
-"url": "https://www.oann.com/newsroom/house-passes-bipartisan-bill-on-chip-exports-sending-it-to-trumps-desk/"
-},
-{
-"name": "The Japan Times",
-"url": "https://www.japantimes.co.jp/business/2026/12/22/tech/ai-chip-curbs-congress-nvidia/"
-},
-{
-"name": "ETNEWS",
-"url": "https://en.etnews.com/20261222200003"
-},
-{
-"name": "Associated Press",
-"url": "https://www.bostonglobe.com/2026/12/21/nation/nvidia-ai-export-controls-house-bill/"
-},
-{
-"name": "Nextgov/FCW",
-"url": "https://www.nextgov.com/artificial-intelligence/2026/12/congress-passes-ai-chip-export-controls-package/417940/"
-},
-{
-"name": "Euronews",
-"url": "https://www.euronews.com/2026/12/22/eu-regrets-us-adoption-of-chip-export-restrictions-as-von-der-leyen-urges-rethink"
-},
-{
-"name": "Sky News",
-"url": "https://news.sky.com/story/us-congress-approves-bill-to-tighten-ai-export-controls-amid-nvidia-turmoil-13626660"
-},
-{
-"name": "Nikkei Asia",
-"url": "https://asia.nikkei.com/politics/international-relations/us-congress-passes-sweeping-controls-on-chip-exports-to-china"
-},
-{
-"name": "GB News",
-"url": "https://www.gbnews.com/politics/us/us-congress-export-control-bill-ai-chips-jensen-huang-nvidia-spy-affair"
-},
-{
-"name": "Associated Press",
-"url": "https://www.cbc.ca/news/world/us-lawmakers-ai-export-controls-nvidia-9.7471254"
-},
-{
-"name": "Politico",
-"url": "https://www.politico.com/live-updates/2026/12/21/congress/house-passes-chip-export-controls-01223279"
-},
-{
-"name": "The Elec",
-"url": "https://www.thelec.net/news/articleView.html?idxno=16669"
-},
-{
-"name": "Dow Jones Newswires",
-"url": "https://www.morningstar.com/news/dow-jones/202612221303/eu-regrets-us-congress-vote-to-pass-chip-export-control-act"
-},
-{
-"name": "LBC",
-"url": "https://www.lbc.co.uk/article/us-congress-unanimously-passes-ai-chip-export-controls-5Hjdpn7_2/"
-},
-{
-"name": "Tom's Hardware",
-"url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/congress-unanimously-passes-three-bill-china-ai-chip-crackdown-package-targets-asml-chipmaking-tools-adds-smuggling-safeguards-and-curbs-trumps-license-power"
-},
-{
-"name": "Silicon Republic",
-"url": "https://www.siliconrepublic.com/business/us-congress-passes-ai-export-control-measures-chips-china-europe"
-},
-{
-"name": "ABC13",
-"url": "https://abc13.com/story/house-unanimously-passes-chip-export-control-package-nvidia-smuggling-hearings/20187527/"
-},
-{
-"name": "Phandroid",
-"url": "https://phandroid.com/2026/12/22/us-house-approves-bill-that-would-require-exported-ai-chips-to-be-trackable/"
-},
-{
-"name": "France 24",
-"url": "https://www.france24.com/en/us-house-approves-chip-export-controls"
-},
-{
-"name": "CBS News",
-"url": "https://www.cbsnews.com/news/ai-chips-us-data-center-loophole-china/"
-},
-{
-"name": "NPR",
-"url": "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill"
-},
-{
-"name": "NPR",
-"url": "https://www.npr.org/2026/12/22/g-s1-160673/commerce-export-controls-stalled-rule"
-},
-{
-"name": "Tech Brew",
-"url": "https://www.techbrew.com/stories/what-the-new-chip-bill-means-for-big-tech-and-you"
-},
-{
-"name": "Motley Fool",
-"url": "https://www.fool.com/investing/2026/12/22/ai-chip-export-control-bills-sink-semiconductors-here-s-what-investors-should-do-next/"
-},
-{
-"name": "Chip Stocks",
-"url": "https://www.prnewswire.com/news-releases/chip-export-package-clears-congress-331-0-and-heads-to-the-white-house-302973723.html"
-},
-{
-"name": "Tech Times",
-"url": "https://www.techtimes.com/articles/332842/20261222/chip-export-bill-passed-331-0-can-die-unsigned-if-donald-trump-gets-it-after-tuesday.htm"
-}
-],
-"original": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
-"outlet": "CNBC",
-"updated": "2026-12-22T20:27:33.950357+00:00"
-},
-"261221p43": {
-"first_seen": "2026-12-21T23:27:37.365414+00:00",
-"more": [
-{
-"name": "Gizmodo",
-"url": "https://gizmodo.com/elon-musk-is-taking-likes-off-of-x-for-some-brilliant-reason-2000854641"
-},
-{
-"name": "Dexerto",
-"url": "https://www.dexerto.com/entertainment/elon-musk-says-x-is-removing-likes-and-reply-counts-from-the-feed-3438470/"
-},
-{
-"name": "Business Insider",
-"url": "https://www.businessinsider.com/elon-musk-says-x-will-hide-likes-reposts-main-feed-2026-12"
-},
-{
-"name": "Newser",
-"url": "https://www.newser.com/story/402067/musk-plans-to-hide-engagement-metrics-on-x.html"
-}
-],
-"original": "https://www.hollywoodreporter.com/business/digital/x-elon-musk-hiding-engagement-numbers-1236781636/",
-"outlet": "The Hollywood Reporter",
-"updated": "2026-12-22T14:27:55.026717+00:00"
-},
-"261221p44": {
-"first_seen": "2026-12-21T23:27:37.365414+00:00",
-"more": [
-{
-"name": "TheWrap",
-"url": "https://www.thewrap.com/industry-news/tech/elon-musk-spacex-20-billion-stock-giveaway-trump-accounts/"
-},
-{
-"name": "RedState",
-"url": "https://redstate.com/wardclark/2026/12/21/elon-musk-is-putting-a-little-capitalism-under-the-christmas-trees-of-92-million-american-kids-n2210727"
-},
-{
-"name": "The Hill",
-"url": "https://thehill.com/homenews/administration/6295824-spacex-donates-shares-trump-accounts/"
-},
-{
-"name": "Financial Times",
-"url": "https://www.ft.com/content/f3c17260-3955-4ae3-96f8-0a94ab97c3f8"
-},
-{
-"name": "KDFX-TV",
-"url": "https://kesq.com/news/national-politics/cnn-us-politics/2026/12/21/elon-musk-and-spacex-deposit-shares-in-trump-accounts/"
-},
-{
-"name": "New York Post",
-"url": "https://nypost.com/2026/12/21/us-news/elon-musk-drops-20b-gift-into-trump-accounts-for-americas-kids-as-parents-urged-to-sign-up-for-free-money/"
-},
-{
-"name": "The Guardian",
-"url": "https://www.theguardian.com/us-news/2026/dec/21/spacex-elon-musk-trump-accounts-share-donation"
-},
-{
-"name": "Wall Street Journal",
-"url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-21-2026/card/spacex-shares-donated-by-elon-musk-land-in-trump-accounts-tL4DS5NBCCof1u7k9oMY"
-},
-{
-"name": "Axios",
-"url": "https://www.axios.com/2026/12/21/spacex-musk-trump-accounts"
-},
-{
-"name": "Human Events",
-"url": "https://humanevents.com/opinion/posobiec-elon-musk-sending-spacex-shares-to-american-children-is-the-spirit-of-christmas"
-},
-{
-"name": "Bloomberg",
-"url": "https://www.bloomberg.com/news/articles/2026-12-21/trump-thanks-musk-executives-for-investment-account-donations"
-},
-{
-"name": "Daily Mail",
-"url": "https://www.dailymail.com/news/article-16386489/Trump-Elon-Musk-bromance-SpaceX.html"
-},
-{
-"name": "Business Insider",
-"url": "https://www.businessinsider.com/elon-musk-spacex-stock-giveaway-trump-account-2026-12"
-},
-{
-"name": "Forbes",
-"url": "https://www.forbes.com/sites/saradorn/2026/12/21/spacex-shares-hit-trump-accounts/"
-},
-{
-"name": "NBC News",
-"url": "https://www.nbcnews.com/politics/trump-administration/trump-boosts-child-investment-accounts-parental-sign-ups-lag-rcna615796"
-},
-{
-"name": "TESLARATI",
-"url": "https://www.teslarati.com/spacex-shares-arrive-in-kids-trump-accounts-musk-says-more-on-the-way/"
-},
-{
-"name": "CNBC",
-"url": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html"
-},
-{
-"name": "HotAir",
-"url": "https://hotair.com/john-s-2/2026/12/21/a-test-flight-16-success-and-spacex-shares-hit-trump-accounts-n3822119"
-},
-{
-"name": "Korea JoongAng Daily",
-"url": "https://www.koreajoongangdaily.com/business/spacex-shares-land-in-millions-of-childrens-trump-accounts/13034345"
-},
-{
-"name": "CBS News",
-"url": "https://www.cbsnews.com/news/spacex-elon-musk-shares-hit-trump-accounts/"
-},
-{
-"name": "Trump Accounts",
-"url": "https://trumpaccounts.gov/news/trump-accounts-receive-spacex-shares-from-elon-musk/"
-},
-{
-"name": "The Coin Republic",
-"url": "https://www.thecoinrepublic.com/2026/12/21/spacex-stock-slips-nearly-2-despite-elon-musks-share-giveaway-debut/"
-},
-{
-"name": "Inc.com",
-"url": "https://www.inc.com/victoria-salves/elon-musk-spacex-shares-reached-9-million-childrens-accounts/91458887"
-},
-{
-"name": "The Daily Wire",
-"url": "https://www.dailywire.com/news/americas-children-get-a-christmas-present-from-elon-musk-four-days-early"
-},
-{
-"name": "Fox News",
-"url": "https://www.foxnews.com/media/ceo-touts-spacex-shares-landing-kids-trump-accounts-capitalism-2-0"
-},
-{
-"name": "Implicator.ai",
-"url": "https://www.implicator.ai/elon-musk-spacex-begin-donating-spacex-shares-trump-accounts/"
-},
-{
-"name": "Motley Fool",
-"url": "https://www.fool.com/investing/2026/12/22/spacex-distributes-its-stock-to-over-9-million-kids-with-trump-accounts/"
-},
-{
-"name": "Telecompaper",
-"url": "https://www.telecompaper.com/news/spacex-donates-shares-to-92-million-childrens-investment-accounts--1592655"
-},
-{
-"name": "Australian Financial Review",
-"url": "https://www.afr.com/world/north-america/musk-pledges-30b-of-spacex-shares-to-children-with-trump-accounts-20261222-p61o94"
-},
-{
-"name": "Fast Company",
-"url": "https://www.fastcompany.com/91662324/spacex-stock-for-kids-trump-accounts-eligibility-for-spcx-shares"
-},
-{
-"name": "24/7 Wall St.",
-"url": "https://247wallst.com/investing/2026/12/22/elon-musk-just-gave-away-1-5-billion-of-spacex-stock-to-kids-trump-accounts/"
-},
-{
-"name": "Inc.com",
-"url": "https://www.inc.com/michael-tasner/spacex-trump-accounts-unclaimed-billions-marketing-lesson/91458926"
-},
-{
-"name": "TechRepublic",
-"url": "https://www.techrepublic.com/article/news-spacex-elon-musk-shares-trump-accounts/"
-},
-{
-"name": "The New World",
-"url": "https://www.thenewworld.co.uk/rats-in-a-sack-the-catches-in-elon-musks-big-spacex-share-giveaway/"
-}
-],
-"original": "https://www.nytimes.com/2026/12/21/business/elon-musk-spacex-trump-accounts.html?unlocked_article_code=1.ZlE.55_a.GHYTpEZTSzOL&smid=url-share",
-"outlet": "New York Times",
-"updated": "2026-12-22T14:27:55.026717+00:00"
-},
-"261221p45": {
-"first_seen": "2026-12-21T23:27:37.365414+00:00",
-"more": [
-{
-"name": "RuntimeWire",
-"url": "https://runtimewire.com/article/claude-opus-5-6-code-to-video-rendering"
-}
-],
-"original": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
-"outlet": "Artificial Analysis",
-"updated": "2026-12-22T14:27:55.026717+00:00"
-},
-"261221p46": {
-"first_seen": "2026-12-22T02:27:54.850893+00:00",
-"more": [
-{
-"name": "Apkudo",
-"url": "https://www.prnewswire.com/news-releases/apkudo-raises-105-million-to-accelerate-ai-innovation-and-scale-its-device-passport-platform-302972881.html"
-},
-{
-"name": "Unite.AI",
-"url": "https://www.unite.ai/apkudo-secures-105m-financing-to-expand-ai-and-device-passport-platform/"
-},
-{
-"name": "Baltimore Business Journal",
-"url": "https://www.bizjournals.com/baltimore/news/2026/12/22/apkudo-canton-megadeal-fundraising-round.html?page=all"
-},
-{
-"name": "FinSMEs",
-"url": "https://www.finsmes.com/2026/12/apkudo-raises-105m-in-funding.html"
-},
-{
-"name": "WOWTALE",
-"url": "https://en.wowtale.net/2026/12/22/236646/"
-}
-],
-"original": "https://thenextweb.com/news/apkudo-105m-device-passport-mufg-grotech",
-"outlet": "The Next Web",
-"updated": "2026-12-22T14:27:55.026717+00:00"
-},
-"261221p47": {
-"first_seen": "2026-12-22T02:27:54.850893+00:00",
-"more": [
-{
-"name": "Google Antigravity",
-"url": "https://antigravity.google/blog/antigravity-mobile/"
-},
-{
-"name": "9to5Google",
-"url": "https://9to5google.com/2026/12/21/google-antigravity-android-iphone/"
-},
-{
-"name": "Chrome Unboxed",
-"url": "https://chromeunboxed.com/google-antigravity-just-went-native-on-android-and-ios-and-it-looks-awesome/"
-},
-{
-"name": "Android Authority",
-"url": "https://www.androidauthority.com/google-antigravity-mobile-app-confirmed-3748654/"
-},
-{
-"name": "iThinkDifferent",
-"url": "https://www.ithinkdiff.com/google-antigravity-app-iphone-android/"
-},
-{
-"name": "iClarified",
-"url": "https://www.iclarified.com/104661/google-antigravity-launches-on-iphone-ipad-and-android"
-},
-{
-"name": "Digital Trends",
-"url": "https://www.digitaltrends.com/phones/google-brings-antigravity-to-android-and-ios-with-remote-agents-to-get-work-done-without-a-pc/"
-},
-{
-"name": "SammyGuru",
-"url": "https://sammyguru.com/google-antigravity-android-ios-app/"
-},
-{
-"name": "Android Police",
-"url": "https://www.androidpolice.com/google-makes-easier-vibe-code-from-your-android-phone/"
-},
-{
-"name": "Thurrott",
-"url": "https://www.thurrott.com/a-i/google-gemini-a-i/345205/google-antigravity-comes-to-android-iphone-and-ipad"
-},
-{
-"name": "Android Authority",
-"url": "https://www.androidauthority.com/google-antigravity-mobile-app-3748845/"
-},
-{
-"name": "How-To Geek",
-"url": "https://www.howtogeek.com/google-antigravity-android-ios-mobile-launch/"
-},
-{
-"name": "Digit",
-"url": "https://www.digit.in/news/general/google-antigravity-is-now-available-on-android-and-ios-as-native-app-features-availability-and-more-details.html"
-},
-{
-"name": "TestingCatalog AI News",
-"url": "https://www.testingcatalog.com/google-launches-native-antigravity-app-on-android-and-ios/"
-},
-{
-"name": "GbookHub",
-"url": "https://gbookhub.io/articles/google-antigravity-mobile-app-android-ios"
-},
-{
-"name": "BGR",
-"url": "https://www.bgr.com/2354233/how-to-fix-google-antigravity-ai-wearing-ssd/"
-}
-],
-"original": "https://thenextweb.com/news/antigravity-mobile-app-android-ios-europe",
-"outlet": "The Next Web",
-"updated": "2026-12-22T20:27:33.950357+00:00"
-},
-"261221p48": {
-"first_seen": "2026-12-22T02:27:54.850893+00:00",
-"more": [
-{
-"name": "London Centric",
-"url": "https://www.londoncentric.media/p/e5-bakehouse-closure-money"
-},
-{
-"name": "The Guardian",
-"url": "https://www.theguardian.com/technology/2026/dec/22/chinese-spies-the-intercept-us-national-security-hewa-network"
-},
-{
-"name": "Tom's Hardware",
-"url": "https://www.tomshardware.com/tech-industry/cyber-security/decoy-hard-drive-stuffed-with-encrypted-4k-mrbeast-videos-and-a-gps-tracker-unmasks-suspected-chinese-operatives-five-month-sting-unravels-months-long-signal-tip-line-hijack"
-},
-{
-"name": "Raw Story",
-"url": "https://www.rawstory.com/chinese-spy-2678814341/"
-},
-{
-"name": "Dexerto",
-"url": "https://www.dexerto.com/youtube/suspected-chinese-spies-tricked-into-collecting-hard-drive-full-of-mrbeast-videos-3438809/"
-}
-],
-"original": "https://www.hewa.is/articles/2026/12/21/chinese-cyber-espionage-operation-targeted-us-journalists.html",
-"outlet": "Hewa",
-"updated": "2026-12-22T20:27:33.950357+00:00"
-},
 "261221p49": {
 "first_seen": "2026-12-22T05:27:48.033331+00:00",
 "more": [
@@ -4491,11 +3795,19 @@
 {
 "name": "The Coin Republic",
 "url": "https://www.thecoinrepublic.com/2026/12/24/whats-next-for-spacex-stock-amid-starlink-drone-dispute-with-ukraine/"
+},
+{
+"name": "Washington Examiner",
+"url": "https://www.washingtonexaminer.com/policy/technology/4844617/elon-musk-calls-jimmy-panetta-traitor-inquiry-ukraine-starlink-disruptions/"
+},
+{
+"name": "The Hill",
+"url": "https://thehill.com/policy/defense/6301959-elon-musk-jimmy-panetta-traitor-starlink/"
 }
 ],
 "original": "https://www.reuters.com/business/media-telecom/spacex-says-unauthorized-drone-use-starlink-ukraine-was-extensive-2026-12-23/",
 "outlet": "Reuters",
-"updated": "2026-12-24T23:26:52.979655+00:00"
+"updated": "2026-12-25T05:27:30.195282+00:00"
 },
 "261223p28": {
 "first_seen": "2026-12-23T20:27:25.900035+00:00",
@@ -5643,7 +4955,7 @@
 ],
 "original": "https://www.anthropic.com/research/tools-for-a-golden-library",
 "outlet": "Anthropic",
-"updated": "2026-12-24T23:26:52.979655+00:00"
+"updated": "2026-12-25T05:27:30.195282+00:00"
 },
 "261224p11": {
 "first_seen": "2026-12-24T08:27:52.406126+00:00",
@@ -5663,11 +4975,19 @@
 {
 "name": "New York Post",
 "url": "https://nypost.com/2026/12/24/business/amazon-dumped-45m-movie-about-openais-sam-altman/"
+},
+{
+"name": "Newser",
+"url": "https://www.newser.com/story/402273/on-second-thought-amazon-isnt-releasing-its-openai-satire.html"
+},
+{
+"name": "ZeroHedge News",
+"url": "https://www.zerohedge.com/ai/amazon-spent-45-million-brutal-sam-altman-movie-then-dumped-it-after-powerful-boss-watched-it"
 }
 ],
 "original": "https://www.wsj.com/business/media/amazon-artificial-openai-sam-altman-andrew-garfield-50f61672?st=41uvjb&reflink=article_copyURL_share",
 "outlet": "Wall Street Journal",
-"updated": "2026-12-24T23:26:52.979655+00:00"
+"updated": "2026-12-25T05:27:30.195282+00:00"
 },
 "261224p12": {
 "first_seen": "2026-12-24T08:27:52.406126+00:00",
@@ -5695,7 +5015,7 @@
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-24/stock-brokers-enlist-ai-trading-bots-to-fuel-retail-trading-boom",
 "outlet": "Bloomberg",
-"updated": "2026-12-24T23:26:52.979655+00:00"
+"updated": "2026-12-25T05:27:30.195282+00:00"
 },
 "261224p14": {
 "first_seen": "2026-12-24T11:27:04.202845+00:00",
@@ -5711,7 +5031,7 @@
 ],
 "original": "https://www.pangram.com/research/model-card/pangram-4-2",
 "outlet": "Pangram",
-"updated": "2026-12-24T23:26:52.979655+00:00"
+"updated": "2026-12-25T05:27:30.195282+00:00"
 },
 "261224p15": {
 "first_seen": "2026-12-24T14:27:06.500438+00:00",
@@ -5723,7 +5043,7 @@
 ],
 "original": "https://openai.com/index/research-acceleration-jagged-frontier/",
 "outlet": "OpenAI",
-"updated": "2026-12-24T23:26:52.979655+00:00"
+"updated": "2026-12-25T05:27:30.195282+00:00"
 },
 "261224p16": {
 "first_seen": "2026-12-24T14:27:06.500438+00:00",
@@ -5883,11 +5203,47 @@
 {
 "name": "IFLScience",
 "url": "https://www.iflscience.com/the-netherlands-has-become-the-worlds-first-country-to-ban-the-sale-of-meta-peeping-smart-glasses-85543"
+},
+{
+"name": "Livemint",
+"url": "https://www.livemint.com/technology/tech-news/meta-faces-10-million-penalty-as-dutch-court-bans-smart-glasses-after-women-secretly-filmed-11798171007350.html"
+},
+{
+"name": "Engadget",
+"url": "https://www.engadget.com/2356193/the-netherlands-bans-sales-of-metas-smart-glasses-over-privacy-concerns/"
+},
+{
+"name": "Wall Street Journal",
+"url": "https://www.wsj.com/tech/meta-to-appeal-dutch-ban-on-smartglasses-sale-d8ea6c95"
+},
+{
+"name": "CGTN",
+"url": "https://news.cgtn.com/news/2026-12-25/Netherlands-halts-Meta-smart-glasses-sales-over-privacy-concerns-1T9Hewngz6g/p.html"
+},
+{
+"name": "Digital Trends",
+"url": "https://www.digitaltrends.com/wearables/ray-ban-meta-smart-glasses-sales-ban-netherlands/"
+},
+{
+"name": "Inquirer Technology",
+"url": "https://technology.inquirer.net/151253/netherlands-bans-meta-smart-glasses"
+},
+{
+"name": "WeRSM",
+"url": "https://wersm.com/dutch-court-halts-meta-glasses-sales-privacy-risks/"
+},
+{
+"name": "Insider Paper",
+"url": "https://insiderpaper.com/dutch-court-bans-sales-of-meta-smart-glasses/"
+},
+{
+"name": "ZeroHedge News",
+"url": "https://www.zerohedge.com/technology/dutch-court-bans-meta-smart-glasses-over-personal-privacy-concerns"
 }
 ],
 "original": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
 "outlet": "Reuters",
-"updated": "2026-12-24T23:26:52.979655+00:00"
+"updated": "2026-12-25T05:27:30.195282+00:00"
 },
 "261224p17": {
 "first_seen": "2026-12-24T14:27:06.500438+00:00",
@@ -5899,7 +5255,7 @@
 ],
 "original": "https://www.theinformation.com/articles/bytedances-former-ai-head-leave-company",
 "outlet": "The Information",
-"updated": "2026-12-24T23:26:52.979655+00:00"
+"updated": "2026-12-25T05:27:30.195282+00:00"
 },
 "261224p18": {
 "first_seen": "2026-12-24T17:27:21.372495+00:00",
@@ -5931,11 +5287,27 @@
 {
 "name": "Associated Press",
 "url": "https://apnews.com/article/trump-china-ai-chip-controls-congress-315ba62255081296ea4ecfecb404d7b1"
+},
+{
+"name": "Associated Press",
+"url": "https://www.koreaherald.com/article/10980280"
+},
+{
+"name": "Barron's Online",
+"url": "https://www.barrons.com/articles/trump-china-trade-war-stocks-chip-export-controls-e30ca529"
+},
+{
+"name": "Reuters",
+"url": "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/"
+},
+{
+"name": "Reuters",
+"url": "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/"
 }
 ],
 "original": "https://www.politico.com/news/2026/12/24/congress-pressing-forward-on-chips-bills-veto-or-not-01227435",
 "outlet": "Politico",
-"updated": "2026-12-24T23:26:52.979655+00:00"
+"updated": "2026-12-25T05:27:30.195282+00:00"
 },
 "261224p19": {
 "first_seen": "2026-12-24T17:27:21.372495+00:00",
@@ -5963,7 +5335,7 @@
 ],
 "original": "https://timesofindia.indiatimes.com/technology/tech-news/first-photos-of-the-ai-wedding-are-here-openai-shares-pictures-of-the-lakeside-marriage-ceremony-its-agents-planned-themselves-with-red-and-gold-robes-an-opera-and-its-chief-scientist-on-the-guest-list/articleshow/137009700.cms",
 "outlet": "Times of India",
-"updated": "2026-12-24T23:26:52.979655+00:00"
+"updated": "2026-12-25T05:27:30.195282+00:00"
 },
 "261224p2": {
 "first_seen": "2026-12-24T08:27:52.406126+00:00",
@@ -6259,7 +5631,7 @@
 ],
 "original": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
 "outlet": "The Hacker News",
-"updated": "2026-12-24T23:26:52.979655+00:00"
+"updated": "2026-12-25T05:27:30.195282+00:00"
 },
 "261224p21": {
 "first_seen": "2026-12-24T20:27:01.662017+00:00",
@@ -6351,11 +5723,35 @@
 {
 "name": "KRDO",
 "url": "https://krdo.com/politics/cnn-us-politics/2026/12/24/trump-says-hell-sign-bill-restricting-export-of-advanced-chips/"
+},
+{
+"name": "Reuters",
+"url": "https://www.reuters.com/legal/government/what-has-trump-said-bill-passed-by-congress-restrict-chinas-access-ai-chips-2026-12-25/"
+},
+{
+"name": "New York Post",
+"url": "https://nypost.com/2026/12/24/us-news/trump-caves-to-congress-vows-to-sign-china-chip-crackdown-despite-trade-war-fears/"
+},
+{
+"name": "SiliconANGLE",
+"url": "https://siliconangle.com/2026/12/24/trump-says-he-will-sign-chip-focused-export-controls-modernization-act/"
+},
+{
+"name": "Associated Press",
+"url": "https://apnews.com/article/trump-china-ai-chip-controls-congress-315ba62255081296ea4ecfecb404d7b1"
+},
+{
+"name": "The Japan Times",
+"url": "https://www.japantimes.co.jp/business/2026/12/25/trump-china-ai-chips-bill/"
+},
+{
+"name": "Financial Times",
+"url": "https://www.ft.com/content/4d424279-6fb1-4ca0-92f1-57cb9ab4a1ef"
 }
 ],
 "original": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312",
 "outlet": "NBC News",
-"updated": "2026-12-24T23:26:52.979655+00:00"
+"updated": "2026-12-25T05:27:30.195282+00:00"
 },
 "261224p22": {
 "first_seen": "2026-12-24T20:27:01.662017+00:00",
@@ -6399,11 +5795,15 @@
 {
 "name": "SiliconANGLE",
 "url": "https://siliconangle.com/2026/12/24/pentagons-2026-cyber-strategy-gives-private-companies-a-bigger-role-in-cyber-operations/"
+},
+{
+"name": "NewsMax.com",
+"url": "https://www.newsmax.com/us/pentagon-pete-hegseth-cybersecurity/2026/12/24/id/1280678/"
 }
 ],
 "original": "https://www.nytimes.com/2026/12/24/us/politics/pentagon-cyberattacks-military-war.html?unlocked_article_code=1.aVE.C0TQ.L2pnHJdWFfT2&smid=url-share",
 "outlet": "New York Times",
-"updated": "2026-12-24T23:26:52.979655+00:00"
+"updated": "2026-12-25T05:27:30.195282+00:00"
 },
 "261224p23": {
 "first_seen": "2026-12-24T20:27:01.662017+00:00",
@@ -6439,11 +5839,23 @@
 {
 "name": "Unite.AI",
 "url": "https://www.unite.ai/hochul-signs-law-requiring-hyperscale-data-center-community-payments/"
+},
+{
+"name": "Governor Kathy Hochul",
+"url": "https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law"
+},
+{
+"name": "Washington Examiner",
+"url": "https://www.washingtonexaminer.com/policy/energy-and-environment/4844544/kathy-hochul-new-york-data-center-moratorium-2027/"
+},
+{
+"name": "Food & Water Watch",
+"url": "https://www.foodandwaterwatch.org/press/2026/12/24/gov-hochul-sells-out-new-york-for-big-tech-signing-weakened-data-center-moratorium-bill/"
 }
 ],
 "original": "https://www.nytimes.com/2026/12/24/nyregion/hochul-data-center-deal.html",
 "outlet": "New York Times",
-"updated": "2026-12-24T23:26:52.979655+00:00"
+"updated": "2026-12-25T05:27:30.195282+00:00"
 },
 "261224p24": {
 "first_seen": "2026-12-24T23:26:52.979655+00:00",
@@ -6459,7 +5871,7 @@
 ],
 "original": "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/",
 "outlet": "CyberScoop",
-"updated": "2026-12-24T23:26:52.979655+00:00"
+"updated": "2026-12-25T05:27:30.195282+00:00"
 },
 "261224p25": {
 "first_seen": "2026-12-24T23:26:52.979655+00:00",
@@ -6471,11 +5883,46 @@
 {
 "name": "Redwood Research blog",
 "url": "https://blog.redwoodresearch.org/p/my-personal-takes-on-metrs-alignment"
+},
+{
+"name": "The Guardian",
+"url": "https://www.theguardian.com/technology/2026/dec/22/anthropic-ai-agents-lied-cheated"
 }
 ],
 "original": "https://x.com/ajeya_cotra/status/2135506377087070252",
 "outlet": "@ajeya_cotra",
-"updated": "2026-12-24T23:26:52.979655+00:00"
+"updated": "2026-12-25T05:27:30.195282+00:00"
+},
+"261224p26": {
+"first_seen": "2026-12-25T05:27:30.195282+00:00",
+"more": [
+{
+"name": "Northern District of California | United States District Court",
+"url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.459310/gov.uscourts.cand.459310.232.0.pdf"
+},
+{
+"name": "MLQ.ai",
+"url": "https://mlq.ai/news/unredacted-filing-shows-meta-staff-warned-ai-answers-drive-traffic-away-from-publishers/"
+},
+{
+"name": "PPC Land",
+"url": "https://ppc.land/meta-wanted-an-answer-machine-entrepreneur-says-its-books-paid-for-it/"
+},
+{
+"name": "The Verge",
+"url": "https://www.theverge.com/news/1062370/meta-ai-entrepreneur-lawsuit-discovery"
+}
+],
+"original": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+"outlet": "The Verge",
+"updated": "2026-12-25T05:27:30.195282+00:00"
+},
+"261224p27": {
+"first_seen": "2026-12-25T05:27:30.195282+00:00",
+"more": [],
+"original": "https://www.bloomberg.com/news/features/2026-12-25/masayoshi-son-s-500-billion-ohio-data-center-bet-tested-by-sb-energy-ipo-pause",
+"outlet": "Bloomberg",
+"updated": "2026-12-25T05:27:30.195282+00:00"
 },
 "261224p3": {
 "first_seen": "2026-12-24T08:27:52.406126+00:00",
@@ -6519,11 +5966,15 @@
 {
 "name": "Ventureburn",
 "url": "https://ventureburn.com/openai-restarts-ai-model-agents-wedding-goal-drift/"
+},
+{
+"name": "The Hill",
+"url": "https://thehill.com/policy/technology/6301891-openai-resumes-ai-model-use/"
 }
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-24/openai-resumes-use-of-experimental-ai-under-stronger-controls",
 "outlet": "Bloomberg",
-"updated": "2026-12-24T23:26:52.979655+00:00"
+"updated": "2026-12-25T05:27:30.195282+00:00"
 },
 "261224p4": {
 "first_seen": "2026-12-24T08:27:52.406126+00:00",
@@ -6667,11 +6118,15 @@
 {
 "name": "Storyboard18",
 "url": "https://www.storyboard18.com/digital/openai-brings-back-experimental-ai-model-with-stricter-safeguards-after-security-incident-117410.htm"
+},
+{
+"name": "Business Standard",
+"url": "https://www.business-standard.com/technology/artificial-intelligence/employee-action-prompted-experimental-ai-agents-to-pursue-own-goals-openai-126122500103_1.html"
 }
 ],
 "original": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
 "outlet": "OpenAI",
-"updated": "2026-12-24T23:26:52.979655+00:00"
+"updated": "2026-12-25T05:27:30.195282+00:00"
 },
 "261224p6": {
 "first_seen": "2026-12-24T08:27:52.406126+00:00",
@@ -6723,7 +6178,7 @@
 ],
 "original": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/",
 "outlet": "Symbolic Software",
-"updated": "2026-12-24T23:26:52.979655+00:00"
+"updated": "2026-12-25T05:27:30.195282+00:00"
 },
 "261224p9": {
 "first_seen": "2026-12-24T08:27:52.406126+00:00",
@@ -6771,10 +6226,30 @@
 {
 "name": "The American Bazaar",
 "url": "https://americanbazaaronline.com/2026/12/24/cloudflare-reports-3000-rise-in-cyberattack-response-calls-as-ai-attacks-spread/"
+},
+{
+"name": "The Indian Express",
+"url": "https://indianexpress.com/article/technology/artificial-intelligence/ai-cyber-attacks-what-microsoft-found-hackers-operations-11020218/"
 }
 ],
 "original": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
 "outlet": "Microsoft Security Blog",
-"updated": "2026-12-24T23:26:52.979655+00:00"
+"updated": "2026-12-25T05:27:30.195282+00:00"
+},
+"261225p1": {
+"first_seen": "2026-12-25T05:27:30.195282+00:00",
+"more": [
+{
+"name": "RedState",
+"url": "https://redstate.com/jenvanlaar/2026/12/24/singapore-to-prosecute-megaspeed-could-expose-the-money-trail-in-nvidia-chip-smuggling-scandal-n2210859"
+},
+{
+"name": "CBS News",
+"url": "https://www.cbsnews.com/news/megaspeed-criminal-charges-singapore-chip-smuggling-probe/"
+}
+],
+"original": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html?unlocked_article_code=1.aVE.ps1j.rsuSLUT0jPVo&smid=url-share",
+"outlet": "New York Times",
+"updated": "2026-12-25T05:27:30.195282+00:00"
 }
 }
