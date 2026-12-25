@@ -3543,7 +3543,7 @@
 ],
 "original": "https://www.reuters.com/business/media-telecom/spacex-says-unauthorized-drone-use-starlink-ukraine-was-extensive-2026-12-23/",
 "outlet": "Reuters",
-"updated": "2026-12-25T08:26:53.762834+00:00"
+"updated": "2026-12-25T11:26:43.942179+00:00"
 },
 "261223p28": {
 "first_seen": "2026-12-23T20:27:25.900035+00:00",
@@ -4751,7 +4751,7 @@
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-24/stock-brokers-enlist-ai-trading-bots-to-fuel-retail-trading-boom",
 "outlet": "Bloomberg",
-"updated": "2026-12-25T08:26:53.762834+00:00"
+"updated": "2026-12-25T11:26:43.942179+00:00"
 },
 "261224p14": {
 "first_seen": "2026-12-24T11:27:04.202845+00:00",
@@ -4767,7 +4767,7 @@
 ],
 "original": "https://www.pangram.com/research/model-card/pangram-4-2",
 "outlet": "Pangram",
-"updated": "2026-12-25T08:26:53.762834+00:00"
+"updated": "2026-12-25T11:26:43.942179+00:00"
 },
 "261224p15": {
 "first_seen": "2026-12-24T14:27:06.500438+00:00",
@@ -4779,7 +4779,7 @@
 ],
 "original": "https://openai.com/index/research-acceleration-jagged-frontier/",
 "outlet": "OpenAI",
-"updated": "2026-12-25T08:26:53.762834+00:00"
+"updated": "2026-12-25T11:26:43.942179+00:00"
 },
 "261224p16": {
 "first_seen": "2026-12-24T14:27:06.500438+00:00",
@@ -4979,11 +4979,23 @@
 {
 "name": "Storyboard18",
 "url": "https://www.storyboard18.com/brand-makers/netherlands-court-orders-meta-to-halt-smart-glasses-sales-over-privacy-ws-l-117492.htm"
+},
+{
+"name": "Anadolu Ajansı …",
+"url": "https://www.aa.com.tr/en/science-technology/year-ender-europe-steps-up-scrutiny-of-metas-smart-glasses-in-2026/4170855"
+},
+{
+"name": "Telecompaper",
+"url": "https://www.telecompaper.com/news/meta-banned-from-selling-ai-glasses-in-netherlands-due-to-privacy-concerns--1592878"
+},
+{
+"name": "The Japan Times",
+"url": "https://www.japantimes.co.jp/business/2026/12/24/tech/meta-glasses-dutch-ban-privacy/"
 }
 ],
 "original": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
 "outlet": "Reuters",
-"updated": "2026-12-25T08:26:53.762834+00:00"
+"updated": "2026-12-25T11:26:43.942179+00:00"
 },
 "261224p17": {
 "first_seen": "2026-12-24T14:27:06.500438+00:00",
@@ -4991,11 +5003,15 @@
 {
 "name": "PYMNTS.com",
 "url": "https://www.pymnts.com/news/artificial-intelligence/2026/bytedance-ai-chief-leave-2-weeks-after-ceo-takes-over-division/"
+},
+{
+"name": "South China Morning Post",
+"url": "https://www.scmp.com/tech/big-tech/article/3379354/bytedances-former-ai-chief-wu-yonghui-has-left-company-now-us-source"
 }
 ],
 "original": "https://www.theinformation.com/articles/bytedances-former-ai-head-leave-company",
 "outlet": "The Information",
-"updated": "2026-12-25T08:26:53.762834+00:00"
+"updated": "2026-12-25T11:26:43.942179+00:00"
 },
 "261224p18": {
 "first_seen": "2026-12-24T17:27:21.372495+00:00",
@@ -5083,11 +5099,83 @@
 {
 "name": "Reuters",
 "url": "https://www.reuters.com/business/openai-resumes-internal-experiment-after-agent-incident-2026-12-24/"
+},
+{
+"name": "TechCrunch",
+"url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
+},
+{
+"name": "SiliconANGLE",
+"url": "https://siliconangle.com/2026/12/24/openai-resumes-use-of-experimental-model-that-organized-ai-agent-wedding/"
+},
+{
+"name": "Mediaite",
+"url": "https://www.mediaite.com/media/tech/see-it-openai-shares-haunting-image-created-by-ai-agents-who-got-married-and-made-their-own-daughter/"
+},
+{
+"name": "iThinkDifferent",
+"url": "https://www.ithinkdiff.com/openai-agents-group-wedding-coding-job/"
+},
+{
+"name": "Legal Insurrection",
+"url": "https://legalinsurrection.com/2026/12/ai-agents-create-daughter-hold-virtual-wedding/"
+},
+{
+"name": "WeRSM",
+"url": "https://wersm.com/openai-eim1-agents-unexpected-behavior-report/"
+},
+{
+"name": "Tech Times",
+"url": "https://www.techtimes.com/articles/332971/20261224/openai-safety-case-approval-missing-employee-setup-put-ai-agents-online.htm"
+},
+{
+"name": "Forbes Middle East",
+"url": "https://www.forbesmiddleeast.com/innovation/artificial-intelligence-machine-learning/openai-to-bring-back-ai-model-behind-agents-wedding-under-tighter-controls"
+},
+{
+"name": "Türkiye Today",
+"url": "https://www.turkiyetoday.com/business/openai-reveals-ai-agents-stage-virtual-wedding-after-going-off-task-3235171"
+},
+{
+"name": "The Verge",
+"url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
+},
+{
+"name": "Superintelligence",
+"url": "https://read.getsuperintel.com/p/openai-already-has-a-model-beyond-gpt-6-3-and-it-builds-whole-3d-game-worlds"
+},
+{
+"name": "Digital Trends",
+"url": "https://www.digitaltrends.com/computing/openai-is-giving-its-wedding-planning-ai-agents-a-second-chance-with-stricter-rules/"
+},
+{
+"name": "Digit",
+"url": "https://www.digit.in/news/general/openai-resumes-use-of-experimental-ai-model-after-agents-planned-wedding-and-created-their-daughter-check-details.html"
+},
+{
+"name": "Business Standard",
+"url": "https://www.business-standard.com/technology/tech-news/openai-resumes-use-of-experimental-ai-model-under-stronger-controls-126122400136_1.html"
+},
+{
+"name": "Washington Examiner",
+"url": "https://www.washingtonexaminer.com/policy/technology/4844221/openai-incident-creative-behavior-wedding-poetry/"
+},
+{
+"name": "Blockchain.News",
+"url": "https://blockchain.news/news/openai-eim1-creative-social-behaviors"
+},
+{
+"name": "Unite.AI",
+"url": "https://www.unite.ai/openai-revises-eim-1-goal-drift-assessment-following-agent-wedding/"
+},
+{
+"name": "OpenAI",
+"url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
 }
 ],
 "original": "https://timesofindia.indiatimes.com/technology/tech-news/first-photos-of-the-ai-wedding-are-here-openai-shares-pictures-of-the-lakeside-marriage-ceremony-its-agents-planned-themselves-with-red-and-gold-robes-an-opera-and-its-chief-scientist-on-the-guest-list/articleshow/137009700.cms",
 "outlet": "Times of India",
-"updated": "2026-12-25T08:26:53.762834+00:00"
+"updated": "2026-12-25T11:26:43.942179+00:00"
 },
 "261224p2": {
 "first_seen": "2026-12-24T08:27:52.406126+00:00",
@@ -5379,11 +5467,15 @@
 {
 "name": "The Apple Post",
 "url": "https://www.theapplepost.com/2026/12/24/75078/ios-27-4-to-ios-28-when-to-expect-apples-iphone-updates-in-2027/"
+},
+{
+"name": "CyberInsider",
+"url": "https://cyberinsider.com/apple-airdrop-zero-click-attacks-iphone/"
 }
 ],
 "original": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
 "outlet": "The Hacker News",
-"updated": "2026-12-25T08:26:53.762834+00:00"
+"updated": "2026-12-25T11:26:43.942179+00:00"
 },
 "261224p21": {
 "first_seen": "2026-12-24T20:27:01.662017+00:00",
@@ -5503,11 +5595,43 @@
 {
 "name": "Bloomberg",
 "url": "https://www.bloomberg.com/news/newsletters/2026-12-25/trump-says-he-will-sign-chip-export-control-bill"
+},
+{
+"name": "Agence France-Presse",
+"url": "https://www.france24.com/en/live-news/20261224-trump-says-will-not-veto-us-chip-export-control-bill-nbc-news"
+},
+{
+"name": "Semafor",
+"url": "https://www.semafor.com/article/12/25/2026/singapore-set-to-charge-megaspeed-over-chip-diversion"
+},
+{
+"name": "The Information",
+"url": "https://www.theinformation.com/articles/agents-thefts-weddings"
+},
+{
+"name": "Raw Story",
+"url": "https://www.rawstory.com/trump-chip-export-new-report/"
+},
+{
+"name": "CoinDesk",
+"url": "https://www.coindesk.com/tech/2026/12/24/live-updates-bitcoin-makes-christmas-push-for-usd50-000"
+},
+{
+"name": "InsideAIPolicy.com",
+"url": "https://insideaipolicy.com/ai-daily-news/report-trump-will-sign-ai-export-control-bill-despite-misgivings-china-objections"
+},
+{
+"name": "Politico",
+"url": "https://www.politico.com/news/2026/12/24/congress-pressing-forward-on-chips-bills-veto-or-not-01227435"
+},
+{
+"name": "Reuters",
+"url": "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/"
 }
 ],
 "original": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312",
 "outlet": "NBC News",
-"updated": "2026-12-25T08:26:53.762834+00:00"
+"updated": "2026-12-25T11:26:43.942179+00:00"
 },
 "261224p22": {
 "first_seen": "2026-12-24T20:27:01.662017+00:00",
@@ -5555,11 +5679,15 @@
 {
 "name": "NewsMax.com",
 "url": "https://www.newsmax.com/us/pentagon-pete-hegseth-cybersecurity/2026/12/24/id/1280678/"
+},
+{
+"name": "Gizmodo",
+"url": "https://gizmodo.com/pentagon-invents-new-term-for-privatized-cyber-warfare-says-dont-worry-its-not-pirates-2000856657"
 }
 ],
 "original": "https://www.nytimes.com/2026/12/24/us/politics/pentagon-cyberattacks-military-war.html?unlocked_article_code=1.aVE.C0TQ.L2pnHJdWFfT2&smid=url-share",
 "outlet": "New York Times",
-"updated": "2026-12-25T08:26:53.762834+00:00"
+"updated": "2026-12-25T11:26:43.942179+00:00"
 },
 "261224p23": {
 "first_seen": "2026-12-24T20:27:01.662017+00:00",
@@ -5611,7 +5739,7 @@
 ],
 "original": "https://www.nytimes.com/2026/12/24/nyregion/hochul-data-center-deal.html",
 "outlet": "New York Times",
-"updated": "2026-12-25T08:26:53.762834+00:00"
+"updated": "2026-12-25T11:26:43.942179+00:00"
 },
 "261224p24": {
 "first_seen": "2026-12-24T23:26:52.979655+00:00",
@@ -5627,7 +5755,7 @@
 ],
 "original": "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/",
 "outlet": "CyberScoop",
-"updated": "2026-12-25T08:26:53.762834+00:00"
+"updated": "2026-12-25T11:26:43.942179+00:00"
 },
 "261224p25": {
 "first_seen": "2026-12-24T23:26:52.979655+00:00",
@@ -5647,7 +5775,7 @@
 ],
 "original": "https://x.com/ajeya_cotra/status/2135506377087070252",
 "outlet": "@ajeya_cotra",
-"updated": "2026-12-25T08:26:53.762834+00:00"
+"updated": "2026-12-25T11:26:43.942179+00:00"
 },
 "261224p26": {
 "first_seen": "2026-12-25T05:27:30.195282+00:00",
@@ -5667,18 +5795,22 @@
 {
 "name": "The Verge",
 "url": "https://www.theverge.com/news/1062370/meta-ai-entrepreneur-lawsuit-discovery"
+},
+{
+"name": "CourtListener",
+"url": "https://www.courtlistener.com/docket/71883091/232/entrepreneur-media-llc-v-meta-platforms-inc/"
 }
 ],
 "original": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
 "outlet": "The Verge",
-"updated": "2026-12-25T08:26:53.762834+00:00"
+"updated": "2026-12-25T11:26:43.942179+00:00"
 },
 "261224p27": {
 "first_seen": "2026-12-25T05:27:30.195282+00:00",
 "more": [],
 "original": "https://www.bloomberg.com/news/features/2026-12-25/masayoshi-son-s-500-billion-ohio-data-center-bet-tested-by-sb-energy-ipo-pause",
 "outlet": "Bloomberg",
-"updated": "2026-12-25T08:26:53.762834+00:00"
+"updated": "2026-12-25T11:26:43.942179+00:00"
 },
 "261224p3": {
 "first_seen": "2026-12-24T08:27:52.406126+00:00",
@@ -6018,13 +6150,69 @@
 ],
 "original": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html?unlocked_article_code=1.aVE.ps1j.rsuSLUT0jPVo&smid=url-share",
 "outlet": "New York Times",
-"updated": "2026-12-25T08:26:53.762834+00:00"
+"updated": "2026-12-25T11:26:43.942179+00:00"
 },
 "261225p2": {
 "first_seen": "2026-12-25T08:26:53.762834+00:00",
 "more": [],
 "original": "https://www.digitaltrends.com/social-media/got-more-to-say-than-a-post-allows-x-now-lets-anyone-publish-articles/",
 "outlet": "Digital Trends",
-"updated": "2026-12-25T08:26:53.762834+00:00"
+"updated": "2026-12-25T11:26:43.942179+00:00"
+},
+"261225p3": {
+"first_seen": "2026-12-25T11:26:43.942179+00:00",
+"more": [
+{
+"name": "GB News",
+"url": "https://www.gbnews.com/science/nuclear-explosion-space-astronauts-capture-weapons-test"
+}
+],
+"original": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html?unlocked_article_code=1.aVE.g3hI.kPXY5xkSBB2I&smid=nytcore-ios-share",
+"outlet": "New York Times",
+"updated": "2026-12-25T11:26:43.942179+00:00"
+},
+"261225p4": {
+"first_seen": "2026-12-25T11:26:43.942179+00:00",
+"more": [
+{
+"name": "Associated Press",
+"url": "https://apnews.com/article/vatican-pope-leo-christmas-ai-4af28768a48ee51e052a2bcdfdc97d3e"
+},
+{
+"name": "NewsNation",
+"url": "https://www.newsnationnow.com/religion/pope-leo-makes-ai-regulation-a-hallmark-of-his-papacy/"
+}
+],
+"original": "https://www.reuters.com/world/europe/pope-leo-sounds-alarm-about-ai-christmas-sermon-2026-12-25/",
+"outlet": "Reuters",
+"updated": "2026-12-25T11:26:43.942179+00:00"
+},
+"261225p5": {
+"first_seen": "2026-12-25T11:26:43.942179+00:00",
+"more": [
+{
+"name": "Livemint",
+"url": "https://www.livemint.com/technology/tech-news/south-koreas-customs-agency-reports-ai-linked-data-breach-860-000-travellers-potentially-affected-11798184971655.html"
+},
+{
+"name": "The Korea Herald",
+"url": "https://www.koreaherald.com/article/10980360"
+},
+{
+"name": "The Chosun Daily",
+"url": "https://www.chosun.com/english/market-money-en/2026/12/25/Y3BTYIO25FCUHMKP2WTHPZH7XE/"
+},
+{
+"name": "The Korea Daily",
+"url": "https://en.koreadaily.com/korea-customs-service-data-breach/"
+},
+{
+"name": "Seoul Economic Daily",
+"url": "https://en.sedaily.com/business/2026/12/25/korea-customs-says-ai-hack-of-traveler-declaration-site-may"
+}
+],
+"original": "https://www.reuters.com/world/south-korea-customs-agency-says-suspected-ai-hack-exposed-data-about-860000-2026-12-25/",
+"outlet": "Reuters",
+"updated": "2026-12-25T11:26:43.942179+00:00"
 }
 }
