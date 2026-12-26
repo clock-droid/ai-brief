@@ -1,111 +1,4 @@
 {
-"261223p10": {
-"first_seen": "2026-12-23T11:27:33.735570+00:00",
-"more": [
-{
-"name": "Seeking Alpha",
-"url": "https://seekingalpha.com/news/4686028-spacex-on-track-to-buy-250b-nvidia-chips-next-year"
-},
-{
-"name": "Forbes",
-"url": "https://www.forbes.com/sites/maryroeloffs/2026/12/23/spacexs-reported-250-billion-nvidia-chip-buying-plan-includes-discounts-and-priority-access/"
-},
-{
-"name": "The Philadelphia Inquirer",
-"url": "https://www.inquirer.com/business/technology/elon-musk-jensen-huang-relationship-20261223.html"
-},
-{
-"name": "MarketWatch",
-"url": "https://www.marketwatch.com/story/elon-musks-spacex-is-reportedly-buying-250-billion-of-nvidia-chips-wall-street-isnt-celebrating-yet-72a75639"
-},
-{
-"name": "Techstrong.ai",
-"url": "https://techstrong.ai/articles/spacex-eyes-250-billion-nvidia-chip-order-report/"
-},
-{
-"name": "Proactive",
-"url": "https://www.proactiveinvestors.com/companies/news/1104041/spacex-reportedly-plans-250-billion-nvidia-chip-purchase-in-2027-1104041.html"
-},
-{
-"name": "CNBC",
-"url": "https://www.cnbc.com/2026/12/23/stocks-making-the-biggest-moves-wednesday-rare-earth-miners-ai-chipmakers-anthropic-more.html"
-},
-{
-"name": "The Coin Republic",
-"url": "https://www.thecoinrepublic.com/2026/12/23/spacex-stock-declines-as-250b-nvidia-chip-spending-plans-emerge/"
-},
-{
-"name": "The American Bazaar",
-"url": "https://americanbazaaronline.com/2026/12/23/spacex-plans-250b-nvidia-chip-purchase-in-2027-report-says-495232/"
-},
-{
-"name": "Yahoo Finance",
-"url": "https://finance.yahoo.com/markets/stocks/article/spacex-stock-pops-after-unprecedented-starship-double-catch-reported-nvidia-chip-plan-172203851.html"
-},
-{
-"name": "Dow Jones Newswires",
-"url": "https://www.morningstar.com/news/marketwatch/20261223100/elon-musks-spacex-is-reportedly-buying-250-billion-of-nvidia-chips-wall-street-isnt-celebrating-yet"
-},
-{
-"name": "Coin Edition",
-"url": "https://coinedition.com/spacexs-250b-nvidia-order-exposes-a-massive-ai-concentration-risk/"
-},
-{
-"name": "The Motley Fool",
-"url": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-nvidia-rises-on-reports-of-usd250-billion-spacex-chip-order/"
-},
-{
-"name": "Chip Briefing",
-"url": "https://chipbriefing.substack.com/p/final-2026-daily-trump-hesitant-to"
-}
-],
-"original": "https://www.nytimes.com/2026/12/23/business/elon-musk-jensen-huang-nvidia.html?unlocked_article_code=1.aFE.47TW.6K9VZkj_FUt7&smid=url-share",
-"outlet": "New York Times",
-"updated": "2026-12-24T08:27:52.406126+00:00"
-},
-"261223p11": {
-"first_seen": "2026-12-23T11:27:33.735570+00:00",
-"more": [
-{
-"name": "Semafor",
-"url": "https://www.semafor.com/article/12/23/2026/firms-look-to-cut-down-on-token-spending"
-}
-],
-"original": "https://www.ft.com/content/0698c2d4-97f8-4730-b086-435755c6535b",
-"outlet": "Financial Times",
-"updated": "2026-12-24T02:26:51.526951+00:00"
-},
-"261223p12": {
-"first_seen": "2026-12-23T11:27:33.735570+00:00",
-"more": [
-{
-"name": "Fox News",
-"url": "https://www.foxnews.com/politics/fbi-broke-section-702-domestic-surveillance-rules-newly-released-court-ruling-shows"
-},
-{
-"name": "The Proton Blog",
-"url": "https://proton.me/blog/fisa-section-702-extension"
-},
-{
-"name": "Nextgov/FCW",
-"url": "https://www.nextgov.com/cybersecurity/2026/12/fbi-failed-track-some-searches-americans-data-under-contentious-surveillance-program-court-says/417967/"
-},
-{
-"name": "WTTG-TV",
-"url": "https://www.fox5dc.com/news/fbi-violation-surveillance-rules-ruling"
-}
-],
-"original": "https://www.reuters.com/legal/litigation/us-court-finds-fbi-violated-domestic-surveillance-rules-2026-12-22/",
-"outlet": "Reuters",
-"updated": "2026-12-24T02:26:51.526951+00:00"
-},
-"261223p13": {
-"first_seen": "2026-12-23T11:27:33.735570+00:00",
-"more": [],
-"original": "https://www.forbes.com/sites/willyakowicz/2026/12/22/the-porn-king-sold-pornhub-for-400-million-he-never-let-go/",
-"outlet": "Forbes",
-"updated": "2026-12-24T08:27:52.406126+00:00"
-},
 "261223p14": {
 "first_seen": "2026-12-23T17:28:02.735717+00:00",
 "more": [
@@ -1745,218 +1638,6 @@
 "outlet": "The Guardian",
 "updated": "2026-12-24T23:26:52.979655+00:00"
 },
-"261223p5": {
-"first_seen": "2026-12-23T11:27:33.735570+00:00",
-"more": [
-{
-"name": "Digital Trends",
-"url": "https://www.digitaltrends.com/computing/policeai-added-more-work-for-uk-police-instead-of-redusing-it/"
-}
-],
-"original": "https://www.ft.com/content/b14798e9-1112-4816-87ae-30bb8eceffdb",
-"outlet": "Financial Times",
-"updated": "2026-12-24T02:26:51.526951+00:00"
-},
-"261223p6": {
-"first_seen": "2026-12-23T11:27:33.735570+00:00",
-"more": [
-{
-"name": "InfoQ",
-"url": "https://www.infoq.com/presentations/operationalizing-sboms-eu-cra-compliance/"
-},
-{
-"name": "Unite.AI",
-"url": "https://www.unite.ai/epoch-ai-estimates-average-11-month-frontier-lag-for-small-open-models/"
-}
-],
-"original": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-"outlet": "Epoch AI",
-"updated": "2026-12-24T02:26:51.526951+00:00"
-},
-"261223p7": {
-"first_seen": "2026-12-23T11:27:33.735570+00:00",
-"more": [
-{
-"name": "CNBC",
-"url": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html"
-},
-{
-"name": "The Information",
-"url": "https://www.theinformation.com/briefings/china-weighs-new-rare-earth-export-controls-u-s-chip-curbs"
-},
-{
-"name": "Bloomberg",
-"url": "https://www.bloomberg.com/news/articles/2026-12-23/china-weighs-rare-earth-curbs-over-us-chip-bill-reuters-says"
-},
-{
-"name": "Forbes",
-"url": "https://www.forbes.com/sites/siladityaray/2026/12/23/china-reportedly-weighs-rare-earth-export-ban-as-trump-expresses-doubts-about-ai-chip-bill/"
-},
-{
-"name": "Investing.com",
-"url": "https://finance.yahoo.com/markets/stocks/articles/asia-rare-earth-stocks-jump-053521652.html"
-},
-{
-"name": "24/7 Wall St.",
-"url": "https://247wallst.com/investing/2026/12/22/the-concern-that-matters-is-beijing-and-that-is-where-rare-earths-come-in-says-dan-ives-mp-materials-just-jumped-13-as-traders-brace-for-china-retaliation/"
-},
-{
-"name": "Washington Examiner",
-"url": "https://www.washingtonexaminer.com/policy/energy-and-environment/4843551/china-chip-ban-supply-rare-earths/"
-},
-{
-"name": "Proactive",
-"url": "https://www.proactiveinvestors.com/companies/news/1104047/chinese-bootleggers-resell-access-to-anthropic-s-claude-as-ai-restrictions-fuel-black-market-1104047.html"
-},
-{
-"name": "ZeroHedge News",
-"url": "https://www.zerohedge.com/commodities/if-china-goes-full-nuclear-rare-earths-trade-trumps-counterstrike-could-come-tiny-north"
-},
-{
-"name": "Cautious Optimism",
-"url": "https://www.cautiousoptimism.news/mistral-matters"
-},
-{
-"name": "CNBC",
-"url": "https://www.cnbc.com/2026/12/23/briefing-room-nvidia-credit-trump-chip-bill.html"
-},
-{
-"name": "Motley Fool",
-"url": "https://www.fool.com/investing/2026/12/23/why-usa-rare-earth-stock-popped-on-wednesday/"
-},
-{
-"name": "Türkiye Today",
-"url": "https://www.turkiyetoday.com/business/china-mulls-rare-earth-export-ban-that-threatens-to-unravel-us-trade-truce-3235111"
-},
-{
-"name": "Wall Street Journal",
-"url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-23-2026/card/a-trump-veto-may-not-stop-the-chip-bill-FMmI4ZjxvwxbTHFPIxvM"
-},
-{
-"name": "The Crypto Basic",
-"url": "https://thecryptobasic.com/2026/12/23/usa-rare-earth-stock-jumps-as-china-weighs-rare-earth-export-ban/"
-},
-{
-"name": "The Guardian",
-"url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips"
-},
-{
-"name": "International Business Times",
-"url": "https://www.ibtimes.com/china-rare-earth-controls-us-ai-chip-restrictions-3811264"
-},
-{
-"name": "Ars Technica",
-"url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/"
-},
-{
-"name": "Fox News",
-"url": "https://www.foxnews.com/politics/china-turn-us-chip-crackdown-against-americas-military-cutting-rare-earths"
-},
-{
-"name": "New York Times",
-"url": "https://www.nytimes.com/2026/12/23/business/us-manufacturers-rare-earths-china.html"
-},
-{
-"name": "Reuters",
-"url": "https://finance.yahoo.com/markets/commodities/articles/us-rare-earth-miners-rally-184423567.html"
-},
-{
-"name": "Dow Jones Newswires",
-"url": "https://www.morningstar.com/news/marketwatch/20261223146/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-us-trade-war"
-},
-{
-"name": "Barron's Online",
-"url": "https://www.barrons.com/articles/mp-materials-usa-rare-earth-stocks-china-export-ban-a1abbb42"
-},
-{
-"name": "Yahoo Finance",
-"url": "https://finance.yahoo.com/markets/article/rare-earth-stocks-jump-on-prospects-of-us-china-trade-tension-flare-up-143202666.html"
-},
-{
-"name": "MarketWatch",
-"url": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f"
-},
-{
-"name": "Dow Jones Newswires",
-"url": "https://www.morningstar.com/news/marketwatch/20261223257/us-and-china-extend-trade-truce-by-six-months-as-tensions-mount-over-chip-export-bill"
-},
-{
-"name": "RedState",
-"url": "https://redstate.com/wardclark/2026/12/23/chinas-rare-earth-leverage-is-a-reminder-that-national-security-starts-with-a-shovel-n2210815"
-},
-{
-"name": "Los Angeles Times",
-"url": "https://www.latimes.com/politics/story/2026-12-23/la-na-pol-trump-export-control-veto"
-},
-{
-"name": "ZeroHedge News",
-"url": "https://www.zerohedge.com/markets/us-china-extend-trade-truce-july-10-which-means-nothing-if-chip-bill-becomes-law"
-},
-{
-"name": "24/7 Wall St.",
-"url": "https://247wallst.com/investing/2026/12/23/bridgewater-added-to-its-critical-metals-stake-in-the-third-quarter-today-crml-is-soaring-37-as-china-weighs-broader-rare-earth-curbs/"
-},
-{
-"name": "Yahoo Finance",
-"url": "https://finance.yahoo.com/technology/articles/china-eyes-rare-earth-export-200000298.html"
-},
-{
-"name": "Seoul Economic Daily",
-"url": "https://en.sedaily.com/world/2026/12/24/china-weighs-total-rare-earth-export-ban-in-chip-bill"
-},
-{
-"name": "Axios",
-"url": "https://www.axios.com/2026/12/23/trump-china-chips-veto"
-},
-{
-"name": "Wall Street Journal",
-"url": "https://www.wsj.com/politics/policy/trump-expresses-reservations-about-bill-restricting-chip-exports-c634041a?st=hLZRow&reflink=desktopwebshare_permalink"
-},
-{
-"name": "Wall Street Journal",
-"url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-23-2026/card/u-s-rare-earth-stocks-give-up-rally-on-trade-truce-WIzxXETO8ajZjmQxNQ5B"
-}
-],
-"original": "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/",
-"outlet": "Reuters",
-"updated": "2026-12-24T02:26:51.526951+00:00"
-},
-"261223p8": {
-"first_seen": "2026-12-23T11:27:33.735570+00:00",
-"more": [
-{
-"name": "Courts and Tribunals Judiciary",
-"url": "https://www.judiciary.uk/guidance-and-resources/artificial-intelligence/"
-},
-{
-"name": "Courts and Tribunals Judiciary",
-"url": "https://www.judiciary.uk/wp-content/uploads/2026/12/Presidential-Guidance-The-Use-of-Artificial-Intelligence.pdf"
-},
-{
-"name": "Telegraph",
-"url": "https://www.telegraph.co.uk/news/2026/12/22/judges-advise-workers-how-to-use-ai-to-sue-bosses/"
-},
-{
-"name": "Ars Technica",
-"url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/"
-}
-],
-"original": "https://www.ft.com/content/058e8205-8a60-49b9-9899-e2241c17ff43",
-"outlet": "Financial Times",
-"updated": "2026-12-24T02:26:51.526951+00:00"
-},
-"261223p9": {
-"first_seen": "2026-12-23T11:27:33.735570+00:00",
-"more": [
-{
-"name": "International Business Times",
-"url": "https://www.ibtimes.com/nvidia-ai-investments-chip-demand-2027-3811256"
-}
-],
-"original": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
-"outlet": "CNBC",
-"updated": "2026-12-24T02:26:51.526951+00:00"
-},
 "261224p1": {
 "first_seen": "2026-12-24T08:27:52.406126+00:00",
 "more": [
@@ -3518,18 +3199,22 @@
 {
 "name": "Digital Trends",
 "url": "https://www.digitaltrends.com/computing/amazon-allows-ai-assistants-to-shop-on-its-platform/"
+},
+{
+"name": "The Information",
+"url": "https://www.theinformation.com/briefings/amazon-talks-meta-openai-agent-access-report-says"
 }
 ],
 "original": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?accessToken=zwAAAaKtw8Qmkc9kiZR7w8RBstOhdfjRtUJxkQ.MEQCIDihFNRzlQybP1prcvSaxvfJtSe77DG2k_0kE_bwtqnXAiA5sypRYuX2IdRFY1WNi1ZGeXsJvsKpvmdaUr1II7x42Q&segmentId=e95a9ae7-622c-6235-5f87-51e412b47e97&shareType=enterprise&shareId=9ec235e8-e9c9-43bf-830c-8c8e768ef367",
 "outlet": "Financial Times",
-"updated": "2026-12-26T11:26:37.389310+00:00"
+"updated": "2026-12-26T14:26:58.496668+00:00"
 },
 "261225p11": {
 "first_seen": "2026-12-25T17:27:10.382312+00:00",
 "more": [],
 "original": "https://www.ft.com/content/2a73cf6b-2f9b-48c8-ac48-8da87cbc6e11?accessToken=zwAAAaKsfCIYkc8qc89rL5tIyNOsSI2ofLxuEQ.MEUCIQDpdZ4FdBY7DyU58cuR6u9qTrV9Jk5pyLReEgsdLWrEzgIgGK0NO-EjL1HIxNEBIBErEtJyEdQvghQwcwf3PhD5fao&sharetype=gift&token=9562a1b8-c24d-4085-b78e-9e32594bc7e4",
 "outlet": "Financial Times",
-"updated": "2026-12-26T11:26:37.389310+00:00"
+"updated": "2026-12-26T14:26:58.496668+00:00"
 },
 "261225p12": {
 "first_seen": "2026-12-25T20:26:50.079022+00:00",
@@ -3565,7 +3250,7 @@
 ],
 "original": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
 "outlet": "BleepingComputer",
-"updated": "2026-12-26T11:26:37.389310+00:00"
+"updated": "2026-12-26T14:26:58.496668+00:00"
 },
 "261225p13": {
 "first_seen": "2026-12-25T23:26:55.121295+00:00",
@@ -3577,11 +3262,15 @@
 {
 "name": "Foreign Policy",
 "url": "https://foreignpolicy.com/2026/12/23/chips-ai-exports-trump-act-semiconductor/"
+},
+{
+"name": "Memeburn",
+"url": "https://memeburn.com/chip-export-controls-bill/"
 }
 ],
 "original": "https://www.noahpinion.blog/p/export-controls-can-help-prevent",
 "outlet": "Noahpinion",
-"updated": "2026-12-26T11:26:37.389310+00:00"
+"updated": "2026-12-26T14:26:58.496668+00:00"
 },
 "261225p14": {
 "first_seen": "2026-12-25T23:26:55.121295+00:00",
@@ -3609,7 +3298,7 @@
 ],
 "original": "https://x.com/wufang40615703/status/2136311263143874671",
 "outlet": "@wufang40615703",
-"updated": "2026-12-26T11:26:37.389310+00:00"
+"updated": "2026-12-26T14:26:58.496668+00:00"
 },
 "261225p15": {
 "first_seen": "2026-12-26T02:26:40.240475+00:00",
@@ -3629,7 +3318,7 @@
 ],
 "original": "https://www.thecut.com/article/confessions-broke-influencer-class.html",
 "outlet": "The Cut",
-"updated": "2026-12-26T11:26:37.389310+00:00"
+"updated": "2026-12-26T14:26:58.496668+00:00"
 },
 "261225p16": {
 "first_seen": "2026-12-26T05:27:14.483835+00:00",
@@ -3649,7 +3338,7 @@
 ],
 "original": "https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b?st=6SzTEH&reflink=desktopwebshare_permalink",
 "outlet": "Wall Street Journal",
-"updated": "2026-12-26T11:26:37.389310+00:00"
+"updated": "2026-12-26T14:26:58.496668+00:00"
 },
 "261225p2": {
 "first_seen": "2026-12-25T08:26:53.762834+00:00",
@@ -3669,7 +3358,7 @@
 ],
 "original": "https://www.digitaltrends.com/social-media/got-more-to-say-than-a-post-allows-x-now-lets-anyone-publish-articles/",
 "outlet": "Digital Trends",
-"updated": "2026-12-26T11:26:37.389310+00:00"
+"updated": "2026-12-26T14:26:58.496668+00:00"
 },
 "261225p3": {
 "first_seen": "2026-12-25T11:26:43.942179+00:00",
@@ -3685,7 +3374,7 @@
 ],
 "original": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html?unlocked_article_code=1.aVE.g3hI.kPXY5xkSBB2I&smid=nytcore-ios-share",
 "outlet": "New York Times",
-"updated": "2026-12-26T11:26:37.389310+00:00"
+"updated": "2026-12-26T14:26:58.496668+00:00"
 },
 "261225p4": {
 "first_seen": "2026-12-25T11:26:43.942179+00:00",
@@ -3781,7 +3470,7 @@
 ],
 "original": "https://www.reuters.com/world/europe/pope-leo-sounds-alarm-about-ai-christmas-sermon-2026-12-25/",
 "outlet": "Reuters",
-"updated": "2026-12-26T11:26:37.389310+00:00"
+"updated": "2026-12-26T14:26:58.496668+00:00"
 },
 "261225p5": {
 "first_seen": "2026-12-25T11:26:43.942179+00:00",
@@ -3825,11 +3514,15 @@
 {
 "name": "IBTimes Singapore",
 "url": "https://www.ibtimes.sg/860000-travellers-data-passport-details-exposed-ai-powered-hack-breaches-south-koreas-customs-98079"
+},
+{
+"name": "RuntimeWire",
+"url": "https://runtimewire.com/article/south-korea-customs-says-suspected-ai-assisted-hack-may-have-exposed-data-on"
 }
 ],
 "original": "https://www.reuters.com/world/south-korea-customs-agency-says-suspected-ai-hack-exposed-data-about-860000-2026-12-25/",
 "outlet": "Reuters",
-"updated": "2026-12-26T11:26:37.389310+00:00"
+"updated": "2026-12-26T14:26:58.496668+00:00"
 },
 "261225p6": {
 "first_seen": "2026-12-25T14:27:10.039573+00:00",
@@ -3853,7 +3546,7 @@
 ],
 "original": "https://www.inc.com/aaron-mok/this-note-taking-startup-is-eyeing-560-million-in-sales-its-biggest-hurdle-is-a-social-taboo/91435180",
 "outlet": "Inc",
-"updated": "2026-12-26T11:26:37.389310+00:00"
+"updated": "2026-12-26T14:26:58.496668+00:00"
 },
 "261225p7": {
 "first_seen": "2026-12-25T14:27:10.039573+00:00",
@@ -3865,7 +3558,7 @@
 ],
 "original": "https://www.theinformation.com/articles/anthropic-rivals-building-quasi-safety-regulator-white-house",
 "outlet": "The Information",
-"updated": "2026-12-26T11:26:37.389310+00:00"
+"updated": "2026-12-26T14:26:58.496668+00:00"
 },
 "261225p8": {
 "first_seen": "2026-12-25T14:27:10.039573+00:00",
@@ -3953,7 +3646,7 @@
 ],
 "original": "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/",
 "outlet": "Reuters",
-"updated": "2026-12-26T11:26:37.389310+00:00"
+"updated": "2026-12-26T14:26:58.496668+00:00"
 },
 "261225p9": {
 "first_seen": "2026-12-25T17:27:10.382312+00:00",
@@ -4021,21 +3714,21 @@
 ],
 "original": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe",
 "outlet": "Cointelegraph",
-"updated": "2026-12-26T11:26:37.389310+00:00"
+"updated": "2026-12-26T14:26:58.496668+00:00"
 },
 "261226p1": {
 "first_seen": "2026-12-26T08:26:56.466698+00:00",
 "more": [],
 "original": "https://www.ft.com/content/0a46674e-284c-41e4-8e62-940ac12d5900",
 "outlet": "Financial Times",
-"updated": "2026-12-26T11:26:37.389310+00:00"
+"updated": "2026-12-26T14:26:58.496668+00:00"
 },
 "261226p2": {
 "first_seen": "2026-12-26T08:26:56.466698+00:00",
 "more": [],
 "original": "https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports",
 "outlet": "Bloomberg",
-"updated": "2026-12-26T11:26:37.389310+00:00"
+"updated": "2026-12-26T14:26:58.496668+00:00"
 },
 "261226p3": {
 "first_seen": "2026-12-26T08:26:56.466698+00:00",
@@ -4051,14 +3744,14 @@
 ],
 "original": "https://www.businessinsider.com/meta-paying-100-million-year-license-news-ai-court-filing-2026-12",
 "outlet": "Business Insider",
-"updated": "2026-12-26T11:26:37.389310+00:00"
+"updated": "2026-12-26T14:26:58.496668+00:00"
 },
 "261226p4": {
 "first_seen": "2026-12-26T08:26:56.466698+00:00",
 "more": [],
 "original": "https://www.ft.com/content/39e2236b-b402-4c71-9476-c1bde3c6e13c",
 "outlet": "Financial Times",
-"updated": "2026-12-26T11:26:37.389310+00:00"
+"updated": "2026-12-26T14:26:58.496668+00:00"
 },
 "261226p5": {
 "first_seen": "2026-12-26T08:26:56.466698+00:00",
@@ -4074,6 +3767,13 @@
 ],
 "original": "https://www.wsj.com/business/media/how-online-scams-grew-into-the-worlds-most-profitable-crime-0d5788f0?st=Yx3JsG&reflink=desktopwebshare_permalink",
 "outlet": "Wall Street Journal",
-"updated": "2026-12-26T11:26:37.389310+00:00"
+"updated": "2026-12-26T14:26:58.496668+00:00"
+},
+"261226p6": {
+"first_seen": "2026-12-26T14:26:58.496668+00:00",
+"more": [],
+"original": "https://www.bloomberg.com/opinion/articles/2026-12-23/ai-s-next-big-leap-on-sentience-is-shrouded-in-silicon-valley-secrecy?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODI1Nzk1MywiZXhwIjoxNzk4ODYyNzUzLCJhcnRpY2xlSWQiOiJUUUhGOFRLR1pBSlQwMCIsImJjb25uZWN0SWQiOiIwNEFGQkMxQkYyMTA0NUVEODg3MzQxQkQwQzIyNzRBMCJ9.zrAiED0sdfNxvKQTPOspj4XeavfCd3MBH2jQauyMnUU",
+"outlet": "Bloomberg",
+"updated": "2026-12-26T14:26:58.496668+00:00"
 }
 }
