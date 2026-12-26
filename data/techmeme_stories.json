@@ -1,167 +1,4 @@
 {
-"261222p51": {
-"first_seen": "2026-12-23T08:27:52.266164+00:00",
-"more": [
-{
-"name": "The Preamble",
-"url": "https://thepreamble.com/p/the-trouble-with-americas-chip-restrictions"
-},
-{
-"name": "NewsMax.com",
-"url": "https://www.newsmax.com/politics/commerce-department-export-controls-china/2026/12/23/id/1280529/"
-},
-{
-"name": "Newser",
-"url": "https://www.newser.com/story/402169/commerce-put-off-blacklisting-china-tied-firms-report.html"
-},
-{
-"name": "Paul Krugman",
-"url": "https://paulkrugman.substack.com/p/the-chips-have-hit-the-fan"
-}
-],
-"original": "https://www.wsj.com/politics/national-security/commerce-balked-on-blacklisting-dozens-of-firms-including-megaspeed-611acc43?st=7w5u2C",
-"outlet": "Wall Street Journal",
-"updated": "2026-12-23T20:27:25.900035+00:00"
-},
-"261222p52": {
-"first_seen": "2026-12-23T08:27:52.266164+00:00",
-"more": [
-{
-"name": "Bloomberg Law",
-"url": "https://news.bloomberglaw.com/tech-and-telecom-law/roblox-settles-with-montana-ag-for-11m-over-harm-to-minors"
-}
-],
-"original": "https://montanafreepress.org/2026/12/22/montana-attorney-general-seeks-to-route-millions-in-settlement-money-to-scrutinized-nonprofit/",
-"outlet": "Montana Free Press",
-"updated": "2026-12-23T23:27:08.575647+00:00"
-},
-"261222p53": {
-"first_seen": "2026-12-23T08:27:52.266164+00:00",
-"more": [],
-"original": "https://www.wsj.com/tech/the-accidental-detective-who-discovered-banned-nvidia-chips-inside-china-e2f11312?st=mHrJHQ&reflink=desktopwebshare_permalink",
-"outlet": "Wall Street Journal",
-"updated": "2026-12-23T23:27:08.575647+00:00"
-},
-"261222p54": {
-"first_seen": "2026-12-23T08:27:52.266164+00:00",
-"more": [
-{
-"name": "Reuters",
-"url": "https://www.reuters.com/world/china/major-chip-gear-makers-facing-revenue-risks-tighter-us-curbs-china-2026-12-22/"
-},
-{
-"name": "South China Morning Post",
-"url": "https://www.scmp.com/tech/tech-trends/article/3379127/minimax-teams-four-chinese-chip-software-firms-boost-ai-powered-eda-tools"
-},
-{
-"name": "Reuters",
-"url": "https://www.dealstreetasia.com/stories/new-us-chip-bill-tech-war-504827/"
-}
-],
-"original": "https://www.bloomberg.com/news/articles/2026-12-22/china-s-scrappy-ai-industry-rewires-for-a-world-without-nvidia-chips?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5Nzk3NzcwNCwiZXhwIjoxNzk4NTgyNTA0LCJhcnRpY2xlSWQiOiJUUTVYSjJUOTZPU0cwMCIsImJjb25uZWN0SWQiOiI4OUM4OTNDMDhGOTQ0NThDQkQwQTQyREY1RDFCOTY0QyJ9.20yE0oOCoFila1PMX2rQiz8A9fEQ9jgUZEB3aS_8caw",
-"outlet": "Bloomberg",
-"updated": "2026-12-23T20:27:25.900035+00:00"
-},
-"261222p55": {
-"first_seen": "2026-12-23T08:27:52.266164+00:00",
-"more": [
-{
-"name": "Ivanti Innovators Hub",
-"url": "https://hub.ivanti.com/s/article/Ivanti-IT-Service-Management-Security-Incident?language=en_US"
-},
-{
-"name": "CSO",
-"url": "https://www.csoonline.com/article/4264675/ivanti-takes-itsm-cloud-service-offline-urges-customers-to-rotate-credentials.html"
-},
-{
-"name": "Microsoft Security Blog",
-"url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/"
-},
-{
-"name": "Cyber Security News",
-"url": "https://cybersecuritynews.com/hackers-use-stolen-ivanti-credentials/"
-},
-{
-"name": "TechTarget",
-"url": "https://www.techtarget.com/news/ivanti-cloud-itsm-outage-continues-following-security-incident/886593/"
-},
-{
-"name": "Cybersecurity Dive",
-"url": "https://www.cybersecuritydive.com/news/ivanti-suspends-itsm-cloud-services-ai-attacker-steals-creden/886566/"
-},
-{
-"name": "RuntimeWire",
-"url": "https://runtimewire.com/article/ivanti-takes-cloud-service-desk-offline-to-contain-security-incident"
-},
-{
-"name": "Help Net Security",
-"url": "https://www.helpnetsecurity.com/2026/12/23/ivanti-cloud-itsm-ai-attack-stolen-credentials/"
-},
-{
-"name": "Neowin",
-"url": "https://www.neowin.net/news/ivanti-takes-itsm-cloud-platform-offline-after-ai-powered-cybersecurity-incident/"
-},
-{
-"name": "Infosecurity",
-"url": "https://www.infosecurity-magazine.com/news/ivanti-takes-itsm-service-offline/"
-},
-{
-"name": "BleepingComputer",
-"url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/"
-},
-{
-"name": "The Hacker News",
-"url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html"
-},
-{
-"name": "SiliconANGLE",
-"url": "https://siliconangle.com/2026/12/23/ivanti-takes-two-cloud-services-offline-after-hackers-steal-customer-credentials/"
-}
-],
-"original": "https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108",
-"outlet": "The Register",
-"updated": "2026-12-24T02:26:51.526951+00:00"
-},
-"261223p1": {
-"first_seen": "2026-12-23T08:27:52.266164+00:00",
-"more": [
-{
-"name": "Wired",
-"url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/"
-},
-{
-"name": "Cyber Security News",
-"url": "https://cybersecuritynews.com/anthropic-oss-scanner-flags/"
-},
-{
-"name": "RuntimeWire",
-"url": "https://runtimewire.com/article/anthropic-says-maintainers-patched-21-337-issues-its-oss-scanner-flagged"
-},
-{
-"name": "Unite.AI",
-"url": "https://www.unite.ai/anthropic-reports-oss-scanner-patch-gains-and-automation-limits/"
-},
-{
-"name": "CSO",
-"url": "https://www.csoonline.com/article/4263346/ai-is-compounding-security-debt-and-orgs-will-pay-for-it-in-breaches.html"
-},
-{
-"name": "Security Affairs",
-"url": "https://securityaffairs.com/206287/ai/anthropic-says-its-oss-scanner-helped-fix-more-than-21000-vulnerabilities.html"
-},
-{
-"name": "The Hacker News",
-"url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html"
-},
-{
-"name": "ETNEWS",
-"url": "https://en.etnews.com/20261224200001"
-}
-],
-"original": "https://www.anthropic.com/research/oss-scanner-dec-2026",
-"outlet": "Anthropic",
-"updated": "2026-12-24T02:26:51.526951+00:00"
-},
 "261223p10": {
 "first_seen": "2026-12-23T11:27:33.735570+00:00",
 "more": [
@@ -498,66 +335,6 @@
 ],
 "original": "https://www.ft.com/content/ce4a3982-07a0-4d68-9eed-19e109665276",
 "outlet": "Financial Times",
-"updated": "2026-12-24T02:26:51.526951+00:00"
-},
-"261223p2": {
-"first_seen": "2026-12-23T08:27:52.266164+00:00",
-"more": [
-{
-"name": "Vercel Knowledge Base",
-"url": "https://vercel.com/kb/bulletin/security-bulletin-malicious-agent-skills-listed-on-skills-sh"
-},
-{
-"name": "crypto.news",
-"url": "https://crypto.news/malicious-ai-skills-crypto-wallets/"
-},
-{
-"name": "OpenSourceMalware.com",
-"url": "https://opensourcemalware.com/blog/skills-sh-pushing-malware"
-},
-{
-"name": "CSO",
-"url": "https://www.csoonline.com/article/4264380/malicious-github-pull-requests-expose-secrets-without-a-single-code-merge.html"
-},
-{
-"name": "RuntimeWire",
-"url": "https://runtimewire.com/article/jfrog-links-about-5-000-coding-agent-skill-listings-to-windows-infostealer"
-},
-{
-"name": "Computerworld",
-"url": "https://www.computerworld.com/article/4264708/your-ai-coding-agents-next-skill-could-be-a-malware-delivery-system-2.html"
-},
-{
-"name": "BleepingComputer",
-"url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/"
-},
-{
-"name": "CSO",
-"url": "https://www.csoonline.com/article/4264682/your-ai-coding-agents-next-skill-could-be-a-malware-delivery-system.html"
-},
-{
-"name": "Neowin",
-"url": "https://www.neowin.net/news/researchers-discover-10000-malicious-ai-agent-skills-targeting-windows-users/"
-},
-{
-"name": "VentureBeat",
-"url": "https://venturebeat.com/security/vercel-still-showed-three-passing-security-audits-for-an-ai-agent-skill-nearly-five-hours-after-malware-was-added"
-},
-{
-"name": "TechRadar",
-"url": "https://www.techradar.com/pro/security/vercel-pulls-over-9-000-malicious-top-rated-ai-skills-it-found-stealing-windows-credentials"
-},
-{
-"name": "eSecurity Planet",
-"url": "https://www.esecurityplanet.com/threats/news-jfrog-malicious-ai-coding-skills-leaderboardcoup/"
-},
-{
-"name": "SiliconANGLE",
-"url": "https://siliconangle.com/2026/12/23/leaderboardcoup-floods-skills-sh-with-about-10000-fake-ai-coding-agent-skills/"
-}
-],
-"original": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
-"outlet": "JFrog Security Research",
 "updated": "2026-12-24T02:26:51.526951+00:00"
 },
 "261223p20": {
@@ -1223,18 +1000,6 @@
 "original": "https://www.calcalistech.com/ctechnews/article/cn64e4wv6",
 "outlet": "CTech",
 "updated": "2026-12-24T17:27:21.372495+00:00"
-},
-"261223p3": {
-"first_seen": "2026-12-23T08:27:52.266164+00:00",
-"more": [
-{
-"name": "Technical.ly",
-"url": "https://technical.ly/workforce/philly-life-sciences-shifting-from-big-pharma-to-startups/"
-}
-],
-"original": "https://www.ft.com/content/31fca14e-014f-48c2-b8bf-991e8835bded",
-"outlet": "Financial Times",
-"updated": "2026-12-24T02:26:51.526951+00:00"
 },
 "261223p30": {
 "first_seen": "2026-12-23T23:27:08.575647+00:00",
@@ -1943,22 +1708,6 @@
 "original": "http://www.forbes.com/sites/aliciapark/2026/12/23/how-larry-ellison-lost-86-billion-in-2026/",
 "outlet": "Forbes",
 "updated": "2026-12-24T23:26:52.979655+00:00"
-},
-"261223p4": {
-"first_seen": "2026-12-23T08:27:52.266164+00:00",
-"more": [
-{
-"name": "Dwarkesh Patel on YouTube",
-"url": "https://www.youtube.com/watch?v=ZEheHVY89Iw"
-},
-{
-"name": "Business Insider",
-"url": "https://www.businessinsider.com/robots-assemble-ikea-furniture-prediction-sergey-levine-2026-12"
-}
-],
-"original": "https://www.dwarkesh.com/p/sergey-levine-2",
-"outlet": "Dwarkesh Podcast",
-"updated": "2026-12-24T02:26:51.526951+00:00"
 },
 "261223p40": {
 "first_seen": "2026-12-24T08:27:52.406126+00:00",
@@ -3282,7 +3031,7 @@
 ],
 "original": "https://www.nytimes.com/2026/12/24/us/politics/pentagon-cyberattacks-military-war.html?unlocked_article_code=1.aVE.C0TQ.L2pnHJdWFfT2&smid=url-share",
 "outlet": "New York Times",
-"updated": "2026-12-26T08:26:56.466698+00:00"
+"updated": "2026-12-26T11:26:37.389310+00:00"
 },
 "261224p23": {
 "first_seen": "2026-12-24T20:27:01.662017+00:00",
@@ -3413,7 +3162,7 @@
 "more": [],
 "original": "https://www.bloomberg.com/news/features/2026-12-25/masayoshi-son-s-500-billion-ohio-data-center-bet-tested-by-sb-energy-ipo-pause",
 "outlet": "Bloomberg",
-"updated": "2026-12-26T08:26:56.466698+00:00"
+"updated": "2026-12-26T11:26:37.389310+00:00"
 },
 "261224p3": {
 "first_seen": "2026-12-24T08:27:52.406126+00:00",
@@ -3761,7 +3510,7 @@
 ],
 "original": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html?unlocked_article_code=1.aVE.ps1j.rsuSLUT0jPVo&smid=url-share",
 "outlet": "New York Times",
-"updated": "2026-12-26T08:26:56.466698+00:00"
+"updated": "2026-12-26T11:26:37.389310+00:00"
 },
 "261225p10": {
 "first_seen": "2026-12-25T17:27:10.382312+00:00",
@@ -3773,14 +3522,14 @@
 ],
 "original": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?accessToken=zwAAAaKtw8Qmkc9kiZR7w8RBstOhdfjRtUJxkQ.MEQCIDihFNRzlQybP1prcvSaxvfJtSe77DG2k_0kE_bwtqnXAiA5sypRYuX2IdRFY1WNi1ZGeXsJvsKpvmdaUr1II7x42Q&segmentId=e95a9ae7-622c-6235-5f87-51e412b47e97&shareType=enterprise&shareId=9ec235e8-e9c9-43bf-830c-8c8e768ef367",
 "outlet": "Financial Times",
-"updated": "2026-12-26T08:26:56.466698+00:00"
+"updated": "2026-12-26T11:26:37.389310+00:00"
 },
 "261225p11": {
 "first_seen": "2026-12-25T17:27:10.382312+00:00",
 "more": [],
 "original": "https://www.ft.com/content/2a73cf6b-2f9b-48c8-ac48-8da87cbc6e11?accessToken=zwAAAaKsfCIYkc8qc89rL5tIyNOsSI2ofLxuEQ.MEUCIQDpdZ4FdBY7DyU58cuR6u9qTrV9Jk5pyLReEgsdLWrEzgIgGK0NO-EjL1HIxNEBIBErEtJyEdQvghQwcwf3PhD5fao&sharetype=gift&token=9562a1b8-c24d-4085-b78e-9e32594bc7e4",
 "outlet": "Financial Times",
-"updated": "2026-12-26T08:26:56.466698+00:00"
+"updated": "2026-12-26T11:26:37.389310+00:00"
 },
 "261225p12": {
 "first_seen": "2026-12-25T20:26:50.079022+00:00",
@@ -3808,11 +3557,15 @@
 {
 "name": "Openwall",
 "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12"
+},
+{
+"name": "Security Affairs",
+"url": "https://securityaffairs.com/206448/security/cve-2026-159651-google-uncovers-hidden-root-backdoor-in-linux-anacron.html"
 }
 ],
 "original": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
 "outlet": "BleepingComputer",
-"updated": "2026-12-26T08:26:56.466698+00:00"
+"updated": "2026-12-26T11:26:37.389310+00:00"
 },
 "261225p13": {
 "first_seen": "2026-12-25T23:26:55.121295+00:00",
@@ -3828,7 +3581,7 @@
 ],
 "original": "https://www.noahpinion.blog/p/export-controls-can-help-prevent",
 "outlet": "Noahpinion",
-"updated": "2026-12-26T08:26:56.466698+00:00"
+"updated": "2026-12-26T11:26:37.389310+00:00"
 },
 "261225p14": {
 "first_seen": "2026-12-25T23:26:55.121295+00:00",
@@ -3848,11 +3601,15 @@
 {
 "name": "Simon Willison's Weblog",
 "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/"
+},
+{
+"name": "The Decoder",
+"url": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/"
 }
 ],
 "original": "https://x.com/wufang40615703/status/2136311263143874671",
 "outlet": "@wufang40615703",
-"updated": "2026-12-26T08:26:56.466698+00:00"
+"updated": "2026-12-26T11:26:37.389310+00:00"
 },
 "261225p15": {
 "first_seen": "2026-12-26T02:26:40.240475+00:00",
@@ -3872,7 +3629,7 @@
 ],
 "original": "https://www.thecut.com/article/confessions-broke-influencer-class.html",
 "outlet": "The Cut",
-"updated": "2026-12-26T08:26:56.466698+00:00"
+"updated": "2026-12-26T11:26:37.389310+00:00"
 },
 "261225p16": {
 "first_seen": "2026-12-26T05:27:14.483835+00:00",
@@ -3884,11 +3641,15 @@
 {
 "name": "The Crypto Basic",
 "url": "https://thecryptobasic.com/2026/12/26/north-korean-hackers-breached-computers-of-five-binance-employees-before-6-3-billion-crypto-theft-wsj/"
+},
+{
+"name": "Seoul Economic Daily",
+"url": "https://en.sedaily.com/business/2026/12/26/north-korean-hackers-used-chatgpt-gemini-to-steal-crypto"
 }
 ],
 "original": "https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b?st=6SzTEH&reflink=desktopwebshare_permalink",
 "outlet": "Wall Street Journal",
-"updated": "2026-12-26T08:26:56.466698+00:00"
+"updated": "2026-12-26T11:26:37.389310+00:00"
 },
 "261225p2": {
 "first_seen": "2026-12-25T08:26:53.762834+00:00",
@@ -3900,11 +3661,15 @@
 {
 "name": "WeRSM",
 "url": "https://wersm.com/x-articles-publishing-free-users/"
+},
+{
+"name": "Android Police",
+"url": "https://www.androidpolice.com/ran-ios-27-on-galaxy-5-android-features-pulled-me-back/"
 }
 ],
 "original": "https://www.digitaltrends.com/social-media/got-more-to-say-than-a-post-allows-x-now-lets-anyone-publish-articles/",
 "outlet": "Digital Trends",
-"updated": "2026-12-26T08:26:56.466698+00:00"
+"updated": "2026-12-26T11:26:37.389310+00:00"
 },
 "261225p3": {
 "first_seen": "2026-12-25T11:26:43.942179+00:00",
@@ -3920,7 +3685,7 @@
 ],
 "original": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html?unlocked_article_code=1.aVE.g3hI.kPXY5xkSBB2I&smid=nytcore-ios-share",
 "outlet": "New York Times",
-"updated": "2026-12-26T08:26:56.466698+00:00"
+"updated": "2026-12-26T11:26:37.389310+00:00"
 },
 "261225p4": {
 "first_seen": "2026-12-25T11:26:43.942179+00:00",
@@ -4016,7 +3781,7 @@
 ],
 "original": "https://www.reuters.com/world/europe/pope-leo-sounds-alarm-about-ai-christmas-sermon-2026-12-25/",
 "outlet": "Reuters",
-"updated": "2026-12-26T08:26:56.466698+00:00"
+"updated": "2026-12-26T11:26:37.389310+00:00"
 },
 "261225p5": {
 "first_seen": "2026-12-25T11:26:43.942179+00:00",
@@ -4056,11 +3821,15 @@
 {
 "name": "The Korea Times",
 "url": "https://www.koreatimes.co.kr/economy/20261225/data-of-860000-people-may-have-been-exposed-in-ai-assisted-hack-of-s-korea-customs-declaration-site"
+},
+{
+"name": "IBTimes Singapore",
+"url": "https://www.ibtimes.sg/860000-travellers-data-passport-details-exposed-ai-powered-hack-breaches-south-koreas-customs-98079"
 }
 ],
 "original": "https://www.reuters.com/world/south-korea-customs-agency-says-suspected-ai-hack-exposed-data-about-860000-2026-12-25/",
 "outlet": "Reuters",
-"updated": "2026-12-26T08:26:56.466698+00:00"
+"updated": "2026-12-26T11:26:37.389310+00:00"
 },
 "261225p6": {
 "first_seen": "2026-12-25T14:27:10.039573+00:00",
@@ -4084,7 +3853,7 @@
 ],
 "original": "https://www.inc.com/aaron-mok/this-note-taking-startup-is-eyeing-560-million-in-sales-its-biggest-hurdle-is-a-social-taboo/91435180",
 "outlet": "Inc",
-"updated": "2026-12-26T08:26:56.466698+00:00"
+"updated": "2026-12-26T11:26:37.389310+00:00"
 },
 "261225p7": {
 "first_seen": "2026-12-25T14:27:10.039573+00:00",
@@ -4096,7 +3865,7 @@
 ],
 "original": "https://www.theinformation.com/articles/anthropic-rivals-building-quasi-safety-regulator-white-house",
 "outlet": "The Information",
-"updated": "2026-12-26T08:26:56.466698+00:00"
+"updated": "2026-12-26T11:26:37.389310+00:00"
 },
 "261225p8": {
 "first_seen": "2026-12-25T14:27:10.039573+00:00",
@@ -4184,7 +3953,7 @@
 ],
 "original": "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/",
 "outlet": "Reuters",
-"updated": "2026-12-26T08:26:56.466698+00:00"
+"updated": "2026-12-26T11:26:37.389310+00:00"
 },
 "261225p9": {
 "first_seen": "2026-12-25T17:27:10.382312+00:00",
@@ -4244,25 +4013,29 @@
 {
 "name": "Cryptonews",
 "url": "https://cryptonews.com/news/coinbase-corporate-cash-stolen-platform-bug/"
+},
+{
+"name": "Crypto Adventure",
+"url": "https://cryptoadventure.com/coinbase-says-attackers-stole-corporate-cash-through-a-platform-bug/"
 }
 ],
 "original": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe",
 "outlet": "Cointelegraph",
-"updated": "2026-12-26T08:26:56.466698+00:00"
+"updated": "2026-12-26T11:26:37.389310+00:00"
 },
 "261226p1": {
 "first_seen": "2026-12-26T08:26:56.466698+00:00",
 "more": [],
 "original": "https://www.ft.com/content/0a46674e-284c-41e4-8e62-940ac12d5900",
 "outlet": "Financial Times",
-"updated": "2026-12-26T08:26:56.466698+00:00"
+"updated": "2026-12-26T11:26:37.389310+00:00"
 },
 "261226p2": {
 "first_seen": "2026-12-26T08:26:56.466698+00:00",
 "more": [],
 "original": "https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports",
 "outlet": "Bloomberg",
-"updated": "2026-12-26T08:26:56.466698+00:00"
+"updated": "2026-12-26T11:26:37.389310+00:00"
 },
 "261226p3": {
 "first_seen": "2026-12-26T08:26:56.466698+00:00",
@@ -4270,18 +4043,22 @@
 {
 "name": "Tom's Guide",
 "url": "https://www.tomsguide.com/ai/metas-pervert-glasses-just-hit-a-legal-wall-dutch-court-bans-sales-and-ai-training-with-up-to-usd10-7m-in-fines-for-privacy-risks"
+},
+{
+"name": "The Verge",
+"url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
 }
 ],
 "original": "https://www.businessinsider.com/meta-paying-100-million-year-license-news-ai-court-filing-2026-12",
 "outlet": "Business Insider",
-"updated": "2026-12-26T08:26:56.466698+00:00"
+"updated": "2026-12-26T11:26:37.389310+00:00"
 },
 "261226p4": {
 "first_seen": "2026-12-26T08:26:56.466698+00:00",
 "more": [],
 "original": "https://www.ft.com/content/39e2236b-b402-4c71-9476-c1bde3c6e13c",
 "outlet": "Financial Times",
-"updated": "2026-12-26T08:26:56.466698+00:00"
+"updated": "2026-12-26T11:26:37.389310+00:00"
 },
 "261226p5": {
 "first_seen": "2026-12-26T08:26:56.466698+00:00",
@@ -4297,6 +4074,6 @@
 ],
 "original": "https://www.wsj.com/business/media/how-online-scams-grew-into-the-worlds-most-profitable-crime-0d5788f0?st=Yx3JsG&reflink=desktopwebshare_permalink",
 "outlet": "Wall Street Journal",
-"updated": "2026-12-26T08:26:56.466698+00:00"
+"updated": "2026-12-26T11:26:37.389310+00:00"
 }
 }
