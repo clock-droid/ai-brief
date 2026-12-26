@@ -1,482 +1,4 @@
 {
-"261222p39": {
-"first_seen": "2026-12-22T23:27:28.348311+00:00",
-"more": [
-{
-"name": "Unite.AI",
-"url": "https://www.unite.ai/openai-requires-safety-cases-for-all-research-jobs-using-inference/"
-},
-{
-"name": "Fortune",
-"url": "https://fortune.com/2026/12/22/a-fast-rising-openai-executive-is-under-fire-after-safety-related-lawsuit-questions-her-leadership/"
-},
-{
-"name": "SiliconANGLE",
-"url": "https://siliconangle.com/2026/12/22/openai-makes-safety-cases-mandatory-for-all-frontier-ai-research-projects/"
-},
-{
-"name": "Storyboard18",
-"url": "https://www.storyboard18.com/digital/openai-mandates-safety-case-approval-for-inference-research-after-hugging-face-security-incident-117301.htm"
-},
-{
-"name": "Forkast",
-"url": "https://forkast.news/openai-widens-safety-case-gate-and-reports-at-least-41-output-pauses/"
-},
-{
-"name": "RuntimeWire",
-"url": "https://runtimewire.com/article/openai-reports-at-least-41-pauses-in-frontier-research-model-output"
-}
-],
-"original": "https://openai.com/index/openai-safety-cases-update",
-"outlet": "OpenAI",
-"updated": "2026-12-23T17:28:02.735717+00:00"
-},
-"261222p40": {
-"first_seen": "2026-12-22T23:27:28.348311+00:00",
-"more": [
-{
-"name": "The Verge",
-"url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement"
-},
-{
-"name": "Unite.AI",
-"url": "https://www.unite.ai/superhuman-reaches-proposed-settlement-over-grammarlys-ai-experts/"
-},
-{
-"name": "Gizmodo",
-"url": "https://gizmodo.com/grammarly-settles-with-authors-who-sued-it-for-creating-ai-doppelgangers-without-permission-2000855819"
-},
-{
-"name": "Engadget",
-"url": "https://www.engadget.com/2354978/grammarly-settle-lawsuit-expert-review-ai-tool/#conversation"
-},
-{
-"name": "RuntimeWire",
-"url": "https://runtimewire.com/article/proposed-grammarly-settlement-would-create-3-million-fund-over-expert-review-s"
-},
-{
-"name": "Newser",
-"url": "https://www.newser.com/story/402167/grammarly-settles-with-authors-it-used-as-ai-experts.html"
-}
-],
-"original": "https://www.nytimes.com/2026/12/22/business/grammarly-authors-ai-lawsuit-settled.html?unlocked_article_code=1.Z1E.ACHj.eXPmJyuGiAG7&smid=url-share",
-"outlet": "New York Times",
-"updated": "2026-12-23T17:28:02.735717+00:00"
-},
-"261222p41": {
-"first_seen": "2026-12-22T23:27:28.348311+00:00",
-"more": [
-{
-"name": "Hindustan Times",
-"url": "https://www.hindustantimes.com/world-news/iran-used-smuggled-nvidia-chips-in-drones-to-attack-us-forces-in-the-gulf-report-101797989727734.html"
-},
-{
-"name": "The Economic Times",
-"url": "https://economictimes.indiatimes.com/news/international/business/nvidia-chips-found-in-iranian-drones-nyt-reports/articleshow/136966106.cms"
-},
-{
-"name": "Jerusalem Post",
-"url": "https://www.jpost.com/international/article-919065"
-},
-{
-"name": "New York Post",
-"url": "https://nypost.com/2026/12/22/us-news/nvidia-chips-found-in-iranian-drones-that-attacked-us-forces-despite-decades-old-export-ban/"
-},
-{
-"name": "Mediaite",
-"url": "https://www.mediaite.com/media/news/nvidia-chips-were-used-to-power-iranian-drones-that-attacked-u-s-troops-report/"
-},
-{
-"name": "The Independent",
-"url": "https://www.independent.co.uk/news/world/americas/us-politics/nvidia-chips-iran-drone-attack-us-soldiers-b3107344.html"
-},
-{
-"name": "Fox News",
-"url": "https://www.foxnews.com/world/nvidia-chips-found-inside-iranian-drones-used-attack-us-forces-middle-east-report"
-},
-{
-"name": "Chip Briefing",
-"url": "https://chipbriefing.substack.com/p/daily-nvidia-chips-found-in-iranian"
-},
-{
-"name": "Townhall",
-"url": "https://townhall.com/news/frank-camp/2026/12/22/smuggled-nvidia-chips-found-in-iranian-drones-as-congress-passes-sweeping-ai-security-bill-n2688582"
-},
-{
-"name": "ASIATODAY",
-"url": "https://en.asiatoday.co.kr/view.php?key=20261223001614049"
-},
-{
-"name": "Anadolu Ajansı …",
-"url": "https://aa.com.tr/en/world/us-made-nvidia-chips-found-in-iranian-drones-that-attacked-american-forces-report/4168062"
-},
-{
-"name": "The National",
-"url": "https://www.thenationalnews.com/news/gulf/2026/12/23/nvidia-chips-found-in-iranian-drones-used-to-attack-us-forces/"
-},
-{
-"name": "The Independent",
-"url": "https://www.the-independent.com/news/world/americas/us-politics/nvidia-chips-iran-drone-attack-us-soldiers-b3107344.html"
-},
-{
-"name": "Newsmax",
-"url": "https://www.newsmax.com/world/globaltalk/iran-drones-nvidia/2026/12/22/id/1280487/"
-},
-{
-"name": "Security Boulevard",
-"url": "https://securityboulevard.com/2026/12/u-s-intelligence-finds-restricted-nvidia-chips-in-iranian-attack-drones-report/"
-},
-{
-"name": "Seoul Economic Daily",
-"url": "https://en.sedaily.com/world/2026/12/23/nvidia-chips-found-in-iranian-drones-that-attacked-us-troops"
-},
-{
-"name": "TRT World",
-"url": "https://www.trtworld.com/article/376696732132"
-},
-{
-"name": "Raw Story",
-"url": "https://www.rawstory.com/trump-iran-chips/"
-},
-{
-"name": "CBS News",
-"url": "https://www.cbsnews.com/news/china-pursuit-nvidia-chips-corporate-filings-reveal/"
-},
-{
-"name": "BBC",
-"url": "https://www.bbc.com/news/articles/cm200p74pq3eo"
-},
-{
-"name": "AeroTime",
-"url": "https://www.aerotime.aero/articles/nvidia-chips-found-iranian-drones-target-us-forces"
-},
-{
-"name": "Wired Middle East",
-"url": "https://www.wired.me/story/nvidia-chips-reportedly-found-in-iranian-drones-used-against-us-forces"
-},
-{
-"name": "American Greatness",
-"url": "https://amgreatness.com/2026/12/23/nvidia-chips-found-inside-iranian-drones-used-to-attack-u-s-troops/"
-},
-{
-"name": "The Daily Caller",
-"url": "https://dailycaller.com/2026/12/23/iranian-drones-us-troops-nvidia-chips-ban"
-},
-{
-"name": "RedState",
-"url": "https://redstate.com/ben-smith/2026/12/23/us-chips-found-inside-iranian-drones-used-to-attack-american-forces-n2210785"
-},
-{
-"name": "hromadske",
-"url": "https://hromadske.ua/en/world/276451-us-made-nvidia-chips-found-in-iranian-drones-used-to-attack-american-forces-nyt"
-},
-{
-"name": "AzerNews",
-"url": "https://www.azernews.az/region/269736.html"
-},
-{
-"name": "Joe.My.God.",
-"url": "https://www.joemygod.com/2026/12/us-intel-found-nvidia-chips-in-iranian-made-drones/"
-}
-],
-"original": "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html?unlocked_article_code=1.Z1E.pjxd.PHkSRjLzJNZd&smid=nytcore-ios-share",
-"outlet": "New York Times",
-"updated": "2026-12-23T17:28:02.735717+00:00"
-},
-"261222p42": {
-"first_seen": "2026-12-22T23:27:28.348311+00:00",
-"more": [],
-"original": "https://www.wsj.com/pro/cybersecurity/delayed-cyber-rules-leave-infrastructure-operators-on-standby-c4016732",
-"outlet": "Wall Street Journal",
-"updated": "2026-12-23T11:27:33.735570+00:00"
-},
-"261222p43": {
-"first_seen": "2026-12-22T23:27:28.348311+00:00",
-"more": [
-{
-"name": "RuntimeWire",
-"url": "https://runtimewire.com/article/friend-ai-companion-199-month-pendant-relaunch"
-},
-{
-"name": "Digital Trends",
-"url": "https://www.digitaltrends.com/wearables/friend-jacks-up-ai-companion-prices-to-999-month-at-12000-a-year-you-could-just-buy-a-real-friend/"
-},
-{
-"name": "PCMag",
-"url": "https://au.pcmag.com/ai/121465/friends-ai-pendant-now-costs-999-per-month-to-use-almost-12k-a-year"
-},
-{
-"name": "Neowin",
-"url": "https://www.neowin.net/news/friends-ai-pendant-now-costs-an-insane-999month-to-use/"
-},
-{
-"name": "The Verge",
-"url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999"
-},
-{
-"name": "MacRumors",
-"url": "https://www.macrumors.com/2026/12/23/friend-ai-necklace-price-increase/"
-},
-{
-"name": "Gizmodo",
-"url": "https://gizmodo.com/friend-ai-pendant-price-subscription-2000856103"
-},
-{
-"name": "PYMNTS.com",
-"url": "https://www.pymnts.com/news/artificial-intelligence/2026/friend-turns-ai-companion-into-999-dollar-per-month-assistant/"
-}
-],
-"original": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-"outlet": "TechCrunch",
-"updated": "2026-12-23T20:27:25.900035+00:00"
-},
-"261222p44": {
-"first_seen": "2026-12-22T23:27:28.348311+00:00",
-"more": [
-{
-"name": "CoinGeek",
-"url": "https://coingeek.com/coinbase-we-got-crypto-all-wrong-but-were-totally-on-track-now/"
-},
-{
-"name": "Bitcoin News",
-"url": "https://news.bitcoin.com/featured/crypto-speculation-is-not-dead-industry-executives-challenge-coinbase-ceo-brian-armstrongs-claims/"
-},
-{
-"name": "CryptoPotato",
-"url": "https://cryptopotato.com/is-your-altcoin-on-the-list-binance-tags-8-tokens-coinbase-lines-up-5-for-a-january-exit/"
-}
-],
-"original": "https://www.bloomberg.com/news/newsletters/2026-12-22/brian-armstrong-s-hard-truth-about-crypto-doesn-t-go-down-easy",
-"outlet": "Bloomberg",
-"updated": "2026-12-24T11:27:04.202845+00:00"
-},
-"261222p46": {
-"first_seen": "2026-12-22T23:27:28.348311+00:00",
-"more": [],
-"original": "https://www.wsj.com/tech/ai/oracle-says-its-fully-funded-it-needs-openai-to-do-the-same-67456bf4?st=WTBVGi&reflink=desktopwebshare_permalink",
-"outlet": "Wall Street Journal",
-"updated": "2026-12-23T17:28:02.735717+00:00"
-},
-"261222p47": {
-"first_seen": "2026-12-22T23:27:28.348311+00:00",
-"more": [
-{
-"name": "Politico",
-"url": "https://www.politico.com/news/2026/12/22/trump-leaves-world-guessing-on-chip-crackdown-spurred-by-nvidia-01224631"
-},
-{
-"name": "CNBC",
-"url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html"
-},
-{
-"name": "Investopedia",
-"url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-nasdaq-p-133704847.html"
-},
-{
-"name": "Chip Stocks",
-"url": "https://www.prnewswire.com/news-releases/chip-export-package-clears-congress-331-0-and-heads-to-the-white-house-302973723.html"
-},
-{
-"name": "Reuters",
-"url": "https://www.reuters.com/world/us-house-representatives-approves-chips-export-control-legislation-2026-12-21/"
-},
-{
-"name": "Reuters",
-"url": "https://www.reuters.com/world/trump-says-well-see-when-asked-if-he-will-sign-ai-chips-export-control-bill-2026-12-22/"
-},
-{
-"name": "Bloomberg",
-"url": "https://www.bloomberg.com/news/videos/2026-12-23/trump-says-he-s-looking-at-bill-curbing-chip-exports-video"
-},
-{
-"name": "Semafor",
-"url": "https://www.semafor.com/article/12/22/2026/fears-grow-trump-may-veto-export-control-bills"
-},
-{
-"name": "RedState",
-"url": "https://redstate.com/jenvanlaar/2026/12/22/export-controls-n2210765"
-},
-{
-"name": "Politico",
-"url": "https://www.politico.com/news/2026/12/22/trump-says-hes-undecided-on-ai-chip-export-ban-passed-by-congress-01225568"
-},
-{
-"name": "ABC News",
-"url": "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170"
-},
-{
-"name": "Seoul Economic Daily",
-"url": "https://en.sedaily.com/world/2026/12/23/chip-index-tumbles-46-percent-as-us-export-control-bill"
-},
-{
-"name": "Punchbowl News",
-"url": "https://punchbowl.news/article/tech/winners-losers-congress-chips-package/"
-},
-{
-"name": "Gizmodo",
-"url": "https://gizmodo.com/trump-may-veto-unanimously-passed-ai-chip-export-control-bill-because-that-worked-with-the-epstein-files-right-2000855840"
-},
-{
-"name": "Dow Jones Newswires",
-"url": "https://www.morningstar.com/news/dow-jones/202612227068/dow-jones-top-markets-headlines-at-11-pm-et-asian-stocks-mixed-as-trump-expresses-skepticism-on-chip-restrictions-trump"
-},
-{
-"name": "Memeburn",
-"url": "https://memeburn.com/export-controls-modernization-act/"
-},
-{
-"name": "The Hill",
-"url": "https://thehill.com/homenews/administration/6298663-trump-warns-chip-bill-stocks/"
-},
-{
-"name": "RuntimeWire",
-"url": "https://runtimewire.com/article/chip-index-sinks-5-8-as-331-0-export-curb-bill-lands-on-trump-s-desk"
-},
-{
-"name": "nltimes.nl",
-"url": "https://nltimes.nl/2026/12/23/donald-trump-still-undecided-chip-export-law-hit-dutch-firms-asml-asmi"
-},
-{
-"name": "New York Times",
-"url": "https://www.nytimes.com/2026/12/22/business/economy/chip-export-trade-markets-retaliation.html"
-},
-{
-"name": "The Information",
-"url": "https://www.theinformation.com/articles/jensen-huang-sticks-unconventional-idea-succession-planning"
-},
-{
-"name": "Mashable",
-"url": "https://mashable.com/tech/trump-ai-chip-export-restriction-bill-sign-law"
-},
-{
-"name": "Investor's Business Daily",
-"url": "https://www.investors.com/news/technology/chip-stocks-trump-opposition-ai-chips-export-bill/"
-},
-{
-"name": "International Business Times",
-"url": "https://www.ibtimes.com/trump-opposes-ai-chip-export-controls-china-3811234"
-},
-{
-"name": "CNBC",
-"url": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html"
-},
-{
-"name": "Bloomberg",
-"url": "https://www.bloomberg.com/news/articles/2026-12-23/trump-signals-doubts-over-chip-curbs-as-china-weighs-retaliation"
-},
-{
-"name": "The Washington Sun",
-"url": "https://www.washingtonsun.com/whitehouse/trump-veto-chip-export-controls-modernization-act-china-nvidia-jensen-huang"
-},
-{
-"name": "Washington Examiner",
-"url": "https://www.washingtonexaminer.com/news/white-house/4843423/trump-chip-export-controls-trade-war/"
-},
-{
-"name": "Semafor",
-"url": "https://www.semafor.com/article/12/23/2026/us-chip-curbs-have-limitations"
-},
-{
-"name": "Axios",
-"url": "https://www.axios.com/2026/12/23/trump-china-chips-veto"
-},
-{
-"name": "The Daily Caller",
-"url": "https://dailycaller.com/2026/12/23/trump-noncommittal-signing-ai-chip-export-bill-passed-unanimously-congress"
-},
-{
-"name": "Business Insider",
-"url": "https://www.businessinsider.com/trump-unsure-sign-ai-chip-export-restrictions-2026-12"
-},
-{
-"name": "New Republic",
-"url": "https://newrepublic.com/post/219353/trump-sends-2-am-text-ranting-congress-china-chips-bill"
-},
-{
-"name": "Democracy Now",
-"url": "https://www.democracynow.org/2026/12/23/jamie_raskin"
-},
-{
-"name": "The Independent",
-"url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-ai-chip-bill-trade-war-b3107636.html"
-},
-{
-"name": "Fox Business",
-"url": "https://www.foxbusiness.com/politics/trump-warns-chips-bill-passed-unanimously-house-could-drive-down-stocks"
-},
-{
-"name": "24/7 Wall St.",
-"url": "https://finance.yahoo.com/markets/stocks/articles/trump-says-china-chip-bill-133315249.html"
-},
-{
-"name": "Raw Story",
-"url": "https://www.rawstory.com/trump-lutnick-uae-new-report/"
-},
-{
-"name": "CoinGape",
-"url": "https://coingape.com/trump-warns-chip-export-legislation-could-trigger-large-scale-trade-war-and-worse/"
-},
-{
-"name": "MarketWatch",
-"url": "https://www.marketwatch.com/story/trump-warns-a-unanimous-chip-export-bill-could-spark-a-large-scale-trade-war-heres-how-he-could-still-derail-it-a6cd43d8"
-},
-{
-"name": "Yahoo Finance",
-"url": "https://finance.yahoo.com/markets/article/trump-says-chip-export-control-bill-could-ignite-a-trade-war-131045871.html"
-},
-{
-"name": "One America News Network",
-"url": "https://www.oann.com/newsroom/well-see-trump-weighs-signing-chip-export-control-legislation/"
-},
-{
-"name": "KRDO",
-"url": "https://krdo.com/news/2026/12/23/trump-argues-congress-approved-bill-to-crack-down-on-chip-smuggling-could-hurt-economy/"
-},
-{
-"name": "Bloomberg",
-"url": "https://www.bloomberg.com/news/newsletters/2026-12-22/it-s-hard-to-see-where-congress-is-going-with-ai-policy"
-},
-{
-"name": "Barron's Online",
-"url": "https://www.barrons.com/articles/trump-chip-export-bill-semiconductor-stocks-11c05696"
-},
-{
-"name": "Bloomberg Law",
-"url": "https://news.bloomberglaw.com/tech-and-telecom-law/trump-signals-doubts-over-chip-curbs-as-china-weighs-retaliation"
-},
-{
-"name": "ZeroHedge News",
-"url": "https://www.zerohedge.com/ai/veto-machine-trump-suddenly-says-well-see-unanimous-nvidia-bill"
-},
-{
-"name": "The Daily Caller",
-"url": "https://dailycaller.com/2026/12/23/iran-drones-american-chips-nvidia-middle-east-trump-lutnick-china"
-},
-{
-"name": "Bloomberg",
-"url": "https://www.bloomberg.com/news/newsletters/2026-12-23/trump-faces-dilemma-over-tougher-chip-export-curbs"
-},
-{
-"name": "The Washington Sun",
-"url": "https://www.washingtonsun.com/the-stakeout/marked-safe-from-the-119th-congress"
-},
-{
-"name": "MS NOW",
-"url": "https://www.ms.now/news/trump-ai-chip-export-law-veto"
-},
-{
-"name": "CNN",
-"url": "https://www.cnn.com/2026/12/23/politics/trump-chip-export-bill"
-},
-{
-"name": "New York Times",
-"url": "https://www.nytimes.com/2026/12/22/business/ai-chips-export-us-china-eu-japan.html?unlocked_article_code=1.Z1E.N2Cf.jEe0QwMA1euW&smid=url-share"
-}
-],
-"original": "https://www.wsj.com/politics/policy/trump-expresses-reservations-about-bill-restricting-chip-exports-c634041a?st=hLZRow&reflink=desktopwebshare_permalink",
-"outlet": "Wall Street Journal",
-"updated": "2026-12-23T20:27:25.900035+00:00"
-},
 "261222p48": {
 "first_seen": "2026-12-23T02:27:27.835235+00:00",
 "more": [
@@ -3476,7 +2998,7 @@
 ],
 "original": "https://timesofindia.indiatimes.com/technology/tech-news/first-photos-of-the-ai-wedding-are-here-openai-shares-pictures-of-the-lakeside-marriage-ceremony-its-agents-planned-themselves-with-red-and-gold-robes-an-opera-and-its-chief-scientist-on-the-guest-list/articleshow/137009700.cms",
 "outlet": "Times of India",
-"updated": "2026-12-25T23:26:55.121295+00:00"
+"updated": "2026-12-26T02:26:40.240475+00:00"
 },
 "261224p2": {
 "first_seen": "2026-12-24T08:27:52.406126+00:00",
@@ -3940,11 +3462,15 @@
 {
 "name": "Newser",
 "url": "https://www.newser.com/story/402279/trump-bows-to-dc-reality-ill-sign-the-chips-bill.html"
+},
+{
+"name": "NewsMax.com",
+"url": "https://www.newsmax.com/newsfront/donald-trump-congress-economy/2026/12/25/id/1280734/"
 }
 ],
 "original": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312",
 "outlet": "NBC News",
-"updated": "2026-12-25T23:26:55.121295+00:00"
+"updated": "2026-12-26T02:26:40.240475+00:00"
 },
 "261224p22": {
 "first_seen": "2026-12-24T20:27:01.662017+00:00",
@@ -4012,7 +3538,7 @@
 ],
 "original": "https://www.nytimes.com/2026/12/24/us/politics/pentagon-cyberattacks-military-war.html?unlocked_article_code=1.aVE.C0TQ.L2pnHJdWFfT2&smid=url-share",
 "outlet": "New York Times",
-"updated": "2026-12-25T23:26:55.121295+00:00"
+"updated": "2026-12-26T02:26:40.240475+00:00"
 },
 "261224p23": {
 "first_seen": "2026-12-24T20:27:01.662017+00:00",
@@ -4060,11 +3586,15 @@
 {
 "name": "Food & Water Watch",
 "url": "https://www.foodandwaterwatch.org/press/2026/12/24/gov-hochul-sells-out-new-york-for-big-tech-signing-weakened-data-center-moratorium-bill/"
+},
+{
+"name": "The Guardian",
+"url": "https://www.theguardian.com/us-news/2026/dec/25/new-york-kathy-hochul-datacenters"
 }
 ],
 "original": "https://www.nytimes.com/2026/12/24/nyregion/hochul-data-center-deal.html",
 "outlet": "New York Times",
-"updated": "2026-12-25T23:26:55.121295+00:00"
+"updated": "2026-12-26T02:26:40.240475+00:00"
 },
 "261224p24": {
 "first_seen": "2026-12-24T23:26:52.979655+00:00",
@@ -4080,7 +3610,7 @@
 ],
 "original": "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/",
 "outlet": "CyberScoop",
-"updated": "2026-12-25T23:26:55.121295+00:00"
+"updated": "2026-12-26T02:26:40.240475+00:00"
 },
 "261224p25": {
 "first_seen": "2026-12-24T23:26:52.979655+00:00",
@@ -4100,7 +3630,7 @@
 ],
 "original": "https://x.com/ajeya_cotra/status/2135506377087070252",
 "outlet": "@ajeya_cotra",
-"updated": "2026-12-25T23:26:55.121295+00:00"
+"updated": "2026-12-26T02:26:40.240475+00:00"
 },
 "261224p26": {
 "first_seen": "2026-12-25T05:27:30.195282+00:00",
@@ -4132,14 +3662,14 @@
 ],
 "original": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
 "outlet": "The Verge",
-"updated": "2026-12-25T23:26:55.121295+00:00"
+"updated": "2026-12-26T02:26:40.240475+00:00"
 },
 "261224p27": {
 "first_seen": "2026-12-25T05:27:30.195282+00:00",
 "more": [],
 "original": "https://www.bloomberg.com/news/features/2026-12-25/masayoshi-son-s-500-billion-ohio-data-center-bet-tested-by-sb-energy-ipo-pause",
 "outlet": "Bloomberg",
-"updated": "2026-12-25T23:26:55.121295+00:00"
+"updated": "2026-12-26T02:26:40.240475+00:00"
 },
 "261224p3": {
 "first_seen": "2026-12-24T08:27:52.406126+00:00",
@@ -4483,7 +4013,7 @@
 ],
 "original": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html?unlocked_article_code=1.aVE.ps1j.rsuSLUT0jPVo&smid=url-share",
 "outlet": "New York Times",
-"updated": "2026-12-25T23:26:55.121295+00:00"
+"updated": "2026-12-26T02:26:40.240475+00:00"
 },
 "261225p10": {
 "first_seen": "2026-12-25T17:27:10.382312+00:00",
@@ -4495,14 +4025,14 @@
 ],
 "original": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?accessToken=zwAAAaKtw8Qmkc9kiZR7w8RBstOhdfjRtUJxkQ.MEQCIDihFNRzlQybP1prcvSaxvfJtSe77DG2k_0kE_bwtqnXAiA5sypRYuX2IdRFY1WNi1ZGeXsJvsKpvmdaUr1II7x42Q&segmentId=e95a9ae7-622c-6235-5f87-51e412b47e97&shareType=enterprise&shareId=9ec235e8-e9c9-43bf-830c-8c8e768ef367",
 "outlet": "Financial Times",
-"updated": "2026-12-25T23:26:55.121295+00:00"
+"updated": "2026-12-26T02:26:40.240475+00:00"
 },
 "261225p11": {
 "first_seen": "2026-12-25T17:27:10.382312+00:00",
 "more": [],
 "original": "https://www.ft.com/content/2a73cf6b-2f9b-48c8-ac48-8da87cbc6e11?accessToken=zwAAAaKsfCIYkc8qc89rL5tIyNOsSI2ofLxuEQ.MEUCIQDpdZ4FdBY7DyU58cuR6u9qTrV9Jk5pyLReEgsdLWrEzgIgGK0NO-EjL1HIxNEBIBErEtJyEdQvghQwcwf3PhD5fao&sharetype=gift&token=9562a1b8-c24d-4085-b78e-9e32594bc7e4",
 "outlet": "Financial Times",
-"updated": "2026-12-25T23:26:55.121295+00:00"
+"updated": "2026-12-26T02:26:40.240475+00:00"
 },
 "261225p12": {
 "first_seen": "2026-12-25T20:26:50.079022+00:00",
@@ -4530,7 +4060,7 @@
 ],
 "original": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
 "outlet": "BleepingComputer",
-"updated": "2026-12-25T23:26:55.121295+00:00"
+"updated": "2026-12-26T02:26:40.240475+00:00"
 },
 "261225p13": {
 "first_seen": "2026-12-25T23:26:55.121295+00:00",
@@ -4546,7 +4076,7 @@
 ],
 "original": "https://www.noahpinion.blog/p/export-controls-can-help-prevent",
 "outlet": "Noahpinion",
-"updated": "2026-12-25T23:26:55.121295+00:00"
+"updated": "2026-12-26T02:26:40.240475+00:00"
 },
 "261225p14": {
 "first_seen": "2026-12-25T23:26:55.121295+00:00",
@@ -4566,7 +4096,27 @@
 ],
 "original": "https://x.com/wufang40615703/status/2136311263143874671",
 "outlet": "@wufang40615703",
-"updated": "2026-12-25T23:26:55.121295+00:00"
+"updated": "2026-12-26T02:26:40.240475+00:00"
+},
+"261225p15": {
+"first_seen": "2026-12-26T02:26:40.240475+00:00",
+"more": [
+{
+"name": "The Boston Globe",
+"url": "https://www.bostonglobe.com/2026/12/25/business/college-content-creation/"
+},
+{
+"name": "KDFX-TV",
+"url": "https://kesq.com/entertainment/cnn-style/2026/12/22/have-influencers-finally-lost-their-influence/"
+},
+{
+"name": "New York Post",
+"url": "https://nypost.com/2026/12/23/lifestyle/influencer-became-homeless-due-to-the-uncertainty-of-the-job/"
+}
+],
+"original": "https://www.thecut.com/article/confessions-broke-influencer-class.html",
+"outlet": "The Cut",
+"updated": "2026-12-26T02:26:40.240475+00:00"
 },
 "261225p2": {
 "first_seen": "2026-12-25T08:26:53.762834+00:00",
@@ -4582,7 +4132,7 @@
 ],
 "original": "https://www.digitaltrends.com/social-media/got-more-to-say-than-a-post-allows-x-now-lets-anyone-publish-articles/",
 "outlet": "Digital Trends",
-"updated": "2026-12-25T23:26:55.121295+00:00"
+"updated": "2026-12-26T02:26:40.240475+00:00"
 },
 "261225p3": {
 "first_seen": "2026-12-25T11:26:43.942179+00:00",
@@ -4594,7 +4144,7 @@
 ],
 "original": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html?unlocked_article_code=1.aVE.g3hI.kPXY5xkSBB2I&smid=nytcore-ios-share",
 "outlet": "New York Times",
-"updated": "2026-12-25T23:26:55.121295+00:00"
+"updated": "2026-12-26T02:26:40.240475+00:00"
 },
 "261225p4": {
 "first_seen": "2026-12-25T11:26:43.942179+00:00",
@@ -4690,7 +4240,7 @@
 ],
 "original": "https://www.reuters.com/world/europe/pope-leo-sounds-alarm-about-ai-christmas-sermon-2026-12-25/",
 "outlet": "Reuters",
-"updated": "2026-12-25T23:26:55.121295+00:00"
+"updated": "2026-12-26T02:26:40.240475+00:00"
 },
 "261225p5": {
 "first_seen": "2026-12-25T11:26:43.942179+00:00",
@@ -4734,7 +4284,7 @@
 ],
 "original": "https://www.reuters.com/world/south-korea-customs-agency-says-suspected-ai-hack-exposed-data-about-860000-2026-12-25/",
 "outlet": "Reuters",
-"updated": "2026-12-25T23:26:55.121295+00:00"
+"updated": "2026-12-26T02:26:40.240475+00:00"
 },
 "261225p6": {
 "first_seen": "2026-12-25T14:27:10.039573+00:00",
@@ -4758,14 +4308,14 @@
 ],
 "original": "https://www.inc.com/aaron-mok/this-note-taking-startup-is-eyeing-560-million-in-sales-its-biggest-hurdle-is-a-social-taboo/91435180",
 "outlet": "Inc",
-"updated": "2026-12-25T23:26:55.121295+00:00"
+"updated": "2026-12-26T02:26:40.240475+00:00"
 },
 "261225p7": {
 "first_seen": "2026-12-25T14:27:10.039573+00:00",
 "more": [],
 "original": "https://www.theinformation.com/articles/anthropic-rivals-building-quasi-safety-regulator-white-house",
 "outlet": "The Information",
-"updated": "2026-12-25T23:26:55.121295+00:00"
+"updated": "2026-12-26T02:26:40.240475+00:00"
 },
 "261225p8": {
 "first_seen": "2026-12-25T14:27:10.039573+00:00",
@@ -4805,11 +4355,19 @@
 {
 "name": "Axios",
 "url": "https://www.axios.com/2026/12/25/china-us-chips-rare-earths"
+},
+{
+"name": "Telegraph",
+"url": "https://www.telegraph.co.uk/us/politics/2026/12/25/china-warns-us-chip-law-will-cause-global-economic-chaos/"
+},
+{
+"name": "The Hill",
+"url": "https://thehill.com/homenews/administration/6301918-trump-chip-export-controls-signature-details/"
 }
 ],
 "original": "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/",
 "outlet": "Reuters",
-"updated": "2026-12-25T23:26:55.121295+00:00"
+"updated": "2026-12-26T02:26:40.240475+00:00"
 },
 "261225p9": {
 "first_seen": "2026-12-25T17:27:10.382312+00:00",
@@ -4861,10 +4419,14 @@
 {
 "name": "Bitcoin News",
 "url": "https://news.bitcoin.com/security/coinbase-confirms-christmas-day-exploit-after-84-6m-drain/"
+},
+{
+"name": "Security Affairs",
+"url": "https://securityaffairs.com/206468/cyber-crime/attackers-exploit-coinbase-software-flaw-to-steal-85-million.html"
 }
 ],
 "original": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe",
 "outlet": "Cointelegraph",
-"updated": "2026-12-25T23:26:55.121295+00:00"
+"updated": "2026-12-26T02:26:40.240475+00:00"
 }
 }
