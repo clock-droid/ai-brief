@@ -3207,14 +3207,14 @@
 ],
 "original": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?accessToken=zwAAAaKtw8Qmkc9kiZR7w8RBstOhdfjRtUJxkQ.MEQCIDihFNRzlQybP1prcvSaxvfJtSe77DG2k_0kE_bwtqnXAiA5sypRYuX2IdRFY1WNi1ZGeXsJvsKpvmdaUr1II7x42Q&segmentId=e95a9ae7-622c-6235-5f87-51e412b47e97&shareType=enterprise&shareId=9ec235e8-e9c9-43bf-830c-8c8e768ef367",
 "outlet": "Financial Times",
-"updated": "2026-12-26T14:26:58.496668+00:00"
+"updated": "2026-12-26T17:26:40.156038+00:00"
 },
 "261225p11": {
 "first_seen": "2026-12-25T17:27:10.382312+00:00",
 "more": [],
 "original": "https://www.ft.com/content/2a73cf6b-2f9b-48c8-ac48-8da87cbc6e11?accessToken=zwAAAaKsfCIYkc8qc89rL5tIyNOsSI2ofLxuEQ.MEUCIQDpdZ4FdBY7DyU58cuR6u9qTrV9Jk5pyLReEgsdLWrEzgIgGK0NO-EjL1HIxNEBIBErEtJyEdQvghQwcwf3PhD5fao&sharetype=gift&token=9562a1b8-c24d-4085-b78e-9e32594bc7e4",
 "outlet": "Financial Times",
-"updated": "2026-12-26T14:26:58.496668+00:00"
+"updated": "2026-12-26T17:26:40.156038+00:00"
 },
 "261225p12": {
 "first_seen": "2026-12-25T20:26:50.079022+00:00",
@@ -3250,7 +3250,7 @@
 ],
 "original": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
 "outlet": "BleepingComputer",
-"updated": "2026-12-26T14:26:58.496668+00:00"
+"updated": "2026-12-26T17:26:40.156038+00:00"
 },
 "261225p13": {
 "first_seen": "2026-12-25T23:26:55.121295+00:00",
@@ -3270,7 +3270,7 @@
 ],
 "original": "https://www.noahpinion.blog/p/export-controls-can-help-prevent",
 "outlet": "Noahpinion",
-"updated": "2026-12-26T14:26:58.496668+00:00"
+"updated": "2026-12-26T17:26:40.156038+00:00"
 },
 "261225p14": {
 "first_seen": "2026-12-25T23:26:55.121295+00:00",
@@ -3294,11 +3294,15 @@
 {
 "name": "The Decoder",
 "url": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/"
+},
+{
+"name": "RuntimeWire",
+"url": "https://runtimewire.com/article/anthropic-s-sholto-douglas-says-opus-didn-t-deliberately-drop-protein-data-a"
 }
 ],
 "original": "https://x.com/wufang40615703/status/2136311263143874671",
 "outlet": "@wufang40615703",
-"updated": "2026-12-26T14:26:58.496668+00:00"
+"updated": "2026-12-26T17:26:40.156038+00:00"
 },
 "261225p15": {
 "first_seen": "2026-12-26T02:26:40.240475+00:00",
@@ -3314,11 +3318,19 @@
 {
 "name": "New York Post",
 "url": "https://nypost.com/2026/12/23/lifestyle/influencer-became-homeless-due-to-the-uncertainty-of-the-job/"
+},
+{
+"name": "The Guardian",
+"url": "https://www.theguardian.com/media/2026/dec/26/silver-dollar-influencers-50-plus-influencers-fashion-beauty"
+},
+{
+"name": "Condia",
+"url": "https://thecondia.com/how-to-go-live-on-tiktok/"
 }
 ],
 "original": "https://www.thecut.com/article/confessions-broke-influencer-class.html",
 "outlet": "The Cut",
-"updated": "2026-12-26T14:26:58.496668+00:00"
+"updated": "2026-12-26T17:26:40.156038+00:00"
 },
 "261225p16": {
 "first_seen": "2026-12-26T05:27:14.483835+00:00",
@@ -3338,7 +3350,7 @@
 ],
 "original": "https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b?st=6SzTEH&reflink=desktopwebshare_permalink",
 "outlet": "Wall Street Journal",
-"updated": "2026-12-26T14:26:58.496668+00:00"
+"updated": "2026-12-26T17:26:40.156038+00:00"
 },
 "261225p2": {
 "first_seen": "2026-12-25T08:26:53.762834+00:00",
@@ -3374,7 +3386,7 @@
 ],
 "original": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html?unlocked_article_code=1.aVE.g3hI.kPXY5xkSBB2I&smid=nytcore-ios-share",
 "outlet": "New York Times",
-"updated": "2026-12-26T14:26:58.496668+00:00"
+"updated": "2026-12-26T17:26:40.156038+00:00"
 },
 "261225p4": {
 "first_seen": "2026-12-25T11:26:43.942179+00:00",
@@ -3466,11 +3478,19 @@
 {
 "name": "RTÉ",
 "url": "https://www.rte.ie/news/world/2026/1225/1604027-pope-urbi-et-orbi/"
+},
+{
+"name": "International Business Times",
+"url": "https://www.ibtimes.com/pope-british-king-warned-dangers-ai-separate-christmas-messages-3811297"
+},
+{
+"name": "PCMag",
+"url": "https://www.pcmag.com/news/pope-leo-xiv-ai-challenges-are-becoming-increasingly-urgent"
 }
 ],
 "original": "https://www.reuters.com/world/europe/pope-leo-sounds-alarm-about-ai-christmas-sermon-2026-12-25/",
 "outlet": "Reuters",
-"updated": "2026-12-26T14:26:58.496668+00:00"
+"updated": "2026-12-26T17:26:40.156038+00:00"
 },
 "261225p5": {
 "first_seen": "2026-12-25T11:26:43.942179+00:00",
@@ -3518,11 +3538,15 @@
 {
 "name": "RuntimeWire",
 "url": "https://runtimewire.com/article/south-korea-customs-says-suspected-ai-assisted-hack-may-have-exposed-data-on"
+},
+{
+"name": "Tech in Asia",
+"url": "https://www.techinasia.com/news/south-korea-probes-suspected-aiassisted-customs-hack"
 }
 ],
 "original": "https://www.reuters.com/world/south-korea-customs-agency-says-suspected-ai-hack-exposed-data-about-860000-2026-12-25/",
 "outlet": "Reuters",
-"updated": "2026-12-26T14:26:58.496668+00:00"
+"updated": "2026-12-26T17:26:40.156038+00:00"
 },
 "261225p6": {
 "first_seen": "2026-12-25T14:27:10.039573+00:00",
@@ -3546,7 +3570,7 @@
 ],
 "original": "https://www.inc.com/aaron-mok/this-note-taking-startup-is-eyeing-560-million-in-sales-its-biggest-hurdle-is-a-social-taboo/91435180",
 "outlet": "Inc",
-"updated": "2026-12-26T14:26:58.496668+00:00"
+"updated": "2026-12-26T17:26:40.156038+00:00"
 },
 "261225p7": {
 "first_seen": "2026-12-25T14:27:10.039573+00:00",
@@ -3558,7 +3582,7 @@
 ],
 "original": "https://www.theinformation.com/articles/anthropic-rivals-building-quasi-safety-regulator-white-house",
 "outlet": "The Information",
-"updated": "2026-12-26T14:26:58.496668+00:00"
+"updated": "2026-12-26T17:26:40.156038+00:00"
 },
 "261225p8": {
 "first_seen": "2026-12-25T14:27:10.039573+00:00",
@@ -3642,11 +3666,19 @@
 {
 "name": "NBC News",
 "url": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312"
+},
+{
+"name": "24/7 Wall St.",
+"url": "https://247wallst.com/investing/2026/12/26/trump-wont-veto-congresss-ai-chip-bill-now-china-is-warning-of-economic-chaos/"
+},
+{
+"name": "RedState",
+"url": "https://redstate.com/ben-smith/2026/12/26/china-threatens-global-supply-chain-chaos-as-trump-vows-to-sign-chip-export-bill-n2210894"
 }
 ],
 "original": "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/",
 "outlet": "Reuters",
-"updated": "2026-12-26T14:26:58.496668+00:00"
+"updated": "2026-12-26T17:26:40.156038+00:00"
 },
 "261225p9": {
 "first_seen": "2026-12-25T17:27:10.382312+00:00",
@@ -3710,25 +3742,38 @@
 {
 "name": "Crypto Adventure",
 "url": "https://cryptoadventure.com/coinbase-says-attackers-stole-corporate-cash-through-a-platform-bug/"
+},
+{
+"name": "24/7 Wall St.",
+"url": "https://247wallst.com/investing/cryptocurrency/2026/12/26/crypto-hacks-and-quantum-computing-fears-are-growing-will-your-crypto-holdings-be-safe-in-2027/"
+},
+{
+"name": "Inside Bitcoins",
+"url": "https://insidebitcoins.com/news/coinbase-confirms-corporate-cash-stolen-via-platform-bug-after-analysts-flag-80m-withdrawals"
 }
 ],
 "original": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe",
 "outlet": "Cointelegraph",
-"updated": "2026-12-26T14:26:58.496668+00:00"
+"updated": "2026-12-26T17:26:40.156038+00:00"
 },
 "261226p1": {
 "first_seen": "2026-12-26T08:26:56.466698+00:00",
 "more": [],
 "original": "https://www.ft.com/content/0a46674e-284c-41e4-8e62-940ac12d5900",
 "outlet": "Financial Times",
-"updated": "2026-12-26T14:26:58.496668+00:00"
+"updated": "2026-12-26T17:26:40.156038+00:00"
 },
 "261226p2": {
 "first_seen": "2026-12-26T08:26:56.466698+00:00",
-"more": [],
+"more": [
+{
+"name": "Tech in Asia",
+"url": "https://www.techinasia.com/news/china-fasttrack-rules-legal-data-ai-training"
+}
+],
 "original": "https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports",
 "outlet": "Bloomberg",
-"updated": "2026-12-26T14:26:58.496668+00:00"
+"updated": "2026-12-26T17:26:40.156038+00:00"
 },
 "261226p3": {
 "first_seen": "2026-12-26T08:26:56.466698+00:00",
@@ -3744,14 +3789,14 @@
 ],
 "original": "https://www.businessinsider.com/meta-paying-100-million-year-license-news-ai-court-filing-2026-12",
 "outlet": "Business Insider",
-"updated": "2026-12-26T14:26:58.496668+00:00"
+"updated": "2026-12-26T17:26:40.156038+00:00"
 },
 "261226p4": {
 "first_seen": "2026-12-26T08:26:56.466698+00:00",
 "more": [],
 "original": "https://www.ft.com/content/39e2236b-b402-4c71-9476-c1bde3c6e13c",
 "outlet": "Financial Times",
-"updated": "2026-12-26T14:26:58.496668+00:00"
+"updated": "2026-12-26T17:26:40.156038+00:00"
 },
 "261226p5": {
 "first_seen": "2026-12-26T08:26:56.466698+00:00",
@@ -3767,13 +3812,49 @@
 ],
 "original": "https://www.wsj.com/business/media/how-online-scams-grew-into-the-worlds-most-profitable-crime-0d5788f0?st=Yx3JsG&reflink=desktopwebshare_permalink",
 "outlet": "Wall Street Journal",
-"updated": "2026-12-26T14:26:58.496668+00:00"
+"updated": "2026-12-26T17:26:40.156038+00:00"
 },
 "261226p6": {
 "first_seen": "2026-12-26T14:26:58.496668+00:00",
 "more": [],
 "original": "https://www.bloomberg.com/opinion/articles/2026-12-23/ai-s-next-big-leap-on-sentience-is-shrouded-in-silicon-valley-secrecy?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODI1Nzk1MywiZXhwIjoxNzk4ODYyNzUzLCJhcnRpY2xlSWQiOiJUUUhGOFRLR1pBSlQwMCIsImJjb25uZWN0SWQiOiIwNEFGQkMxQkYyMTA0NUVEODg3MzQxQkQwQzIyNzRBMCJ9.zrAiED0sdfNxvKQTPOspj4XeavfCd3MBH2jQauyMnUU",
 "outlet": "Bloomberg",
-"updated": "2026-12-26T14:26:58.496668+00:00"
+"updated": "2026-12-26T17:26:40.156038+00:00"
+},
+"261226p7": {
+"first_seen": "2026-12-26T17:26:40.156038+00:00",
+"more": [
+{
+"name": "Science",
+"url": "https://www.science.org/doi/10.1126/science.ael6556"
+},
+{
+"name": "The Decoder",
+"url": "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/"
+},
+{
+"name": "Neowin",
+"url": "https://www.neowin.net/news/study-finds-that-ai-chatbots-abandon-safe-medical-advice-when-patients-push-back/"
+},
+{
+"name": "The Next Web",
+"url": "https://thenextweb.com/news/ai-chatbots-medical-advice-patients-push-back-study"
+},
+{
+"name": "Pulse 2.0",
+"url": "https://pulse2.com/harvard-medical-school-study-finds-ai-chatbots-drop-safe-medical-advice-when-patients-push-back/"
+},
+{
+"name": "CBC News",
+"url": "https://www.cbc.ca/news/health/study-ai-chatbots-medical-advice-failure-pushback-9.7474072"
+},
+{
+"name": "Ukrainian National News",
+"url": "https://unn.ua/en/news/ai-backs-away-from-medical-advice-when-patients-start-pushing-back-doctors-sound-the-alarm"
+}
+],
+"original": "https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients",
+"outlet": "The Guardian",
+"updated": "2026-12-26T17:26:40.156038+00:00"
 }
 }
