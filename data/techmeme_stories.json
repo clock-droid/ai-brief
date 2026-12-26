@@ -1,260 +1,4 @@
 {
-"261222p48": {
-"first_seen": "2026-12-23T02:27:27.835235+00:00",
-"more": [
-{
-"name": "Reason",
-"url": "https://reason.com/video/2026/12/22/flock-cameras-make-600-million-errors-a-month-should-police-trust-them/"
-},
-{
-"name": "NewsMax.com",
-"url": "https://www.newsmax.com/us/flock-safety-surveillance-license-plate-readers/2026/12/22/id/1280404/"
-},
-{
-"name": "Neowin",
-"url": "https://www.neowin.net/news/lawsuit-accuses-police-of-using-almost-100000-flock-cameras-to-track-former-officer/"
-},
-{
-"name": "TheGrio",
-"url": "https://thegrio.com/2026/12/23/black-americans-flock-cameras-racial-disparities-2/"
-},
-{
-"name": "Joe.My.God.",
-"url": "https://www.joemygod.com/2026/12/police-issue-praise-for-flock-that-was-written-by-flock/"
-},
-{
-"name": "Los Angeles Times",
-"url": "https://www.latimes.com/california/story/2026-12-23/flock-safety-license-plate-reader-police-misconduct-records"
-},
-{
-"name": "Atlanta Black Star",
-"url": "https://atlantablackstar.com/2026/12/23/atlanta-hbcu-students-fight-back-against-cameras/"
-}
-],
-"original": "https://www.washingtonpost.com/technology/2026/12/22/flock-built-vast-surveillance-network-its-own-employees-warned-risks/?pwapi_token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWFzb24iOiJnaWZ0IiwibmJmIjoxNzk3OTE1NjAwLCJpc3MiOiJzdWJzY3JpcHRpb25zIiwiZXhwIjoxNzk5Mjk3OTk5LCJpYXQiOjE3OTc5MTU2MDAsImp0aSI6ImU2Yzg4Nzk2LTcxZDgtNGM1NS05Zjc5LWNhNTcwOGJhODY2MiIsInVybCI6Imh0dHBzOi8vd3d3Lndhc2hpbmd0b25wb3N0LmNvbS90ZWNobm9sb2d5LzIwMjYvMTIvMjIvZmxvY2stYnVpbHQtdmFzdC1zdXJ2ZWlsbGFuY2UtbmV0d29yay1pdHMtb3duLWVtcGxveWVlcy13YXJuZWQtcmlza3MvIn0.HrNPWB35Pdmef_hEhPjKVrQgEAgi2EcQVYWpjTL6DGw&itid=gfta",
-"outlet": "Washington Post",
-"updated": "2026-12-23T20:27:25.900035+00:00"
-},
-"261222p49": {
-"first_seen": "2026-12-23T02:27:27.835235+00:00",
-"more": [
-{
-"name": "GitHub",
-"url": "https://github.com/anthropics/crypto-notes"
-},
-{
-"name": "CNBC",
-"url": "https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html"
-},
-{
-"name": "Livemint",
-"url": "https://www.livemint.com/market/cryptocurrency/bitcoin-jumps-8-as-anthropic-explores-quantum-proof-cryptography-what-investors-need-to-know-11797988794299.html"
-},
-{
-"name": "CoinDesk",
-"url": "https://www.coindesk.com/markets/2026/12/22/bitcoin-jumps-to-usd48-000-as-anthropic-s-claude-has-good-things-to-say-on-cryptography-upgrades"
-},
-{
-"name": "ActionForex",
-"url": "https://www.actionforex.com/action-insight/market-overview/665014-anthropic-offers-bitcoin-a-quantum-lifeline-but-how-much-has-really-changed/"
-},
-{
-"name": "The Block",
-"url": "https://www.theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611"
-},
-{
-"name": "TheStreet",
-"url": "https://finance.yahoo.com/markets/crypto/articles/anthropic-publishes-claude-notes-bitcoin-233630201.html"
-},
-{
-"name": "Bitcoin News",
-"url": "https://news.bitcoin.com/technology/developer-forum-posts-reveal-bitcoin-deepening-cryptographic-divide/"
-},
-{
-"name": "Motley Fool",
-"url": "https://www.fool.com/coverage/stock-market-today/2026/12/22/crypto-market-today-dec-22-bitcoin-climbs-10-zcash-surges-nearly-20-as-anthropic-releases-new-crypto-security-research/"
-},
-{
-"name": "Anthropic on GitHub",
-"url": "https://github.com/anthropics/crypto-notes/blob/main/notes/000011-bitcoin-upgrade/README.md"
-},
-{
-"name": "The Block",
-"url": "https://www.theblock.co/newsletters/the-daily/2026-12-23-zcash-bitcoin-jump-anthropic-cryptography-research-circle-300-million-variational-more-crypto-news-456621"
-},
-{
-"name": "The Crypto Basic",
-"url": "https://thecryptobasic.com/2026/12/23/bitcoin-rise-as-anthropics-claude-explores-quantum-security-for-btc-calls-zcash-cryptography-perhaps-the-most-sophisticated-ever-deployed/"
-},
-{
-"name": "Seoul Economic Daily",
-"url": "https://en.sedaily.com/finance/2026/12/23/bitcoin-rebounds-on-anthropics-quantum-defense-research"
-},
-{
-"name": "crypto.news",
-"url": "https://crypto.news/zcash-price-rally-anthropic-quantum-research/"
-},
-{
-"name": "Gizmodo",
-"url": "https://gizmodo.com/anthropic-publishes-notes-on-bitcoins-potential-cryptography-upgrade-and-zcash-praise-2000855777"
-},
-{
-"name": "CryptoPotato",
-"url": "https://cryptopotato.com/anthropic-just-shifted-bitcoins-quantum-debate-heres-how-btcs-price-reacted/"
-},
-{
-"name": "CoinGape",
-"url": "https://coingape.com/markets/zcash-price-eyes-900-as-anthropics-claude-explores-quantum-survival/"
-},
-{
-"name": "RuntimeWire",
-"url": "https://runtimewire.com/article/anthropic-publishes-proofs-about-ml-dsa-machine-code-for-x86-64-and-aarch64"
-},
-{
-"name": "Fortune India",
-"url": "https://www.fortuneindia.com/business-news/bitcoin-finds-its-quantum-shield-nasdaq-takes-a-hit-asia-stocks-bounce-back-heres-what-happened-in-global-markets/177467"
-},
-{
-"name": "Bitcoin News",
-"url": "https://news.bitcoin.com/market-updates/anthropics-claude-ignites-bitcoin-and-zcash-rally-with-quantum-research/"
-},
-{
-"name": "Coin Edition",
-"url": "https://coinedition.com/crypto-live-news/anthropic-publishes-claudes-analysis-of-bitcoins-quantum/"
-},
-{
-"name": "Decrypt",
-"url": "https://decrypt.co/385624/zcash-bitcoin-surge-as-anthropic-highlights-post-quantum-cryptography-efforts"
-},
-{
-"name": "Unchained",
-"url": "https://unchainedcrypto.com/zcash-tops-840-as-bitcoin-and-crypto-rally-after-anthropic-posts-cryptography-notes/"
-},
-{
-"name": "Blockhead",
-"url": "https://www.blockhead.co/2026/12/23/claudes-crypto-notes-light-the-fuse-under-a-primed-quantum-trade/"
-},
-{
-"name": "crypto.news",
-"url": "https://crypto.news/why-is-the-crypto-market-up-today-2/"
-},
-{
-"name": "Dow Jones Newswires",
-"url": "https://www.morningstar.com/news/dow-jones/20261223826/bitcoin-pulls-back-after-anthropic-research-sparks-rally"
-},
-{
-"name": "Scientific American",
-"url": "https://www.scientificamerican.com/article/why-scientists-are-pushing-back-against-anthropics-claude-ai-restrictions/"
-},
-{
-"name": "Decrypt",
-"url": "https://decrypt.co/385630/morning-minute-claude-calls-zcash-most-sophisticated-cryptography-ever"
-},
-{
-"name": "International Business Times",
-"url": "https://www.ibtimes.com/bitcoin-rises-anthropic-quantum-resistant-crypto-research-3811226"
-},
-{
-"name": "TheStreet",
-"url": "https://finance.yahoo.com/markets/crypto/articles/bell-hot-minute-since-bitcoin-160705307.html"
-},
-{
-"name": "Dow Jones Newswires",
-"url": "https://www.morningstar.com/news/dow-jones/202612233319/bitcoin-falls-below-47000-after-stronger-than-expected-us-inflation-data-update"
-},
-{
-"name": "Coin Edition",
-"url": "https://coinedition.com/bitcoin-price-prediction-anthropics-ai-research-sparks-a-rally-can-btc-hit-50000/"
-},
-{
-"name": "DailyCoin",
-"url": "https://dailycoin.com/zcash-zec-price-jumps-43-anthropic-claude-quantum-notes/"
-},
-{
-"name": "U.Today",
-"url": "https://u.today/bitcoin-and-zcash-attract-attention-of-ai-powerhouse-anthropic"
-},
-{
-"name": "Symbolic Software",
-"url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/"
-},
-{
-"name": "Bitcoin News",
-"url": "https://news.bitcoin.com/featured/bitcoin-santa-rally-chatter-jumps-140-despite-decembers-brutal-losses/"
-},
-{
-"name": "PaymentsJournal",
-"url": "https://www.paymentsjournal.com/how-serious-is-quantum-computings-threat-to-bitcoin-anthropic-weighs-in/"
-},
-{
-"name": "Scientific American",
-"url": "https://www.scientificamerican.com/article/anthropic-turns-cryptography-on-its-head-with-more-than-200-new-results/"
-},
-{
-"name": "The Crypto Basic",
-"url": "https://thecryptobasic.com/2026/12/23/strategy-stock-extends-gains-after-bitcoin-briefly-tops-49000/"
-},
-{
-"name": "The Independent",
-"url": "https://www.the-independent.com/tech/bitcoin-price-anthropic-post-quantum-crypto-b3107447.html"
-},
-{
-"name": "Yahoo Finance",
-"url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-2026-war-cryptography-threats-200102787.html"
-},
-{
-"name": "Coin Edition",
-"url": "https://coinedition.com/xrp-price-prediction-can-xrp-clear-0-80-after-the-anthropic-rally/"
-},
-{
-"name": "Livemint",
-"url": "https://www.livemint.com/market/stock-market-news/us-markets-today-why-anthropic-nvidia-broadcom-and-other-ai-stocks-rebound-amid-santa-rally-explained-with-4-factors-11798077333035.html"
-}
-],
-"original": "https://www.bloomberg.com/news/articles/2026-12-22/bitcoin-rallies-after-anthropic-puts-quantum-report-on-github",
-"outlet": "Bloomberg",
-"updated": "2026-12-24T11:27:04.202845+00:00"
-},
-"261222p50": {
-"first_seen": "2026-12-23T02:27:27.835235+00:00",
-"more": [
-{
-"name": "The Washington Sun",
-"url": "https://www.washingtonsun.com/newsletters/its-nicer-in-florida"
-},
-{
-"name": "The Parnas Perspective",
-"url": "https://aaronparnas.substack.com/p/news-bombshell-investigation-exposes"
-},
-{
-"name": "Talking Points Memo",
-"url": "https://talkingpointsmemo.com/the-brief/a-look-at-trumps-venmo-account-for-crypto-payoffs"
-},
-{
-"name": "24/7 Wall St.",
-"url": "https://247wallst.com/investing/2026/12/23/world-liberty-financial-moved-256-million-to-wallets-linked-to-trump/"
-},
-{
-"name": "Futurism",
-"url": "https://futurism.com/future-society/trumps-crypto-venture-funnel-massive-amounts-money-political-favors"
-},
-{
-"name": "Adam Kinzinger",
-"url": "https://www.adamkinzinger.com/p/breaking-trump-crypto-cash-exposed"
-},
-{
-"name": "The Status Kuo",
-"url": "https://statuskuo.substack.com/p/the-trumps-thought-their-crypto-payouts"
-},
-{
-"name": "Gizmodo",
-"url": "https://gizmodo.com/the-secret-trail-of-crypto-payments-to-trump-is-finally-coming-into-focus-2000855771"
-}
-],
-"original": "https://www.propublica.org/article/trump-crypto-transactions-world-liberty-financial",
-"outlet": "ProPublica",
-"updated": "2026-12-23T23:27:08.575647+00:00"
-},
 "261222p51": {
 "first_seen": "2026-12-23T08:27:52.266164+00:00",
 "more": [
@@ -3470,7 +3214,7 @@
 ],
 "original": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312",
 "outlet": "NBC News",
-"updated": "2026-12-26T02:26:40.240475+00:00"
+"updated": "2026-12-26T05:27:14.483835+00:00"
 },
 "261224p22": {
 "first_seen": "2026-12-24T20:27:01.662017+00:00",
@@ -3538,7 +3282,7 @@
 ],
 "original": "https://www.nytimes.com/2026/12/24/us/politics/pentagon-cyberattacks-military-war.html?unlocked_article_code=1.aVE.C0TQ.L2pnHJdWFfT2&smid=url-share",
 "outlet": "New York Times",
-"updated": "2026-12-26T02:26:40.240475+00:00"
+"updated": "2026-12-26T05:27:14.483835+00:00"
 },
 "261224p23": {
 "first_seen": "2026-12-24T20:27:01.662017+00:00",
@@ -3594,7 +3338,7 @@
 ],
 "original": "https://www.nytimes.com/2026/12/24/nyregion/hochul-data-center-deal.html",
 "outlet": "New York Times",
-"updated": "2026-12-26T02:26:40.240475+00:00"
+"updated": "2026-12-26T05:27:14.483835+00:00"
 },
 "261224p24": {
 "first_seen": "2026-12-24T23:26:52.979655+00:00",
@@ -3610,7 +3354,7 @@
 ],
 "original": "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/",
 "outlet": "CyberScoop",
-"updated": "2026-12-26T02:26:40.240475+00:00"
+"updated": "2026-12-26T05:27:14.483835+00:00"
 },
 "261224p25": {
 "first_seen": "2026-12-24T23:26:52.979655+00:00",
@@ -3630,7 +3374,7 @@
 ],
 "original": "https://x.com/ajeya_cotra/status/2135506377087070252",
 "outlet": "@ajeya_cotra",
-"updated": "2026-12-26T02:26:40.240475+00:00"
+"updated": "2026-12-26T05:27:14.483835+00:00"
 },
 "261224p26": {
 "first_seen": "2026-12-25T05:27:30.195282+00:00",
@@ -3662,14 +3406,14 @@
 ],
 "original": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
 "outlet": "The Verge",
-"updated": "2026-12-26T02:26:40.240475+00:00"
+"updated": "2026-12-26T05:27:14.483835+00:00"
 },
 "261224p27": {
 "first_seen": "2026-12-25T05:27:30.195282+00:00",
 "more": [],
 "original": "https://www.bloomberg.com/news/features/2026-12-25/masayoshi-son-s-500-billion-ohio-data-center-bet-tested-by-sb-energy-ipo-pause",
 "outlet": "Bloomberg",
-"updated": "2026-12-26T02:26:40.240475+00:00"
+"updated": "2026-12-26T05:27:14.483835+00:00"
 },
 "261224p3": {
 "first_seen": "2026-12-24T08:27:52.406126+00:00",
@@ -4013,7 +3757,7 @@
 ],
 "original": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html?unlocked_article_code=1.aVE.ps1j.rsuSLUT0jPVo&smid=url-share",
 "outlet": "New York Times",
-"updated": "2026-12-26T02:26:40.240475+00:00"
+"updated": "2026-12-26T05:27:14.483835+00:00"
 },
 "261225p10": {
 "first_seen": "2026-12-25T17:27:10.382312+00:00",
@@ -4025,14 +3769,14 @@
 ],
 "original": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?accessToken=zwAAAaKtw8Qmkc9kiZR7w8RBstOhdfjRtUJxkQ.MEQCIDihFNRzlQybP1prcvSaxvfJtSe77DG2k_0kE_bwtqnXAiA5sypRYuX2IdRFY1WNi1ZGeXsJvsKpvmdaUr1II7x42Q&segmentId=e95a9ae7-622c-6235-5f87-51e412b47e97&shareType=enterprise&shareId=9ec235e8-e9c9-43bf-830c-8c8e768ef367",
 "outlet": "Financial Times",
-"updated": "2026-12-26T02:26:40.240475+00:00"
+"updated": "2026-12-26T05:27:14.483835+00:00"
 },
 "261225p11": {
 "first_seen": "2026-12-25T17:27:10.382312+00:00",
 "more": [],
 "original": "https://www.ft.com/content/2a73cf6b-2f9b-48c8-ac48-8da87cbc6e11?accessToken=zwAAAaKsfCIYkc8qc89rL5tIyNOsSI2ofLxuEQ.MEUCIQDpdZ4FdBY7DyU58cuR6u9qTrV9Jk5pyLReEgsdLWrEzgIgGK0NO-EjL1HIxNEBIBErEtJyEdQvghQwcwf3PhD5fao&sharetype=gift&token=9562a1b8-c24d-4085-b78e-9e32594bc7e4",
 "outlet": "Financial Times",
-"updated": "2026-12-26T02:26:40.240475+00:00"
+"updated": "2026-12-26T05:27:14.483835+00:00"
 },
 "261225p12": {
 "first_seen": "2026-12-25T20:26:50.079022+00:00",
@@ -4060,7 +3804,7 @@
 ],
 "original": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
 "outlet": "BleepingComputer",
-"updated": "2026-12-26T02:26:40.240475+00:00"
+"updated": "2026-12-26T05:27:14.483835+00:00"
 },
 "261225p13": {
 "first_seen": "2026-12-25T23:26:55.121295+00:00",
@@ -4076,7 +3820,7 @@
 ],
 "original": "https://www.noahpinion.blog/p/export-controls-can-help-prevent",
 "outlet": "Noahpinion",
-"updated": "2026-12-26T02:26:40.240475+00:00"
+"updated": "2026-12-26T05:27:14.483835+00:00"
 },
 "261225p14": {
 "first_seen": "2026-12-25T23:26:55.121295+00:00",
@@ -4092,11 +3836,15 @@
 {
 "name": "Wccftech",
 "url": "https://wccftech.com/anthropics-claude-opus-accused-of-silently-removing-scientific-training-data-over-alleged-biosafety-concerns-stanford-researcher-warns/"
+},
+{
+"name": "Simon Willison's Weblog",
+"url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/"
 }
 ],
 "original": "https://x.com/wufang40615703/status/2136311263143874671",
 "outlet": "@wufang40615703",
-"updated": "2026-12-26T02:26:40.240475+00:00"
+"updated": "2026-12-26T05:27:14.483835+00:00"
 },
 "261225p15": {
 "first_seen": "2026-12-26T02:26:40.240475+00:00",
@@ -4116,7 +3864,14 @@
 ],
 "original": "https://www.thecut.com/article/confessions-broke-influencer-class.html",
 "outlet": "The Cut",
-"updated": "2026-12-26T02:26:40.240475+00:00"
+"updated": "2026-12-26T05:27:14.483835+00:00"
+},
+"261225p16": {
+"first_seen": "2026-12-26T05:27:14.483835+00:00",
+"more": [],
+"original": "https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b?st=6SzTEH&reflink=desktopwebshare_permalink",
+"outlet": "Wall Street Journal",
+"updated": "2026-12-26T05:27:14.483835+00:00"
 },
 "261225p2": {
 "first_seen": "2026-12-25T08:26:53.762834+00:00",
@@ -4132,7 +3887,7 @@
 ],
 "original": "https://www.digitaltrends.com/social-media/got-more-to-say-than-a-post-allows-x-now-lets-anyone-publish-articles/",
 "outlet": "Digital Trends",
-"updated": "2026-12-26T02:26:40.240475+00:00"
+"updated": "2026-12-26T05:27:14.483835+00:00"
 },
 "261225p3": {
 "first_seen": "2026-12-25T11:26:43.942179+00:00",
@@ -4140,11 +3895,15 @@
 {
 "name": "GB News",
 "url": "https://www.gbnews.com/science/nuclear-explosion-space-astronauts-capture-weapons-test"
+},
+{
+"name": "Gizmodo",
+"url": "https://gizmodo.com/did-ai-just-help-find-a-chinese-nuclear-bomb-test-in-apollo-8-photos-from-1968-2000856729"
 }
 ],
 "original": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html?unlocked_article_code=1.aVE.g3hI.kPXY5xkSBB2I&smid=nytcore-ios-share",
 "outlet": "New York Times",
-"updated": "2026-12-26T02:26:40.240475+00:00"
+"updated": "2026-12-26T05:27:14.483835+00:00"
 },
 "261225p4": {
 "first_seen": "2026-12-25T11:26:43.942179+00:00",
@@ -4240,7 +3999,7 @@
 ],
 "original": "https://www.reuters.com/world/europe/pope-leo-sounds-alarm-about-ai-christmas-sermon-2026-12-25/",
 "outlet": "Reuters",
-"updated": "2026-12-26T02:26:40.240475+00:00"
+"updated": "2026-12-26T05:27:14.483835+00:00"
 },
 "261225p5": {
 "first_seen": "2026-12-25T11:26:43.942179+00:00",
@@ -4284,7 +4043,7 @@
 ],
 "original": "https://www.reuters.com/world/south-korea-customs-agency-says-suspected-ai-hack-exposed-data-about-860000-2026-12-25/",
 "outlet": "Reuters",
-"updated": "2026-12-26T02:26:40.240475+00:00"
+"updated": "2026-12-26T05:27:14.483835+00:00"
 },
 "261225p6": {
 "first_seen": "2026-12-25T14:27:10.039573+00:00",
@@ -4308,14 +4067,19 @@
 ],
 "original": "https://www.inc.com/aaron-mok/this-note-taking-startup-is-eyeing-560-million-in-sales-its-biggest-hurdle-is-a-social-taboo/91435180",
 "outlet": "Inc",
-"updated": "2026-12-26T02:26:40.240475+00:00"
+"updated": "2026-12-26T05:27:14.483835+00:00"
 },
 "261225p7": {
 "first_seen": "2026-12-25T14:27:10.039573+00:00",
-"more": [],
+"more": [
+{
+"name": "Business Insider",
+"url": "https://www.businessinsider.com/metr-apollo-compete-with-openai-anthropic-safety-staff-2026-12"
+}
+],
 "original": "https://www.theinformation.com/articles/anthropic-rivals-building-quasi-safety-regulator-white-house",
 "outlet": "The Information",
-"updated": "2026-12-26T02:26:40.240475+00:00"
+"updated": "2026-12-26T05:27:14.483835+00:00"
 },
 "261225p8": {
 "first_seen": "2026-12-25T14:27:10.039573+00:00",
@@ -4363,11 +4127,31 @@
 {
 "name": "The Hill",
 "url": "https://thehill.com/homenews/administration/6301918-trump-chip-export-controls-signature-details/"
+},
+{
+"name": "Gizmodo",
+"url": "https://gizmodo.com/trump-says-hell-sign-chip-export-bill-china-warns-of-countermeasures-2000856708"
+},
+{
+"name": "Investing.com",
+"url": "https://finance.yahoo.com/markets/currencies/articles/chinese-yuan-weakens-u-chip-083709479.html"
+},
+{
+"name": "Eurasia Review",
+"url": "https://www.eurasiareview.com/26122026-america-is-misreading-the-ai-race-with-china-oped/"
+},
+{
+"name": "Tech in Asia",
+"url": "https://www.techinasia.com/news/trump-sign-bill-curbing-chinas-access-ai-chips"
+},
+{
+"name": "Bloomberg",
+"url": "https://www.bloomberg.com/news/articles/2026-12-24/trump-to-sign-new-export-controls-legislation-soon-nbc-reports"
 }
 ],
 "original": "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/",
 "outlet": "Reuters",
-"updated": "2026-12-26T02:26:40.240475+00:00"
+"updated": "2026-12-26T05:27:14.483835+00:00"
 },
 "261225p9": {
 "first_seen": "2026-12-25T17:27:10.382312+00:00",
@@ -4427,6 +4211,6 @@
 ],
 "original": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe",
 "outlet": "Cointelegraph",
-"updated": "2026-12-26T02:26:40.240475+00:00"
+"updated": "2026-12-26T05:27:14.483835+00:00"
 }
 }
