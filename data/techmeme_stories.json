@@ -1,712 +1,4 @@
 {
-"261223p30": {
-"first_seen": "2026-12-23T23:27:08.575647+00:00",
-"more": [
-{
-"name": "Cloudflare",
-"url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/"
-},
-{
-"name": "Business Insider",
-"url": "https://www.businessinsider.com/cloudflare-cyberattacks-increase-3000-ai-cybersecurity-2026-12"
-},
-{
-"name": "Business Today",
-"url": "https://www.businesstoday.in/technology/news/story/your-websites-forgotten-backdoors-could-be-letting-hackers-in-cloudflare-reports-3000-surge-in-cyberattack-calls-575432-2026-12-24"
-},
-{
-"name": "NewsMax.com",
-"url": "https://www.newsmax.com/newsfront/cloudfare-ai-cyberattacks/2026/12/23/id/1280611/"
-},
-{
-"name": "Tom's Guide",
-"url": "https://www.tomsguide.com/ai/cyberattack-calls-just-jumped-3-000-percent-in-three-weeks-and-ai-hacking-agents-are-to-blame"
-},
-{
-"name": "Tech Times",
-"url": "https://www.techtimes.com/articles/332973/20261224/ai-agent-attack-breached-guarded-app-through-unprotected-default-url-cloudflare-says.htm"
-}
-],
-"original": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-"outlet": "TechCrunch",
-"updated": "2026-12-24T17:27:21.372495+00:00"
-},
-"261223p31": {
-"first_seen": "2026-12-23T23:27:08.575647+00:00",
-"more": [
-{
-"name": "Washington Examiner",
-"url": "https://www.washingtonexaminer.com/policy/technology/4844060/sam-altman-proposes-federal-agency-limit-progress-artificial-intelligence/"
-},
-{
-"name": "TechCrunch",
-"url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
-},
-{
-"name": "The Information",
-"url": "https://www.theinformation.com/briefings/sam-altman-proposes-federal-agency-sets-limits-smart-ai-can"
-},
-{
-"name": "Bloomberg Law",
-"url": "https://news.bloomberglaw.com/tech-and-telecom-law/altman-says-industry-would-benefit-from-federal-direction"
-},
-{
-"name": "Inven Global",
-"url": "https://www.invenglobal.com/articles/30428/sam-altman-wants-a-federal-agency-that-could-cap-how-smart-ai-gets"
-},
-{
-"name": "Unite.AI",
-"url": "https://www.unite.ai/sam-altman-proposes-federal-ai-agency-with-capability-limits/"
-},
-{
-"name": "IGN",
-"url": "https://www.ign.com/articles/sam-altman-is-spending-millions-on-doomsday-bunker-but-insists-its-not-to-prepare-for-ai-apocalypse"
-},
-{
-"name": "Business Today",
-"url": "https://www.businesstoday.in/technology/story/urgent-moment-for-ai-sam-altman-wants-government-oversight-of-advanced-ai-models-575411-2026-12-24"
-},
-{
-"name": "TheWrap",
-"url": "https://www.thewrap.com/industry-news/tech/sam-altman-calls-for-ai-federal-oversight/"
-},
-{
-"name": "SiliconANGLE",
-"url": "https://siliconangle.com/2026/12/23/sam-altman-wants-the-us-government-to-create-a-federal-agency-to-regulate-ai-systems/"
-},
-{
-"name": "Mashable",
-"url": "https://mashable.com/tech/altman-ai-models-smarter-than-people-calls-regulation"
-},
-{
-"name": "MoneyToday",
-"url": "https://www.mt.co.kr/en/tech/2026/12/24/2026122407410332897"
-},
-{
-"name": "Business Standard",
-"url": "https://www.business-standard.com/technology/artificial-intelligence/sam-altman-dual-mandate-federal-ai-agency-models-humans-superintelligence-126122400149_1.html"
-},
-{
-"name": "MarketWatch",
-"url": "https://www.marketwatch.com/story/ai-is-getting-smarter-than-people-sam-altman-warns-as-he-pitches-new-federal-guardrails-7d327936"
-},
-{
-"name": "The Economic Times",
-"url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/urgent-moment-for-ai-openai-ceo-altman-proposes-a-federal-agency-to-place-limits-on-how-smart-ai-can-be/articleshow/137001293.cms"
-},
-{
-"name": "New York Post",
-"url": "https://nypost.com/2026/12/23/us-news/openais-sam-altman-calls-for-ai-regulation-warns-models-are-smarter-than-humans/"
-},
-{
-"name": "Daily Mail",
-"url": "https://www.dailymail.com/sciencetech/article-16392123/Sam-Altman-AI-smarter-humans-federal-agency.html"
-},
-{
-"name": "The Decoder",
-"url": "https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai/"
-},
-{
-"name": "PinkNews",
-"url": "https://www.thepinknews.com/2026/12/24/sam-altman-ai-regulator-2026/"
-},
-{
-"name": "Dow Jones Newswires",
-"url": "https://www.morningstar.com/news/marketwatch/20261223345/ai-is-getting-smarter-than-people-sam-altman-warns-as-he-pitches-new-federal-guardrails"
-},
-{
-"name": "Business Standard",
-"url": "https://www.business-standard.com/technology/artificial-intelligence/sam-altman-dual-mandate-federal-ai-agency-models-humans-superintelligence-126122400149_1.html?1798086484"
-},
-{
-"name": "Türkiye Today",
-"url": "https://www.turkiyetoday.com/business/openai-chief-wants-washington-to-rein-in-most-powerful-ai-3235149"
-},
-{
-"name": "The Information",
-"url": "https://www.theinformation.com/articles/anthropic-rivals-building-quasi-safety-regulator-white-house"
-},
-{
-"name": "Euronews",
-"url": "https://www.euronews.com/2026/12/24/open-ai-boss-altman-asks-washington-for-a-regulator-europe-already-has-one"
-},
-{
-"name": "CryptoPotato",
-"url": "https://cryptopotato.com/coinbase-ceo-brian-armstrong-says-decentralization-can-ease-ai-fears/"
-},
-{
-"name": "The Tech Portal",
-"url": "https://thetechportal.com/2026/12/24/altman-calls-for-a-federal-ai-agency-with-power-to-cap-how-capable-models-can-get/"
-},
-{
-"name": "ZeroHedge News",
-"url": "https://www.zerohedge.com/ai/urgent-moment-altman-hits-brakes-openai-says-models-are-now-smarter-people-and-demands"
-},
-{
-"name": "Search Engine Roundtable",
-"url": "https://www.seroundtable.com/recap-12-24-2026-42846.html"
-},
-{
-"name": "Associated Press",
-"url": "https://www.theguardian.com/technology/2026/dec/24/openai-sam-altman-ai"
-},
-{
-"name": "TechRadar",
-"url": "https://www.techradar.com/pro/this-is-an-urgent-moment-for-ai-openai-ceo-sam-altman-says-a-new-federal-agency-is-needed-to-help-regulate-ai-claims-security-requires-the-attention-of-the-federal-government"
-},
-{
-"name": "Mediaite",
-"url": "https://www.mediaite.com/media/tech/read-it-openais-sam-altman-push-for-clear-direction-on-ai-from-government-proposal-for-new-federal-agency/"
-},
-{
-"name": "Tom's Guide",
-"url": "https://www.tomsguide.com/ai/openais-sam-altman-says-ai-is-now-smarter-than-people-in-some-important-ways-and-pitches-a-new-federal-agency"
-}
-],
-"original": "https://x.com/sama/status/2135841878721589325",
-"outlet": "@sama",
-"updated": "2026-12-24T20:27:01.662017+00:00"
-},
-"261223p32": {
-"first_seen": "2026-12-23T23:27:08.575647+00:00",
-"more": [
-{
-"name": "Ed Zitron's Where's Your Ed At",
-"url": "https://www.wheresyoured.at/the-2026-haters-guide-to-the-ai-bubble/"
-},
-{
-"name": "24/7 Wall St.",
-"url": "https://247wallst.com/investing/2026/12/24/a-90-billion-computing-bill-could-push-openai-into-its-ipo/"
-}
-],
-"original": "https://www.theinformation.com/articles/openai-wants-go-public-90-billion-compute-bill-may-force-hand",
-"outlet": "The Information",
-"updated": "2026-12-24T20:27:01.662017+00:00"
-},
-"261223p33": {
-"first_seen": "2026-12-23T23:27:08.575647+00:00",
-"more": [
-{
-"name": "Ars Technica",
-"url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/"
-},
-{
-"name": "The Verge",
-"url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown"
-},
-{
-"name": "The Hill",
-"url": "https://thehill.com/newsletters/defense-national-security/6300629-spacex-responsible-for-ukraine-starlink-restrictions/"
-},
-{
-"name": "Washington Examiner",
-"url": "https://www.washingtonexaminer.com/policy/defense/4843871/spacex-admits-hindering-ukraine-use-starlink-extensive-misuse/"
-},
-{
-"name": "Newser",
-"url": "https://www.newser.com/story/402195/spacex-explains-why-it-throttled-starlink-in-ukraine.html"
-},
-{
-"name": "RuntimeWire",
-"url": "https://runtimewire.com/article/spacex-says-it-bumped-starlink-launches-to-speed-ukraine-s-shift-to-a-pentagon"
-},
-{
-"name": "Seoul Economic Daily",
-"url": "https://en.sedaily.com/world/2026/12/24/spacex-admits-cutting-starlink-access-in-ukraine-as"
-},
-{
-"name": "Barron's Online",
-"url": "https://www.barrons.com/articles/spacex-stock-ai-starship-ukraine-cb29ef8e"
-},
-{
-"name": "CNN",
-"url": "https://www.cnn.com/2026/12/23/politics/spacex-says-restricted-ukraine-starlink-drones-russia?Date=20261223&Profile=cnnbrk"
-},
-{
-"name": "New York Post",
-"url": "https://nypost.com/2026/12/24/us-news/spacex-claims-ukraine-cant-use-its-systems-for-drone-warfare-in-first-throttling-explanation/"
-},
-{
-"name": "The Coin Republic",
-"url": "https://www.thecoinrepublic.com/2026/12/24/whats-next-for-spacex-stock-amid-starlink-drone-dispute-with-ukraine/"
-}
-],
-"original": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
-"outlet": "CNBC",
-"updated": "2026-12-24T20:27:01.662017+00:00"
-},
-"261223p34": {
-"first_seen": "2026-12-23T23:27:08.575647+00:00",
-"more": [
-{
-"name": "Gizmodo",
-"url": "https://gizmodo.com/tesla-delivers-exactly-one-cybercab-to-technically-win-bet-with-youtuber-2000856502"
-},
-{
-"name": "The Verge",
-"url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet"
-},
-{
-"name": "Reuters",
-"url": "https://nypost.com/2026/12/23/business/elon-musks-tesla-delivers-first-cybercab-to-private-customer-in-major-milestone/"
-},
-{
-"name": "Electrek",
-"url": "https://electrek.co/2026/12/23/tesla-first-cybercab-delivery-mkbhd-bet-stunt/"
-},
-{
-"name": "Business Insider",
-"url": "https://www.businessinsider.com/tesla-cybercab-first-consumer-delivery-2026-12"
-},
-{
-"name": "TechEBlog",
-"url": "https://www.techeblog.com/tesla-first-private-cybercab-delivery-austin-texas/"
-},
-{
-"name": "TESLARATI",
-"url": "https://www.teslarati.com/tesla-cybercab-drives-itself-owners-house-completing-first-delivery-autonomously/"
-},
-{
-"name": "The Next Web",
-"url": "https://thenextweb.com/news/tesla-cybercab-first-customer-delivery-austin-mkbhd-bet"
-},
-{
-"name": "Yahoo Finance",
-"url": "https://finance.yahoo.com/markets/article/tesla-delivers-first-cybercab-to-private-individual-180521479.html"
-},
-{
-"name": "InsideEVs",
-"url": "https://insideevs.com/news/819963/tesla-delivers-its-first-cybercab/"
-},
-{
-"name": "TESLARATI",
-"url": "https://www.teslarati.com/tesla-cybercab-deliveries-starting-autonomous-vehicle-makes-its-way-first-customer/"
-},
-{
-"name": "RuntimeWire",
-"url": "https://runtimewire.com/article/tesla-says-a-cybercab-was-driving-itself-to-an-austin-buyer"
-},
-{
-"name": "The Information",
-"url": "https://www.theinformation.com/articles/apples-stock-ascendancy-signals-ai-devices"
-},
-{
-"name": "Reuters",
-"url": "https://www.reuters.com/business/autos-transportation/tesla-delivers-first-cybercab-private-customer-amid-us-scrutiny-2026-12-23/"
-},
-{
-"name": "Digital Trends",
-"url": "https://www.digitaltrends.com/cars/first-private-tesla-cybercab-delivered/"
-},
-{
-"name": "InsideEVs",
-"url": "https://insideevs.com/news/819973/tesla-cybercab-delivery-charging-supercharging/"
-},
-{
-"name": "Austin American-Statesman",
-"url": "https://www.statesman.com/business/article/texas-robotaxi-safety-expansion-2027-22584435.php"
-},
-{
-"name": "Motor1.com",
-"url": "https://www.motor1.com/news/820017/tesla-cybercab-first-driverless-delivery/"
-},
-{
-"name": "Tech Times",
-"url": "https://www.techtimes.com/articles/332968/20261224/first-private-tesla-cybercab-arrives-violation-would-let-tesla-pick-repair-swap-refund.htm"
-},
-{
-"name": "Yahoo Finance",
-"url": "https://finance.yahoo.com/markets/stocks/article/elon-musks-29990-tesla-cybercab-could-be-a-wake-up-call-for-investors-150000284.html"
-},
-{
-"name": "Newser",
-"url": "https://www.newser.com/story/402237/tesla-delivers-first-cybercab-into-private-hands.html"
-}
-],
-"original": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
-"outlet": "TechCrunch",
-"updated": "2026-12-24T20:27:01.662017+00:00"
-},
-"261223p35": {
-"first_seen": "2026-12-24T02:26:51.526951+00:00",
-"more": [
-{
-"name": "Reuters",
-"url": "https://www.reuters.com/technology/sk-hynix-says-it-will-invest-10-billion-ai-semiconductors-2026-12-23/"
-},
-{
-"name": "Wall Street Journal",
-"url": "https://www.wsj.com/tech/ai/sk-hynix-to-begin-next-year-with-10-billion-ai-bet-41ec24cd"
-},
-{
-"name": "The Korea Herald",
-"url": "https://www.koreaherald.com/article/10979275"
-},
-{
-"name": "The Straits Times",
-"url": "https://www.straitstimes.com/business/sk-hynix-says-it-will-invest-us10-billion-in-ai-semiconductors"
-},
-{
-"name": "MoneyToday",
-"url": "https://www.mt.co.kr/en/industry/2026/12/24/2026122409384883578"
-},
-{
-"name": "Seoul Economic Daily",
-"url": "https://en.sedaily.com/business/2026/12/24/sk-hynix-to-invest-134-trillion-won-in-ai-chip-fund"
-},
-{
-"name": "Korea JoongAng Daily",
-"url": "https://www.koreajoongangdaily.com/business/sk-hynix-bets-its-ai-windfall-on-more-ai-with-10-billion-fund/13039179"
-},
-{
-"name": "Verdict",
-"url": "https://www.verdict.co.uk/sk-hynix-invest-10bn-ai-semiconductor/"
-},
-{
-"name": "THE INVESTOR",
-"url": "https://www.theinvestor.co.kr/article/10979938"
-},
-{
-"name": "AIM",
-"url": "https://analyticsindiamag.com/ai-news/sk-hynix-to-route-10-bn-into-ai-semiconductor-investments"
-},
-{
-"name": "Barron's Online",
-"url": "https://www.barrons.com/articles/micron-stock-sk-hynix-wolfspeed-ai-3a9311cd"
-},
-{
-"name": "MoneyToday",
-"url": "https://www.mt.co.kr/en/stock/2026/12/24/2026122416430127436"
-},
-{
-"name": "Seeking Alpha",
-"url": "https://seekingalpha.com/news/4686523-sk-hynix-commits-10b-to-ai-and-semiconductor-investments-in-2027"
-},
-{
-"name": "24/7 Wall St.",
-"url": "https://247wallst.com/investing/2026/12/24/sk-hynix-put-10-billion-into-ai-the-same-day-the-sk-chairmans-706-million-divorce-bill-became-final/"
-},
-{
-"name": "The Register",
-"url": "https://www.theregister.com/systems/2026/12/24/south-korean-memory-giant-sk-hynix-earmarks-10b-for-ai-expansion/5318424"
-}
-],
-"original": "https://www.bloomberg.com/news/articles/2026-12-23/sk-hynix-to-commit-10-billion-to-ai-semiconductor-fund",
-"outlet": "Bloomberg",
-"updated": "2026-12-24T20:27:01.662017+00:00"
-},
-"261223p36": {
-"first_seen": "2026-12-24T02:26:51.526951+00:00",
-"more": [
-{
-"name": "US Securities …",
-"url": "https://www.sec.gov/Archives/edgar/data/2130357/000000000026010877/filename1.pdf"
-},
-{
-"name": "Chambers",
-"url": "https://chambers.com/articles/spacex-anthropic-and-paypay-achieve-landmark-simultaneous-u-s-and-japan-public-offerings-through"
-},
-{
-"name": "Investor's Business Daily",
-"url": "https://www.investors.com/news/technology/anthropic-stock-ant-record-high-ipo-lockup/"
-},
-{
-"name": "24/7 Wall St.",
-"url": "https://247wallst.com/investing/2026/12/24/anthropic-adds-trumps-super-intelligence-to-its-ipo-filing-after-an-sec-letter/"
-},
-{
-"name": "RuntimeWire",
-"url": "https://runtimewire.com/article/anthropic-breaks-160-for-the-first-time-94-above-its-ipo-price"
-},
-{
-"name": "Raw Story",
-"url": "https://www.rawstory.com/raw-investigates/sec/"
-}
-],
-"original": "https://www.washingtonpost.com/technology/2026/12/23/sec-pressed-anthropic-comply-with-trumps-order-renaming-ai-super-intelligence/",
-"outlet": "Washington Post",
-"updated": "2026-12-24T20:27:01.662017+00:00"
-},
-"261223p37": {
-"first_seen": "2026-12-24T02:26:51.526951+00:00",
-"more": [
-{
-"name": "GamesBeat",
-"url": "https://gamesbeat.com/roblox-settles-lawsuit-with-texas-and-agrees-to-pay-75m/"
-},
-{
-"name": "Reuters",
-"url": "https://www.reuters.com/legal/government/roblox-agrees-pay-75-million-texas-child-safety-lawsuit-2026-12-23/"
-},
-{
-"name": "Dow Jones Newswires",
-"url": "https://www.morningstar.com/news/dow-jones/202612235129/roblox-to-pay-75-million-to-settle-texas-attorney-generals-child-safety-lawsuit"
-},
-{
-"name": "Bloomberg Law",
-"url": "https://news.bloomberglaw.com/ip-law/roblox-reaches-75-million-settlement-in-texas-child-safety-suit"
-},
-{
-"name": "Texas Attorney General",
-"url": "https://www.texasattorneygeneral.gov/news/releases/attorney-general-paxton-secures-75-million-settlement-roblox-protect-children-online-exploitation"
-},
-{
-"name": "Inven Global",
-"url": "https://www.invenglobal.com/articles/30427/roblox-to-pay-texas-75-million-to-settle-child-safety-lawsuit"
-},
-{
-"name": "Engadget",
-"url": "https://www.engadget.com/2353611/ftc-roblox-lawsuit/"
-},
-{
-"name": "Bloomberg Law",
-"url": "https://news.bloomberglaw.com/tech-and-telecom-law/roblox-reaches-75-million-settlement-in-texas-child-safety-suit"
-},
-{
-"name": "PocketGamer.biz",
-"url": "https://www.pocketgamer.biz/roblox-agrees-to-pay-texas-75m-to-settle-child-safety-lawsuit/"
-},
-{
-"name": "TechCrunch",
-"url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/"
-},
-{
-"name": "Wall Street Journal",
-"url": "https://www.wsj.com/cmo-today/inside-the-burgeoning-business-of-marketing-hope-to-estranged-parents-588f4902"
-},
-{
-"name": "WeRSM",
-"url": "https://wersm.com/texas-roblox-settlement-child-safety-measures/"
-}
-],
-"original": "https://www.texastribune.org/2026/12/23/texas-attorney-general-ken-paxton-settlements-roblox-gm/",
-"outlet": "The Texas Tribune",
-"updated": "2026-12-24T20:27:01.662017+00:00"
-},
-"261223p38": {
-"first_seen": "2026-12-24T02:26:51.526951+00:00",
-"more": [
-{
-"name": "CNBC",
-"url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
-},
-{
-"name": "Bloomberg",
-"url": "https://www.bloomberg.com/news/articles/2026-12-24/china-threatens-to-retaliate-against-us-over-latest-tech-curbs"
-},
-{
-"name": "The Hill",
-"url": "https://thehill.com/homenews/administration/6300441-us-china-trade-deal-extended/"
-},
-{
-"name": "Nikkei Asia",
-"url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-china-trade-truce-extended-6-months-to-july-10-bessent-says"
-},
-{
-"name": "Bloomberg",
-"url": "https://www.bloomberg.com/news/videos/2026-12-24/us-and-china-agree-to-extend-trade-truce-video"
-},
-{
-"name": "NBC News",
-"url": "https://www.nbcnews.com/video/shorts/u-s-and-china-extend-trade-truce-275811909851"
-},
-{
-"name": "France 24",
-"url": "https://www.france24.com/en/americas/20261224-us-and-china-extend-trade-truce-by-six-months-freezing-tariffs-until-july"
-},
-{
-"name": "Australian Financial Review",
-"url": "https://www.afr.com/world/north-america/us-and-china-agree-six-month-extension-of-busan-trade-pact-20261224-p61olz"
-},
-{
-"name": "MarketWatch",
-"url": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f"
-},
-{
-"name": "YouTube",
-"url": "https://www.youtube.com/shorts/qTcbJbZgNNw"
-},
-{
-"name": "BBC",
-"url": "https://www.bbc.com/news/articles/cwr55m6j35r9o"
-},
-{
-"name": "Associated Press",
-"url": "https://apnews.com/article/china-us-trade-truce-trump-35c0c1d24eaae230333cc930de3d7061"
-},
-{
-"name": "New York Times",
-"url": "https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html"
-},
-{
-"name": "The Guardian",
-"url": "https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce"
-},
-{
-"name": "Fox News",
-"url": "https://www.foxnews.com/video/6410110044112"
-},
-{
-"name": "Barron's Online",
-"url": "https://www.barrons.com/articles/trump-china-trade-war-stocks-chip-export-controls-e30ca529"
-},
-{
-"name": "Semafor",
-"url": "https://www.semafor.com/article/12/23/2026/republican-senator-pushes-trade-carveout-designed-to-sway-trump-on-chip-controls"
-},
-{
-"name": "Semafor",
-"url": "https://www.semafor.com/article/12/23/2026/us-china-extend-trade-truce-amid-dispute-over-export-controls"
-},
-{
-"name": "Barron's Online",
-"url": "https://www.barrons.com/articles/u-s-china-extend-trade-truce-stocks-df4dfad6"
-},
-{
-"name": "Wall Street Journal",
-"url": "https://www.wsj.com/world/china/u-s-extends-trade-truce-with-china-to-july-5db80309"
-},
-{
-"name": "CBS News",
-"url": "https://www.cbsnews.com/news/trump-u-s-china-trade-truce-6-month-extension/"
-},
-{
-"name": "Washington Post",
-"url": "https://www.washingtonpost.com/politics/2026/12/23/trump-administration-extends-china-trade-truce/"
-},
-{
-"name": "Politico",
-"url": "https://www.politico.com/news/2026/12/23/us-china-agree-to-six-month-extension-of-trade-truce-01227067"
-},
-{
-"name": "Axios",
-"url": "https://www.axios.com/2026/12/23/china-trade-truce-chips"
-},
-{
-"name": "CNN",
-"url": "http://www.cnn.com/2026/12/23/business/us-china-extend-trade-truce"
-},
-{
-"name": "Financial Times",
-"url": "https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5"
-},
-{
-"name": "Bloomberg",
-"url": "https://www.bloomberg.com/news/newsletters/2026-12-23/us-and-china-agree-to-extend-trade-truce-by-six-months"
-},
-{
-"name": "NBC News",
-"url": "https://www.nbcnews.com/business/economy/us-china-extend-trade-truce-6-months-surprise-announcement-rcna616200"
-},
-{
-"name": "New York Post",
-"url": "https://nypost.com/2026/12/23/us-news/us-trade-truce-with-china-extended-for-6-months-trump-says/"
-},
-{
-"name": "ZeroHedge News",
-"url": "https://www.zerohedge.com/markets/us-china-extend-trade-truce-july-10-which-means-nothing-if-chip-bill-becomes-law"
-},
-{
-"name": "Bloomberg",
-"url": "https://www.bloomberg.com/news/newsletters/2026-12-23/us-china-trade-truce-and-chips"
-},
-{
-"name": "Korea JoongAng Daily",
-"url": "https://www.koreajoongangdaily.com/business/kospi-creeps-up-044-after-us-china-agree-to-extend-trade-truce-by-six-months/13039952"
-},
-{
-"name": "The National",
-"url": "https://www.thenationalnews.com/business/economy/2026/12/24/us-and-china-extend-trade-truce-for-further-six-months/"
-},
-{
-"name": "Fortune India",
-"url": "https://www.fortuneindia.com/world/us-and-china-kick-tariff-battle-down-the-road-with-six-month-truce-extension/177746"
-},
-{
-"name": "Associated Press",
-"url": "https://apnews.com/article/stocks-markets-us-china-tech-oil-trade-ceabc709c06e206927e661735bf34927"
-},
-{
-"name": "Fox Business",
-"url": "https://www.foxbusiness.com/politics/trump-extends-china-trade-truce-chip-export-curbs"
-},
-{
-"name": "Internazionale",
-"url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/23/exclusive-china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say"
-},
-{
-"name": "SiliconANGLE",
-"url": "https://siliconangle.com/2026/12/23/us-and-china-agree-to-a-6-month-truce-but-the-prospect-of-a-new-trade-war-lingers/"
-},
-{
-"name": "Reuters",
-"url": "https://www.dw.com/en/us-china-extend-trade-truce-by-six-months-amid-ai-chip-tensions/a-80290366"
-},
-{
-"name": "Bloomberg",
-"url": "https://www.bloomberg.com/news/articles/2026-12-23/us-china-to-extend-trade-truce-by-six-months-bessent-says"
-},
-{
-"name": "The Indian Express",
-"url": "https://indianexpress.com/article/world/us-china-trade-truce-six-months-11018964/"
-},
-{
-"name": "Yahoo Finance",
-"url": "https://finance.yahoo.com/economy/policy/article/us-china-agree-to-extend-trade-truce-for-another-6-months-treasury-sec-bessent-says-215039753.html"
-},
-{
-"name": "Associated Press",
-"url": "https://www.thecanadianpressnews.ca/business/us-and-china-agree-to-extend-their-trade-truce-for-6-months/article_defc1ac3-e1df-57a4-903d-3f30e4afb041.html"
-},
-{
-"name": "Seoul Economic Daily",
-"url": "https://en.sedaily.com/world/2026/12/24/trump-warns-chip-export-control-law-could-spark-trade-war"
-},
-{
-"name": "Proactive",
-"url": "https://www.proactiveinvestors.com/companies/news/1104062/markets-live-wall-street-futures-rise-on-six-month-china-trade-truce-extension-1104062.html"
-},
-{
-"name": "Foreign Policy",
-"url": "https://foreignpolicy.com/2026/12/23/chips-ai-exports-trump-act-semiconductor/"
-},
-{
-"name": "Sydney Morning Herald",
-"url": "https://www.smh.com.au/business/the-economy/trump-s-trade-war-is-about-to-boomerang-as-new-clash-with-china-looms-20261224-p61olx.html"
-},
-{
-"name": "Bloomberg",
-"url": "https://www.bloomberg.com/news/articles/2026-12-24/s-p-500-eyes-back-to-back-weekly-gains-after-china-truce-extends"
-},
-{
-"name": "One America News Network",
-"url": "https://www.oann.com/newsroom/u-s-and-china-extend-bilateral-trade-truce-by-6-months-freezing-current-tariff-rates/"
-},
-{
-"name": "Reuters",
-"url": "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/"
-}
-],
-"original": "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/",
-"outlet": "Reuters",
-"updated": "2026-12-24T23:26:52.979655+00:00"
-},
-"261223p39": {
-"first_seen": "2026-12-24T02:26:51.526951+00:00",
-"more": [
-{
-"name": "Mediaite",
-"url": "https://www.mediaite.com/media/news/oracles-ai-spending-spree-torches-86-billion-of-larry-ellisons-fortune-report/"
-},
-{
-"name": "Forbes Australia",
-"url": "https://www.forbes.com.au/news/innovation/how-larry-ellison-lost-86-billion-in-2026/"
-}
-],
-"original": "http://www.forbes.com/sites/aliciapark/2026/12/23/how-larry-ellison-lost-86-billion-in-2026/",
-"outlet": "Forbes",
-"updated": "2026-12-24T23:26:52.979655+00:00"
-},
 "261223p40": {
 "first_seen": "2026-12-24T08:27:52.406126+00:00",
 "more": [
@@ -2316,14 +1608,14 @@
 ],
 "original": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?accessToken=zwAAAaKtw8Qmkc9kiZR7w8RBstOhdfjRtUJxkQ.MEQCIDihFNRzlQybP1prcvSaxvfJtSe77DG2k_0kE_bwtqnXAiA5sypRYuX2IdRFY1WNi1ZGeXsJvsKpvmdaUr1II7x42Q&segmentId=e95a9ae7-622c-6235-5f87-51e412b47e97&shareType=enterprise&shareId=9ec235e8-e9c9-43bf-830c-8c8e768ef367",
 "outlet": "Financial Times",
-"updated": "2026-12-26T23:26:47.027279+00:00"
+"updated": "2026-12-27T02:26:54.653951+00:00"
 },
 "261225p11": {
 "first_seen": "2026-12-25T17:27:10.382312+00:00",
 "more": [],
 "original": "https://www.ft.com/content/2a73cf6b-2f9b-48c8-ac48-8da87cbc6e11?accessToken=zwAAAaKsfCIYkc8qc89rL5tIyNOsSI2ofLxuEQ.MEUCIQDpdZ4FdBY7DyU58cuR6u9qTrV9Jk5pyLReEgsdLWrEzgIgGK0NO-EjL1HIxNEBIBErEtJyEdQvghQwcwf3PhD5fao&sharetype=gift&token=9562a1b8-c24d-4085-b78e-9e32594bc7e4",
 "outlet": "Financial Times",
-"updated": "2026-12-26T23:26:47.027279+00:00"
+"updated": "2026-12-27T02:26:54.653951+00:00"
 },
 "261225p12": {
 "first_seen": "2026-12-25T20:26:50.079022+00:00",
@@ -2359,7 +1651,7 @@
 ],
 "original": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
 "outlet": "BleepingComputer",
-"updated": "2026-12-26T23:26:47.027279+00:00"
+"updated": "2026-12-27T02:26:54.653951+00:00"
 },
 "261225p13": {
 "first_seen": "2026-12-25T23:26:55.121295+00:00",
@@ -2379,7 +1671,7 @@
 ],
 "original": "https://www.noahpinion.blog/p/export-controls-can-help-prevent",
 "outlet": "Noahpinion",
-"updated": "2026-12-26T23:26:47.027279+00:00"
+"updated": "2026-12-27T02:26:54.653951+00:00"
 },
 "261225p14": {
 "first_seen": "2026-12-25T23:26:55.121295+00:00",
@@ -2415,7 +1707,7 @@
 ],
 "original": "https://x.com/wufang40615703/status/2136311263143874671",
 "outlet": "@wufang40615703",
-"updated": "2026-12-26T23:26:47.027279+00:00"
+"updated": "2026-12-27T02:26:54.653951+00:00"
 },
 "261225p15": {
 "first_seen": "2026-12-26T02:26:40.240475+00:00",
@@ -2443,11 +1735,15 @@
 {
 "name": "TechCrunch",
 "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/"
+},
+{
+"name": "WeRSM",
+"url": "https://wersm.com/mid-tier-influencers-creator-deals-income-squeeze/"
 }
 ],
 "original": "https://www.thecut.com/article/confessions-broke-influencer-class.html",
 "outlet": "The Cut",
-"updated": "2026-12-26T23:26:47.027279+00:00"
+"updated": "2026-12-27T02:26:54.653951+00:00"
 },
 "261225p16": {
 "first_seen": "2026-12-26T05:27:14.483835+00:00",
@@ -2491,7 +1787,7 @@
 ],
 "original": "https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b?st=6SzTEH&reflink=desktopwebshare_permalink",
 "outlet": "Wall Street Journal",
-"updated": "2026-12-26T23:26:47.027279+00:00"
+"updated": "2026-12-27T02:26:54.653951+00:00"
 },
 "261225p2": {
 "first_seen": "2026-12-25T08:26:53.762834+00:00",
@@ -2527,7 +1823,7 @@
 ],
 "original": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html?unlocked_article_code=1.aVE.g3hI.kPXY5xkSBB2I&smid=nytcore-ios-share",
 "outlet": "New York Times",
-"updated": "2026-12-26T20:26:31.325222+00:00"
+"updated": "2026-12-27T02:26:54.653951+00:00"
 },
 "261225p4": {
 "first_seen": "2026-12-25T11:26:43.942179+00:00",
@@ -2631,7 +1927,7 @@
 ],
 "original": "https://www.reuters.com/world/europe/pope-leo-sounds-alarm-about-ai-christmas-sermon-2026-12-25/",
 "outlet": "Reuters",
-"updated": "2026-12-26T20:26:31.325222+00:00"
+"updated": "2026-12-27T02:26:54.653951+00:00"
 },
 "261225p5": {
 "first_seen": "2026-12-25T11:26:43.942179+00:00",
@@ -2687,7 +1983,7 @@
 ],
 "original": "https://www.reuters.com/world/south-korea-customs-agency-says-suspected-ai-hack-exposed-data-about-860000-2026-12-25/",
 "outlet": "Reuters",
-"updated": "2026-12-26T20:26:31.325222+00:00"
+"updated": "2026-12-27T02:26:54.653951+00:00"
 },
 "261225p6": {
 "first_seen": "2026-12-25T14:27:10.039573+00:00",
@@ -2711,7 +2007,7 @@
 ],
 "original": "https://www.inc.com/aaron-mok/this-note-taking-startup-is-eyeing-560-million-in-sales-its-biggest-hurdle-is-a-social-taboo/91435180",
 "outlet": "Inc",
-"updated": "2026-12-26T23:26:47.027279+00:00"
+"updated": "2026-12-27T02:26:54.653951+00:00"
 },
 "261225p7": {
 "first_seen": "2026-12-25T14:27:10.039573+00:00",
@@ -2723,7 +2019,7 @@
 ],
 "original": "https://www.theinformation.com/articles/anthropic-rivals-building-quasi-safety-regulator-white-house",
 "outlet": "The Information",
-"updated": "2026-12-26T23:26:47.027279+00:00"
+"updated": "2026-12-27T02:26:54.653951+00:00"
 },
 "261225p8": {
 "first_seen": "2026-12-25T14:27:10.039573+00:00",
@@ -2815,11 +2111,15 @@
 {
 "name": "RedState",
 "url": "https://redstate.com/ben-smith/2026/12/26/china-threatens-global-supply-chain-chaos-as-trump-vows-to-sign-chip-export-bill-n2210894"
+},
+{
+"name": "Legal Insurrection",
+"url": "https://legalinsurrection.com/2026/12/trump-secures-six-month-extension-of-china-trade-truce/"
 }
 ],
 "original": "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/",
 "outlet": "Reuters",
-"updated": "2026-12-26T23:26:47.027279+00:00"
+"updated": "2026-12-27T02:26:54.653951+00:00"
 },
 "261225p9": {
 "first_seen": "2026-12-25T17:27:10.382312+00:00",
@@ -2903,18 +2203,37 @@
 {
 "name": "Bloomberg",
 "url": "https://www.bloomberg.com/news/articles/2026-12-26/coinbase-hit-as-hackers-take-small-amount-of-corporate-cash"
+},
+{
+"name": "Seoul Economic Daily",
+"url": "https://en.sedaily.com/finance/2026/12/27/coinbase-loses-86-million-in-company-funds-to-attackers"
+},
+{
+"name": "BleepingComputer",
+"url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/"
+},
+{
+"name": "The Shillong Times",
+"url": "https://theshillongtimes.com/2026/12/27/coinbase-suffers-86-million-crypto-theft-through-deposit-processing-bug/"
 }
 ],
 "original": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe",
 "outlet": "Cointelegraph",
-"updated": "2026-12-26T23:26:47.027279+00:00"
+"updated": "2026-12-27T02:26:54.653951+00:00"
 },
 "261226p1": {
 "first_seen": "2026-12-26T08:26:56.466698+00:00",
 "more": [],
 "original": "https://www.ft.com/content/0a46674e-284c-41e4-8e62-940ac12d5900",
 "outlet": "Financial Times",
-"updated": "2026-12-26T23:26:47.027279+00:00"
+"updated": "2026-12-27T02:26:54.653951+00:00"
+},
+"261226p10": {
+"first_seen": "2026-12-27T02:26:54.653951+00:00",
+"more": [],
+"original": "https://www.ft.com/content/07765ca9-1f3a-4a12-be50-782b84ca906e?accessToken=zwAAAaKxYBFUkc8HdlypHzpKEtO-UHgrhMqQbg.MEUCIQD-U4KZOIdj-moZEtoRA19845DnBLWiy42AVwHI78vkoQIgUGnsWN0twpHchYkKbq2lBGVycFYJkL32Vq4qdB6e31s&sharetype=gift&token=2847cd9a-592b-48b1-8aa1-4db23ccc55e3",
+"outlet": "Financial Times",
+"updated": "2026-12-27T02:26:54.653951+00:00"
 },
 "261226p2": {
 "first_seen": "2026-12-26T08:26:56.466698+00:00",
@@ -2926,7 +2245,7 @@
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports",
 "outlet": "Bloomberg",
-"updated": "2026-12-26T23:26:47.027279+00:00"
+"updated": "2026-12-27T02:26:54.653951+00:00"
 },
 "261226p3": {
 "first_seen": "2026-12-26T08:26:56.466698+00:00",
@@ -2946,14 +2265,14 @@
 ],
 "original": "https://www.businessinsider.com/meta-paying-100-million-year-license-news-ai-court-filing-2026-12",
 "outlet": "Business Insider",
-"updated": "2026-12-26T23:26:47.027279+00:00"
+"updated": "2026-12-27T02:26:54.653951+00:00"
 },
 "261226p4": {
 "first_seen": "2026-12-26T08:26:56.466698+00:00",
 "more": [],
 "original": "https://www.ft.com/content/39e2236b-b402-4c71-9476-c1bde3c6e13c",
 "outlet": "Financial Times",
-"updated": "2026-12-26T23:26:47.027279+00:00"
+"updated": "2026-12-27T02:26:54.653951+00:00"
 },
 "261226p5": {
 "first_seen": "2026-12-26T08:26:56.466698+00:00",
@@ -2969,14 +2288,14 @@
 ],
 "original": "https://www.wsj.com/business/media/how-online-scams-grew-into-the-worlds-most-profitable-crime-0d5788f0?st=Yx3JsG&reflink=desktopwebshare_permalink",
 "outlet": "Wall Street Journal",
-"updated": "2026-12-26T23:26:47.027279+00:00"
+"updated": "2026-12-27T02:26:54.653951+00:00"
 },
 "261226p6": {
 "first_seen": "2026-12-26T14:26:58.496668+00:00",
 "more": [],
 "original": "https://www.bloomberg.com/opinion/articles/2026-12-23/ai-s-next-big-leap-on-sentience-is-shrouded-in-silicon-valley-secrecy?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODI1Nzk1MywiZXhwIjoxNzk4ODYyNzUzLCJhcnRpY2xlSWQiOiJUUUhGOFRLR1pBSlQwMCIsImJjb25uZWN0SWQiOiIwNEFGQkMxQkYyMTA0NUVEODg3MzQxQkQwQzIyNzRBMCJ9.zrAiED0sdfNxvKQTPOspj4XeavfCd3MBH2jQauyMnUU",
 "outlet": "Bloomberg",
-"updated": "2026-12-26T23:26:47.027279+00:00"
+"updated": "2026-12-27T02:26:54.653951+00:00"
 },
 "261226p7": {
 "first_seen": "2026-12-26T17:26:40.156038+00:00",
@@ -3020,14 +2339,14 @@
 ],
 "original": "https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients",
 "outlet": "The Guardian",
-"updated": "2026-12-26T23:26:47.027279+00:00"
+"updated": "2026-12-27T02:26:54.653951+00:00"
 },
 "261226p8": {
 "first_seen": "2026-12-26T20:26:31.325222+00:00",
 "more": [],
 "original": "https://www.ft.com/content/943156e1-08c8-4ff7-8a09-3590a8ab4f9e",
 "outlet": "Financial Times",
-"updated": "2026-12-26T23:26:47.027279+00:00"
+"updated": "2026-12-27T02:26:54.653951+00:00"
 },
 "261226p9": {
 "first_seen": "2026-12-26T20:26:31.325222+00:00",
@@ -3039,6 +2358,6 @@
 ],
 "original": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
 "outlet": "High Caffeine Content",
-"updated": "2026-12-26T23:26:47.027279+00:00"
+"updated": "2026-12-27T02:26:54.653951+00:00"
 }
 }
