@@ -1,44 +1,4 @@
 {
-"261225p12": {
-"first_seen": "2026-12-25T20:26:50.079022+00:00",
-"more": [
-{
-"name": "Matthew Garrett's Blog",
-"url": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/"
-},
-{
-"name": "Linuxiac",
-"url": "https://linuxiac.com/year-old-backdoor-discovered-in-anacron-packages-shipped-by-debian-ubuntu/"
-},
-{
-"name": "The Hacker News",
-"url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html"
-},
-{
-"name": "Cyber Security News",
-"url": "https://cybersecuritynews.com/debian-anacron-backdoor/"
-},
-{
-"name": "RuntimeWire",
-"url": "https://runtimewire.com/article/debian-ships-anacron-backdoor-fix-for-sid"
-},
-{
-"name": "Openwall",
-"url": "https://www.openwall.com/lists/oss-security/2026/12/24/12"
-},
-{
-"name": "Security Affairs",
-"url": "https://securityaffairs.com/206448/security/cve-2026-159651-google-uncovers-hidden-root-backdoor-in-linux-anacron.html"
-},
-{
-"name": "Tenable Blog",
-"url": "https://www.tenable.com/blog/cve-2026-159651-frequently-asked-questions-about-the-anacron-supply-chain-backdoor"
-}
-],
-"original": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
-"outlet": "BleepingComputer",
-"updated": "2026-12-27T11:27:09.091108+00:00"
-},
 "261225p13": {
 "first_seen": "2026-12-25T23:26:55.121295+00:00",
 "more": [
@@ -909,11 +869,35 @@
 {
 "name": "Bloomberg",
 "url": "https://www.bloomberg.com/news/articles/2026-12-27/trump-signals-he-ll-allow-china-chip-restrictions-to-take-effect"
+},
+{
+"name": "TechCrunch",
+"url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+},
+{
+"name": "Australian Financial Review",
+"url": "https://www.afr.com/world/asia/trump-between-a-rock-and-a-hard-place-on-chip-export-crackdown-20261229-p61ozu"
+},
+{
+"name": "RuntimeWire",
+"url": "https://runtimewire.com/article/trump-s-chip-curb-law-sinks-dell-4-as-nasdaq-slides-at-midday"
+},
+{
+"name": "RedState",
+"url": "https://redstate.com/ben-smith/2026/12/27/trump-has-a-rather-ominous-warning-for-republicans-over-china-chip-bill-n2210952"
+},
+{
+"name": "Raw Story",
+"url": "https://www.rawstory.com/trump-china-2678865816/"
+},
+{
+"name": "The Information",
+"url": "https://www.theinformation.com/briefings/white-house-warns-chip-bill-makes-chinese-attack-taiwan-inevitable"
 }
 ],
 "original": "https://cnn.com/2026/12/27/politics/trump-ai-chip-smuggling-bill-sign",
 "outlet": "CNN",
-"updated": "2026-12-28T17:27:23.806987+00:00"
+"updated": "2026-12-28T20:26:54.801572+00:00"
 },
 "261227p14": {
 "first_seen": "2026-12-27T23:26:52.170860+00:00",
@@ -937,11 +921,15 @@
 {
 "name": "TechRadar",
 "url": "https://www.techradar.com/pro/security/we-cannot-confirm-precisely-what-data-was-present-mistral-reveals-security-incident-hit-ai-vibe-sandboxes"
+},
+{
+"name": "BleepingComputer",
+"url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"
 }
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-27/france-s-mistral-ai-suffered-cyberattack-in-november-afp-says",
 "outlet": "Bloomberg",
-"updated": "2026-12-28T17:27:23.806987+00:00"
+"updated": "2026-12-28T20:26:54.801572+00:00"
 },
 "261227p15": {
 "first_seen": "2026-12-28T02:26:50.406484+00:00",
@@ -953,14 +941,14 @@
 ],
 "original": "https://www.wsj.com/us-news/law/big-techs-worst-nightmare-is-a-lawyer-from-new-mexico-84b8e3cb?st=Pufc3T",
 "outlet": "Wall Street Journal",
-"updated": "2026-12-28T17:27:23.806987+00:00"
+"updated": "2026-12-28T20:26:54.801572+00:00"
 },
 "261227p16": {
 "first_seen": "2026-12-28T02:26:50.406484+00:00",
 "more": [],
 "original": "https://www.coindesk.com/business/2026/12/25/inside-venice-bitcoin-pioneer-erik-voorhees-usd1-billion-private-ai-company",
 "outlet": "CoinDesk",
-"updated": "2026-12-28T17:27:23.806987+00:00"
+"updated": "2026-12-28T20:26:54.801572+00:00"
 },
 "261227p17": {
 "first_seen": "2026-12-28T05:27:41.823748+00:00",
@@ -972,7 +960,7 @@
 ],
 "original": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
 "outlet": "The Guardian",
-"updated": "2026-12-28T17:27:23.806987+00:00"
+"updated": "2026-12-28T20:26:54.801572+00:00"
 },
 "261227p18": {
 "first_seen": "2026-12-28T05:27:41.823748+00:00",
@@ -1112,18 +1100,30 @@
 {
 "name": "Caixin Global",
 "url": "https://www.caixinglobal.com/2026-12-28/singapore-charges-megaspeed-over-transfer-of-162-million-in-nvidia-chip-servers-102519900.html"
+},
+{
+"name": "Washington Post",
+"url": "https://www.washingtonpost.com/world/2026/12/28/singapore-charges-megaspeed-case-linked-nvidia-chip-smuggling/"
+},
+{
+"name": "Coinpaper",
+"url": "https://coinpaper.com/41507/did-us-tax-breaks-help-subsidize-nvidia-chips-that-ended-up-in-china"
+},
+{
+"name": "NBC News",
+"url": "https://www.nbcnews.com/now/video/singapore-charges-megaspeed-in-nvidia-chip-case-275971653543"
 }
 ],
 "original": "https://www.bbc.com/news/articles/c6wyy9080x2mo",
 "outlet": "BBC",
-"updated": "2026-12-28T17:27:23.806987+00:00"
+"updated": "2026-12-28T20:26:54.801572+00:00"
 },
 "261227p19": {
 "first_seen": "2026-12-28T05:27:41.823748+00:00",
 "more": [],
 "original": "https://www.theinformation.com/articles/bytedance-bets-microdramas-next-global-hit",
 "outlet": "The Information",
-"updated": "2026-12-28T17:27:23.806987+00:00"
+"updated": "2026-12-28T20:26:54.801572+00:00"
 },
 "261227p2": {
 "first_seen": "2026-12-27T08:26:52.605703+00:00",
@@ -1142,7 +1142,7 @@
 "more": [],
 "original": "https://www.cnn.com/2026/12/26/china/ai-killing-arts-degrees-china-intl-hnk",
 "outlet": "CNN",
-"updated": "2026-12-28T17:27:23.806987+00:00"
+"updated": "2026-12-28T20:26:54.801572+00:00"
 },
 "261227p3": {
 "first_seen": "2026-12-27T08:26:52.605703+00:00",
@@ -1429,7 +1429,7 @@
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-28/ai-supply-chain-firms-crowd-hong-kong-s-year-end-ipo-rush",
 "outlet": "Bloomberg",
-"updated": "2026-12-28T17:27:23.806987+00:00"
+"updated": "2026-12-28T20:26:54.801572+00:00"
 },
 "261228p10": {
 "first_seen": "2026-12-28T11:27:42.768865+00:00",
@@ -1457,11 +1457,15 @@
 {
 "name": "The Verge",
 "url": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack"
+},
+{
+"name": "Science",
+"url": "https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack"
 }
 ],
 "original": "https://www.forbes.com/sites/victoriaforster/2026/12/26/large-research-publisher-offline-due-to-major-cyber-attack/",
 "outlet": "Forbes",
-"updated": "2026-12-28T17:27:23.806987+00:00"
+"updated": "2026-12-28T20:26:54.801572+00:00"
 },
 "261228p11": {
 "first_seen": "2026-12-28T14:27:25.277708+00:00",
@@ -1473,11 +1477,15 @@
 {
 "name": "Ventureburn",
 "url": "https://ventureburn.com/jiazhao-raises-44-9-million-test-ai-chip-testing-capacity/"
+},
+{
+"name": "AzerNews",
+"url": "https://www.azernews.az/region/270064.html"
 }
 ],
 "original": "https://www.businessinsider.com/nvidia-reshuffles-chip-testing-team-gpu-designs-more-complex-2026-12",
 "outlet": "Business Insider",
-"updated": "2026-12-28T17:27:23.806987+00:00"
+"updated": "2026-12-28T20:26:54.801572+00:00"
 },
 "261228p12": {
 "first_seen": "2026-12-28T14:27:25.277708+00:00",
@@ -1493,7 +1501,7 @@
 ],
 "original": "https://www.washingtonpost.com/health/2026/12/26/how-doctors-ai-note-takers-can-generate-surprise-bills-patients/?pwapi_token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWFzb24iOiJnaWZ0IiwibmJmIjoxNzk4MjYxMjAwLCJpc3MiOiJzdWJzY3JpcHRpb25zIiwiZXhwIjoxNzk5NjQzNTk5LCJpYXQiOjE3OTgyNjEyMDAsImp0aSI6ImU4NDc0ZDQyLTVhNTYtNDM4Zi04ODRlLTVkMmYwODU5ZDlhZCIsInVybCI6Imh0dHBzOi8vd3d3Lndhc2hpbmd0b25wb3N0LmNvbS9oZWFsdGgvMjAyNi8xMi8yNi9ob3ctZG9jdG9ycy1haS1ub3RlLXRha2Vycy1jYW4tZ2VuZXJhdGUtc3VycHJpc2UtYmlsbHMtcGF0aWVudHMvIn0.ZVkKslam_mWTenXhLf-OzB4ufyhcf0at7in8fjxpBbs&itid=gfta",
 "outlet": "Washington Post",
-"updated": "2026-12-28T17:27:23.806987+00:00"
+"updated": "2026-12-28T20:26:54.801572+00:00"
 },
 "261228p13": {
 "first_seen": "2026-12-28T14:27:25.277708+00:00",
@@ -1505,7 +1513,7 @@
 ],
 "original": "https://www.ft.com/content/7d3612fb-a1e5-4bb0-bb82-91c6a6107d0b?accessToken=zwAAAaK2LfQLkc99NhL7oeVLsNO7gpHGphB9Cw.MEYCIQCi3M4B79KXHjep0_yFPGbyWA0NJ5Q6JO8KXZBJMWse1gIhAJkmANDlXumAMpKCgwfPLqHuoWvdM8IYblSoyhUgvOfh&sharetype=gift&token=6d884d70-8928-402a-a411-3bf943647982",
 "outlet": "Financial Times",
-"updated": "2026-12-28T17:27:23.806987+00:00"
+"updated": "2026-12-28T20:26:54.801572+00:00"
 },
 "261228p14": {
 "first_seen": "2026-12-28T14:27:25.277708+00:00",
@@ -1521,11 +1529,19 @@
 {
 "name": "Yahoo Finance",
 "url": "https://finance.yahoo.com/technology/article/anthropic-stock-has-been-soaring-while-openai-has-a-20-billion-problem-154436873.html"
+},
+{
+"name": "Breitbart",
+"url": "https://www.breitbart.com/tech/2026/12/28/ai-wars-openai-faces-2027-crunch-to-outpace-anthropic-and-justify-trillion-dollar-ipo/"
+},
+{
+"name": "Investor's Business Daily",
+"url": "https://www.investors.com/news/technology/openai-ipo-2027-anthropic-stock/"
 }
 ],
 "original": "https://www.ft.com/content/2041badc-7d50-419d-aa76-fa40c01d530a?accessToken=zwAAAaK9CG21kc8gQbrcfVBBndOqdvpAwB1TCg.MEUCIQD7P6n8cSyRTgQPXuZu3qYmT4wvOx4B8Zjg1ZHinb-UYwIgaVSFuJCd25yVD22ZvETExbfdPk6F-VQOXjt2hnMg8jI&sharetype=gift&token=eb633f90-86cf-4368-ad49-0d7955a5122a&syn-25a6b1a6=1",
 "outlet": "Financial Times",
-"updated": "2026-12-28T17:27:23.806987+00:00"
+"updated": "2026-12-28T20:26:54.801572+00:00"
 },
 "261228p15": {
 "first_seen": "2026-12-28T14:27:25.277708+00:00",
@@ -1541,7 +1557,7 @@
 ],
 "original": "https://thezvi.substack.com/p/claude-opus-56-is-capable-but-troubled",
 "outlet": "Don't Worry About the Vase",
-"updated": "2026-12-28T17:27:23.806987+00:00"
+"updated": "2026-12-28T20:26:54.801572+00:00"
 },
 "261228p16": {
 "first_seen": "2026-12-28T17:27:23.806987+00:00",
@@ -1561,7 +1577,7 @@
 ],
 "original": "https://www.wsj.com/world/china/china-has-edge-over-u-s-as-it-races-to-bring-robots-to-battlefield-97b8d3fb",
 "outlet": "Wall Street Journal",
-"updated": "2026-12-28T17:27:23.806987+00:00"
+"updated": "2026-12-28T20:26:54.801572+00:00"
 },
 "261228p17": {
 "first_seen": "2026-12-28T17:27:23.806987+00:00",
@@ -1593,18 +1609,54 @@
 {
 "name": "ZeroHedge News",
 "url": "https://www.zerohedge.com/markets/here-comes-chinese-chip-flood-pentagon-takes-chinese-memory-giant-cxmt-its-military"
+},
+{
+"name": "AppleInsider",
+"url": "https://appleinsider.com/articles/26/12/28/potential-apple-ram-supplier-in-china-removed-from-us-ban-list"
+},
+{
+"name": "Investor's Business Daily",
+"url": "https://www.investors.com/news/technology/micron-stock-drops-pentagon-lifts-china-cxmt-ban/"
+},
+{
+"name": "Tom's Hardware",
+"url": "https://www.tomshardware.com/pc-components/dram/us-removes-ban-from-chinas-premiere-memory-chip-maker-to-allow-more-dram-to-flow-to-federal-contractors-cxmt-removed-from-list-of-barred-chinese-military-companies"
+},
+{
+"name": "The Standard",
+"url": "https://www.thestandard.com.hk/innovation/article/352521/US-removes-ChangXin-Memory-from-Pentagons-list-of-Chinese-military-companies-notice-shows"
+},
+{
+"name": "24/7 Wall St.",
+"url": "https://finance.yahoo.com/markets/stocks/articles/67-old-bought-1-000-164712469.html"
 }
 ],
 "original": "https://www.reuters.com/technology/us-removes-cxmt-pentagons-list-chinese-military-companies-notice-shows-2026-12-28/",
 "outlet": "Reuters",
-"updated": "2026-12-28T17:27:23.806987+00:00"
+"updated": "2026-12-28T20:26:54.801572+00:00"
 },
 "261228p18": {
 "first_seen": "2026-12-28T17:27:23.806987+00:00",
 "more": [],
 "original": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
 "outlet": "The Verge",
-"updated": "2026-12-28T17:27:23.806987+00:00"
+"updated": "2026-12-28T20:26:54.801572+00:00"
+},
+"261228p19": {
+"first_seen": "2026-12-28T20:26:54.801572+00:00",
+"more": [
+{
+"name": "Motley Fool",
+"url": "https://www.fool.com/investing/2026/12/28/if-democrats-cut-the-pentagons-budget-in-2027-these-are-the-2-defense-stocks-i-think-hold-up-best/"
+},
+{
+"name": "Raw Story",
+"url": "https://www.rawstory.com/us-military-budget/"
+}
+],
+"original": "https://www.politico.com/news/2026/12/27/defense-industry-fears-01227551",
+"outlet": "Politico",
+"updated": "2026-12-28T20:26:54.801572+00:00"
 },
 "261228p2": {
 "first_seen": "2026-12-28T08:27:07.103275+00:00",
@@ -1680,25 +1732,53 @@
 {
 "name": "NBC News",
 "url": "https://www.nbcnews.com/world/asia/singapore-formally-charges-megaspeed-conspiring-transfer-nvidia-chips-rcna616693"
+},
+{
+"name": "Jerusalem Post",
+"url": "https://www.jpost.com/business-and-innovation/article-919621"
 }
 ],
 "original": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
 "outlet": "CNBC",
-"updated": "2026-12-28T17:27:23.806987+00:00"
+"updated": "2026-12-28T20:26:54.801572+00:00"
+},
+"261228p20": {
+"first_seen": "2026-12-28T20:26:54.801572+00:00",
+"more": [
+{
+"name": "OpenAI",
+"url": "https://help.openai.com/en/articles/20001545-using-codex-cloud"
+},
+{
+"name": "iThinkDifferent",
+"url": "https://www.ithinkdiff.com/codex-cloud-iphone-app-preview/"
+},
+{
+"name": "Digital Trends",
+"url": "https://www.digitaltrends.com/computing/openai-codex-build-iphone-apps-on-iphone/"
+},
+{
+"name": "iClarified",
+"url": "https://www.iclarified.com/104781/openai-adds-live-iphone-and-ipad-app-previews-to-codex-cloud-video"
+}
+],
+"original": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/",
+"outlet": "9to5Mac",
+"updated": "2026-12-28T20:26:54.801572+00:00"
 },
 "261228p3": {
 "first_seen": "2026-12-28T08:27:07.103275+00:00",
 "more": [],
 "original": "https://www.bloomberg.com/news/features/2026-12-23/ai-chatbot-boyfriends-offer-women-an-alternative-to-real-life-romance?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODE4OTI0NSwiZXhwIjoxNzk4Nzk0MDQ1LCJhcnRpY2xlSWQiOiJUUUg0NFRLR1pBSk0wMCIsImJjb25uZWN0SWQiOiJEMzU0MUJFQjhBQUY0QkUwQkFBOUQzNkI3QjlCRjI4OCJ9.DxPZhQgHiIbc8SmE1bAlDFDQKTrgJO2oCcEj_P1MvSE&utm_source=reddit&utm_medium=social&utm_content=business&utm_campaign=giftlink",
 "outlet": "Bloomberg",
-"updated": "2026-12-28T17:27:23.806987+00:00"
+"updated": "2026-12-28T20:26:54.801572+00:00"
 },
 "261228p4": {
 "first_seen": "2026-12-28T08:27:07.103275+00:00",
 "more": [],
 "original": "https://www.businessinsider.com/metr-apollo-compete-with-openai-anthropic-safety-staff-2026-12",
 "outlet": "Business Insider",
-"updated": "2026-12-28T17:27:23.806987+00:00"
+"updated": "2026-12-28T20:26:54.801572+00:00"
 },
 "261228p5": {
 "first_seen": "2026-12-28T11:27:42.768865+00:00",
@@ -1714,7 +1794,7 @@
 ],
 "original": "https://www.wsj.com/tech/ai/digital-multitasking-32-hour-day-burnout-109462a8?st=mPP9Y7&reflink=desktopwebshare_permalink",
 "outlet": "Wall Street Journal",
-"updated": "2026-12-28T17:27:23.806987+00:00"
+"updated": "2026-12-28T20:26:54.801572+00:00"
 },
 "261228p6": {
 "first_seen": "2026-12-28T11:27:42.768865+00:00",
@@ -1774,11 +1854,31 @@
 {
 "name": "MakeUseOf",
 "url": "https://www.makeuseof.com/claude-desktop-ran-153-hidden-checks-on-pcs-in-a-secret-anthropic-test/"
+},
+{
+"name": "Gizmodo",
+"url": "https://gizmodo.com/anthropic-pulls-hidden-spyware-module-from-claude-desktop-after-backlash-2000857174"
+},
+{
+"name": "BleepingComputer",
+"url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/"
+},
+{
+"name": "Decrypt",
+"url": "https://decrypt.co/385700/claude-desktop-spyware-keystrokes-scan-pc-anthropic"
+},
+{
+"name": "Inc.com",
+"url": "https://www.inc.com/jason-aten/anthropic-just-got-caught-doing-the-1-thing-no-company-should-ever-do/91460520"
+},
+{
+"name": "The Daily Caller",
+"url": "https://dailycaller.com/2026/12/28/anthropic-claude-app-caught-snooping-users"
 }
 ],
 "original": "https://x.com/addyosmani/status/2137276318526148657",
 "outlet": "@addyosmani",
-"updated": "2026-12-28T17:27:23.806987+00:00"
+"updated": "2026-12-28T20:26:54.801572+00:00"
 },
 "261228p7": {
 "first_seen": "2026-12-28T11:27:42.768865+00:00",
@@ -1802,7 +1902,7 @@
 ],
 "original": "https://www.reuters.com/world/chinese-banks-raise-cybersecurity-spending-2027-ai-hacking-fears-mount-sources-2026-12-28/",
 "outlet": "Reuters",
-"updated": "2026-12-28T17:27:23.806987+00:00"
+"updated": "2026-12-28T20:26:54.801572+00:00"
 },
 "261228p8": {
 "first_seen": "2026-12-28T11:27:42.768865+00:00",
@@ -1838,7 +1938,7 @@
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-28/china-tightens-corporate-payment-controls-following-cyberattacks",
 "outlet": "Bloomberg",
-"updated": "2026-12-28T17:27:23.806987+00:00"
+"updated": "2026-12-28T20:26:54.801572+00:00"
 },
 "261228p9": {
 "first_seen": "2026-12-28T11:27:42.768865+00:00",
@@ -1846,10 +1946,22 @@
 {
 "name": "Reuters",
 "url": "https://www.reuters.com/technology/china-submits-draft-ai-bill-top-legislature-first-review-xinhua-reports-2026-12-28/"
+},
+{
+"name": "Tom's Hardware",
+"url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/china-calls-for-international-cooperation-in-new-all-encompassing-ai-bill-draft-guardrails-have-been-in-development-since-2017"
+},
+{
+"name": "Xinhua",
+"url": "https://english.news.cn/20261228/8da61002ce054943b336062eeeba8564/c.html"
+},
+{
+"name": "South China Morning Post",
+"url": "https://www.scmp.com/news/china/politics/article/3379549/chinas-top-legislature-begins-reviewing-first-comprehensive-ai-law"
 }
 ],
 "original": "https://www.theinformation.com/briefings/chinas-legislature-reviews-draft-ai-law",
 "outlet": "The Information",
-"updated": "2026-12-28T17:27:23.806987+00:00"
+"updated": "2026-12-28T20:26:54.801572+00:00"
 }
 }
