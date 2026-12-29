@@ -6,13 +6,6 @@
 "outlet": "Financial Times",
 "updated": "2026-12-28T05:27:41.823748+00:00"
 },
-"261226p6": {
-"first_seen": "2026-12-26T14:26:58.496668+00:00",
-"more": [],
-"original": "https://www.bloomberg.com/opinion/articles/2026-12-23/ai-s-next-big-leap-on-sentience-is-shrouded-in-silicon-valley-secrecy?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODI1Nzk1MywiZXhwIjoxNzk4ODYyNzUzLCJhcnRpY2xlSWQiOiJUUUhGOFRLR1pBSlQwMCIsImJjb25uZWN0SWQiOiIwNEFGQkMxQkYyMTA0NUVEODg3MzQxQkQwQzIyNzRBMCJ9.zrAiED0sdfNxvKQTPOspj4XeavfCd3MBH2jQauyMnUU",
-"outlet": "Bloomberg",
-"updated": "2026-12-28T02:26:50.406484+00:00"
-},
 "261226p7": {
 "first_seen": "2026-12-26T17:26:40.156038+00:00",
 "more": [
@@ -686,11 +679,15 @@
 {
 "name": "BBC",
 "url": "https://www.bbc.com/news/articles/cr4ggw79p2qvo"
+},
+{
+"name": "Axios",
+"url": "https://www.axios.com/2026/12/27/trump-china-taiwan-invasion"
 }
 ],
 "original": "https://cnn.com/2026/12/27/politics/trump-ai-chip-smuggling-bill-sign",
 "outlet": "CNN",
-"updated": "2026-12-29T11:27:19.156665+00:00"
+"updated": "2026-12-29T14:27:13.604234+00:00"
 },
 "261227p14": {
 "first_seen": "2026-12-27T23:26:52.170860+00:00",
@@ -1299,7 +1296,7 @@
 ],
 "original": "https://www.forbes.com/sites/victoriaforster/2026/12/26/large-research-publisher-offline-due-to-major-cyber-attack/",
 "outlet": "Forbes",
-"updated": "2026-12-29T11:27:19.156665+00:00"
+"updated": "2026-12-29T14:27:13.604234+00:00"
 },
 "261228p11": {
 "first_seen": "2026-12-28T14:27:25.277708+00:00",
@@ -1343,7 +1340,7 @@
 ],
 "original": "https://www.washingtonpost.com/health/2026/12/26/how-doctors-ai-note-takers-can-generate-surprise-bills-patients/?pwapi_token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWFzb24iOiJnaWZ0IiwibmJmIjoxNzk4MjYxMjAwLCJpc3MiOiJzdWJzY3JpcHRpb25zIiwiZXhwIjoxNzk5NjQzNTk5LCJpYXQiOjE3OTgyNjEyMDAsImp0aSI6ImU4NDc0ZDQyLTVhNTYtNDM4Zi04ODRlLTVkMmYwODU5ZDlhZCIsInVybCI6Imh0dHBzOi8vd3d3Lndhc2hpbmd0b25wb3N0LmNvbS9oZWFsdGgvMjAyNi8xMi8yNi9ob3ctZG9jdG9ycy1haS1ub3RlLXRha2Vycy1jYW4tZ2VuZXJhdGUtc3VycHJpc2UtYmlsbHMtcGF0aWVudHMvIn0.ZVkKslam_mWTenXhLf-OzB4ufyhcf0at7in8fjxpBbs&itid=gfta",
 "outlet": "Washington Post",
-"updated": "2026-12-29T11:27:19.156665+00:00"
+"updated": "2026-12-29T14:27:13.604234+00:00"
 },
 "261228p13": {
 "first_seen": "2026-12-28T14:27:25.277708+00:00",
@@ -1355,7 +1352,7 @@
 ],
 "original": "https://www.ft.com/content/7d3612fb-a1e5-4bb0-bb82-91c6a6107d0b?accessToken=zwAAAaK2LfQLkc99NhL7oeVLsNO7gpHGphB9Cw.MEYCIQCi3M4B79KXHjep0_yFPGbyWA0NJ5Q6JO8KXZBJMWse1gIhAJkmANDlXumAMpKCgwfPLqHuoWvdM8IYblSoyhUgvOfh&sharetype=gift&token=6d884d70-8928-402a-a411-3bf943647982",
 "outlet": "Financial Times",
-"updated": "2026-12-29T11:27:19.156665+00:00"
+"updated": "2026-12-29T14:27:13.604234+00:00"
 },
 "261228p14": {
 "first_seen": "2026-12-28T14:27:25.277708+00:00",
@@ -1391,11 +1388,19 @@
 {
 "name": "The Decoder",
 "url": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/"
+},
+{
+"name": "MarketWatch",
+"url": "https://www.marketwatch.com/story/openai-may-lead-the-next-big-wave-of-ipos-after-a-historic-2026-on-wall-street-f078a2d0"
+},
+{
+"name": "Dow Jones Newswires",
+"url": "https://www.morningstar.com/news/marketwatch/2026122930/openai-may-lead-the-next-big-wave-of-ipos-2"
 }
 ],
 "original": "https://www.ft.com/content/2041badc-7d50-419d-aa76-fa40c01d530a?accessToken=zwAAAaK9CG21kc8gQbrcfVBBndOqdvpAwB1TCg.MEUCIQD7P6n8cSyRTgQPXuZu3qYmT4wvOx4B8Zjg1ZHinb-UYwIgaVSFuJCd25yVD22ZvETExbfdPk6F-VQOXjt2hnMg8jI&sharetype=gift&token=eb633f90-86cf-4368-ad49-0d7955a5122a&syn-25a6b1a6=1",
 "outlet": "Financial Times",
-"updated": "2026-12-29T11:27:19.156665+00:00"
+"updated": "2026-12-29T14:27:13.604234+00:00"
 },
 "261228p15": {
 "first_seen": "2026-12-28T14:27:25.277708+00:00",
@@ -1411,7 +1416,7 @@
 ],
 "original": "https://thezvi.substack.com/p/claude-opus-56-is-capable-but-troubled",
 "outlet": "Don't Worry About the Vase",
-"updated": "2026-12-29T11:27:19.156665+00:00"
+"updated": "2026-12-29T14:27:13.604234+00:00"
 },
 "261228p16": {
 "first_seen": "2026-12-28T17:27:23.806987+00:00",
@@ -1431,11 +1436,15 @@
 {
 "name": "DigiTimes",
 "url": "https://www.digitimes.com/news/a20261229VL209.html"
+},
+{
+"name": "The Rundown AI",
+"url": "https://www.therundown.ai/articles/byd-challenges-tesla-s-robotaxi-dream"
 }
 ],
 "original": "https://www.wsj.com/world/china/china-has-edge-over-u-s-as-it-races-to-bring-robots-to-battlefield-97b8d3fb?st=hXiDQX",
 "outlet": "Wall Street Journal",
-"updated": "2026-12-29T11:27:19.156665+00:00"
+"updated": "2026-12-29T14:27:13.604234+00:00"
 },
 "261228p17": {
 "first_seen": "2026-12-28T17:27:23.806987+00:00",
@@ -1555,11 +1564,19 @@
 {
 "name": "Tech in Asia",
 "url": "https://www.techinasia.com/news/drops-chinese-chipmaker-cxmt-military-blacklist"
+},
+{
+"name": "Barron's Online",
+"url": "https://www.barrons.com/articles/micron-memory-china-pentagon-cxmt-8b7b0561"
+},
+{
+"name": "iThinkDifferent",
+"url": "https://www.ithinkdiff.com/cxmt-removed-pentagon-list-apple/"
 }
 ],
 "original": "https://www.reuters.com/technology/us-removes-cxmt-pentagons-list-chinese-military-companies-notice-shows-2026-12-28/",
 "outlet": "Reuters",
-"updated": "2026-12-29T11:27:19.156665+00:00"
+"updated": "2026-12-29T14:27:13.604234+00:00"
 },
 "261228p18": {
 "first_seen": "2026-12-28T17:27:23.806987+00:00",
@@ -1567,11 +1584,15 @@
 {
 "name": "CNET",
 "url": "https://www.cnet.com/home/smart-home/amazon-alexa-and-echo-devices-sale/"
+},
+{
+"name": "9to5Toys",
+"url": "https://9to5toys.com/2026/12/29/amazons-new-homeview-echo-show-16-deals/"
 }
 ],
 "original": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
 "outlet": "The Verge",
-"updated": "2026-12-29T11:27:19.156665+00:00"
+"updated": "2026-12-29T14:27:13.604234+00:00"
 },
 "261228p19": {
 "first_seen": "2026-12-28T20:26:54.801572+00:00",
@@ -1587,7 +1608,7 @@
 ],
 "original": "https://www.politico.com/news/2026/12/27/defense-industry-fears-01227551",
 "outlet": "Politico",
-"updated": "2026-12-29T11:27:19.156665+00:00"
+"updated": "2026-12-29T14:27:13.604234+00:00"
 },
 "261228p2": {
 "first_seen": "2026-12-28T08:27:07.103275+00:00",
@@ -1819,7 +1840,7 @@
 ],
 "original": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/",
 "outlet": "9to5Mac",
-"updated": "2026-12-29T11:27:19.156665+00:00"
+"updated": "2026-12-29T14:27:13.604234+00:00"
 },
 "261228p21": {
 "first_seen": "2026-12-28T23:27:27.131221+00:00",
@@ -1855,7 +1876,7 @@
 ],
 "original": "https://lava.security/blog/ansible-galaxy-compromise",
 "outlet": "Lava",
-"updated": "2026-12-29T11:27:19.156665+00:00"
+"updated": "2026-12-29T14:27:13.604234+00:00"
 },
 "261228p22": {
 "first_seen": "2026-12-29T02:26:47.077053+00:00",
@@ -1883,11 +1904,15 @@
 {
 "name": "The Decoder",
 "url": "https://the-decoder.com/amazons-health-ai-points-out-potential-security-flaws-in-its-own-code/"
+},
+{
+"name": "The Indian Express",
+"url": "https://indianexpress.com/article/technology/tech-news-technology/amazon-ai-health-agent-security-flaws-report-11025699/"
 }
 ],
 "original": "https://www.ft.com/content/2fe31862-e425-43de-aea3-615c64f9e43b?accessToken=zwAAAaK-Hdw5kc8v4xhi5CVD3tOuo2FcZPnkOw.MEYCIQCZhX5kVKZGGt8Z7Dryz74EBnYIfi4HadGhAJeiSGR9mgIhALBPfpOVwifugTWWiCwkMu6Zpa9RiGoWacVpGyKVMQaC&sharetype=gift&token=7c110fc0-0ca1-4912-9081-4922bc14786f&syn-25a6b1a6=1",
 "outlet": "Financial Times",
-"updated": "2026-12-29T11:27:19.156665+00:00"
+"updated": "2026-12-29T14:27:13.604234+00:00"
 },
 "261228p23": {
 "first_seen": "2026-12-29T02:26:47.077053+00:00",
@@ -1939,11 +1964,51 @@
 {
 "name": "Objective-See's Blog",
 "url": "https://objective-see.org/blog/blog_0x8B.html"
+},
+{
+"name": "PCMag",
+"url": "https://www.pcmag.com/news/anthropic-rolls-back-claude-feature-that-secretly-collected-computer-data"
+},
+{
+"name": "Marcus on AI",
+"url": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot"
+},
+{
+"name": "The Decoder",
+"url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/"
+},
+{
+"name": "Symbolic Software",
+"url": "https://symbolic.software/blog/2026-12-29-umber-finch/"
+},
+{
+"name": "The Rundown AI",
+"url": "https://www.therundown.ai/news/anthropic-claude-desktop-hidden-data-collection-test"
+},
+{
+"name": "WeRSM",
+"url": "https://wersm.com/anthropic-removes-claude-desktop-device-scanner/"
+},
+{
+"name": "Digital Trends",
+"url": "https://www.digitaltrends.com/computing/anthropic-pulls-the-plug-on-claudes-system-checks/"
+},
+{
+"name": "The Stack",
+"url": "https://www.thestack.technology/anthropic-backpedals-frantically-amid-spyware-outcry/"
+},
+{
+"name": "CyberInsider",
+"url": "https://cyberinsider.com/anthropic-removes-claude-desktop-device-fingerprinting/"
+},
+{
+"name": "Wall Street Journal",
+"url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-29-2026/card/-money-quote-crowdstrike-ceo-on-anthropic-RWM8PjWWMQSqzZ18d2LZ"
 }
 ],
 "original": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
 "outlet": "Claude Support",
-"updated": "2026-12-29T11:27:19.156665+00:00"
+"updated": "2026-12-29T14:27:13.604234+00:00"
 },
 "261228p24": {
 "first_seen": "2026-12-29T05:26:38.912569+00:00",
@@ -1987,18 +2052,30 @@
 {
 "name": "Unite.AI",
 "url": "https://www.unite.ai/robbyant-raises-rmb-6b-series-a-to-advance-embodied-ai-models/"
+},
+{
+"name": "Pulse 2.0",
+"url": "https://pulse2.com/robbyant-raises-rmb-6-billion-about-900-million-series-a-for-embodied-ai-models/"
+},
+{
+"name": "AIM",
+"url": "https://analyticsindiamag.com/ai-news/ant-backed-robbyant-raises-nearly-895-mn-to-build-the-ai-brains-behind-humanoids"
+},
+{
+"name": "Ventureburn",
+"url": "https://ventureburn.com/robbyant-raises-898-million-series-a-robotics/"
 }
 ],
 "original": "https://www.reuters.com/world/asia-pacific/ant-group-founded-ai-firm-robbyant-raises-840-million-funding-round-2026-12-29/",
 "outlet": "Reuters",
-"updated": "2026-12-29T11:27:19.156665+00:00"
+"updated": "2026-12-29T14:27:13.604234+00:00"
 },
 "261228p3": {
 "first_seen": "2026-12-28T08:27:07.103275+00:00",
 "more": [],
 "original": "https://www.bloomberg.com/news/features/2026-12-23/ai-chatbot-boyfriends-offer-women-an-alternative-to-real-life-romance?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODE4OTI0NSwiZXhwIjoxNzk4Nzk0MDQ1LCJhcnRpY2xlSWQiOiJUUUg0NFRLR1pBSk0wMCIsImJjb25uZWN0SWQiOiJEMzU0MUJFQjhBQUY0QkUwQkFBOUQzNkI3QjlCRjI4OCJ9.DxPZhQgHiIbc8SmE1bAlDFDQKTrgJO2oCcEj_P1MvSE&utm_source=reddit&utm_medium=social&utm_content=business&utm_campaign=giftlink",
 "outlet": "Bloomberg",
-"updated": "2026-12-29T11:27:19.156665+00:00"
+"updated": "2026-12-29T14:27:13.604234+00:00"
 },
 "261228p4": {
 "first_seen": "2026-12-28T08:27:07.103275+00:00",
@@ -2129,11 +2206,19 @@
 {
 "name": "Unite.AI",
 "url": "https://www.unite.ai/anthropics-addy-osmani-calls-claude-desktop-data-test-overzealous/"
+},
+{
+"name": "The Register",
+"url": "https://tollbit.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502"
+},
+{
+"name": "Phandroid",
+"url": "https://phandroid.com/2026/12/29/anthropic-hid-a-tool-in-claude-desktop-that-could-inspect-your-pc/"
 }
 ],
 "original": "https://x.com/addyosmani/status/2137276318526148657",
 "outlet": "@addyosmani",
-"updated": "2026-12-29T11:27:19.156665+00:00"
+"updated": "2026-12-29T14:27:13.604234+00:00"
 },
 "261228p7": {
 "first_seen": "2026-12-28T11:27:42.768865+00:00",
@@ -2256,7 +2341,7 @@
 "more": [],
 "original": "https://www.wsj.com/tech/ai/ohio-state-ai-first-education-01bece22?st=s4acHr&reflink=desktopwebshare_permalink",
 "outlet": "Wall Street Journal",
-"updated": "2026-12-29T11:27:19.156665+00:00"
+"updated": "2026-12-29T14:27:13.604234+00:00"
 },
 "261229p2": {
 "first_seen": "2026-12-29T11:27:19.156665+00:00",
@@ -2292,7 +2377,7 @@
 ],
 "original": "https://www.notebookcheck.net/Windows-3-1-source-code-leaks-on-the-Internet-Archive-via-an-old-IBM-OS-2-disc.1488345.0.html",
 "outlet": "Notebookcheck",
-"updated": "2026-12-29T11:27:19.156665+00:00"
+"updated": "2026-12-29T14:27:13.604234+00:00"
 },
 "261229p3": {
 "first_seen": "2026-12-29T11:27:19.156665+00:00",
@@ -2304,6 +2389,57 @@
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-29/chinese-ai-companion-app-barred-by-apple-scores-1-billion-value",
 "outlet": "Bloomberg",
-"updated": "2026-12-29T11:27:19.156665+00:00"
+"updated": "2026-12-29T14:27:13.604234+00:00"
+},
+"261229p4": {
+"first_seen": "2026-12-29T14:27:13.604234+00:00",
+"more": [
+{
+"name": "TechRadar",
+"url": "https://www.techradar.com/pro/space-is-not-an-environment-in-which-we-can-afford-to-have-robots-learning-through-trial-and-error-saturn-dynamics-ceo-tells-us-why-europe-will-win-the-space-race-with-robots-not-rockets"
+},
+{
+"name": "CTech",
+"url": "https://www.calcalistech.com/ctechnews/article/hjjvjmlg7e"
+},
+{
+"name": "VINnews",
+"url": "https://vinnews.com/2026/12/28/idf-inaugurates-fourth-branch-focused-on-robotics-and-artificial-intelligence/"
+}
+],
+"original": "https://www.bloomberg.com/news/articles/2026-12-29/israel-plans-one-million-drones-in-robotics-warfare-push",
+"outlet": "Bloomberg",
+"updated": "2026-12-29T14:27:13.604234+00:00"
+},
+"261229p5": {
+"first_seen": "2026-12-29T14:27:13.604234+00:00",
+"more": [
+{
+"name": "Bloomberg",
+"url": "https://www.bloomberg.com/news/articles/2026-12-29/liberty-global-to-sell-stake-in-belgium-s-wyre-for-711-million"
+},
+{
+"name": "Pulse 2.0",
+"url": "https://pulse2.com/ardian-to-acquire-56-8-stake-in-wyre-from-liberty-global-for-e711-million-830-million/"
+},
+{
+"name": "GlobeNewswire News Room",
+"url": "https://www.globenewswire.com/news-release/2026/12/29/3427977/34554/en/liberty-global-announces-sale-of-stake-in-wyre.html"
+},
+{
+"name": "Telecompaper",
+"url": "https://www.telecompaper.com/news/ardian-buys-57-of-belgian-fibre-operator-wyre-for-eur-711-mln--1593059"
+}
+],
+"original": "https://www.ft.com/content/2fece22d-2002-4327-afda-dcd588b94f84",
+"outlet": "Financial Times",
+"updated": "2026-12-29T14:27:13.604234+00:00"
+},
+"261229p6": {
+"first_seen": "2026-12-29T14:27:13.604234+00:00",
+"more": [],
+"original": "https://www.scmp.com/tech/tech-trends/article/3379695/minimax-overhauls-cybersecurity-after-ai-systems-repeatedly-breach-its-defences",
+"outlet": "South China Morning Post",
+"updated": "2026-12-29T14:27:13.604234+00:00"
 }
 }
