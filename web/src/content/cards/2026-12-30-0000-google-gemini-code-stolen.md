@@ -2,6 +2,7 @@
 title: "구글 \"성탄절에 제미나이 4 모델 2종 코드 도난\""
 date: 2026-12-30T00:00:00+09:00
 category: tech
+post: 2026-12-30-0900-gemini-breach-roundup
 sources:
   - name: Reuters (Global Banking & Finance Review 전재) — Google says attacker stole code from two Gemini AI models
     url: https://www.globalbankingandfinance.com/google-attacker-stole-code-two-gemini-ai-models-testing/
