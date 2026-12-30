@@ -1,11 +1,4 @@
 {
-"261226p10": {
-"first_seen": "2026-12-27T02:26:54.653951+00:00",
-"more": [],
-"original": "https://www.ft.com/content/07765ca9-1f3a-4a12-be50-782b84ca906e?accessToken=zwAAAaKxYBFUkc8HdlypHzpKEtO-UHgrhMqQbg.MEUCIQD-U4KZOIdj-moZEtoRA19845DnBLWiy42AVwHI78vkoQIgUGnsWN0twpHchYkKbq2lBGVycFYJkL32Vq4qdB6e31s&sharetype=gift&token=2847cd9a-592b-48b1-8aa1-4db23ccc55e3",
-"outlet": "Financial Times",
-"updated": "2026-12-28T05:27:41.823748+00:00"
-},
 "261227p1": {
 "first_seen": "2026-12-27T08:26:52.605703+00:00",
 "more": [
@@ -2177,7 +2170,7 @@
 ],
 "original": "https://www.reuters.com/world/asia-pacific/ant-group-founded-ai-firm-robbyant-raises-840-million-funding-round-2026-12-29/",
 "outlet": "Reuters",
-"updated": "2026-12-30T02:26:28.982082+00:00"
+"updated": "2026-12-30T05:26:28.262177+00:00"
 },
 "261228p3": {
 "first_seen": "2026-12-28T08:27:07.103275+00:00",
@@ -2495,11 +2488,23 @@
 {
 "name": "Khaama Press",
 "url": "https://www.khaama.com/gemini-code-theft-google-mistral-breaches/"
+},
+{
+"name": "Financial Express",
+"url": "https://www.financialexpress.com/market/global-markets/google-gemini-breach-sends-cybersecurity-stocks-higher/4421994/"
+},
+{
+"name": "The West Australian",
+"url": "https://thewest.com.au/news/hacker-steals-code-for-googles-newest-gemini-ai-models-in-christmas-cyber-attack-c-23352632"
+},
+{
+"name": "Sky News",
+"url": "https://news.sky.com/story/code-stolen-from-advanced-ai-model-in-hack-on-google-13628561"
 }
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-29/google-system-breached-by-hacker-who-stole-gemini-ai-model-code",
 "outlet": "Bloomberg",
-"updated": "2026-12-30T02:26:28.982082+00:00"
+"updated": "2026-12-30T05:26:28.262177+00:00"
 },
 "261229p11": {
 "first_seen": "2026-12-29T17:27:01.893684+00:00",
@@ -2595,7 +2600,7 @@
 ],
 "original": "https://cyberinsider.com/anthropic-removes-claude-desktop-device-fingerprinting/",
 "outlet": "CyberInsider",
-"updated": "2026-12-30T02:26:28.982082+00:00"
+"updated": "2026-12-30T05:26:28.262177+00:00"
 },
 "261229p12": {
 "first_seen": "2026-12-29T17:27:01.893684+00:00",
@@ -2691,7 +2696,7 @@
 ],
 "original": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
 "outlet": "The Verge",
-"updated": "2026-12-30T02:26:28.982082+00:00"
+"updated": "2026-12-30T05:26:28.262177+00:00"
 },
 "261229p13": {
 "first_seen": "2026-12-29T17:27:01.893684+00:00",
@@ -2811,11 +2816,15 @@
 {
 "name": "MacRumors",
 "url": "https://www.macrumors.com/2026/12/29/anthropic-removes-claude-spyware/"
+},
+{
+"name": "The Information",
+"url": "https://www.theinformation.com/briefings/anthropic-desktop-app-collected-user-data-test-prevent-claude-reselling"
 }
 ],
 "original": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool",
 "outlet": "Axios",
-"updated": "2026-12-30T02:26:28.982082+00:00"
+"updated": "2026-12-30T05:26:28.262177+00:00"
 },
 "261229p14": {
 "first_seen": "2026-12-29T20:26:44.636083+00:00",
@@ -2867,11 +2876,19 @@
 {
 "name": "Gizmodo",
 "url": "https://gizmodo.com/spacex-wants-to-build-a-satellite-network-around-the-moon-2000858318"
+},
+{
+"name": "The Information",
+"url": "https://www.theinformation.com/briefings/spacex-seeks-fcc-approval-605-satellite-moon-network"
+},
+{
+"name": "SiliconANGLE",
+"url": "https://siliconangle.com/2026/12/29/spacex-seeks-regulatory-approval-for-new-lunar-satellite-constellation/"
 }
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-29/spacex-asks-to-launch-satellite-network-for-moon-communications",
 "outlet": "Bloomberg",
-"updated": "2026-12-30T02:26:28.982082+00:00"
+"updated": "2026-12-30T05:26:28.262177+00:00"
 },
 "261229p15": {
 "first_seen": "2026-12-29T20:26:44.636083+00:00",
@@ -2923,11 +2940,23 @@
 {
 "name": "San Diego Union-Tribune",
 "url": "https://www.sandiegouniontribune.com/2026/12/29/google-system-breached-by-hacker-who-stole-gemini-ai-code/"
+},
+{
+"name": "Kuwait Times",
+"url": "https://kuwaittimes.com/article/56425/business/google-says-hacker-copied-code-from-two-gemini-ai-models/"
+},
+{
+"name": "NZ Herald",
+"url": "https://www.nzherald.co.nz/world/google-says-hacker-accessed-code-from-ai-models-gemini-4-hydrogen-and-carbon/46B4SL7PQRBN3FV3TAYLNFEBEA/"
+},
+{
+"name": "Livemint",
+"url": "https://www.livemint.com/companies/news/fbi-to-investigate-as-google-says-hacker-stole-software-code-from-recently-released-ai-models-11798598159619.html"
 }
 ],
 "original": "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/",
 "outlet": "Reuters",
-"updated": "2026-12-30T02:26:28.982082+00:00"
+"updated": "2026-12-30T05:26:28.262177+00:00"
 },
 "261229p16": {
 "first_seen": "2026-12-29T20:26:44.636083+00:00",
@@ -2955,7 +2984,7 @@
 ],
 "original": "https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/",
 "outlet": "Scientific American",
-"updated": "2026-12-30T02:26:28.982082+00:00"
+"updated": "2026-12-30T05:26:28.262177+00:00"
 },
 "261229p17": {
 "first_seen": "2026-12-29T23:26:36.295482+00:00",
@@ -2979,7 +3008,7 @@
 ],
 "original": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html?unlocked_article_code=1.blE.nSDZ.bYePCs_Y8Uah&smid=url-share",
 "outlet": "New York Times",
-"updated": "2026-12-30T02:26:28.982082+00:00"
+"updated": "2026-12-30T05:26:28.262177+00:00"
 },
 "261229p18": {
 "first_seen": "2026-12-29T23:26:36.295482+00:00",
@@ -3083,11 +3112,67 @@
 {
 "name": "RuntimeWire",
 "url": "https://runtimewire.com/article/meta-s-ai-chief-told-founders-ai-could-outdo-them-at-building-businesses"
+},
+{
+"name": "Bloomberg",
+"url": "https://www.bloomberg.com/news/articles/2026-12-30/meta-ai-chief-apologizes-for-totally-dumb-remarks-to-founders"
+},
+{
+"name": "Washington Examiner",
+"url": "https://www.washingtonexaminer.com/policy/technology/4847532/meta-ai-chief-slur-leak-remarks-replace-humans/"
+},
+{
+"name": "Agence France-Presse",
+"url": "https://www.scmp.com/news/world/united-states-canada/article/3379757/meta-ai-chief-wang-apologises-language-after-humans-are-so-stupid-leak"
+},
+{
+"name": "Telegraph",
+"url": "https://www.telegraph.co.uk/business/2026/12/30/meta-ai-chief-humans-replaced-by-tech/"
+},
+{
+"name": "Gizmodo",
+"url": "https://gizmodo.com/meta-ai-chief-told-tech-moguls-that-ai-will-out-compete-human-rtards-maybe-hollow-out-the-entirety-of-human-society-2000858538"
+},
+{
+"name": "San Francisco Chronicle",
+"url": "https://www.sfchronicle.com/tech/article/meta-ai-alexandr-wang-22602056.php"
+},
+{
+"name": "SiliconANGLE",
+"url": "https://siliconangle.com/2026/12/29/metas-ai-chief-alexandr-wang-said-humans-are-retards-and-predicted-theyll-soon-become-obsolete/"
+},
+{
+"name": "Fox Business",
+"url": "https://www.foxbusiness.com/technology/meta-ai-chief-apologizes-dumb-wrong-language-after-leaked-audio-surfaces"
+},
+{
+"name": "The Daily Beast",
+"url": "https://www.thedailybeast.com/facebook-boss-29-calls-normal-people-disgusting-slur-in-vile-tirade"
+},
+{
+"name": "Digit",
+"url": "https://www.digit.in/news/general/meta-ai-chief-alexandr-wang-apologises-after-calling-humans-stupid-says-it-was-dumb-and-wrong.html"
+},
+{
+"name": "Livemint",
+"url": "https://www.livemint.com/companies/news/meta-ai-chief-alexandr-wang-apologises-after-facing-backlash-over-we-are-such-retards-humans-are-stupid-remark-11798605538428.html"
+},
+{
+"name": "Coinpaper",
+"url": "https://coinpaper.com/41604/meta-ai-chief-sparks-outrage-over-leaked-comments-about-humanity-s-future"
+},
+{
+"name": "The Hollywood Reporter",
+"url": "https://www.hollywoodreporter.com/business/digital/meta-chief-ai-officer-apologizes-slur-private-tech-retreat-1236787249/"
+},
+{
+"name": "Daily Mail",
+"url": "https://www.dailymail.com/news/article-16400355/Alexandr-Wang-Meta-humans-economy.html"
 }
 ],
 "original": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html?unlocked_article_code=1.blE.BjzB._eFMBRVCrqY2&smid=url-share",
 "outlet": "New York Times",
-"updated": "2026-12-30T02:26:28.982082+00:00"
+"updated": "2026-12-30T05:26:28.262177+00:00"
 },
 "261229p19": {
 "first_seen": "2026-12-29T23:26:36.295482+00:00",
@@ -3095,11 +3180,19 @@
 {
 "name": "SiliconANGLE",
 "url": "https://siliconangle.com/2026/12/29/26-year-old-gnu-c-library-bug-can-give-local-users-root-on-most-major-linux-distributions/"
+},
+{
+"name": "Neowin",
+"url": "https://www.neowin.net/news/a-26-year-old-linux-flaw-lets-attackers-gain-root-access-without-a-password/"
+},
+{
+"name": "Cyber Security News",
+"url": "https://cybersecuritynews.com/linux-glibc-privilege-escalation/"
 }
 ],
 "original": "https://glibchit.com/",
 "outlet": "glib*hit",
-"updated": "2026-12-30T02:26:28.982082+00:00"
+"updated": "2026-12-30T05:26:28.262177+00:00"
 },
 "261229p2": {
 "first_seen": "2026-12-29T11:27:19.156665+00:00",
@@ -3147,7 +3240,7 @@
 ],
 "original": "https://www.notebookcheck.net/Windows-3-1-source-code-leaks-on-the-Internet-Archive-via-an-old-IBM-OS-2-disc.1488345.0.html",
 "outlet": "Notebookcheck",
-"updated": "2026-12-30T02:26:28.982082+00:00"
+"updated": "2026-12-30T05:26:28.262177+00:00"
 },
 "261229p20": {
 "first_seen": "2026-12-29T23:26:36.295482+00:00",
@@ -3215,11 +3308,15 @@
 {
 "name": "Yahoo Finance",
 "url": "https://finance.yahoo.com/markets/stocks/article/judge-temporarily-halts-stock-perpetuals-finding-trumps-cftc-likely-overstepped-201301713.html"
+},
+{
+"name": "ZeroHedge News",
+"url": "https://www.zerohedge.com/markets/perpetual-lasted-eight-weeks-court-freezes-single-stock-perps-win-citadel-cboe-over"
 }
 ],
 "original": "https://www.reuters.com/legal/government/us-judge-blocks-kalshi-coinnbase-stock-perpetuals-2026-12-29/",
 "outlet": "Reuters",
-"updated": "2026-12-30T02:26:28.982082+00:00"
+"updated": "2026-12-30T05:26:28.262177+00:00"
 },
 "261229p21": {
 "first_seen": "2026-12-29T23:26:36.295482+00:00",
@@ -3247,11 +3344,15 @@
 {
 "name": "South China Morning Post",
 "url": "https://www.scmp.com/tech/tech-war/article/3379696/moore-threads-targets-us-china-computing-gap-new-256-chip-ai-system"
+},
+{
+"name": "Tech Times",
+"url": "https://www.techtimes.com/articles/333149/20261229/moore-threads-unveils-96gb-mtt-s180-gpu-first-gaming-pc-trails-nvidia-rtx-5090-bandwidth.htm"
 }
 ],
 "original": "https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai",
 "outlet": "Tom's Hardware",
-"updated": "2026-12-30T02:26:28.982082+00:00"
+"updated": "2026-12-30T05:26:28.262177+00:00"
 },
 "261229p22": {
 "first_seen": "2026-12-29T23:26:36.295482+00:00",
@@ -3275,32 +3376,41 @@
 {
 "name": "Telegraph",
 "url": "https://www.telegraph.co.uk/business/2026/12/29/google-ai-code-stolen-in-christmas-day-hack/"
+},
+{
+"name": "Hindustan Times",
+"url": "https://www.hindustantimes.com/world-news/us-news/fbi-probing-theft-of-googles-gemini-ai-model-code-after-cyberattack-report-101798595929383.html"
 }
 ],
 "original": "https://www.ft.com/content/85a8f4da-e83f-4b60-8903-e438df930d54?accessToken=zwAAAaLD8BTtkdOFqPTa6D9LYNOJA-Q435MNVA.MEQCIDGz_py6K4vp077gc_AtYN7HYwsVPRcSdqBht7z-cj7hAiAqSVwiMTSdLiWAg6RAdA7Z290rZ1lbTNs_TyjUFGEAEQ&sharetype=gift&token=6c48ca16-d288-4da6-8f1e-f45aea1fa435&syn-25a6b1a6=1",
 "outlet": "Financial Times",
-"updated": "2026-12-30T02:26:28.982082+00:00"
+"updated": "2026-12-30T05:26:28.262177+00:00"
 },
 "261229p23": {
 "first_seen": "2026-12-30T02:26:28.982082+00:00",
 "more": [],
 "original": "https://objective-see.org/blog/blog_0x8B.html",
 "outlet": "Objective-See's Blog",
-"updated": "2026-12-30T02:26:28.982082+00:00"
+"updated": "2026-12-30T05:26:28.262177+00:00"
 },
 "261229p24": {
 "first_seen": "2026-12-30T02:26:28.982082+00:00",
 "more": [],
 "original": "https://www.theinformation.com/articles/anthropics-new-data-policy-opus-model-sparks-backlash",
 "outlet": "The Information",
-"updated": "2026-12-30T02:26:28.982082+00:00"
+"updated": "2026-12-30T05:26:28.262177+00:00"
 },
 "261229p25": {
 "first_seen": "2026-12-30T02:26:28.982082+00:00",
-"more": [],
+"more": [
+{
+"name": "Financial Times",
+"url": "https://www.ft.com/content/57666aba-8ea5-4edf-ae60-21bf45c1bf31"
+}
+],
 "original": "https://www.theinformation.com/articles/smugglers-found-new-ways-get-nvidia-chips-china",
 "outlet": "The Information",
-"updated": "2026-12-30T02:26:28.982082+00:00"
+"updated": "2026-12-30T05:26:28.262177+00:00"
 },
 "261229p27": {
 "first_seen": "2026-12-30T02:26:28.982082+00:00",
@@ -3368,11 +3478,42 @@
 {
 "name": "Raw Story",
 "url": "https://www.rawstory.com/trump-truth-social-2678885927/"
+},
+{
+"name": "Gizmodo",
+"url": "https://gizmodo.com/federal-court-finds-yes-it-is-likely-illegal-for-trump-to-charge-100k-a-month-to-read-his-posts-early-2000858557"
+},
+{
+"name": "WTOP News",
+"url": "https://wtop.com/world/2026/12/asian-shares-are-mixed-after-a-pullback-in-major-tech-stocks-drags-wall-st-lower/"
+},
+{
+"name": "Washington Examiner",
+"url": "https://www.washingtonexaminer.com/news/white-house/4847486/trump-likely-violating-constitution-early-truth-social-access/"
+},
+{
+"name": "CBS News",
+"url": "https://www.cbsnews.com/news/trump-truth-social-wall-street-ruling/"
+},
+{
+"name": "The Hill",
+"url": "https://thehill.com/regulation/court-battles/6306969-judge-rules-truth-api-unconstitutional/"
+},
+{
+"name": "Seoul Economic Daily",
+"url": "https://en.sedaily.com/world/2026/12/30/us-court-flags-paid-early-access-to-trumps-truth-social"
 }
 ],
 "original": "https://variety.com/2026/digital/news/judge-rules-trump-media-preferential-truth-social-posts-unconstitutional-1236985660/",
 "outlet": "Variety",
-"updated": "2026-12-30T02:26:28.982082+00:00"
+"updated": "2026-12-30T05:26:28.262177+00:00"
+},
+"261229p28": {
+"first_seen": "2026-12-30T05:26:28.262177+00:00",
+"more": [],
+"original": "https://www.calcalistech.com/ctechnews/article/rk00igvbmxl",
+"outlet": "CTech",
+"updated": "2026-12-30T05:26:28.262177+00:00"
 },
 "261229p3": {
 "first_seen": "2026-12-29T11:27:19.156665+00:00",
@@ -3388,7 +3529,7 @@
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-29/chinese-ai-companion-app-barred-by-apple-scores-1-billion-value",
 "outlet": "Bloomberg",
-"updated": "2026-12-30T02:26:28.982082+00:00"
+"updated": "2026-12-30T05:26:28.262177+00:00"
 },
 "261229p4": {
 "first_seen": "2026-12-29T14:27:13.604234+00:00",
@@ -3420,7 +3561,7 @@
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-29/israel-plans-one-million-drones-in-robotics-warfare-push",
 "outlet": "Bloomberg",
-"updated": "2026-12-30T02:26:28.982082+00:00"
+"updated": "2026-12-30T05:26:28.262177+00:00"
 },
 "261229p5": {
 "first_seen": "2026-12-29T14:27:13.604234+00:00",
@@ -3452,7 +3593,7 @@
 ],
 "original": "https://www.ft.com/content/2fece22d-2002-4327-afda-dcd588b94f84",
 "outlet": "Financial Times",
-"updated": "2026-12-30T02:26:28.982082+00:00"
+"updated": "2026-12-30T05:26:28.262177+00:00"
 },
 "261229p6": {
 "first_seen": "2026-12-29T14:27:13.604234+00:00",
@@ -3468,7 +3609,7 @@
 ],
 "original": "https://www.scmp.com/tech/tech-trends/article/3379695/minimax-overhauls-cybersecurity-after-ai-systems-repeatedly-breach-its-defences",
 "outlet": "South China Morning Post",
-"updated": "2026-12-30T02:26:28.982082+00:00"
+"updated": "2026-12-30T05:26:28.262177+00:00"
 },
 "261229p7": {
 "first_seen": "2026-12-29T17:27:01.893684+00:00",
@@ -3752,11 +3893,23 @@
 {
 "name": "Türkiye Today",
 "url": "https://www.turkiyetoday.com/business/hacker-steals-code-from-two-of-googles-gemini-4-ai-models-in-cloud-testing-breach-3235526"
+},
+{
+"name": "Fortune India",
+"url": "https://www.fortuneindia.com/technology/a-stolen-credential-two-gemini-models-googles-cyber-breach-puts-ai-security-under-the-scanner/178483"
+},
+{
+"name": "Newser",
+"url": "https://www.newser.com/story/402464/hackers-breach-google-steal-code-from-new-gemini-models.html"
+},
+{
+"name": "Business Standard",
+"url": "https://www.business-standard.com/world-news/google-reports-cyber-intrusion-hacker-copies-code-from-2-gemini-ai-models-126122901372_1.html"
 }
 ],
 "original": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
 "outlet": "Google",
-"updated": "2026-12-30T02:26:28.982082+00:00"
+"updated": "2026-12-30T05:26:28.262177+00:00"
 },
 "261229p8": {
 "first_seen": "2026-12-29T17:27:01.893684+00:00",
@@ -3900,11 +4053,19 @@
 {
 "name": "The Washington Sun",
 "url": "https://www.washingtonsun.com/congress/ai-ceos-to-testify-before-congress"
+},
+{
+"name": "Business Today",
+"url": "https://www.businesstoday.in/technology/news/story/elon-musk-sam-altman-and-other-ai-bosses-to-face-us-congress-in-february-amid-job-loss-and-safety-concerns-576316-2026-12-30"
+},
+{
+"name": "SiliconANGLE",
+"url": "https://siliconangle.com/2026/12/29/congress-calls-on-top-tech-ceos-to-testify-on-ai-regulation/"
 }
 ],
 "original": "https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html?unlocked_article_code=1.blE.qIo_.0vIxBxT5zDO0&smid=nytcore-ios-share",
 "outlet": "New York Times",
-"updated": "2026-12-30T02:26:28.982082+00:00"
+"updated": "2026-12-30T05:26:28.262177+00:00"
 },
 "261229p9": {
 "first_seen": "2026-12-29T17:27:01.893684+00:00",
@@ -3932,10 +4093,50 @@
 {
 "name": "CyberScoop",
 "url": "https://cyberscoop.com/anthropic-removes-system-fingerprinting-check-claude-apps-apology/"
+},
+{
+"name": "USA Today",
+"url": "https://www.usatoday.com/story/tech/2026/12/29/anthropic-claude-data-collection-privacy-concerns/93408491007/"
+},
+{
+"name": "Yahoo Finance",
+"url": "https://finance.yahoo.com/technology/article/anthropic-axes-claude-desktop-fraud-prevention-test-amid-privacy-criticism-175927406.html"
 }
 ],
 "original": "https://x.com/addyosmani/status/2137782466043654191",
 "outlet": "@addyosmani",
-"updated": "2026-12-30T02:26:28.982082+00:00"
+"updated": "2026-12-30T05:26:28.262177+00:00"
+},
+"261230p1": {
+"first_seen": "2026-12-30T05:26:28.262177+00:00",
+"more": [
+{
+"name": "Reuters",
+"url": "https://www.reuters.com/legal/litigation/south-korea-blocks-navers-11-billion-takeover-crypto-exchange-operator-2026-12-30/"
+},
+{
+"name": "The Korea Herald",
+"url": "https://www.koreaherald.com/article/10984177"
+},
+{
+"name": "Korea JoongAng Daily",
+"url": "https://www.koreajoongangdaily.com/business/naverupbit-deal-blocked-over-market-dominance-stablecoin-risks/13046809"
+},
+{
+"name": "NewsBTC",
+"url": "https://www.newsbtc.com/crypto-news/naver-upbit-deal-blocked/"
+},
+{
+"name": "MoneyToday",
+"url": "https://www.mt.co.kr/en/economy/2026/12/30/2026123008355254631"
+},
+{
+"name": "Seoul Economic Daily",
+"url": "https://en.sedaily.com/economy/2026/12/30/korea-blocks-naver-dunamu-merger-halting-20-trillion-won"
+}
+],
+"original": "https://www.bloomberg.com/news/articles/2026-12-30/south-korea-blocks-naver-s-takeover-of-top-crypto-exchange",
+"outlet": "Bloomberg",
+"updated": "2026-12-30T05:26:28.262177+00:00"
 }
 }

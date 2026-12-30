@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T11:26+09:00",
+ "generated_at": "2026-12-30T14:26+09:00",
  "groups": {
   "valuation": "밸류에이션",
   "index": "지수",
@@ -75,8 +75,8 @@
    "group": "index",
    "label": "S&P 500 고점 대비",
    "unit": "%",
-   "value": -5.1,
-   "asof": "2026-12-28",
+   "value": -5.4,
+   "asof": "2026-12-29",
    "refs": [
     {
      "label": "코로나 폭락",
@@ -95,7 +95,7 @@
    ],
    "extra": {
     "level_label": "S&P 500",
-    "level": 7418.97,
+    "level": 7393.4,
     "high": 7818.93,
     "high_date": "2026-10-06",
     "history_from": "2016-12-30"
@@ -111,8 +111,8 @@
    "group": "index",
    "label": "나스닥 100 고점 대비",
    "unit": "%",
-   "value": -10.6,
-   "asof": "2026-12-28",
+   "value": -11.1,
+   "asof": "2026-12-29",
    "refs": [
     {
      "label": "닷컴 붕괴",
@@ -145,7 +145,7 @@
    ],
    "extra": {
     "level_label": "나스닥 100",
-    "level": 27924.63,
+    "level": 27755.77,
     "high": 31224.69,
     "high_date": "2026-10-06",
     "history_from": "1986-01-02"
