@@ -1,23 +1,4 @@
 {
-"261227p15": {
-"first_seen": "2026-12-28T02:26:50.406484+00:00",
-"more": [
-{
-"name": "Seoul Economic Daily",
-"url": "https://en.sedaily.com/world/2026/12/28/new-mexico-attorney-general-wins-26-billion-from-meta"
-}
-],
-"original": "https://www.wsj.com/us-news/law/big-techs-worst-nightmare-is-a-lawyer-from-new-mexico-84b8e3cb?st=Pufc3T",
-"outlet": "Wall Street Journal",
-"updated": "2026-12-28T20:26:54.801572+00:00"
-},
-"261227p16": {
-"first_seen": "2026-12-28T02:26:50.406484+00:00",
-"more": [],
-"original": "https://www.coindesk.com/business/2026/12/25/inside-venice-bitcoin-pioneer-erik-voorhees-usd1-billion-private-ai-company",
-"outlet": "CoinDesk",
-"updated": "2026-12-28T23:27:27.131221+00:00"
-},
 "261227p17": {
 "first_seen": "2026-12-28T05:27:41.823748+00:00",
 "more": [
@@ -2237,11 +2218,15 @@
 {
 "name": "Decrypt",
 "url": "https://decrypt.co/385827/anonymous-github-user-solved-math-biggest-problems-claude"
+},
+{
+"name": "MIT Mathematics",
+"url": "https://math.mit.edu/~drew/gln/"
 }
 ],
 "original": "https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/",
 "outlet": "Scientific American",
-"updated": "2026-12-31T02:26:28.125168+00:00"
+"updated": "2026-12-31T05:26:37.243604+00:00"
 },
 "261229p17": {
 "first_seen": "2026-12-29T23:26:36.295482+00:00",
@@ -3965,11 +3950,19 @@
 {
 "name": "JusttheNews.com",
 "url": "https://justthenews.com/nation/technology/anthropic-ends-claude-data-collection-test-over-privacy-concerns"
+},
+{
+"name": "USA Today",
+"url": "https://www.usatoday.com/story/tech/2026/12/30/sony-playstation-ai-data-privacy/93422442007/"
+},
+{
+"name": "The Verge",
+"url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
 }
 ],
 "original": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
 "outlet": "CNBC",
-"updated": "2026-12-30T17:26:42.065289+00:00"
+"updated": "2026-12-31T05:26:37.243604+00:00"
 },
 "261230p11": {
 "first_seen": "2026-12-30T08:26:23.645298+00:00",
@@ -4052,11 +4045,23 @@
 {
 "name": "UnHerd",
 "url": "https://unherd.com/2026/12/2027-the-year-ai-takes-over/"
+},
+{
+"name": "Business Today",
+"url": "https://www.businesstoday.in/bt-tv/market-today/video/microsoft-ai-ceo-predicts-ai-could-surpass-human-intelligence-by-2027-what-lies-ahead-576459-2026-12-31"
+},
+{
+"name": "People Matters",
+"url": "https://www.peoplematters.in/article/ai-and-emerging-tech/mustafa-suleymans-15-ai-predictions-for-2027-medical-breakthroughs-job-automation-and-loss-of-control-54208"
+},
+{
+"name": "Hindustan Times",
+"url": "https://www.hindustantimes.com/world-news/us-news/ai-could-become-smarter-than-humans-in-2027-microsoft-ai-chief-warns-of-safety-risks-101798676505559.html"
 }
 ],
 "original": "https://x.com/mustafasuleyman/status/2137942334503370810",
 "outlet": "@mustafasuleyman",
-"updated": "2026-12-31T02:26:28.125168+00:00"
+"updated": "2026-12-31T05:26:37.243604+00:00"
 },
 "261230p13": {
 "first_seen": "2026-12-30T11:26:39.154624+00:00",
@@ -4100,11 +4105,15 @@
 {
 "name": "ETNEWS",
 "url": "https://en.etnews.com/20261231200005"
+},
+{
+"name": "SiliconANGLE",
+"url": "https://siliconangle.com/2026/12/30/sk-hynix-to-procure-almost-7b-worth-of-advanced-chipmaking-equipment-from-asml/"
 }
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-30/sk-hynix-plans-to-spend-7-billion-on-asml-chipmaking-gear",
 "outlet": "Bloomberg",
-"updated": "2026-12-31T02:26:28.125168+00:00"
+"updated": "2026-12-31T05:26:37.243604+00:00"
 },
 "261230p14": {
 "first_seen": "2026-12-30T11:26:39.154624+00:00",
@@ -4120,7 +4129,7 @@
 ],
 "original": "https://www.wsj.com/articles/ai-math-problems-2026-openai-anthropic-d1c8b313?st=Yf7uYN&reflink=desktopwebshare_permalink",
 "outlet": "Wall Street Journal",
-"updated": "2026-12-31T02:26:28.125168+00:00"
+"updated": "2026-12-31T05:26:37.243604+00:00"
 },
 "261230p15": {
 "first_seen": "2026-12-30T11:26:39.154624+00:00",
@@ -4188,7 +4197,7 @@
 ],
 "original": "https://www.wsj.com/world/elon-musk-superpower-ukraine-3e9fbe8a?st=12Z5cV",
 "outlet": "Wall Street Journal",
-"updated": "2026-12-31T02:26:28.125168+00:00"
+"updated": "2026-12-31T05:26:37.243604+00:00"
 },
 "261230p17": {
 "first_seen": "2026-12-30T14:26:43.730535+00:00",
@@ -4232,14 +4241,14 @@
 ],
 "original": "https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html?unlocked_article_code=1.b1E.yNvP.qJjKsKgTDKnS&smid=url-share",
 "outlet": "New York Times",
-"updated": "2026-12-31T02:26:28.125168+00:00"
+"updated": "2026-12-31T05:26:37.243604+00:00"
 },
 "261230p18": {
 "first_seen": "2026-12-30T14:26:43.730535+00:00",
 "more": [],
 "original": "https://www.redwoodresearch.org/blog/could-chinese-ip-theft-destroy-the",
 "outlet": "Redwood Research",
-"updated": "2026-12-31T02:26:28.125168+00:00"
+"updated": "2026-12-31T05:26:37.243604+00:00"
 },
 "261230p19": {
 "first_seen": "2026-12-30T14:26:43.730535+00:00",
@@ -4259,7 +4268,7 @@
 ],
 "original": "https://qwen.ai/blog?id=qwen-image-3.5",
 "outlet": "Qwen",
-"updated": "2026-12-31T02:26:28.125168+00:00"
+"updated": "2026-12-31T05:26:37.243604+00:00"
 },
 "261230p2": {
 "first_seen": "2026-12-30T08:26:23.645298+00:00",
@@ -4283,7 +4292,7 @@
 ],
 "original": "https://www.theguardian.com/technology/2026/dec/29/chris-curry-obituary",
 "outlet": "The Guardian",
-"updated": "2026-12-31T02:26:28.125168+00:00"
+"updated": "2026-12-31T05:26:37.243604+00:00"
 },
 "261230p21": {
 "first_seen": "2026-12-30T14:26:43.730535+00:00",
@@ -4335,14 +4344,14 @@
 ],
 "original": "https://www.reuters.com/business/energy/nrg-invest-32-billion-texas-gas-plant-ai-data-center-deal-2026-12-30/",
 "outlet": "Reuters",
-"updated": "2026-12-31T02:26:28.125168+00:00"
+"updated": "2026-12-31T05:26:37.243604+00:00"
 },
 "261230p22": {
 "first_seen": "2026-12-30T14:26:43.730535+00:00",
 "more": [],
 "original": "https://www.wsj.com/finance/the-misguided-government-rule-creating-ai-blind-spots-20e94bd2?st=GzxYcE&reflink=desktopwebshare_permalink",
 "outlet": "Wall Street Journal",
-"updated": "2026-12-31T02:26:28.125168+00:00"
+"updated": "2026-12-31T05:26:37.243604+00:00"
 },
 "261230p23": {
 "first_seen": "2026-12-30T14:26:43.730535+00:00",
@@ -4354,7 +4363,7 @@
 ],
 "original": "https://www.theinformation.com/articles/intel-ceo-talks-startup-acquisition-help-cpu-slump",
 "outlet": "The Information",
-"updated": "2026-12-31T02:26:28.125168+00:00"
+"updated": "2026-12-31T05:26:37.243604+00:00"
 },
 "261230p24": {
 "first_seen": "2026-12-30T17:26:42.065289+00:00",
@@ -4574,11 +4583,15 @@
 {
 "name": "Inc.com",
 "url": "https://www.inc.com/kevin-haynes/snapchats-500-million-reckoning-spells-a-major-shake-up/91460694"
+},
+{
+"name": "Newsweek",
+"url": "https://www.newsweek.com/snapchat-set-for-major-changes-after-landmark-settlement-what-to-expect-12900937"
 }
 ],
 "original": "https://www.axios.com/2026/12/30/snap-meta-social-media-settlement",
 "outlet": "Axios",
-"updated": "2026-12-31T02:26:28.125168+00:00"
+"updated": "2026-12-31T05:26:37.243604+00:00"
 },
 "261230p25": {
 "first_seen": "2026-12-30T17:26:42.065289+00:00",
@@ -4769,11 +4782,23 @@
 {
 "name": "24/7 Wall St.",
 "url": "https://finance.yahoo.com/markets/stocks/articles/clear-did-not-cut-us-185515594.html"
+},
+{
+"name": "Business Today",
+"url": "https://www.businesstoday.in/technology/news/story/elon-musks-grok-reportedly-trained-on-rival-claude-ai-what-happened-when-anthropic-found-out-576540-2026-12-31"
+},
+{
+"name": "Livemint",
+"url": "https://www.livemint.com/ai/elon-musk-s-spacex-accused-of-using-anthropic-s-claude-ai-to-train-grok-company-reportedly-cuts-off-access-11798691213186.html"
+},
+{
+"name": "Yahoo Finance",
+"url": "https://finance.yahoo.com/markets/stocks/articles/spacex-stock-sinks-musk-engineers-174632420.html"
 }
 ],
 "original": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html?unlocked_article_code=1.b1E.JE3-.y7QxCHAL5E0I&smid=url-share",
 "outlet": "New York Times",
-"updated": "2026-12-31T02:26:28.125168+00:00"
+"updated": "2026-12-31T05:26:37.243604+00:00"
 },
 "261230p27": {
 "first_seen": "2026-12-30T17:26:42.065289+00:00",
@@ -4789,7 +4814,7 @@
 ],
 "original": "https://fortune.com/2026/12/29/firefox-browser-revenue-ceo-anthony-enzor-demeo-interview/",
 "outlet": "Fortune",
-"updated": "2026-12-31T02:26:28.125168+00:00"
+"updated": "2026-12-31T05:26:37.243604+00:00"
 },
 "261230p28": {
 "first_seen": "2026-12-30T17:26:42.065289+00:00",
@@ -4861,7 +4886,7 @@
 ],
 "original": "https://www.politico.com/news/2026/12/30/trump-signs-ban-on-prediction-market-death-bets-01231024",
 "outlet": "Politico",
-"updated": "2026-12-31T02:26:28.125168+00:00"
+"updated": "2026-12-31T05:26:37.243604+00:00"
 },
 "261230p29": {
 "first_seen": "2026-12-30T20:26:39.989407+00:00",
@@ -4889,11 +4914,19 @@
 {
 "name": "동아일 …",
 "url": "https://www.donga.com/en/article/all/20261231/6520933/1"
+},
+{
+"name": "Reuters",
+"url": "https://www.huffpost.com/entry/anthropic-google-ai-breach_n_6b35c8d0e4b0a1b65003bfa8"
+},
+{
+"name": "ETNEWS",
+"url": "https://en.etnews.com/20261231200002"
 }
 ],
 "original": "https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/",
 "outlet": "Reuters",
-"updated": "2026-12-31T02:26:28.125168+00:00"
+"updated": "2026-12-31T05:26:37.243604+00:00"
 },
 "261230p3": {
 "first_seen": "2026-12-30T08:26:23.645298+00:00",
@@ -4961,7 +4994,7 @@
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-30/chinese-chip-suppliers-pop-more-than-100-in-hong-kong-debuts",
 "outlet": "Bloomberg",
-"updated": "2026-12-31T02:26:28.125168+00:00"
+"updated": "2026-12-31T05:26:37.243604+00:00"
 },
 "261230p31": {
 "first_seen": "2026-12-30T23:26:34.878794+00:00",
@@ -5021,7 +5054,7 @@
 ],
 "original": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
 "outlet": "Silver Bulletin",
-"updated": "2026-12-31T02:26:28.125168+00:00"
+"updated": "2026-12-31T05:26:37.243604+00:00"
 },
 "261230p32": {
 "first_seen": "2026-12-30T23:26:34.878794+00:00",
@@ -5073,11 +5106,19 @@
 {
 "name": "RuntimeWire",
 "url": "https://runtimewire.com/article/nist-moves-up-cutoff-for-standalone-p-256-and-ed25519-in-new-protection-to-end"
+},
+{
+"name": "Gizmodo",
+"url": "https://gizmodo.com/nsa-discloses-ai-fueled-encryption-discoveries-affect-widely-used-p-256-algorithm-others-2000859164"
+},
+{
+"name": "The Hacker News",
+"url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html"
 }
 ],
 "original": "https://www.reuters.com/business/finance/after-weeks-speculation-nsa-identifies-vulnerable-cryptographic-algorithms-2026-12-30/",
 "outlet": "Reuters",
-"updated": "2026-12-31T02:26:28.125168+00:00"
+"updated": "2026-12-31T05:26:37.243604+00:00"
 },
 "261230p33": {
 "first_seen": "2026-12-31T02:26:28.125168+00:00",
@@ -5149,7 +5190,7 @@
 ],
 "original": "https://www.coindesk.com/business/2026/12/30/coinbase-says-solana-deposit-bug-behind-usd87-5-million-hack-of-corporate-funds",
 "outlet": "CoinDesk",
-"updated": "2026-12-31T02:26:28.125168+00:00"
+"updated": "2026-12-31T05:26:37.243604+00:00"
 },
 "261230p34": {
 "first_seen": "2026-12-31T02:26:28.125168+00:00",
@@ -5169,7 +5210,7 @@
 ],
 "original": "https://www.reuters.com/world/judge-rejects-google-meta-tiktok-bid-block-california-youth-social-media-law-2026-12-30/",
 "outlet": "Reuters",
-"updated": "2026-12-31T02:26:28.125168+00:00"
+"updated": "2026-12-31T05:26:37.243604+00:00"
 },
 "261230p35": {
 "first_seen": "2026-12-31T02:26:28.125168+00:00",
@@ -5185,11 +5226,123 @@
 {
 "name": "SiliconANGLE",
 "url": "https://siliconangle.com/2026/12/30/us-agencies-name-the-cryptographic-algorithms-most-at-risk-from-ai-lab-discoveries/"
+},
+{
+"name": "Livemint",
+"url": "https://www.livemint.com/technology/us-urges-faster-shift-to-quantum-safe-encryption-after-ai-advances-raise-security-concerns-11798685314298.html"
+},
+{
+"name": "Fox Business",
+"url": "https://www.foxbusiness.com/technology/u-s-intelligence-agencies-warn-ai-breakthroughs-pose-urgent-risk-public-key-cryptography"
+},
+{
+"name": "BleepingComputer",
+"url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/"
+},
+{
+"name": "RuntimeWire",
+"url": "https://runtimewire.com/article/u-s-agencies-flag-three-types-of-cryptography-for-immediate-mitigation"
 }
 ],
 "original": "https://www.nextgov.com/cybersecurity/2026/12/us-officials-detail-cryptography-most-risk-recent-ai-labs-discoveries/418028/",
 "outlet": "Nextgov/FCW",
-"updated": "2026-12-31T02:26:28.125168+00:00"
+"updated": "2026-12-31T05:26:37.243604+00:00"
+},
+"261230p36": {
+"first_seen": "2026-12-31T05:26:37.243604+00:00",
+"more": [
+{
+"name": "Business Today",
+"url": "https://www.businesstoday.in/technology/story/having-a-lead-is-pointless-if-models-can-be-stolen-anthropic-ceo-calls-for-ai-security-overhaul-576517-2026-12-31"
+},
+{
+"name": "The Information",
+"url": "https://www.theinformation.com/briefings/security-anthropics-top-priority-says-dario-amodei"
+},
+{
+"name": "Digit",
+"url": "https://www.digit.in/news/general/after-google-ai-breach-anthropic-ceo-says-company-avoided-being-compromised-in-this-weeks-cyberattacks.html"
+},
+{
+"name": "The Hindu BusinessLine",
+"url": "https://www.thehindubusinessline.com/info-tech/ai-safety-takes-centre-stage-as-anthropic-microsoft-ceos-call-for-stronger-safeguards/article71875089.ece"
+},
+{
+"name": "Unite.AI",
+"url": "https://www.unite.ai/anthropics-expanded-security-push-may-slow-model-development/"
+}
+],
+"original": "https://x.com/darioamodei/status/2138418069097906601",
+"outlet": "@darioamodei",
+"updated": "2026-12-31T05:26:37.243604+00:00"
+},
+"261230p37": {
+"first_seen": "2026-12-31T05:26:37.243604+00:00",
+"more": [
+{
+"name": "Above the Law",
+"url": "https://abovethelaw.com/2026/12/put-all-your-money-on-the-cftc-humiliating-itself-more/"
+},
+{
+"name": "Bitcoin News",
+"url": "https://news.bitcoin.com/regulation-and-legal/federal-judge-blocks-cftc-single-stock-perpetuals-approvals/"
+}
+],
+"original": "https://www.bloomberg.com/news/features/2026-12-29/trump-s-cftc-chairman-serves-as-prediction-markets-chief-cheerleader?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODU4MjAzNSwiZXhwIjoxNzk5MTg2ODM1LCJhcnRpY2xlSWQiOiJUUVRVR1FSS1YyVFgwMCIsImJjb25uZWN0SWQiOiJBOTI0NjhGNTJFMkE0NDI3ODg1RUIzRTVDNkFCNzMxRSJ9.r2zyDQMFIRXtT1NcLIKkzJ4ICpU0YyviOq_EXVmbgtU&leadSource=article-gifting",
+"outlet": "Bloomberg",
+"updated": "2026-12-31T05:26:37.243604+00:00"
+},
+"261230p38": {
+"first_seen": "2026-12-31T05:26:37.243604+00:00",
+"more": [
+{
+"name": "Associated Press",
+"url": "https://apnews.com/article/australia-woolworths-supermarket-chain-hack-2e6957c3859ccddcdff5d13004335ba8"
+},
+{
+"name": "BBC",
+"url": "https://www.bbc.com/news/articles/cm933gg8dwl2o"
+},
+{
+"name": "Sydney Morning Herald",
+"url": "https://www.smh.com.au/business/companies/woolworths-suffers-1b-sales-hit-as-online-shopping-stays-offline-20261231-p61phm.html"
+},
+{
+"name": "Channel NewsAsia",
+"url": "https://www.channelnewsasia.com/business/australias-woolworths-loses-647-million-in-sales-cyberattacks-recovery-underway-6743896"
+},
+{
+"name": "Australian Financial Review",
+"url": "https://www.afr.com/companies/retail/woolworths-says-cyberattack-wiped-out-1b-in-sales-20261231-p61phy"
+},
+{
+"name": "Dow Jones Newswires",
+"url": "https://www.morningstar.com/news/dow-jones/202612305364/woolworths-signals-a1-billion-sales-loss-from-cyberattacks-so-far"
+},
+{
+"name": "ABC",
+"url": "https://www.abc.net.au/news/2026-12-31/impact-woolworths-cyber-attack-1-billion-dollars/107547270"
+},
+{
+"name": "The Straits Times",
+"url": "https://www.straitstimes.com/asia/australianz/australias-woolworths-loses-842-9-million-in-sales-to-cyberattacks-recovery-underway"
+},
+{
+"name": "News24",
+"url": "https://www.news24.com.au/business/finance/woolworths-group-expects-online-services-to-be-running-before-the-end-of-january-as-it-flags-a-1-billion-sales-hit/news-story/8247569d81ccb6eb7e409cea6e067a41"
+},
+{
+"name": "Reuters",
+"url": "https://www.reuters.com/world/asia-pacific/australias-woolworths-says-recent-cyberattacks-hit-sales-by-647-million-2026-12-30/"
+},
+{
+"name": "Bloomberg",
+"url": "https://www.bloomberg.com/news/articles/2026-12-30/woolworths-says-online-shopping-to-resume-before-end-january"
+}
+],
+"original": "https://www.theguardian.com/technology/2026/dec/31/woolworths-announces-1bn-in-lost-sales-from-cyber-attacks",
+"outlet": "The Guardian",
+"updated": "2026-12-31T05:26:37.243604+00:00"
 },
 "261230p4": {
 "first_seen": "2026-12-30T08:26:23.645298+00:00",
@@ -5409,6 +5562,6 @@
 ],
 "original": "https://www.wsj.com/finance/inside-the-truth-machine-what-kalshi-doesnt-tell-you-65d5ec67?st=q55kgo&reflink=desktopwebshare_permalink",
 "outlet": "Wall Street Journal",
-"updated": "2026-12-31T02:26:28.125168+00:00"
+"updated": "2026-12-31T05:26:37.243604+00:00"
 }
 }
