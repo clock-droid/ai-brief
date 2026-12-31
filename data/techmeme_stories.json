@@ -1,64 +1,4 @@
 {
-"261228p10": {
-"first_seen": "2026-12-28T11:27:42.768865+00:00",
-"more": [
-{
-"name": "MarketWatch",
-"url": "https://www.marketwatch.com/story/springer-nature-shuts-down-multiple-systems-after-cyberattack-2fc9b753"
-},
-{
-"name": "The Next Web",
-"url": "https://thenextweb.com/news/springer-nature-cybersecurity-incident-nature-offline"
-},
-{
-"name": "Türkiye Today",
-"url": "https://www.turkiyetoday.com/business/springer-nature-takes-systems-offline-after-cybersecurity-incident-3235349"
-},
-{
-"name": "BleepingComputer",
-"url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/"
-},
-{
-"name": "Ars Technica",
-"url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/"
-},
-{
-"name": "The Verge",
-"url": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack"
-},
-{
-"name": "Science",
-"url": "https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack"
-},
-{
-"name": "CNET",
-"url": "https://www.cnet.com/tech/services-and-software/springer-nature-cybersecurity-incident-outage/"
-},
-{
-"name": "Gizmodo",
-"url": "https://gizmodo.com/springer-nature-reels-from-cyberattack-with-services-still-down-days-later-2000857301"
-},
-{
-"name": "Instapundit",
-"url": "https://instapundit.com/846733/"
-},
-{
-"name": "RuntimeWire",
-"url": "https://runtimewire.com/article/springer-nature-redirects-users-to-support-form-as-cyber-incident-disrupts"
-},
-{
-"name": "RuntimeWire",
-"url": "https://runtimewire.com/article/springer-nature-cybersecurity-outage-journal-access-submissions"
-},
-{
-"name": "Chemical & Engineering News",
-"url": "https://cen.acs.org/policy/publishing/springer-nature-website-outage-cybersecurity/104/web/2026/12"
-}
-],
-"original": "https://www.forbes.com/sites/victoriaforster/2026/12/26/large-research-publisher-offline-due-to-major-cyber-attack/",
-"outlet": "Forbes",
-"updated": "2026-12-29T17:27:01.893684+00:00"
-},
 "261228p11": {
 "first_seen": "2026-12-28T14:27:25.277708+00:00",
 "more": [
@@ -846,258 +786,6 @@
 "original": "https://www.reuters.com/world/asia-pacific/ant-group-founded-ai-firm-robbyant-raises-840-million-funding-round-2026-12-29/",
 "outlet": "Reuters",
 "updated": "2026-12-30T17:26:42.065289+00:00"
-},
-"261228p5": {
-"first_seen": "2026-12-28T11:27:42.768865+00:00",
-"more": [
-{
-"name": "Seoul Economic Daily",
-"url": "https://en.sedaily.com/world/2026/12/27/multitasking-stretches-the-american-adults-day-to-32-hours"
-},
-{
-"name": "Gizmodo",
-"url": "https://gizmodo.com/dystopian-report-says-multitasking-has-made-our-days-32-hours-long-2000856790"
-},
-{
-"name": "Activate Consulting",
-"url": "https://www.activate.com/insights/outlook-2027"
-}
-],
-"original": "https://www.wsj.com/tech/ai/digital-multitasking-32-hour-day-burnout-109462a8?st=mPP9Y7&reflink=desktopwebshare_permalink",
-"outlet": "Wall Street Journal",
-"updated": "2026-12-29T11:27:19.156665+00:00"
-},
-"261228p6": {
-"first_seen": "2026-12-28T11:27:42.768865+00:00",
-"more": [
-{
-"name": "Neowin",
-"url": "https://www.neowin.net/news/claude-desktop-quietly-ran-hidden-system-checks-on-users-pcs/"
-},
-{
-"name": "Digit",
-"url": "https://www.digit.in/features/general/anthropic-spying-on-you-claude-desktops-umber-finch-scanner-explained.html"
-},
-{
-"name": "Cyber Security News",
-"url": "https://cybersecuritynews.com/claude-desktop-device-check/"
-},
-{
-"name": "Search Engine Journal",
-"url": "https://www.searchenginejournal.com/anthropic-confirms-claude-desktop-spying-was-a-test/603119/"
-},
-{
-"name": "CyberInsider",
-"url": "https://cyberinsider.com/anthropic-claude-desktop-device-fingerprinting/"
-},
-{
-"name": "Sulat AI & Tech News",
-"url": "https://news.sulat.com/2026/12/28/claude-desktop-device-check/"
-},
-{
-"name": "Digital Trends",
-"url": "https://www.digitaltrends.com/computing/anthropic-quietly-spied-on-claude-desktop-accounts-to-hunt-resellers-and-now-its-in-damage-control-mode/"
-},
-{
-"name": "Wccftech",
-"url": "https://wccftech.com/anthropics-claude-desktop-caught-probing-pcs-with-hidden-device-check-module-153-system-queries-uncovered-before-company-pulls-the-plug/"
-},
-{
-"name": "Cybernews.com",
-"url": "https://cybernews.com/security/anthropic-claude-desktop-umber-finch-tracking/"
-},
-{
-"name": "Tom's Hardware",
-"url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-disables-hidden-claude-desktop-device-inspection-test-following-spyware-accusations-umber-finch-component-could-tally-keypresses-check-open-ports-and-scan-hardware-to-detect-misuse"
-},
-{
-"name": "The Neuron",
-"url": "https://www.theneuron.ai/news/anthropics-bad-week-ends-with-a-spyware-controversy/"
-},
-{
-"name": "ZeroHedge News",
-"url": "https://www.zerohedge.com/ai/anthropic-quietly-rips-secret-scanner-out-claude-after-getting-caught"
-},
-{
-"name": "The Decoder",
-"url": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/"
-},
-{
-"name": "MakeUseOf",
-"url": "https://www.makeuseof.com/claude-desktop-ran-153-hidden-checks-on-pcs-in-a-secret-anthropic-test/"
-},
-{
-"name": "Gizmodo",
-"url": "https://gizmodo.com/anthropic-pulls-hidden-spyware-module-from-claude-desktop-after-backlash-2000857174"
-},
-{
-"name": "BleepingComputer",
-"url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/"
-},
-{
-"name": "Decrypt",
-"url": "https://decrypt.co/385700/claude-desktop-spyware-keystrokes-scan-pc-anthropic"
-},
-{
-"name": "Inc.com",
-"url": "https://www.inc.com/jason-aten/anthropic-just-got-caught-doing-the-1-thing-no-company-should-ever-do/91460520"
-},
-{
-"name": "The Daily Caller",
-"url": "https://dailycaller.com/2026/12/28/anthropic-claude-app-caught-snooping-users"
-},
-{
-"name": "SiliconANGLE",
-"url": "https://siliconangle.com/2026/12/28/anthropic-removes-claude-desktop-module-that-collected-user-device-data/"
-},
-{
-"name": "The Information",
-"url": "https://www.theinformation.com/briefings/anthropic-desktop-app-collected-user-data-test-prevent-claude-reselling"
-},
-{
-"name": "The Register",
-"url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502"
-},
-{
-"name": "Michael Tsai",
-"url": "https://mjtsai.com/blog/2026/12/28/claude-apps-umber-finch-data-collection/"
-},
-{
-"name": "WeRSM",
-"url": "https://wersm.com/claude-desktop-hidden-device-check-privacy/"
-},
-{
-"name": "Unite.AI",
-"url": "https://www.unite.ai/anthropics-addy-osmani-calls-claude-desktop-data-test-overzealous/"
-},
-{
-"name": "The Register",
-"url": "https://tollbit.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502"
-},
-{
-"name": "Phandroid",
-"url": "https://phandroid.com/2026/12/29/anthropic-hid-a-tool-in-claude-desktop-that-could-inspect-your-pc/"
-}
-],
-"original": "https://x.com/addyosmani/status/2137276318526148657",
-"outlet": "@addyosmani",
-"updated": "2026-12-29T14:27:13.604234+00:00"
-},
-"261228p7": {
-"first_seen": "2026-12-28T11:27:42.768865+00:00",
-"more": [
-{
-"name": "Reuters",
-"url": "https://www.reuters.com/legal/government/global-banks-focusing-tech-resources-on-cyber-defenses-ai-fuels-hacking-threats-2026-12-28/"
-},
-{
-"name": "Caixin Global",
-"url": "https://www.caixinglobal.com/2026-12-28/hackers-use-ai-to-breach-accounts-at-more-than-50-chinese-payment-providers-102519639.html"
-},
-{
-"name": "Unite.AI",
-"url": "https://www.unite.ai/major-chinese-state-banks-plan-higher-cybersecurity-budgets-for-ai-threats/"
-},
-{
-"name": "Bloomberg",
-"url": "https://www.bloomberg.com/news/articles/2026-12-27/china-payment-accounts-hit-in-christmas-eve-cyberattacks-caixin"
-},
-{
-"name": "PYMNTS.com",
-"url": "https://www.pymnts.com/technology/2026/quantum-decryption-is-putting-a-new-price-on-corporate-secrets/"
-},
-{
-"name": "Digital Trends",
-"url": "https://www.digitaltrends.com/computing/ai-powered-cyberattacks-just-hit-china-hard-its-a-grim-lesson-for-the-rest-of-the-world/"
-},
-{
-"name": "Tech in Asia",
-"url": "https://www.techinasia.com/news/chinas-state-banks-step-defenses-ai-quantum-threats"
-},
-{
-"name": "Bloomberg Law",
-"url": "https://news.bloomberglaw.com/tech-and-telecom-law/china-tightens-corporate-payment-controls-following-cyberattacks"
-}
-],
-"original": "https://www.reuters.com/world/chinese-banks-raise-cybersecurity-spending-2027-ai-hacking-fears-mount-sources-2026-12-28/",
-"outlet": "Reuters",
-"updated": "2026-12-29T05:26:38.912569+00:00"
-},
-"261228p8": {
-"first_seen": "2026-12-28T11:27:42.768865+00:00",
-"more": [
-{
-"name": "Reuters",
-"url": "https://www.reuters.com/legal/government/global-banks-focusing-tech-resources-on-cyber-defenses-ai-fuels-hacking-threats-2026-12-28/"
-},
-{
-"name": "South China Morning Post",
-"url": "https://www.scmp.com/economy/policy/article/3379536/unplug-internet-chinese-firms-scramble-halt-cyberattacks-bank-payment-links"
-},
-{
-"name": "AIM",
-"url": "https://analyticsindiamag.com/ai-news/indian-banks-face-cyber-threat-wave-axis-bank-latest-to-report-security-incident"
-},
-{
-"name": "Bloomberg Law",
-"url": "https://news.bloomberglaw.com/tech-and-telecom-law/asia-nations-face-new-cyber-attacks-as-hackers-expand-targets"
-},
-{
-"name": "Digital Trends",
-"url": "https://www.digitaltrends.com/computing/ai-powered-cyberattacks-just-hit-china-hard-its-a-grim-lesson-for-the-rest-of-the-world/"
-},
-{
-"name": "Reuters",
-"url": "https://www.reuters.com/legal/litigation/swisscom-ceo-says-cyberattacks-have-surged-since-late-september-2026-12-28/"
-},
-{
-"name": "Observer",
-"url": "https://observer.com/2026/12/stablecoins-genius-act-future-of-bank-lending-2027/"
-},
-{
-"name": "PYMNTS.com",
-"url": "https://www.pymnts.com/news/cross-border-payments/2026/fintechs-prepare-for-first-cross-border-fednow-transactions/"
-},
-{
-"name": "CryptoPotato",
-"url": "https://cryptopotato.com/ai-cyberattacks-spread-across-asia-as-banks-payment-firms-and-crypto-platforms-face-security-breaches/"
-},
-{
-"name": "Tech in Asia",
-"url": "https://www.techinasia.com/news/chinas-state-banks-step-defenses-ai-quantum-threats"
-}
-],
-"original": "https://www.bloomberg.com/news/articles/2026-12-28/china-tightens-corporate-payment-controls-following-cyberattacks",
-"outlet": "Bloomberg",
-"updated": "2026-12-28T23:27:27.131221+00:00"
-},
-"261228p9": {
-"first_seen": "2026-12-28T11:27:42.768865+00:00",
-"more": [
-{
-"name": "Reuters",
-"url": "https://www.reuters.com/technology/china-submits-draft-ai-bill-top-legislature-first-review-xinhua-reports-2026-12-28/"
-},
-{
-"name": "Tom's Hardware",
-"url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/china-calls-for-international-cooperation-in-new-all-encompassing-ai-bill-draft-guardrails-have-been-in-development-since-2017"
-},
-{
-"name": "Xinhua",
-"url": "https://english.news.cn/20261228/8da61002ce054943b336062eeeba8564/c.html"
-},
-{
-"name": "South China Morning Post",
-"url": "https://www.scmp.com/news/china/politics/article/3379549/chinas-top-legislature-begins-reviewing-first-comprehensive-ai-law"
-},
-{
-"name": "InsideAIPolicy.com",
-"url": "https://insideaipolicy.com/content/essential-news-ai-regulation-governance-and-innovation"
-}
-],
-"original": "https://www.theinformation.com/briefings/chinas-legislature-reviews-draft-ai-law",
-"outlet": "The Information",
-"updated": "2026-12-29T11:27:19.156665+00:00"
 },
 "261229p1": {
 "first_seen": "2026-12-29T08:26:40.552219+00:00",
@@ -4206,11 +3894,27 @@
 {
 "name": "American Greatness",
 "url": "https://amgreatness.com/2026/12/31/snap-to-pay-350-million-to-settle-child-safety-suit-from-39-attorneys-general/"
+},
+{
+"name": "Irish Examiner",
+"url": "https://www.irishexaminer.com/business/companies/arid-41955964.html"
+},
+{
+"name": "iPhone in Canada",
+"url": "https://www.iphoneincanada.ca/2026/12/31/snapchat-new-teen-safety-features/"
+},
+{
+"name": "RTÉ",
+"url": "https://www.rte.ie/news/world/2026/1230/1604360-snapchat-settlement/"
+},
+{
+"name": "Louisiana Illuminator",
+"url": "https://lailluminator.com/2026/12/30/snapchat-louisiana/"
 }
 ],
 "original": "https://www.axios.com/2026/12/30/snap-meta-social-media-settlement",
 "outlet": "Axios",
-"updated": "2026-12-31T11:26:41.688661+00:00"
+"updated": "2026-12-31T14:26:43.830419+00:00"
 },
 "261230p25": {
 "first_seen": "2026-12-30T17:26:42.065289+00:00",
@@ -4449,11 +4153,19 @@
 {
 "name": "LBC",
 "url": "https://www.lbc.co.uk/article/musk-blocked-claude-ai-claims-misuse-staff-5Hjdq8w_2/"
+},
+{
+"name": "Livemint",
+"url": "https://www.livemint.com/companies/news/did-elon-musk-s-spacex-secretly-train-grok-on-claude-he-plays-it-down-touts-tesla-s-anthropic-deal-11798724541468.html"
+},
+{
+"name": "Ventureburn",
+"url": "https://ventureburn.com/spacex-used-anthropic-ai-model-to-train-grok-report/"
 }
 ],
 "original": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html?unlocked_article_code=1.b1E.JE3-.y7QxCHAL5E0I&smid=url-share",
 "outlet": "New York Times",
-"updated": "2026-12-31T11:26:41.688661+00:00"
+"updated": "2026-12-31T14:26:43.830419+00:00"
 },
 "261230p27": {
 "first_seen": "2026-12-30T17:26:42.065289+00:00",
@@ -4465,11 +4177,15 @@
 {
 "name": "9to5Mac",
 "url": "https://9to5mac.com/2026/12/30/mozilla-says-europes-dma-helped-firefox-gain-8-million-users/"
+},
+{
+"name": "Dexerto",
+"url": "https://www.dexerto.com/entertainment/firefox-gained-over-8-million-users-after-eu-law-made-phones-ask-users-which-browser-they-want-3440445/"
 }
 ],
 "original": "https://fortune.com/2026/12/29/firefox-browser-revenue-ceo-anthony-enzor-demeo-interview/",
 "outlet": "Fortune",
-"updated": "2026-12-31T11:26:41.688661+00:00"
+"updated": "2026-12-31T14:26:43.830419+00:00"
 },
 "261230p28": {
 "first_seen": "2026-12-30T17:26:42.065289+00:00",
@@ -4545,11 +4261,15 @@
 {
 "name": "Cryptonews",
 "url": "https://cryptonews.com/news/trump-signs-death-bets-act-prediction-markets/"
+},
+{
+"name": "Senator Schiff",
+"url": "https://www.schiff.senate.gov/news/press-releases/news-president-trump-signs-schiff-curtis-legislation-to-explicitly-ban-death-and-war-prediction-contracts-into-law/"
 }
 ],
 "original": "https://www.politico.com/news/2026/12/30/trump-signs-ban-on-prediction-market-death-bets-01231024",
 "outlet": "Politico",
-"updated": "2026-12-31T11:26:41.688661+00:00"
+"updated": "2026-12-31T14:26:43.830419+00:00"
 },
 "261230p29": {
 "first_seen": "2026-12-30T20:26:39.989407+00:00",
@@ -4617,7 +4337,7 @@
 ],
 "original": "https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/",
 "outlet": "Reuters",
-"updated": "2026-12-31T11:26:41.688661+00:00"
+"updated": "2026-12-31T14:26:43.830419+00:00"
 },
 "261230p3": {
 "first_seen": "2026-12-30T08:26:23.645298+00:00",
@@ -4685,7 +4405,7 @@
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-30/chinese-chip-suppliers-pop-more-than-100-in-hong-kong-debuts",
 "outlet": "Bloomberg",
-"updated": "2026-12-31T11:26:41.688661+00:00"
+"updated": "2026-12-31T14:26:43.830419+00:00"
 },
 "261230p31": {
 "first_seen": "2026-12-30T23:26:34.878794+00:00",
@@ -4753,7 +4473,7 @@
 ],
 "original": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
 "outlet": "Silver Bulletin",
-"updated": "2026-12-31T11:26:41.688661+00:00"
+"updated": "2026-12-31T14:26:43.830419+00:00"
 },
 "261230p32": {
 "first_seen": "2026-12-30T23:26:34.878794+00:00",
@@ -4869,11 +4589,27 @@
 {
 "name": "Telecompaper",
 "url": "https://www.telecompaper.com/news/us-agencies-back-faster-pqc-updates-in-light-of-emerging-ai-threat--1593186"
+},
+{
+"name": "CISA",
+"url": "https://www.cisa.gov/news-events/news/usg-follow-joint-statement-post-quantum-cryptography"
+},
+{
+"name": "Cybersecurity Dive",
+"url": "https://www.cybersecuritydive.com/news/encryption-ai-vulnerable-algorithms-government-warning/886812/"
+},
+{
+"name": "Newser",
+"url": "https://www.newser.com/story/402532/nsa-flags-widely-used-encryption-as-ai-era-weak-link.html"
+},
+{
+"name": "The Independent",
+"url": "https://www.the-independent.com/tech/ai-encryption-cryptography-latest-nsa-warning-b3110615.html"
 }
 ],
 "original": "https://www.reuters.com/business/finance/after-weeks-speculation-nsa-identifies-vulnerable-cryptographic-algorithms-2026-12-30/",
 "outlet": "Reuters",
-"updated": "2026-12-31T11:26:41.688661+00:00"
+"updated": "2026-12-31T14:26:43.830419+00:00"
 },
 "261230p33": {
 "first_seen": "2026-12-31T02:26:28.125168+00:00",
@@ -4945,7 +4681,7 @@
 ],
 "original": "https://www.coindesk.com/business/2026/12/30/coinbase-says-solana-deposit-bug-behind-usd87-5-million-hack-of-corporate-funds",
 "outlet": "CoinDesk",
-"updated": "2026-12-31T11:26:41.688661+00:00"
+"updated": "2026-12-31T14:26:43.830419+00:00"
 },
 "261230p34": {
 "first_seen": "2026-12-31T02:26:28.125168+00:00",
@@ -4969,11 +4705,23 @@
 {
 "name": "The Independent",
 "url": "https://www.the-independent.com/tech/california-law-google-meta-tiktok-b3110524.html"
+},
+{
+"name": "Gizmodo",
+"url": "https://gizmodo.com/google-meta-and-tiktok-fail-to-block-california-law-banning-addictive-social-media-features-for-kids-under-16-2000859195"
+},
+{
+"name": "Engadget",
+"url": "https://www.engadget.com/2360828/google-meta-and-tiktok-fail-to-block-california-social-media-law-intended-to-protect-kids/"
+},
+{
+"name": "Lawyer Monthly",
+"url": "https://lawyer-monthly.com/2026/12/california-ab-1709-google-meta-tiktok-ruling/"
 }
 ],
 "original": "https://www.reuters.com/world/judge-rejects-google-meta-tiktok-bid-block-california-youth-social-media-law-2026-12-30/",
 "outlet": "Reuters",
-"updated": "2026-12-31T11:26:41.688661+00:00"
+"updated": "2026-12-31T14:26:43.830419+00:00"
 },
 "261230p35": {
 "first_seen": "2026-12-31T02:26:28.125168+00:00",
@@ -5025,11 +4773,15 @@
 {
 "name": "The Quantum Insider",
 "url": "https://thequantuminsider.com/2026/12/31/u-s-government-offers-join-follow-up-statement-on-post-quantum-cryptography/"
+},
+{
+"name": "Unchained",
+"url": "https://unchainedcrypto.com/us-agencies-urge-immediate-action-on-type-of-cryptography-ethereum-validators-use/"
 }
 ],
 "original": "https://www.nextgov.com/cybersecurity/2026/12/us-officials-detail-cryptography-most-risk-recent-ai-labs-discoveries/418028/",
 "outlet": "Nextgov/FCW",
-"updated": "2026-12-31T11:26:41.688661+00:00"
+"updated": "2026-12-31T14:26:43.830419+00:00"
 },
 "261230p36": {
 "first_seen": "2026-12-31T05:26:37.243604+00:00",
@@ -5065,11 +4817,15 @@
 {
 "name": "Digital Trends",
 "url": "https://www.digitaltrends.com/computing/anthropic-reportedly-had-hackers-at-its-own-doors-around-the-time-google-was-being-robbed-of-geminis-code/"
+},
+{
+"name": "The Decoder",
+"url": "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/"
 }
 ],
 "original": "https://x.com/darioamodei/status/2138418069097906601",
 "outlet": "@darioamodei",
-"updated": "2026-12-31T11:26:41.688661+00:00"
+"updated": "2026-12-31T14:26:43.830419+00:00"
 },
 "261230p37": {
 "first_seen": "2026-12-31T05:26:37.243604+00:00",
@@ -5089,7 +4845,7 @@
 ],
 "original": "https://www.bloomberg.com/news/features/2026-12-29/trump-s-cftc-chairman-serves-as-prediction-markets-chief-cheerleader?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODU4MjAzNSwiZXhwIjoxNzk5MTg2ODM1LCJhcnRpY2xlSWQiOiJUUVRVR1FSS1YyVFgwMCIsImJjb25uZWN0SWQiOiJBOTI0NjhGNTJFMkE0NDI3ODg1RUIzRTVDNkFCNzMxRSJ9.r2zyDQMFIRXtT1NcLIKkzJ4ICpU0YyviOq_EXVmbgtU&leadSource=article-gifting",
 "outlet": "Bloomberg",
-"updated": "2026-12-31T11:26:41.688661+00:00"
+"updated": "2026-12-31T14:26:43.830419+00:00"
 },
 "261230p38": {
 "first_seen": "2026-12-31T05:26:37.243604+00:00",
@@ -5149,11 +4905,15 @@
 {
 "name": "NZ Herald",
 "url": "https://www.nzherald.co.nz/business/woolworths-cyber-attacks-cut-new-zealand-sales-by-about-90m/C2LUHNBCN5GVZMY5MJEK5I4DDQ/"
+},
+{
+"name": "Implicator.ai",
+"url": "https://www.implicator.ai/australian-grocer-woolworths-says-lost-au-1b-sales-after-two/"
 }
 ],
 "original": "https://www.theguardian.com/technology/2026/dec/31/woolworths-announces-1bn-in-lost-sales-from-cyber-attacks",
 "outlet": "The Guardian",
-"updated": "2026-12-31T11:26:41.688661+00:00"
+"updated": "2026-12-31T14:26:43.830419+00:00"
 },
 "261230p4": {
 "first_seen": "2026-12-30T08:26:23.645298+00:00",
@@ -5389,21 +5149,21 @@
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-30/china-issues-new-rules-to-curb-food-delivery-subsidy-competition",
 "outlet": "Bloomberg",
-"updated": "2026-12-31T11:26:41.688661+00:00"
+"updated": "2026-12-31T14:26:43.830419+00:00"
 },
 "261231p2": {
 "first_seen": "2026-12-31T08:26:27.199618+00:00",
 "more": [],
 "original": "https://www.ft.com/content/13b6b0ec-b710-4040-9116-434d3a7fc440",
 "outlet": "Financial Times",
-"updated": "2026-12-31T11:26:41.688661+00:00"
+"updated": "2026-12-31T14:26:43.830419+00:00"
 },
 "261231p3": {
 "first_seen": "2026-12-31T08:26:27.199618+00:00",
 "more": [],
 "original": "https://www.reuters.com/world/china/china-reliant-foreign-chipmaking-gear-us-curbs-loom-records-show-2026-12-31/",
 "outlet": "Reuters",
-"updated": "2026-12-31T11:26:41.688661+00:00"
+"updated": "2026-12-31T14:26:43.830419+00:00"
 },
 "261231p4": {
 "first_seen": "2026-12-31T08:26:27.199618+00:00",
@@ -5415,7 +5175,7 @@
 ],
 "original": "https://www.ft.com/content/90747535-c5b4-4a80-871f-792f4df55066?accessToken=zwAAAaLK16Q8kdOQdHU1xbRKgNOHH3kvTfVQZg.MEQCIDk-tyuZvvVsx_dUgEMMGepXei5iPxlI_8y-_trzQjKvAiB2eGquNgaYXANeCvWYs_Ng_8lB4seHdpq1YBK1qTAHRg&sharetype=gift&token=b358e486-2da8-4069-a3b0-47524225da53",
 "outlet": "Financial Times",
-"updated": "2026-12-31T11:26:41.688661+00:00"
+"updated": "2026-12-31T14:26:43.830419+00:00"
 },
 "261231p5": {
 "first_seen": "2026-12-31T08:26:27.199618+00:00",
@@ -5427,11 +5187,15 @@
 {
 "name": "AIM",
 "url": "https://analyticsindiamag.com/ai-news/ai-artists-lose-66-of-their-spotify-listeners-in-six-months"
+},
+{
+"name": "Digital Trends",
+"url": "https://www.digitaltrends.com/home-theater/novelty-fades-as-spotifys-biggest-ai-artists-lose-two-thirds-of-their-listeners-over-six-months/"
 }
 ],
 "original": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
 "outlet": "Soulless",
-"updated": "2026-12-31T11:26:41.688661+00:00"
+"updated": "2026-12-31T14:26:43.830419+00:00"
 },
 "261231p6": {
 "first_seen": "2026-12-31T08:26:27.199618+00:00",
@@ -5443,24 +5207,62 @@
 {
 "name": "iThinkDifferent",
 "url": "https://www.ithinkdiff.com/openai-apple-ai-gadgets-2027-ces/"
+},
+{
+"name": "Gizmodo",
+"url": "https://gizmodo.com/ces-2027-predictions-2000856832"
 }
 ],
 "original": "https://www.ft.com/content/49558a5c-5e99-41f9-9659-f0907cbcdb0f?accessToken=zwAAAaLK0uF5kc9JVYpcXplB-dOWWfCQfLzbDw.MEQCIDzPfXbNZ2techOYkG81LSsMj2m6CPhGgHOKuT793MZkAiAQAImFYclwIX1IiuChRY8WFGNjRgOIOCkJFKuVRFVZcQ&sharetype=gift&token=235bf89c-8a3a-462e-8bb7-da41d48acf31",
 "outlet": "Financial Times",
-"updated": "2026-12-31T11:26:41.688661+00:00"
+"updated": "2026-12-31T14:26:43.830419+00:00"
 },
 "261231p7": {
 "first_seen": "2026-12-31T11:26:41.688661+00:00",
-"more": [],
+"more": [
+{
+"name": "Tom's Hardware",
+"url": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers"
+}
+],
 "original": "https://x.com/davidrbellamy/status/2138458339247833340",
 "outlet": "@davidrbellamy",
-"updated": "2026-12-31T11:26:41.688661+00:00"
+"updated": "2026-12-31T14:26:43.830419+00:00"
 },
 "261231p8": {
 "first_seen": "2026-12-31T11:26:41.688661+00:00",
-"more": [],
+"more": [
+{
+"name": "37signals",
+"url": "https://37signals.com/notice/2026-12-30"
+}
+],
 "original": "https://9to5mac.com/2026/12/30/basecamp-and-hey-maker-discloses-data-breach-affecting-76000-accounts/",
 "outlet": "9to5Mac",
-"updated": "2026-12-31T11:26:41.688661+00:00"
+"updated": "2026-12-31T14:26:43.830419+00:00"
+},
+"261231p9": {
+"first_seen": "2026-12-31T14:26:43.830419+00:00",
+"more": [
+{
+"name": "Implicator.ai",
+"url": "https://www.implicator.ai/ways-to-outsmart-car-dealer/"
+},
+{
+"name": "PYMNTS.com",
+"url": "https://www.pymnts.com/news/artificial-intelligence/2026/car-dealers-learn-ai-agents-drive-hard-bargains/"
+},
+{
+"name": "The Independent",
+"url": "https://www.independent.co.uk/us/money/ai-car-buying-dealership-tips-b3110279.html"
+},
+{
+"name": "Yahoo Finance",
+"url": "https://finance.yahoo.com/small-business/articles/ditch-dealership-used-chatgpt-help-101500983.html"
+}
+],
+"original": "https://www.wsj.com/business/retail/americas-car-dealers-have-finally-run-into-a-negotiator-they-cant-wear-down-172b8bab?st=TKvJPE&reflink=desktopwebshare_permalink",
+"outlet": "Wall Street Journal",
+"updated": "2026-12-31T14:26:43.830419+00:00"
 }
 }
