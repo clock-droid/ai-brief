@@ -1,192 +1,4 @@
 {
-"261228p16": {
-"first_seen": "2026-12-28T17:27:23.806987+00:00",
-"more": [
-{
-"name": "Seoul Economic Daily",
-"url": "https://en.sedaily.com/business/2026/12/28/chinese-robot-firms-surge-59-percent-overtake-us-at-ces-2027"
-},
-{
-"name": "The Information",
-"url": "https://www.theinformation.com/articles/entering-2027-potential-chinese-retaliation-threatens-u-s-robot-drone-startups"
-},
-{
-"name": "Bloomberg",
-"url": "https://www.bloomberg.com/news/articles/2026-12-28/china-slams-us-for-violating-cuba-s-sovereignty-with-airstrikes"
-},
-{
-"name": "DigiTimes",
-"url": "https://www.digitimes.com/news/a20261229VL209.html"
-},
-{
-"name": "The Rundown AI",
-"url": "https://www.therundown.ai/articles/byd-challenges-tesla-s-robotaxi-dream"
-}
-],
-"original": "https://www.wsj.com/world/china/china-has-edge-over-u-s-as-it-races-to-bring-robots-to-battlefield-97b8d3fb?st=hXiDQX",
-"outlet": "Wall Street Journal",
-"updated": "2026-12-29T14:27:13.604234+00:00"
-},
-"261228p17": {
-"first_seen": "2026-12-28T17:27:23.806987+00:00",
-"more": [
-{
-"name": "TechPowerUp",
-"url": "https://www.techpowerup.com/356192/u-s-government-removes-cxmt-from-restricted-chinese-companies-list"
-},
-{
-"name": "Federal Register",
-"url": "https://public-inspection.federalregister.gov/2026-26493.pdf"
-},
-{
-"name": "Austin American-Statesman",
-"url": "https://www.statesman.com/business/article/texas-pentagon-new-military-base-of-the-future-22596756.php"
-},
-{
-"name": "Seeking Alpha",
-"url": "https://seekingalpha.com/news/4686970-us-removes-chinas-cxmt-from-pentagon-list-of-chinese-military-companies-micron-slides"
-},
-{
-"name": "Motley Fool",
-"url": "https://www.fool.com/investing/2026/12/28/why-sandisk-stock-dropped-on-monday/"
-},
-{
-"name": "Yahoo Finance",
-"url": "https://finance.yahoo.com/markets/article/micron-sk-hynix-slide-as-us-removes-major-chinese-chipmaker-from-military-companies-list-160509261.html"
-},
-{
-"name": "ZeroHedge News",
-"url": "https://www.zerohedge.com/markets/here-comes-chinese-chip-flood-pentagon-takes-chinese-memory-giant-cxmt-its-military"
-},
-{
-"name": "AppleInsider",
-"url": "https://appleinsider.com/articles/26/12/28/potential-apple-ram-supplier-in-china-removed-from-us-ban-list"
-},
-{
-"name": "Investor's Business Daily",
-"url": "https://www.investors.com/news/technology/micron-stock-drops-pentagon-lifts-china-cxmt-ban/"
-},
-{
-"name": "Tom's Hardware",
-"url": "https://www.tomshardware.com/pc-components/dram/us-removes-ban-from-chinas-premiere-memory-chip-maker-to-allow-more-dram-to-flow-to-federal-contractors-cxmt-removed-from-list-of-barred-chinese-military-companies"
-},
-{
-"name": "The Standard",
-"url": "https://www.thestandard.com.hk/innovation/article/352521/US-removes-ChangXin-Memory-from-Pentagons-list-of-Chinese-military-companies-notice-shows"
-},
-{
-"name": "24/7 Wall St.",
-"url": "https://finance.yahoo.com/markets/stocks/articles/67-old-bought-1-000-164712469.html"
-},
-{
-"name": "9to5Mac",
-"url": "https://9to5mac.com/2026/12/28/department-of-defense-removes-potential-apple-memory-supplier-from-military-blocklist/"
-},
-{
-"name": "The Apple Post",
-"url": "https://www.theapplepost.com/2026/12/28/75121/us-removes-potential-apple-memory-supplier-cxmt-from-pentagon-blacklist/"
-},
-{
-"name": "iClarified",
-"url": "https://www.iclarified.com/104790/pentagon-removes-memory-chipmaker-cxmt-from-chinese-military-companies-list"
-},
-{
-"name": "Bloomberg",
-"url": "https://www.bloomberg.com/news/articles/2026-12-29/us-removes-chinese-memory-linchpin-cxmt-from-pentagon-blacklist"
-},
-{
-"name": "DigiTimes",
-"url": "https://www.digitimes.com/news/a20261229VL203.html"
-},
-{
-"name": "CNBC",
-"url": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html"
-},
-{
-"name": "Engadget",
-"url": "https://www.engadget.com/2358525/pentagon-removes-cxmt-blacklist/"
-},
-{
-"name": "Dow Jones Newswires",
-"url": "https://www.morningstar.com/news/dow-jones/202612285589/us-removes-cxmt-from-pentagons-list-of-chinese-military-companies"
-},
-{
-"name": "MacTech.com",
-"url": "https://www.mactech.com/2026/12/28/dod-delists-cxmt-from-its-list-of-chinese-military-companies/"
-},
-{
-"name": "Caixin Global",
-"url": "https://www.caixinglobal.com/2026-12-29/us-drops-chinese-chipmaker-cxmt-from-military-blacklist-102520025.html"
-},
-{
-"name": "The Independent",
-"url": "https://www.the-independent.com/news/world/americas/us-politics/pentagon-removes-cxmt-blacklist-b3109409.html"
-},
-{
-"name": "Türkiye Today",
-"url": "https://www.turkiyetoday.com/business/us-quietly-removes-chineses-top-dram-maker-cxmt-from-pentagon-blacklist-3235458"
-},
-{
-"name": "Dow Jones Newswires",
-"url": "https://www.morningstar.com/news/dow-jones/20261229879/pentagon-to-remove-cxmt-from-military-linked-companies-list-update"
-},
-{
-"name": "Tech Times",
-"url": "https://www.techtimes.com/articles/333087/20261228/pentagon-drops-chinese-chipmaker-cxmt-military-list-federal-chip-ban-still-names-it.htm"
-},
-{
-"name": "Daily Sabah",
-"url": "https://www.dailysabah.com/business/tech/us-removes-chinese-chipmaker-cxmt-from-its-military-blacklist"
-},
-{
-"name": "Seoul Economic Daily",
-"url": "https://en.sedaily.com/world/2026/12/29/us-drops-cxmt-from-blacklist-after-trump-slams-export-curbs"
-},
-{
-"name": "Tech in Asia",
-"url": "https://www.techinasia.com/news/drops-chinese-chipmaker-cxmt-military-blacklist"
-},
-{
-"name": "Barron's Online",
-"url": "https://www.barrons.com/articles/micron-memory-china-pentagon-cxmt-8b7b0561"
-},
-{
-"name": "iThinkDifferent",
-"url": "https://www.ithinkdiff.com/cxmt-removed-pentagon-list-apple/"
-},
-{
-"name": "Taipei Times",
-"url": "https://www.taipeitimes.com/News/biz/archives/2026/12/30/2003870300"
-},
-{
-"name": "Wall Street Journal",
-"url": "https://www.wsj.com/tech/u-s-removes-cxmt-from-pentagons-list-of-chinese-military-companies-f14085bc"
-},
-{
-"name": "24/7 Wall St.",
-"url": "https://247wallst.com/investing/2026/12/29/apple-wants-cxmt-chips-and-the-pentagon-just-took-it-off-the-china-military-list/"
-}
-],
-"original": "https://www.reuters.com/technology/us-removes-cxmt-pentagons-list-chinese-military-companies-notice-shows-2026-12-28/",
-"outlet": "Reuters",
-"updated": "2026-12-29T20:26:44.636083+00:00"
-},
-"261228p18": {
-"first_seen": "2026-12-28T17:27:23.806987+00:00",
-"more": [
-{
-"name": "CNET",
-"url": "https://www.cnet.com/home/smart-home/amazon-alexa-and-echo-devices-sale/"
-},
-{
-"name": "9to5Toys",
-"url": "https://9to5toys.com/2026/12/29/amazons-new-homeview-echo-show-16-deals/"
-}
-],
-"original": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
-"outlet": "The Verge",
-"updated": "2026-12-29T17:27:01.893684+00:00"
-},
 "261228p19": {
 "first_seen": "2026-12-28T20:26:54.801572+00:00",
 "more": [
@@ -3810,11 +3622,23 @@
 {
 "name": "GSMArena.com",
 "url": "https://www.gsmarena.com/snapchats_350_million_settlement_brings_teen_time_limits_and_nighttime_restrictions-news-76124.php"
+},
+{
+"name": "International Business Times",
+"url": "https://www.ibtimes.com/snap-500-million-settlement-snapchat-teen-safety-3811472"
+},
+{
+"name": "The American Bazaar",
+"url": "https://americanbazaaronline.com/2026/12/31/snap-500-million-settlement-snapchat-teen-addiction-claims-495799/"
+},
+{
+"name": "The Irish Times",
+"url": "https://www.irishtimes.com/technology/consumer-tech/2026/12/31/snap-reaches-500m-deal-with-us-states-over-child-harms/"
 }
 ],
 "original": "https://www.axios.com/2026/12/30/snap-meta-social-media-settlement",
 "outlet": "Axios",
-"updated": "2026-12-31T17:26:52.755624+00:00"
+"updated": "2026-12-31T20:26:44.005980+00:00"
 },
 "261230p25": {
 "first_seen": "2026-12-30T17:26:42.065289+00:00",
@@ -4397,7 +4221,7 @@
 ],
 "original": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
 "outlet": "Silver Bulletin",
-"updated": "2026-12-31T17:26:52.755624+00:00"
+"updated": "2026-12-31T20:26:44.005980+00:00"
 },
 "261230p32": {
 "first_seen": "2026-12-30T23:26:34.878794+00:00",
@@ -4549,11 +4373,35 @@
 {
 "name": "SiliconANGLE",
 "url": "https://siliconangle.com/2026/12/30/us-agencies-name-the-cryptographic-algorithms-most-at-risk-from-ai-lab-discoveries/"
+},
+{
+"name": "Tom's Hardware",
+"url": "https://www.tomshardware.com/tech-industry/cyber-security/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key-cryptography-us-government-urges-immediate-mitigation-as-chrome-and-firefox-prepare-to-drop-p-256-certificates-by-march-2027"
+},
+{
+"name": "PCMag",
+"url": "https://www.pcmag.com/news/feds-offer-new-encryption-alert-if-you-use-these-algorithms-fix-them-asap"
+},
+{
+"name": "The Register",
+"url": "https://www.theregister.com/security/2026/12/31/nsa-names-the-crypto-algos-ai-has-weakened-ruins-nye-plans-everywhere/5318764"
+},
+{
+"name": "CircleID",
+"url": "https://circleid.com/posts/u.s-accelerates-cryptography-phaseout-as-icann-reconsiders-dns-root-signing-algorithm"
+},
+{
+"name": "Security Boulevard",
+"url": "https://securityboulevard.com/2026/12/nsa-cisa-urge-accelerated-adoption-of-post-quantum-cryptography/"
+},
+{
+"name": "NewsMax.com",
+"url": "https://www.newsmax.com/finance/streettalk/kevin-hassett-national-economic-council-director-ai/2026/12/31/id/1281259/"
 }
 ],
 "original": "https://www.reuters.com/business/finance/after-weeks-speculation-nsa-identifies-vulnerable-cryptographic-algorithms-2026-12-30/",
 "outlet": "Reuters",
-"updated": "2026-12-31T17:26:52.755624+00:00"
+"updated": "2026-12-31T20:26:44.005980+00:00"
 },
 "261230p33": {
 "first_seen": "2026-12-31T02:26:28.125168+00:00",
@@ -4629,7 +4477,7 @@
 ],
 "original": "https://www.coindesk.com/business/2026/12/30/coinbase-says-solana-deposit-bug-behind-usd87-5-million-hack-of-corporate-funds",
 "outlet": "CoinDesk",
-"updated": "2026-12-31T17:26:52.755624+00:00"
+"updated": "2026-12-31T20:26:44.005980+00:00"
 },
 "261230p34": {
 "first_seen": "2026-12-31T02:26:28.125168+00:00",
@@ -4669,11 +4517,19 @@
 {
 "name": "Mercury News",
 "url": "https://www.mercurynews.com/2026/12/31/judge-rejects-move-by-google-meta-and-tiktok-to-block-california-restrictions/"
+},
+{
+"name": "Dow Jones Newswires",
+"url": "https://www.morningstar.com/news/dow-jones/202612313381/meta-google-tiktok-lose-bid-to-block-californias-child-social-media-law-update"
+},
+{
+"name": "What's Trending",
+"url": "https://whatstrending.com/judge-lets-californias-under-16-feed-ban-begin/"
 }
 ],
 "original": "https://www.reuters.com/world/judge-rejects-google-meta-tiktok-bid-block-california-youth-social-media-law-2026-12-30/",
 "outlet": "Reuters",
-"updated": "2026-12-31T17:26:52.755624+00:00"
+"updated": "2026-12-31T20:26:44.005980+00:00"
 },
 "261230p35": {
 "first_seen": "2026-12-31T02:26:28.125168+00:00",
@@ -4745,7 +4601,7 @@
 ],
 "original": "https://www.nextgov.com/cybersecurity/2026/12/us-officials-detail-cryptography-most-risk-recent-ai-labs-discoveries/418028/",
 "outlet": "Nextgov/FCW",
-"updated": "2026-12-31T17:26:52.755624+00:00"
+"updated": "2026-12-31T20:26:44.005980+00:00"
 },
 "261230p36": {
 "first_seen": "2026-12-31T05:26:37.243604+00:00",
@@ -4793,11 +4649,27 @@
 {
 "name": "Yahoo Finance",
 "url": "https://finance.yahoo.com/technology/article/anthropic-stock-sinks-as-ceo-prioritizes-security-and-musk-releases-grok-5-beta-155117857.html"
+},
+{
+"name": "MobileSyrup",
+"url": "https://mobilesyrup.com/2026/12/31/anthropic-ceo-says-security-will-be-top-priority-in-2027/"
+},
+{
+"name": "CBC News",
+"url": "https://www.cbc.ca/news/business/anthropic-dario-amodei-9.7478194"
+},
+{
+"name": "Cyber Security News",
+"url": "https://cybersecuritynews.com/anthropic-hacking-attempts/"
+},
+{
+"name": "SammyGuru",
+"url": "https://sammyguru.com/anthropic-confirms-hacking-attempt-after-google-gemini-4-breach/"
 }
 ],
 "original": "https://x.com/darioamodei/status/2138418069097906601",
 "outlet": "@darioamodei",
-"updated": "2026-12-31T17:26:52.755624+00:00"
+"updated": "2026-12-31T20:26:44.005980+00:00"
 },
 "261230p37": {
 "first_seen": "2026-12-31T05:26:37.243604+00:00",
@@ -4837,7 +4709,7 @@
 ],
 "original": "https://www.bloomberg.com/news/features/2026-12-29/trump-s-cftc-chairman-serves-as-prediction-markets-chief-cheerleader?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODU4MjAzNSwiZXhwIjoxNzk5MTg2ODM1LCJhcnRpY2xlSWQiOiJUUVRVR1FSS1YyVFgwMCIsImJjb25uZWN0SWQiOiJBOTI0NjhGNTJFMkE0NDI3ODg1RUIzRTVDNkFCNzMxRSJ9.r2zyDQMFIRXtT1NcLIKkzJ4ICpU0YyviOq_EXVmbgtU&leadSource=article-gifting",
 "outlet": "Bloomberg",
-"updated": "2026-12-31T17:26:52.755624+00:00"
+"updated": "2026-12-31T20:26:44.005980+00:00"
 },
 "261230p38": {
 "first_seen": "2026-12-31T05:26:37.243604+00:00",
@@ -4917,11 +4789,19 @@
 {
 "name": "Hürriyet Daily News",
 "url": "https://www.hurriyetdailynews.com/woolworths-reveals-647-mln-sales-hit-after-cyberattack-231233"
+},
+{
+"name": "The American Bazaar",
+"url": "https://americanbazaaronline.com/2026/12/31/woolworths-loses-647-million-sales-after-cyberattacks-495787/"
+},
+{
+"name": "ResearchBuzz",
+"url": "https://researchbuzz.me/2026/12/31/projekt-nyc-woolworths-california-legislation-more-thursday-afternoon-researchbuzz-december-31-2026/"
 }
 ],
 "original": "https://www.theguardian.com/technology/2026/dec/31/woolworths-announces-1bn-in-lost-sales-from-cyber-attacks",
 "outlet": "The Guardian",
-"updated": "2026-12-31T17:26:52.755624+00:00"
+"updated": "2026-12-31T20:26:44.005980+00:00"
 },
 "261230p4": {
 "first_seen": "2026-12-30T08:26:23.645298+00:00",
@@ -5157,7 +5037,7 @@
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-30/china-issues-new-rules-to-curb-food-delivery-subsidy-competition",
 "outlet": "Bloomberg",
-"updated": "2026-12-31T17:26:52.755624+00:00"
+"updated": "2026-12-31T20:26:44.005980+00:00"
 },
 "261231p10": {
 "first_seen": "2026-12-31T17:26:52.755624+00:00",
@@ -5173,11 +5053,19 @@
 {
 "name": "NRG Energy",
 "url": "https://www.nrg.com/en/about/newsroom/2026/46251"
+},
+{
+"name": "DatacenterDynamics",
+"url": "https://www.datacenterdynamics.com/en/news/xcel-energy-enters-into-20-year-44gw-hyperscale-data-center-energy-deal/"
+},
+{
+"name": "Mpls./St. Paul Business …",
+"url": "https://www.bizjournals.com/twincities/news/2026/12/31/xcel-energy-signs-20-year-data-center-deal.html?page=all"
 }
 ],
 "original": "https://www.reuters.com/markets/commodities/xcel-energy-signs-ai-data-center-power-deal-with-hyperscaler-invest-8-billion-2026-12-31/",
 "outlet": "Reuters",
-"updated": "2026-12-31T17:26:52.755624+00:00"
+"updated": "2026-12-31T20:26:44.005980+00:00"
 },
 "261231p11": {
 "first_seen": "2026-12-31T17:26:52.755624+00:00",
@@ -5185,11 +5073,223 @@
 {
 "name": "Reuters",
 "url": "https://www.reuters.com/legal/litigation/frances-id-agency-suspends-services-after-data-breach-2026-12-31/"
+},
+{
+"name": "Legal Insurrection",
+"url": "https://legalinsurrection.com/2026/12/france-facing-unprecedented-wave-of-ai-driven-cyberattacks/"
+},
+{
+"name": "Tech Times",
+"url": "https://www.techtimes.com/articles/333208/20261231/france-cyberattack-wave-prime-minister-warns-government-will-pull-services-offline.htm"
 }
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-31/france-s-id-card-agency-suspends-site-after-cyberattack",
 "outlet": "Bloomberg",
-"updated": "2026-12-31T17:26:52.755624+00:00"
+"updated": "2026-12-31T20:26:44.005980+00:00"
+},
+"261231p12": {
+"first_seen": "2026-12-31T20:26:44.005980+00:00",
+"more": [
+{
+"name": "Unchained",
+"url": "https://unchainedcrypto.com/justin-drake-doubles-down-on-tornado-cash-warning-says-its-cryptography-is-burnt-to-a-crisp/"
+},
+{
+"name": "The Crypto Basic",
+"url": "https://thecryptobasic.com/2026/12/31/crypto-privacy-protocols-record-175-million-in-net-outflows-as-ethereum-researcher-warns-500-million-remains-at-risk/"
+},
+{
+"name": "crypto.news",
+"url": "https://crypto.news/ethereum-privacy-pools-500m-cryptographic-risk/"
+},
+{
+"name": "CoinGape",
+"url": "https://coingape.com/justin-drake-urges-tornado-cash-railgun-and-privacy-pools-users-to-withdraw-over-500m-at-risk/"
+},
+{
+"name": "Cointelegraph",
+"url": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk"
+},
+{
+"name": "Unite.AI",
+"url": "https://www.unite.ai/justin-drake-urges-withdrawals-from-bn254-pools-citing-ai-risk/"
+}
+],
+"original": "https://x.com/drakefjustin/status/2138571461627420929",
+"outlet": "@drakefjustin",
+"updated": "2026-12-31T20:26:44.005980+00:00"
+},
+"261231p13": {
+"first_seen": "2026-12-31T20:26:44.005980+00:00",
+"more": [
+{
+"name": "Reuters",
+"url": "https://www.reuters.com/technology/hackers-breached-datadog-system-accessed-partner-data-information-reports-2026-12-31/"
+},
+{
+"name": "Channel NewsAsia",
+"url": "https://www.channelnewsasia.com/business/hackers-breached-datadog-system-and-accessed-sensitive-data-information-reports-6745171"
+},
+{
+"name": "Yahoo Finance",
+"url": "https://finance.yahoo.com/markets/article/datadog-stock-hit-after-a-reported-breach-as-hackers-come-for-the-cybersecurity-watchdogs-190936936.html"
+},
+{
+"name": "CNBC",
+"url": "https://www.cnbc.com/2026/12/31/stocks-moving-the-most-today-live-updates.html"
+}
+],
+"original": "https://www.theinformation.com/briefings/exclusive-hackers-breached-datadog-system-accessed-partner-data",
+"outlet": "The Information",
+"updated": "2026-12-31T20:26:44.005980+00:00"
+},
+"261231p14": {
+"first_seen": "2026-12-31T20:26:44.005980+00:00",
+"more": [
+{
+"name": "RuntimeWire",
+"url": "https://runtimewire.com/article/river-ai-river-1-base-open-weights"
+},
+{
+"name": "Unite.AI",
+"url": "https://www.unite.ai/river-ai-says-four-person-team-built-river-1-base-in-roughly-60-days/"
+}
+],
+"original": "https://river.ai/river-1-base",
+"outlet": "River AI",
+"updated": "2026-12-31T20:26:44.005980+00:00"
+},
+"261231p15": {
+"first_seen": "2026-12-31T20:26:44.005980+00:00",
+"more": [
+{
+"name": "RuntimeWire",
+"url": "https://runtimewire.com/article/chatgpt-desktop-uploads-local-code-analytics-disabled"
+},
+{
+"name": "ZeroHedge News",
+"url": "https://www.zerohedge.com/ai/ai-spyware-fiasco-explodes-anthropic-sued-over-claudes-secret-scanner-and-now-chatgpt-caught"
+},
+{
+"name": "iThinkDifferent",
+"url": "https://www.ithinkdiff.com/chatgpt-desktop-app-uploads-private-code/"
+}
+],
+"original": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+"outlet": "Mooth",
+"updated": "2026-12-31T20:26:44.005980+00:00"
+},
+"261231p16": {
+"first_seen": "2026-12-31T20:26:44.005980+00:00",
+"more": [
+{
+"name": "GitHub",
+"url": "https://github.com/openai/codex/issues/71902"
+}
+],
+"original": "https://x.com/thsottiaux/status/2138705110570336332",
+"outlet": "@thsottiaux",
+"updated": "2026-12-31T20:26:44.005980+00:00"
+},
+"261231p17": {
+"first_seen": "2026-12-31T20:26:44.005980+00:00",
+"more": [
+{
+"name": "Reuters",
+"url": "https://www.reuters.com/business/aerospace-defense/faa-finalizes-deal-potential-10-stake-ai-startup-air-space-intelligence-wsj-2026-12-31/"
+}
+],
+"original": "https://www.wsj.com/business/airlines/faa-inks-deal-for-stake-in-ai-technology-contractor-cae73411",
+"outlet": "Wall Street Journal",
+"updated": "2026-12-31T20:26:44.005980+00:00"
+},
+"261231p18": {
+"first_seen": "2026-12-31T20:26:44.005980+00:00",
+"more": [
+{
+"name": "The American Bazaar",
+"url": "https://americanbazaaronline.com/2026/12/31/ro-khanna-demands-meta-ai-chief-alexandr-wang-removal-495782/"
+},
+{
+"name": "Decrypt",
+"url": "https://decrypt.co/385846/meta-ai-chief-apologizes-leaked-audio-reveals"
+},
+{
+"name": "MobileSyrup",
+"url": "https://mobilesyrup.com/2026/12/31/meta-ai-chief-apologizes-after-using-slur-to-describe-humans/"
+},
+{
+"name": "Channel NewsAsia",
+"url": "https://www.channelnewsasia.com/world/alexandr-wang-controversial-meta-ai-chief-6744286"
+},
+{
+"name": "NBC News",
+"url": "https://www.nbcnews.com/tech/tech-news/meta-ai-chief-apologizes-r-word-alexandr-wang-humans-stupid-rcna617047"
+},
+{
+"name": "Daily Mail",
+"url": "https://www.dailymail.com/sciencetech/article-16402871/Backlash-Meta-chief-humans-retards-eclipsed-technology.html"
+},
+{
+"name": "Fortune",
+"url": "https://fortune.com/article/alexandr-wang-meta-executives-human-values-alignment/"
+}
+],
+"original": "https://www.theinformation.com/briefings/exclusive-meta-ai-chief-apologizes-employees-leaked-remarks",
+"outlet": "The Information",
+"updated": "2026-12-31T20:26:44.005980+00:00"
+},
+"261231p19": {
+"first_seen": "2026-12-31T20:26:44.005980+00:00",
+"more": [
+{
+"name": "The Information",
+"url": "https://www.theinformation.com/briefings/fcc-gives-approval-second-space-data-center-constellation"
+},
+{
+"name": "GeekWire",
+"url": "https://www.geekwire.com/2026/fcc-authorizes-starcloud-88000-data-center-satellites/"
+},
+{
+"name": "The Hill",
+"url": "https://thehill.com/policy/technology/6310443-fcc-space-x-data-centers-plan-approval/"
+},
+{
+"name": "PCMag",
+"url": "https://www.pcmag.com/news/fcc-approves-startups-request-for-88000-satellite-orbital-data-center"
+},
+{
+"name": "Seeking Alpha",
+"url": "https://seekingalpha.com/news/4687866-starcloud-backed-by-nvidia-gets-fcc-approval-for-orbital-data-centers"
+},
+{
+"name": "Al Jazeera",
+"url": "https://www.aljazeera.com/economy/2026/12/31/fcc-approves-second-us-data-centre-project-in-space"
+},
+{
+"name": "Bloomberg Law",
+"url": "https://news.bloomberglaw.com/tech-and-telecom-law/starcloud-gets-fcc-approval-to-operate-data-centers-in-space"
+},
+{
+"name": "Via Satellite",
+"url": "https://www.satellitetoday.com/connectivity/2026/12/31/fcc-approves-starclouds-data-center-in-space-constellation-of-88000-satellites/"
+},
+{
+"name": "Fox Business",
+"url": "https://www.foxbusiness.com/fox-news-air-space/fcc-approves-starclouds-88000-satellite-constellation-orbital-data-centers"
+},
+{
+"name": "Courthouse News Service",
+"url": "https://www.courthousenews.com/fcc-grants-second-authorization-for-space-data-centers/"
+},
+{
+"name": "Cord Cutters News",
+"url": "https://cordcuttersnews.com/fcc-approves-plan-to-deploy-88000-data-centers-in-space/"
+}
+],
+"original": "https://www.bloomberg.com/news/articles/2026-12-31/nvidia-backed-startup-wins-fcc-approval-for-orbital-data-centers",
+"outlet": "Bloomberg",
+"updated": "2026-12-31T20:26:44.005980+00:00"
 },
 "261231p2": {
 "first_seen": "2026-12-31T08:26:27.199618+00:00",
@@ -5201,14 +5301,14 @@
 ],
 "original": "https://www.ft.com/content/13b6b0ec-b710-4040-9116-434d3a7fc440",
 "outlet": "Financial Times",
-"updated": "2026-12-31T17:26:52.755624+00:00"
+"updated": "2026-12-31T20:26:44.005980+00:00"
 },
 "261231p3": {
 "first_seen": "2026-12-31T08:26:27.199618+00:00",
 "more": [],
 "original": "https://www.reuters.com/world/china/china-reliant-foreign-chipmaking-gear-us-curbs-loom-records-show-2026-12-31/",
 "outlet": "Reuters",
-"updated": "2026-12-31T17:26:52.755624+00:00"
+"updated": "2026-12-31T20:26:44.005980+00:00"
 },
 "261231p4": {
 "first_seen": "2026-12-31T08:26:27.199618+00:00",
@@ -5220,7 +5320,7 @@
 ],
 "original": "https://www.ft.com/content/90747535-c5b4-4a80-871f-792f4df55066?accessToken=zwAAAaLK16Q8kdOQdHU1xbRKgNOHH3kvTfVQZg.MEQCIDk-tyuZvvVsx_dUgEMMGepXei5iPxlI_8y-_trzQjKvAiB2eGquNgaYXANeCvWYs_Ng_8lB4seHdpq1YBK1qTAHRg&sharetype=gift&token=b358e486-2da8-4069-a3b0-47524225da53",
 "outlet": "Financial Times",
-"updated": "2026-12-31T17:26:52.755624+00:00"
+"updated": "2026-12-31T20:26:44.005980+00:00"
 },
 "261231p5": {
 "first_seen": "2026-12-31T08:26:27.199618+00:00",
@@ -5236,11 +5336,15 @@
 {
 "name": "Digital Trends",
 "url": "https://www.digitaltrends.com/home-theater/novelty-fades-as-spotifys-biggest-ai-artists-lose-two-thirds-of-their-listeners-over-six-months/"
+},
+{
+"name": "ResearchBuzz",
+"url": "https://researchbuzz.me/2026/12/31/game-ui-database-farmland-derek-erdman-more-researchbuzz-ai-update-december-31-2026/"
 }
 ],
 "original": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
 "outlet": "Soulless",
-"updated": "2026-12-31T17:26:52.755624+00:00"
+"updated": "2026-12-31T20:26:44.005980+00:00"
 },
 "261231p6": {
 "first_seen": "2026-12-31T08:26:27.199618+00:00",
@@ -5264,7 +5368,7 @@
 ],
 "original": "https://www.ft.com/content/49558a5c-5e99-41f9-9659-f0907cbcdb0f?accessToken=zwAAAaLK0uF5kc9JVYpcXplB-dOWWfCQfLzbDw.MEQCIDzPfXbNZ2techOYkG81LSsMj2m6CPhGgHOKuT793MZkAiAQAImFYclwIX1IiuChRY8WFGNjRgOIOCkJFKuVRFVZcQ&sharetype=gift&token=235bf89c-8a3a-462e-8bb7-da41d48acf31",
 "outlet": "Financial Times",
-"updated": "2026-12-31T17:26:52.755624+00:00"
+"updated": "2026-12-31T20:26:44.005980+00:00"
 },
 "261231p7": {
 "first_seen": "2026-12-31T11:26:41.688661+00:00",
@@ -5280,11 +5384,35 @@
 {
 "name": "Financial Express",
 "url": "https://www.financialexpress.com/market/global-markets/why-are-anthropic-shares-falling-spacex-grok-controversy-hacking-fears-weigh-on-ai-firm/4423354/"
+},
+{
+"name": "XDA Developers",
+"url": "https://www.xda-developers.com/anthropic-is-under-fire-again-as-its-accused-of-sending-plaintext-conversation-titles-to-athird-party/"
+},
+{
+"name": "Sulat AI & Tech News",
+"url": "https://news.sulat.com/2026/12/31/claude-chat-titles-sift/"
+},
+{
+"name": "How-To Geek",
+"url": "https://www.howtogeek.com/someone-found-proof-claude-sends-conversation-titles-to-a-third-party/"
+},
+{
+"name": "Implicator.ai",
+"url": "https://www.implicator.ai/claude-chat-titles-sift-fraud-firm/"
+},
+{
+"name": "iThinkDifferent",
+"url": "https://www.ithinkdiff.com/claude-desktop-chat-titles-sift/"
+},
+{
+"name": "RuntimeWire",
+"url": "https://runtimewire.com/article/sept-11-beacon-request-shows-a-chat-title-in-a-file-identified-as-part-of-a"
 }
 ],
 "original": "https://x.com/davidrbellamy/status/2138458339247833340",
 "outlet": "@davidrbellamy",
-"updated": "2026-12-31T17:26:52.755624+00:00"
+"updated": "2026-12-31T20:26:44.005980+00:00"
 },
 "261231p8": {
 "first_seen": "2026-12-31T11:26:41.688661+00:00",
@@ -5292,11 +5420,19 @@
 {
 "name": "37signals",
 "url": "https://37signals.com/notice/2026-12-30"
+},
+{
+"name": "Gizmodo",
+"url": "https://gizmodo.com/basecamp-owner-reports-breach-of-76000-accounts-says-it-accidentally-left-key-in-public-for-a-year-2000859288"
+},
+{
+"name": "Inc",
+"url": "https://www.inc.com/jason-aten/basecamp-just-had-a-data-breach-i-wish-more-companies-would-respond-this-way/91460716"
 }
 ],
 "original": "https://9to5mac.com/2026/12/30/basecamp-and-hey-maker-discloses-data-breach-affecting-76000-accounts/",
 "outlet": "9to5Mac",
-"updated": "2026-12-31T17:26:52.755624+00:00"
+"updated": "2026-12-31T20:26:44.005980+00:00"
 },
 "261231p9": {
 "first_seen": "2026-12-31T14:26:43.830419+00:00",
@@ -5324,6 +5460,6 @@
 ],
 "original": "https://www.wsj.com/business/retail/americas-car-dealers-have-finally-run-into-a-negotiator-they-cant-wear-down-172b8bab?st=TKvJPE&reflink=desktopwebshare_permalink",
 "outlet": "Wall Street Journal",
-"updated": "2026-12-31T17:26:52.755624+00:00"
+"updated": "2026-12-31T20:26:44.005980+00:00"
 }
 }
