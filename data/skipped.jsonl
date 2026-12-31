@@ -24281,3 +24281,45 @@
 {"url": "https://www.wsj.com/finance/currencies/hawkish-fed-haven-demand-lift-dollar-into-year-end-7179ac78?mod=rss_markets_main", "reason": "연말 달러 강세 시황, 매파 의사록은 이미 다룸 (2026-12-31-0600-fomc-minutes-almost-all-more-hikes)", "at": "2026-12-31T15:00:00+09:00"}
 {"url": "https://www.bloomberg.com/news/newsletters/2026-12-31/india-rupee-posts-longest-losing-streak-in-25-years-on-dollar-demand", "reason": "인도 루피 약세 뉴스레터, 한국·AI 연결 없음", "at": "2026-12-31T15:00:00+09:00"}
 {"url": "https://www.bloomberg.com/news/articles/2026-12-31/china-s-lng-imports-set-for-eight-year-low-as-war-curbs-demand", "reason": "중국 LNG 수입 감소, 에너지 단신 — 큰 사건 아님", "at": "2026-12-31T15:00:00+09:00"}
+{"url": "https://www.techmeme.com/261231/p6#a261231p6", "reason": "FT 연말 전망 기사(2027년 AI 기기 출시 예고) — 유료, 무료·한국 보도 없음. 헤드라인은 이미 알려진 오픈AI·애플 기기 일정 정리뿐 새 사실 없음", "at": "2026-12-31T18:00:00+09:00"}
+{"url": "https://www.youtube.com/watch?v=vl3RYtG8jwI", "reason": "릭 비아토×벤 조던 대담 — 드론·음향·청력 잡담이 대부분, AI 음악은 '수노 열기가 식었다'는 짧은 의견뿐. 같은 주제는 소울리스 집계 카드로 다룸", "at": "2026-12-31T18:00:00+09:00"}
+{"url": "https://www.aitimes.com/news/articleView.html?idxno=219024", "reason": "파루전자 CES 발열 기술 전시 — 홍보성, AI 연결 없음", "at": "2026-12-31T18:00:00+09:00"}
+{"url": "https://www.techmeme.com/261231/p2#a261231p2", "reason": "유럽 스마트폰 시장 중국 업체 점유율 — AI 무관 시장 단신, FT 유료", "at": "2026-12-31T18:00:00+09:00"}
+{"url": "https://news.hada.io/topic?id=40059&utm_source=geeknews&utm_medium=rss&utm_campaign=news", "reason": "Niri 창 관리자 새 버전 — AI 무관 오픈소스 단신 (탐색 후보였으나 기준 미달)", "at": "2026-12-31T18:00:00+09:00"}
+{"url": "https://www.aitimes.com/news/articleView.html?idxno=219067", "reason": "이미 다룸 (2026-12-31-0300-bytedance-seedworld-world-model) — 시드월드 1.0 프리뷰, 새 사실 없음", "at": "2026-12-31T18:00:00+09:00"}
+{"url": "https://x.com/annielinskey/status/2138285908038123952", "reason": "러시아의 스페이스X 위성 표적 경고 보도 — 지정학, AI·경제 연결 약함", "at": "2026-12-31T18:00:00+09:00"}
+{"url": "https://x.com/kofmanmichael/status/2138302102275244295", "reason": "러시아-스페이스X 위성 경고 보도에 대한 논평 트윗 — AI·경제 연결 약함", "at": "2026-12-31T18:00:00+09:00"}
+{"url": "https://www.youtube.com/watch?v=wMm6bdGVrn8", "reason": "조 로건 쇼츠 'AI가 연구 조작 적발' — 구체 연구·인물 없는 대화 조각, 출처 없는 주장", "at": "2026-12-31T18:00:00+09:00"}
+{"url": "https://www.youtube.com/watch?v=gghv_HJNc3g", "reason": "해설 채널의 젠슨 황 복귀·오픈 모델 재구성 영상 — 당사자 발언 아님, 새 사실 없음", "at": "2026-12-31T18:00:00+09:00"}
+{"url": "https://x.com/rmac18/status/2138316620351283394", "reason": "이미 다룸 (2026-12-30-0000-nyt-megaspeed-internal-docs) — NYT 엔비디아 스캔들 재구성 기사 홍보 트윗", "at": "2026-12-31T18:00:00+09:00"}
+{"url": "https://x.com/anaswanson/status/2138324530695147933", "reason": "이미 다룸 (2026-12-30-0000-nyt-megaspeed-internal-docs) — NYT 메가스피드 내부 문서 재구성 기사 소개 트윗", "at": "2026-12-31T18:00:00+09:00"}
+{"url": "https://www.youtube.com/watch?v=5sbKJTitAss", "reason": "하산 파이커 방송 클립 — 쿠바 개입 영상에 대한 정치 논평, AI 생성 여부 확인 불가 (탐색 후보였으나 기준 미달)", "at": "2026-12-31T18:00:00+09:00"}
+{"url": "https://www.techmeme.com/261231/p4#a261231p4", "reason": "헤지펀드 2022년 이후 최악의 해 — FT 유료, 무료·한국 보도 없음, 헤드라인에 수치 없음. 검색된 골드만 집계(연간 +12%)와 맞춰 볼 수 없어 확인 불가", "at": "2026-12-31T18:00:00+09:00"}
+{"url": "https://news.hada.io/topic?id=40058&utm_source=geeknews&utm_medium=rss&utm_campaign=news", "reason": "이미 다룸 (2026-12-31-0900-nsa-names-p256-ed25519) — 미 정부 양자내성암호 우선 전환 알고리즘 발표", "at": "2026-12-31T18:00:00+09:00"}
+{"url": "https://www.techmeme.com/261231/p1#a261231p1", "reason": "중국 음식 배달 보조금 규제 — AI 무관", "at": "2026-12-31T18:00:00+09:00"}
+{"url": "https://www.youtube.com/watch?v=SYkjU05xc4k", "reason": "영화 'Artificial'에서 일리야 역 배우 인터뷰 — 영화 홍보성, 핵심 인물 아님", "at": "2026-12-31T18:00:00+09:00"}
+{"url": "https://news.hada.io/topic?id=40063&utm_source=geeknews&utm_medium=rss&utm_campaign=news", "reason": "Declaude 도구 소개(클로드 데이터 열람 요청) — 사소함", "at": "2026-12-31T18:00:00+09:00"}
+{"url": "https://www.aitimes.com/news/articleView.html?idxno=219066", "reason": "중기부 중소기업 데이터 AI 서비스 100억 지원 — 소규모 정부 지원사업, 사소함", "at": "2026-12-31T18:00:00+09:00"}
+{"url": "https://news.hada.io/topic?id=40053&utm_source=geeknews&utm_medium=rss&utm_campaign=news", "reason": "'성당과 시장' 오픈소스 에세이 — 의견뿐", "at": "2026-12-31T18:00:00+09:00"}
+{"url": "https://news.hada.io/article/developers-and-ai-2026?utm_source=geeknews&utm_medium=rss&utm_campaign=news", "reason": "긱뉴스 연말 회고 글(커뮤니티 댓글 정리) — 1차 조사·새 사실 없음", "at": "2026-12-31T18:00:00+09:00"}
+{"url": "https://x.com/bshlgrs/status/2138329776230408288", "reason": "이미 다룸 (2026-12-31-0000-redwood-china-ip-theft-summary) — 레드우드 연구소 IP 유출 취약성 글", "at": "2026-12-31T18:00:00+09:00"}
+{"url": "https://x.com/lockergnome/status/2138275756518056030", "reason": "에이콘 컴퓨터 공동창업자 크리스토퍼 커리 소식 — AI 무관", "at": "2026-12-31T18:00:00+09:00"}
+{"url": "https://news.hada.io/topic?id=40056&utm_source=geeknews&utm_medium=rss&utm_campaign=news", "reason": "줄리아 언어 후기 — AI 무관", "at": "2026-12-31T18:00:00+09:00"}
+{"url": "https://www.aitimes.com/news/articleView.html?idxno=219070", "reason": "영농형 태양광 잠재용량 추산 — AI 무관", "at": "2026-12-31T18:00:00+09:00"}
+{"url": "https://www.aitimes.com/news/articleView.html?idxno=219068", "reason": "이미 다룸 (2026-12-31-0000-qwen-image-35-100-edits) — 큐원 이미지 3.5 출시", "at": "2026-12-31T18:00:00+09:00"}
+{"url": "https://x.com/elindinga/status/2138408849170174450", "reason": "이미 다룸 (2026-12-31-0900-nsa-names-p256-ed25519) — NSA 취약 암호 목록", "at": "2026-12-31T18:00:00+09:00"}
+{"url": "https://x.com/synthwavedd/status/2138305556473319664", "reason": "이미 다룸 (2026-12-31-0300-spacex-claude-grok-distill) — 스페이스X의 클로드 증류 보도, 새 사실 없음", "at": "2026-12-31T18:00:00+09:00"}
+{"url": "https://news.hada.io/topic?id=40057&utm_source=geeknews&utm_medium=rss&utm_campaign=news", "reason": "이미 다룸 (2026-12-18-0600-transformer-best-case-unpopular-summary) — 'AI 최선의 시나리오를 원한 사람 없다' 글", "at": "2026-12-31T18:00:00+09:00"}
+{"url": "https://www.aitimes.com/news/articleView.html?idxno=219052", "reason": "이미 다룸 (2026-12-30-1800-big5-capex-12t-2027) — 빅테크 5개사 2027년 투자 전망", "at": "2026-12-31T18:00:00+09:00"}
+{"url": "https://news.hada.io/topic?id=40054&utm_source=geeknews&utm_medium=rss&utm_campaign=news", "reason": "레딧 글 요약 '엄버 핀치→글리스닝 서밋' 주장 — 댓글이 12월 11일부터 공존했다고 반박, 검증된 새 사실 없음 (관련 2026-12-29-0300-claude-umber-finch-136-fields)", "at": "2026-12-31T18:00:00+09:00"}
+{"url": "https://www.bloomberg.com/news/videos/2026-12-31/us-to-impose-15-tariff-on-refined-copper-imports-video", "reason": "이미 다룸 (2026-12-31-1500-us-refined-copper-15pct-tariff) — 정제 구리 15% 관세 영상", "at": "2026-12-31T18:00:00+09:00"}
+{"url": "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b?syn-25a6b1a6=1", "reason": "이미 다룸 (2026-12-31-1500-us-refined-copper-15pct-tariff) — FT 구리 관세 기사, 카드 출처에 이미 있음", "at": "2026-12-31T18:00:00+09:00"}
+{"url": "https://www.wsj.com/finance/commodities-futures/copper-jumps-after-u-s-imposes-new-tariff-ac47ca50?mod=rss_markets_main", "reason": "이미 다룸 (2026-12-31-1500-us-refined-copper-15pct-tariff) — WSJ 구리 급등 기사, 새 수치 없음", "at": "2026-12-31T18:00:00+09:00"}
+{"url": "https://www.wsj.com/articles/treasury-yields-jump-as-oil-prices-rise-73b94106?mod=rss_markets_main", "reason": "국채 금리·유가 장중 등락 — 시황 단신(2-1 하지 않는다)", "at": "2026-12-31T18:00:00+09:00"}
+{"url": "https://www.bloomberg.com/news/articles/2026-12-31/european-power-prices-ending-year-at-highest-since-energy-crisis", "reason": "유럽 전력 가격 연말 고점 — 유료, 한국·AI 연결 약한 에너지 단신", "at": "2026-12-31T18:00:00+09:00"}
+{"url": "https://www.bloomberg.com/news/articles/2026-12-31/us-bonds-drop-as-oil-jumps-on-report-trump-may-strike-iran-again", "reason": "이란 재공습 보도에 미 국채 하락 — 장중 시황, 공습 결정 전 보도 단계", "at": "2026-12-31T18:00:00+09:00"}
+{"url": "https://www.bloomberg.com/news/articles/2026-12-31/chinese-holdings-of-overseas-debt-climb-7-to-new-all-time-high", "reason": "중국 해외 채권 보유 사상 최대 — 유료 헤드라인뿐, 큰 사건 아님", "at": "2026-12-31T18:00:00+09:00"}
+{"url": "https://www.wsj.com/finance/currencies/bitcoin-stages-year-end-rally-on-quantum-consensus-hopes-876a9993?mod=rss_markets_main", "reason": "비트코인 연말 반등 — 시황 단신, 유료", "at": "2026-12-31T18:00:00+09:00"}
+{"url": "https://www.bloomberg.com/news/articles/2026-12-31/west-african-stocks-seen-cooling-in-2027-after-19-year-record", "reason": "서아프리카 증시 전망 — 영향 작음", "at": "2026-12-31T18:00:00+09:00"}
+{"url": "https://www.bloomberg.com/news/articles/2026-12-31/turbulent-year-for-european-stocks-hinged-on-iran-war-and-ai", "reason": "유럽 증시 연간 회고 — 새 사실 없는 정리 기사, 유료", "at": "2026-12-31T18:00:00+09:00"}
+{"url": "https://www.bloomberg.com/news/articles/2026-12-31/india-stocks-head-for-first-annual-loss-since-2015-after-decade-of-gains", "reason": "인도 증시 연간 하락 — 한국·AI 연결 약함, 유료 헤드라인뿐", "at": "2026-12-31T18:00:00+09:00"}
