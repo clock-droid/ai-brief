@@ -1,88 +1,4 @@
 {
-"261228p19": {
-"first_seen": "2026-12-28T20:26:54.801572+00:00",
-"more": [
-{
-"name": "Motley Fool",
-"url": "https://www.fool.com/investing/2026/12/28/if-democrats-cut-the-pentagons-budget-in-2027-these-are-the-2-defense-stocks-i-think-hold-up-best/"
-},
-{
-"name": "Raw Story",
-"url": "https://www.rawstory.com/us-military-budget/"
-}
-],
-"original": "https://www.politico.com/news/2026/12/27/defense-industry-fears-01227551",
-"outlet": "Politico",
-"updated": "2026-12-29T14:27:13.604234+00:00"
-},
-"261228p20": {
-"first_seen": "2026-12-28T20:26:54.801572+00:00",
-"more": [
-{
-"name": "OpenAI",
-"url": "https://help.openai.com/en/articles/20001545-using-codex-cloud"
-},
-{
-"name": "iThinkDifferent",
-"url": "https://www.ithinkdiff.com/codex-cloud-iphone-app-preview/"
-},
-{
-"name": "Digital Trends",
-"url": "https://www.digitaltrends.com/computing/openai-codex-build-iphone-apps-on-iphone/"
-},
-{
-"name": "iClarified",
-"url": "https://www.iclarified.com/104781/openai-adds-live-iphone-and-ipad-app-previews-to-codex-cloud-video"
-},
-{
-"name": "TestingCatalog AI News",
-"url": "https://www.testingcatalog.com/openai-adds-iphone-and-ipad-app-previews-to-codex-cloud/"
-},
-{
-"name": "iPhone in Canada",
-"url": "https://www.iphoneincanada.ca/2026/12/28/chatgpt-codex-cloud-iphone-app-preview/"
-},
-{
-"name": "WeRSM",
-"url": "https://wersm.com/openai-codex-cloud-iphone-app-previews/"
-},
-{
-"name": "SiliconANGLE",
-"url": "https://siliconangle.com/2026/12/28/openais-codex-cloud-adds-support-for-live-app-previews-on-iphones-and-ipads/"
-},
-{
-"name": "Digit",
-"url": "https://www.digit.in/news/general/openai-now-lets-iphone-users-build-and-preview-apps-using-codex-cloud-here-is-how.html"
-},
-{
-"name": "Neowin",
-"url": "https://www.neowin.net/news/openai-brings-iphone-app-development-to-the-iphone-before-apple-does/"
-},
-{
-"name": "Business Today",
-"url": "https://www.businesstoday.in/technology/news/story/openai-codex-lets-you-build-and-test-iphone-apps-through-chatgpt-without-a-mac-heres-how-576096-2026-12-29"
-},
-{
-"name": "RuntimeWire",
-"url": "https://runtimewire.com/article/openai-codex-cloud-iphone-ipad-app-previews"
-},
-{
-"name": "Cult of Mac",
-"url": "https://www.cultofmac.com/news/chatgpt-build-iphone-apps-right-from-iphone"
-},
-{
-"name": "The Decoder",
-"url": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/"
-},
-{
-"name": "RuntimeWire",
-"url": "https://runtimewire.com/article/codex-now-previews-ipad-apps-in-a-browser-three-ipads-to-test-them-for-real"
-}
-],
-"original": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/",
-"outlet": "9to5Mac",
-"updated": "2026-12-29T20:26:44.636083+00:00"
-},
 "261228p21": {
 "first_seen": "2026-12-28T23:27:27.131221+00:00",
 "more": [
@@ -3634,11 +3550,15 @@
 {
 "name": "The Irish Times",
 "url": "https://www.irishtimes.com/technology/consumer-tech/2026/12/31/snap-reaches-500m-deal-with-us-states-over-child-harms/"
+},
+{
+"name": "New York Times",
+"url": "https://www.nytimes.com/2026/12/30/technology/google-meta-tiktok-california-law-judge.html"
 }
 ],
 "original": "https://www.axios.com/2026/12/30/snap-meta-social-media-settlement",
 "outlet": "Axios",
-"updated": "2026-12-31T20:26:44.005980+00:00"
+"updated": "2026-12-31T23:26:42.993583+00:00"
 },
 "261230p25": {
 "first_seen": "2026-12-30T17:26:42.065289+00:00",
@@ -4397,11 +4317,19 @@
 {
 "name": "NewsMax.com",
 "url": "https://www.newsmax.com/finance/streettalk/kevin-hassett-national-economic-council-director-ai/2026/12/31/id/1281259/"
+},
+{
+"name": "Michael Tsai",
+"url": "https://mjtsai.com/blog/2026/12/31/nsa-statement-on-pqc-urgency/"
+},
+{
+"name": "Pushin.eu",
+"url": "https://pushin.eu/blog/2026-12-31-ssh-keys-and-quantum-computers"
 }
 ],
 "original": "https://www.reuters.com/business/finance/after-weeks-speculation-nsa-identifies-vulnerable-cryptographic-algorithms-2026-12-30/",
 "outlet": "Reuters",
-"updated": "2026-12-31T20:26:44.005980+00:00"
+"updated": "2026-12-31T23:26:42.993583+00:00"
 },
 "261230p33": {
 "first_seen": "2026-12-31T02:26:28.125168+00:00",
@@ -4477,7 +4405,7 @@
 ],
 "original": "https://www.coindesk.com/business/2026/12/30/coinbase-says-solana-deposit-bug-behind-usd87-5-million-hack-of-corporate-funds",
 "outlet": "CoinDesk",
-"updated": "2026-12-31T20:26:44.005980+00:00"
+"updated": "2026-12-31T23:26:42.993583+00:00"
 },
 "261230p34": {
 "first_seen": "2026-12-31T02:26:28.125168+00:00",
@@ -4601,7 +4529,7 @@
 ],
 "original": "https://www.nextgov.com/cybersecurity/2026/12/us-officials-detail-cryptography-most-risk-recent-ai-labs-discoveries/418028/",
 "outlet": "Nextgov/FCW",
-"updated": "2026-12-31T20:26:44.005980+00:00"
+"updated": "2026-12-31T23:26:42.993583+00:00"
 },
 "261230p36": {
 "first_seen": "2026-12-31T05:26:37.243604+00:00",
@@ -4665,11 +4593,19 @@
 {
 "name": "SammyGuru",
 "url": "https://sammyguru.com/anthropic-confirms-hacking-attempt-after-google-gemini-4-breach/"
+},
+{
+"name": "SiliconANGLE",
+"url": "https://siliconangle.com/2026/12/31/anthropic-pledges-to-make-cybersecurity-top-priority-in-2027-following-ai-lab-breaches/"
+},
+{
+"name": "PYMNTS.com",
+"url": "https://www.pymnts.com/news/artificial-intelligence/2026/anthropic-blocks-breaches-resembling-hack-at-google/"
 }
 ],
 "original": "https://x.com/darioamodei/status/2138418069097906601",
 "outlet": "@darioamodei",
-"updated": "2026-12-31T20:26:44.005980+00:00"
+"updated": "2026-12-31T23:26:42.993583+00:00"
 },
 "261230p37": {
 "first_seen": "2026-12-31T05:26:37.243604+00:00",
@@ -4709,7 +4645,7 @@
 ],
 "original": "https://www.bloomberg.com/news/features/2026-12-29/trump-s-cftc-chairman-serves-as-prediction-markets-chief-cheerleader?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODU4MjAzNSwiZXhwIjoxNzk5MTg2ODM1LCJhcnRpY2xlSWQiOiJUUVRVR1FSS1YyVFgwMCIsImJjb25uZWN0SWQiOiJBOTI0NjhGNTJFMkE0NDI3ODg1RUIzRTVDNkFCNzMxRSJ9.r2zyDQMFIRXtT1NcLIKkzJ4ICpU0YyviOq_EXVmbgtU&leadSource=article-gifting",
 "outlet": "Bloomberg",
-"updated": "2026-12-31T20:26:44.005980+00:00"
+"updated": "2026-12-31T23:26:42.993583+00:00"
 },
 "261230p38": {
 "first_seen": "2026-12-31T05:26:37.243604+00:00",
@@ -4801,7 +4737,7 @@
 ],
 "original": "https://www.theguardian.com/technology/2026/dec/31/woolworths-announces-1bn-in-lost-sales-from-cyber-attacks",
 "outlet": "The Guardian",
-"updated": "2026-12-31T20:26:44.005980+00:00"
+"updated": "2026-12-31T23:26:42.993583+00:00"
 },
 "261230p4": {
 "first_seen": "2026-12-30T08:26:23.645298+00:00",
@@ -5037,7 +4973,7 @@
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-30/china-issues-new-rules-to-curb-food-delivery-subsidy-competition",
 "outlet": "Bloomberg",
-"updated": "2026-12-31T20:26:44.005980+00:00"
+"updated": "2026-12-31T23:26:42.993583+00:00"
 },
 "261231p10": {
 "first_seen": "2026-12-31T17:26:52.755624+00:00",
@@ -5065,7 +5001,7 @@
 ],
 "original": "https://www.reuters.com/markets/commodities/xcel-energy-signs-ai-data-center-power-deal-with-hyperscaler-invest-8-billion-2026-12-31/",
 "outlet": "Reuters",
-"updated": "2026-12-31T20:26:44.005980+00:00"
+"updated": "2026-12-31T23:26:42.993583+00:00"
 },
 "261231p11": {
 "first_seen": "2026-12-31T17:26:52.755624+00:00",
@@ -5085,7 +5021,7 @@
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-31/france-s-id-card-agency-suspends-site-after-cyberattack",
 "outlet": "Bloomberg",
-"updated": "2026-12-31T20:26:44.005980+00:00"
+"updated": "2026-12-31T23:26:42.993583+00:00"
 },
 "261231p12": {
 "first_seen": "2026-12-31T20:26:44.005980+00:00",
@@ -5117,7 +5053,7 @@
 ],
 "original": "https://x.com/drakefjustin/status/2138571461627420929",
 "outlet": "@drakefjustin",
-"updated": "2026-12-31T20:26:44.005980+00:00"
+"updated": "2026-12-31T23:26:42.993583+00:00"
 },
 "261231p13": {
 "first_seen": "2026-12-31T20:26:44.005980+00:00",
@@ -5137,11 +5073,19 @@
 {
 "name": "CNBC",
 "url": "https://www.cnbc.com/2026/12/31/stocks-moving-the-most-today-live-updates.html"
+},
+{
+"name": "SiliconANGLE",
+"url": "https://siliconangle.com/2026/12/31/datadog-confirms-leaked-employee-credentials-gave-hackers-access-to-partner-accounts/"
+},
+{
+"name": "Channel NewsAsia",
+"url": "https://www.channelnewsasia.com/business/cybersecurity-firm-datadog-says-partner-network-issue-resolved-after-leaked-employee-credentials-6745171"
 }
 ],
 "original": "https://www.theinformation.com/briefings/exclusive-hackers-breached-datadog-system-accessed-partner-data",
 "outlet": "The Information",
-"updated": "2026-12-31T20:26:44.005980+00:00"
+"updated": "2026-12-31T23:26:42.993583+00:00"
 },
 "261231p14": {
 "first_seen": "2026-12-31T20:26:44.005980+00:00",
@@ -5153,11 +5097,15 @@
 {
 "name": "Unite.AI",
 "url": "https://www.unite.ai/river-ai-says-four-person-team-built-river-1-base-in-roughly-60-days/"
+},
+{
+"name": "Implicator.ai",
+"url": "https://www.implicator.ai/river-ai-river-1-base-open-weight-model-license/"
 }
 ],
 "original": "https://river.ai/river-1-base",
 "outlet": "River AI",
-"updated": "2026-12-31T20:26:44.005980+00:00"
+"updated": "2026-12-31T23:26:42.993583+00:00"
 },
 "261231p15": {
 "first_seen": "2026-12-31T20:26:44.005980+00:00",
@@ -5177,7 +5125,7 @@
 ],
 "original": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
 "outlet": "Mooth",
-"updated": "2026-12-31T20:26:44.005980+00:00"
+"updated": "2026-12-31T23:26:42.993583+00:00"
 },
 "261231p16": {
 "first_seen": "2026-12-31T20:26:44.005980+00:00",
@@ -5185,11 +5133,15 @@
 {
 "name": "GitHub",
 "url": "https://github.com/openai/codex/issues/71902"
+},
+{
+"name": "RuntimeWire",
+"url": "https://runtimewire.com/article/openai-says-it-is-deleting-codex-code-collected-while-analytics-was-off"
 }
 ],
 "original": "https://x.com/thsottiaux/status/2138705110570336332",
 "outlet": "@thsottiaux",
-"updated": "2026-12-31T20:26:44.005980+00:00"
+"updated": "2026-12-31T23:26:42.993583+00:00"
 },
 "261231p17": {
 "first_seen": "2026-12-31T20:26:44.005980+00:00",
@@ -5197,11 +5149,35 @@
 {
 "name": "Reuters",
 "url": "https://www.reuters.com/business/aerospace-defense/faa-finalizes-deal-potential-10-stake-ai-startup-air-space-intelligence-wsj-2026-12-31/"
+},
+{
+"name": "Federal Aviation …",
+"url": "https://www.faa.gov/newsroom/trumps-transportation-department-signs-groundbreaking-deal-air-space-intelligence-smart"
+},
+{
+"name": "Politico",
+"url": "https://www.politico.com/news/2026/12/31/faa-stake-ai-contractor-01231919"
+},
+{
+"name": "CNBC",
+"url": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html"
+},
+{
+"name": "NewsMax.com",
+"url": "https://www.newsmax.com/us/faa-ai-air-space-intelligence/2026/12/31/id/1281285/"
+},
+{
+"name": "Bloomberg Law",
+"url": "https://news.bloomberglaw.com/tech-and-telecom-law/faa-finalizes-deal-for-us-to-acquire-stake-in-contractor-asi"
+},
+{
+"name": "Channel NewsAsia",
+"url": "https://www.channelnewsasia.com/business/faa-finalizes-deal-potential-stake-in-ai-startup-air-space-intelligence-6745221"
 }
 ],
-"original": "https://www.wsj.com/business/airlines/faa-inks-deal-for-stake-in-ai-technology-contractor-cae73411",
+"original": "https://www.wsj.com/business/airlines/faa-inks-deal-for-stake-in-ai-technology-contractor-cae73411?st=nHZ8B6&reflink=article_copyURL_share",
 "outlet": "Wall Street Journal",
-"updated": "2026-12-31T20:26:44.005980+00:00"
+"updated": "2026-12-31T23:26:42.993583+00:00"
 },
 "261231p18": {
 "first_seen": "2026-12-31T20:26:44.005980+00:00",
@@ -5233,11 +5209,31 @@
 {
 "name": "Fortune",
 "url": "https://fortune.com/article/alexandr-wang-meta-executives-human-values-alignment/"
+},
+{
+"name": "Business Insider",
+"url": "https://www.businessinsider.com/alexandr-wang-meta-apology-memo-employees-humanity-stupid-slur-2026-12"
+},
+{
+"name": "Tom's Hardware",
+"url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/metas-ai-chief-called-humans-so-stupid-and-said-ai-giants-will-hollow-out-the-economy-he-now-apologizes-after-backlash-from-leaked-audio"
+},
+{
+"name": "Los Angeles Times",
+"url": "https://www.latimes.com/business/story/2026-12-31/meta-ai-chief-apologizes-after-saying-humans-are-so-stupid"
+},
+{
+"name": "BBC",
+"url": "https://www.bbc.com/news/articles/c6877pgrel7jo"
+},
+{
+"name": "Silver Bulletin",
+"url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future"
 }
 ],
 "original": "https://www.theinformation.com/briefings/exclusive-meta-ai-chief-apologizes-employees-leaked-remarks",
 "outlet": "The Information",
-"updated": "2026-12-31T20:26:44.005980+00:00"
+"updated": "2026-12-31T23:26:42.993583+00:00"
 },
 "261231p19": {
 "first_seen": "2026-12-31T20:26:44.005980+00:00",
@@ -5285,11 +5281,19 @@
 {
 "name": "Cord Cutters News",
 "url": "https://cordcuttersnews.com/fcc-approves-plan-to-deploy-88000-data-centers-in-space/"
+},
+{
+"name": "TechEBlog",
+"url": "https://www.techeblog.com/fcc-approves-starcloud-88000-data-center-satellites-space-orbit/"
+},
+{
+"name": "Newsweek",
+"url": "https://www.newsweek.com/data-center-space-race-nvidia-backed-starcloud-challenges-musk-spacex-12905748"
 }
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-31/nvidia-backed-startup-wins-fcc-approval-for-orbital-data-centers",
 "outlet": "Bloomberg",
-"updated": "2026-12-31T20:26:44.005980+00:00"
+"updated": "2026-12-31T23:26:42.993583+00:00"
 },
 "261231p2": {
 "first_seen": "2026-12-31T08:26:27.199618+00:00",
@@ -5301,14 +5305,111 @@
 ],
 "original": "https://www.ft.com/content/13b6b0ec-b710-4040-9116-434d3a7fc440",
 "outlet": "Financial Times",
-"updated": "2026-12-31T20:26:44.005980+00:00"
+"updated": "2026-12-31T23:26:42.993583+00:00"
+},
+"261231p20": {
+"first_seen": "2026-12-31T23:26:42.993583+00:00",
+"more": [
+{
+"name": "SiliconANGLE",
+"url": "https://siliconangle.com/2026/12/31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests/"
+},
+{
+"name": "iPhone in Canada",
+"url": "https://www.iphoneincanada.ca/2026/12/31/grok-5-artificial-analysis-scores/"
+},
+{
+"name": "RuntimeWire",
+"url": "https://runtimewire.com/article/spacex-sets-grok-5-long-context-pricing-at-3-standard-rates-after-beta"
+}
+],
+"original": "https://spacexsi.com/news/grok-5",
+"outlet": "SpaceX Super Intelligence",
+"updated": "2026-12-31T23:26:42.993583+00:00"
+},
+"261231p21": {
+"first_seen": "2026-12-31T23:26:42.993583+00:00",
+"more": [
+{
+"name": "Unite.AI",
+"url": "https://www.unite.ai/spacex-super-intelligence-debuts-grok-5-beta-with-50-api-discount/"
+}
+],
+"original": "https://9to5mac.com/2026/12/31/grok-5-beta-access/",
+"outlet": "9to5Mac",
+"updated": "2026-12-31T23:26:42.993583+00:00"
+},
+"261231p22": {
+"first_seen": "2026-12-31T23:26:42.993583+00:00",
+"more": [
+{
+"name": "Wccftech",
+"url": "https://wccftech.com/are-frontier-ai-models-getting-dumber-gpt-6-3-astra-gemini-neon-claude-users-report-sharp-quality-drops-with-some-evidence-to-back-them-up/"
+}
+],
+"original": "https://artificialanalysis.ai/articles/grok-5",
+"outlet": "Artificial Analysis",
+"updated": "2026-12-31T23:26:42.993583+00:00"
+},
+"261231p23": {
+"first_seen": "2026-12-31T23:26:42.993583+00:00",
+"more": [
+{
+"name": "The National",
+"url": "https://www.thenationalnews.com/future/technology/2026/12/31/tesla-optimus-gen-3-robot-football-soccer/"
+},
+{
+"name": "The Verge",
+"url": "https://www.theverge.com/transportation/1063903/tesla-optimus-gen-3-robot-video"
+},
+{
+"name": "YouTube",
+"url": "https://www.youtube.com/watch?v=hWCAdM_RvDM"
+},
+{
+"name": "Yahoo Finance",
+"url": "https://finance.yahoo.com/video/watch-telsas-optimus-gen-3-robots-face-off-in-a-soccer-match-175813517.html"
+},
+{
+"name": "New York Post on YouTube",
+"url": "https://www.youtube.com/watch?v=3TueWahuJQM"
+},
+{
+"name": "Yahoo Finance",
+"url": "https://finance.yahoo.com/technology/article/tesla-debuts-optimus-v3-in-action-190518232.html"
+},
+{
+"name": "TESLARATI",
+"url": "https://www.teslarati.com/tesla-optimus-gen-3-autonomous/"
+},
+{
+"name": "TechEBlog",
+"url": "https://www.techeblog.com/tesla-optimus-gen-3-humanoid-robot-soccer-demo/"
+},
+{
+"name": "Inven Global",
+"url": "https://www.invenglobal.com/articles/30691/no-teleop-tesla-unveils-optimus-gen-3-playing-soccer"
+},
+{
+"name": "RuntimeWire",
+"url": "https://runtimewire.com/article/tesla-says-optimus-gen-3-robots-chased-a-soccer-ball-using-onboard-ai"
+}
+],
+"original": "https://www.forbes.com/sites/johnkoetsier/2026/12/31/tesla-finally-shows-optimus-gen-3-soccer-sofas-and-sorting-groceries/",
+"outlet": "Forbes",
+"updated": "2026-12-31T23:26:42.993583+00:00"
 },
 "261231p3": {
 "first_seen": "2026-12-31T08:26:27.199618+00:00",
-"more": [],
+"more": [
+{
+"name": "The Hill",
+"url": "https://thehill.com/newsletters/technology/6310971-looking-back-on-ais-roller-coaster-year-in-washington/"
+}
+],
 "original": "https://www.reuters.com/world/china/china-reliant-foreign-chipmaking-gear-us-curbs-loom-records-show-2026-12-31/",
 "outlet": "Reuters",
-"updated": "2026-12-31T20:26:44.005980+00:00"
+"updated": "2026-12-31T23:26:42.993583+00:00"
 },
 "261231p4": {
 "first_seen": "2026-12-31T08:26:27.199618+00:00",
@@ -5320,7 +5421,7 @@
 ],
 "original": "https://www.ft.com/content/90747535-c5b4-4a80-871f-792f4df55066?accessToken=zwAAAaLK16Q8kdOQdHU1xbRKgNOHH3kvTfVQZg.MEQCIDk-tyuZvvVsx_dUgEMMGepXei5iPxlI_8y-_trzQjKvAiB2eGquNgaYXANeCvWYs_Ng_8lB4seHdpq1YBK1qTAHRg&sharetype=gift&token=b358e486-2da8-4069-a3b0-47524225da53",
 "outlet": "Financial Times",
-"updated": "2026-12-31T20:26:44.005980+00:00"
+"updated": "2026-12-31T23:26:42.993583+00:00"
 },
 "261231p5": {
 "first_seen": "2026-12-31T08:26:27.199618+00:00",
@@ -5340,11 +5441,15 @@
 {
 "name": "ResearchBuzz",
 "url": "https://researchbuzz.me/2026/12/31/game-ui-database-farmland-derek-erdman-more-researchbuzz-ai-update-december-31-2026/"
+},
+{
+"name": "WeRSM",
+"url": "https://wersm.com/spotify-ai-artists-listeners-decline-six-months/"
 }
 ],
 "original": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
 "outlet": "Soulless",
-"updated": "2026-12-31T20:26:44.005980+00:00"
+"updated": "2026-12-31T23:26:42.993583+00:00"
 },
 "261231p6": {
 "first_seen": "2026-12-31T08:26:27.199618+00:00",
@@ -5364,11 +5469,19 @@
 {
 "name": "Yahoo Finance",
 "url": "https://finance.yahoo.com/technology/article/what-apple-needs-to-do--and-not-just-say--about-ai-in-2027-140000496.html"
+},
+{
+"name": "PYMNTS.com",
+"url": "https://www.pymnts.com/news/artificial-intelligence/2026/ai-hardware-devices-could-take-center-stage-in-2027/"
+},
+{
+"name": "9to5Mac",
+"url": "https://9to5mac.com/2026/12/31/apple-pushes-back-as-openai-seeks-more-time-to-turn-over-documents/"
 }
 ],
 "original": "https://www.ft.com/content/49558a5c-5e99-41f9-9659-f0907cbcdb0f?accessToken=zwAAAaLK0uF5kc9JVYpcXplB-dOWWfCQfLzbDw.MEQCIDzPfXbNZ2techOYkG81LSsMj2m6CPhGgHOKuT793MZkAiAQAImFYclwIX1IiuChRY8WFGNjRgOIOCkJFKuVRFVZcQ&sharetype=gift&token=235bf89c-8a3a-462e-8bb7-da41d48acf31",
 "outlet": "Financial Times",
-"updated": "2026-12-31T20:26:44.005980+00:00"
+"updated": "2026-12-31T23:26:42.993583+00:00"
 },
 "261231p7": {
 "first_seen": "2026-12-31T11:26:41.688661+00:00",
@@ -5408,11 +5521,19 @@
 {
 "name": "RuntimeWire",
 "url": "https://runtimewire.com/article/sept-11-beacon-request-shows-a-chat-title-in-a-file-identified-as-part-of-a"
+},
+{
+"name": "Michael Tsai",
+"url": "https://mjtsai.com/blog/2026/12/31/claude-apps-sift-and-glistening-summit-data-collection/"
+},
+{
+"name": "The Coin Republic",
+"url": "https://www.thecoinrepublic.com/2026/12/31/anthropic-stock-drops-6-today-heres-why/"
 }
 ],
 "original": "https://x.com/davidrbellamy/status/2138458339247833340",
 "outlet": "@davidrbellamy",
-"updated": "2026-12-31T20:26:44.005980+00:00"
+"updated": "2026-12-31T23:26:42.993583+00:00"
 },
 "261231p8": {
 "first_seen": "2026-12-31T11:26:41.688661+00:00",
@@ -5432,7 +5553,7 @@
 ],
 "original": "https://9to5mac.com/2026/12/30/basecamp-and-hey-maker-discloses-data-breach-affecting-76000-accounts/",
 "outlet": "9to5Mac",
-"updated": "2026-12-31T20:26:44.005980+00:00"
+"updated": "2026-12-31T23:26:42.993583+00:00"
 },
 "261231p9": {
 "first_seen": "2026-12-31T14:26:43.830419+00:00",
@@ -5460,6 +5581,6 @@
 ],
 "original": "https://www.wsj.com/business/retail/americas-car-dealers-have-finally-run-into-a-negotiator-they-cant-wear-down-172b8bab?st=TKvJPE&reflink=desktopwebshare_permalink",
 "outlet": "Wall Street Journal",
-"updated": "2026-12-31T20:26:44.005980+00:00"
+"updated": "2026-12-31T23:26:42.993583+00:00"
 }
 }

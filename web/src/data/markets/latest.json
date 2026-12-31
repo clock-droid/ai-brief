@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T05:27+09:00",
+ "generated_at": "2027-01-01T08:27+09:00",
  "groups": {
   "valuation": "밸류에이션",
   "index": "지수",
@@ -201,8 +201,8 @@
    "group": "risk",
    "label": "회사채 가산금리 (Baa − 10년물)",
    "unit": "%p",
-   "value": 1.57,
-   "asof": "2026-12-29",
+   "value": 1.59,
+   "asof": "2026-12-30",
    "refs": [
     {
      "label": "1986년 이후 평균",
@@ -241,13 +241,13 @@
    "group": "rates",
    "label": "미국 10년물 국채 금리",
    "unit": "%",
-   "value": 5.07,
-   "asof": "2026-12-29",
+   "value": 5.06,
+   "asof": "2026-12-30",
    "refs": [
     {
      "label": "1년 전",
-     "value": 4.12,
-     "date": "2025-12-29"
+     "value": 4.14,
+     "date": "2025-12-30"
     },
     {
      "label": "최근 10년 평균",
@@ -279,17 +279,17 @@
    "group": "rates",
    "label": "10년물 실질금리 (물가연동채)",
    "unit": "%",
-   "value": 2.89,
-   "asof": "2026-12-29",
+   "value": 2.9,
+   "asof": "2026-12-30",
    "refs": [
     {
      "label": "1년 전",
      "value": 1.9,
-     "date": "2025-12-29"
+     "date": "2025-12-30"
     },
     {
      "label": "최근 10년 평균",
-     "value": 0.84
+     "value": 0.85
     },
     {
      "label": "코로나 폭락",
@@ -318,12 +318,12 @@
    "label": "장단기 금리차 (10년 − 2년)",
    "unit": "%p",
    "value": 0.23,
-   "asof": "2026-12-30",
+   "asof": "2026-12-31",
    "refs": [
     {
      "label": "1년 전",
-     "value": 0.69,
-     "date": "2025-12-30"
+     "value": 0.71,
+     "date": "2025-12-31"
     },
     {
      "label": "1976년 이후 평균",
@@ -349,12 +349,12 @@
    "label": "연준 기준금리 (실효)",
    "unit": "%",
    "value": 4.14,
-   "asof": "2026-12-29",
+   "asof": "2026-12-30",
    "refs": [
     {
      "label": "1년 전",
      "value": 3.64,
-     "date": "2025-12-29"
+     "date": "2025-12-30"
     },
     {
      "label": "코로나 폭락",
@@ -378,11 +378,5 @@
    "digits": 2
   }
  ],
- "failures": [
-  {
-   "key": "cape",
-   "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>",
-   "kept_previous_asof": "2026-12"
-  }
- ]
+ "failures": []
 }
