@@ -1,28 +1,4 @@
 {
-"261229p1": {
-"first_seen": "2026-12-29T08:26:40.552219+00:00",
-"more": [
-{
-"name": "NewsMax.com",
-"url": "https://www.newsmax.com/newsfront/ohio-state-university-ai-academic-misconduct/2026/12/29/id/1281061/"
-},
-{
-"name": "Techstrong.ai",
-"url": "https://techstrong.ai/education/i-want-my-kids-to-be-ai-fluent-i-also-want-them-to-be-fluent/"
-},
-{
-"name": "ResearchBuzz",
-"url": "https://researchbuzz.me/2026/12/29/anthropic-pewdiepie-sony-more-researchbuzz-ai-update-december-29-2026/"
-},
-{
-"name": "Semafor",
-"url": "https://www.semafor.com/article/12/29/2026/ohio-state-university-pushes-ai-first-education"
-}
-],
-"original": "https://www.wsj.com/tech/ai/ohio-state-ai-first-education-01bece22?st=s4acHr&reflink=desktopwebshare_permalink",
-"outlet": "Wall Street Journal",
-"updated": "2026-12-30T02:26:28.982082+00:00"
-},
 "261229p10": {
 "first_seen": "2026-12-29T17:27:01.893684+00:00",
 "more": [
@@ -3949,11 +3925,15 @@
 {
 "name": "Techreport",
 "url": "https://techreport.com/news/software/us-agencies-name-four-algorithms-post-quantum-migration/"
+},
+{
+"name": "Australian Financial Review",
+"url": "https://www.afr.com/politics/federal/top-cyber-spy-agency-issues-rare-ai-threat-warning-to-business-20270101-p61pmb"
 }
 ],
 "original": "https://www.reuters.com/business/finance/after-weeks-speculation-nsa-identifies-vulnerable-cryptographic-algorithms-2026-12-30/",
 "outlet": "Reuters",
-"updated": "2027-01-01T08:26:16.311841+00:00"
+"updated": "2027-01-01T11:26:28.895530+00:00"
 },
 "261230p33": {
 "first_seen": "2026-12-31T02:26:28.125168+00:00",
@@ -4625,7 +4605,7 @@
 ],
 "original": "https://www.reuters.com/markets/commodities/xcel-energy-signs-ai-data-center-power-deal-with-hyperscaler-invest-8-billion-2026-12-31/",
 "outlet": "Reuters",
-"updated": "2027-01-01T08:26:16.311841+00:00"
+"updated": "2027-01-01T11:26:28.895530+00:00"
 },
 "261231p11": {
 "first_seen": "2026-12-31T17:26:52.755624+00:00",
@@ -4641,11 +4621,15 @@
 {
 "name": "Tech Times",
 "url": "https://www.techtimes.com/articles/333208/20261231/france-cyberattack-wave-prime-minister-warns-government-will-pull-services-offline.htm"
+},
+{
+"name": "Cyber Security News",
+"url": "https://cybersecuritynews.com/france-passport-and-tax-website-shutdown/"
 }
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-31/france-s-id-card-agency-suspends-site-after-cyberattack",
 "outlet": "Bloomberg",
-"updated": "2027-01-01T08:26:16.311841+00:00"
+"updated": "2027-01-01T11:26:28.895530+00:00"
 },
 "261231p12": {
 "first_seen": "2026-12-31T20:26:44.005980+00:00",
@@ -4677,7 +4661,7 @@
 ],
 "original": "https://x.com/drakefjustin/status/2138571461627420929",
 "outlet": "@drakefjustin",
-"updated": "2027-01-01T08:26:16.311841+00:00"
+"updated": "2027-01-01T11:26:28.895530+00:00"
 },
 "261231p13": {
 "first_seen": "2026-12-31T20:26:44.005980+00:00",
@@ -4709,7 +4693,7 @@
 ],
 "original": "https://www.theinformation.com/briefings/exclusive-hackers-breached-datadog-system-accessed-partner-data",
 "outlet": "The Information",
-"updated": "2027-01-01T08:26:16.311841+00:00"
+"updated": "2027-01-01T11:26:28.895530+00:00"
 },
 "261231p14": {
 "first_seen": "2026-12-31T20:26:44.005980+00:00",
@@ -4737,7 +4721,7 @@
 ],
 "original": "https://river.ai/river-1-base",
 "outlet": "River AI",
-"updated": "2027-01-01T08:26:16.311841+00:00"
+"updated": "2027-01-01T11:26:28.895530+00:00"
 },
 "261231p15": {
 "first_seen": "2026-12-31T20:26:44.005980+00:00",
@@ -4757,11 +4741,15 @@
 {
 "name": "SiliconANGLE",
 "url": "https://siliconangle.com/2026/12/31/chatgpt-desktop-bug-sent-users-code-to-openai-servers/"
+},
+{
+"name": "Digital Trends",
+"url": "https://www.digitaltrends.com/computing/chatgpt-mac-app-made-your-privacy-switches-look-pretty-useless-for-protecting-local-code/"
 }
 ],
 "original": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
 "outlet": "Mooth",
-"updated": "2027-01-01T08:26:16.311841+00:00"
+"updated": "2027-01-01T11:26:28.895530+00:00"
 },
 "261231p16": {
 "first_seen": "2026-12-31T20:26:44.005980+00:00",
@@ -4773,11 +4761,15 @@
 {
 "name": "RuntimeWire",
 "url": "https://runtimewire.com/article/openai-says-it-is-deleting-codex-code-collected-while-analytics-was-off"
+},
+{
+"name": "The Decoder",
+"url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/"
 }
 ],
 "original": "https://x.com/thsottiaux/status/2138705110570336332",
 "outlet": "@thsottiaux",
-"updated": "2027-01-01T08:26:16.311841+00:00"
+"updated": "2027-01-01T11:26:28.895530+00:00"
 },
 "261231p17": {
 "first_seen": "2026-12-31T20:26:44.005980+00:00",
@@ -4837,7 +4829,7 @@
 ],
 "original": "https://www.wsj.com/business/airlines/faa-inks-deal-for-stake-in-ai-technology-contractor-cae73411?st=nHZ8B6&reflink=article_copyURL_share",
 "outlet": "Wall Street Journal",
-"updated": "2027-01-01T08:26:16.311841+00:00"
+"updated": "2027-01-01T11:26:28.895530+00:00"
 },
 "261231p18": {
 "first_seen": "2026-12-31T20:26:44.005980+00:00",
@@ -4893,11 +4885,15 @@
 {
 "name": "New York Times",
 "url": "https://www.nytimes.com/2026/12/31/science/meta-ai-chief-apologizes.html?unlocked_article_code=1.cVE.HAMp.Ng3Y8gcd0gZT&smid=url-share"
+},
+{
+"name": "Times of India",
+"url": "https://timesofindia.indiatimes.com/technology/tech-news/meta-ai-ceo-alexandr-wang-apologises-and-calls-himself-totally-dumb-and-wrong-after-what-he-told-a-room-filled-with-start-up-founders-at-a-public-event-goes-viral/articleshow/137163641.cms"
 }
 ],
 "original": "https://www.theinformation.com/briefings/exclusive-meta-ai-chief-apologizes-employees-leaked-remarks",
 "outlet": "The Information",
-"updated": "2027-01-01T08:26:16.311841+00:00"
+"updated": "2027-01-01T11:26:28.895530+00:00"
 },
 "261231p19": {
 "first_seen": "2026-12-31T20:26:44.005980+00:00",
@@ -4961,7 +4957,7 @@
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-31/nvidia-backed-startup-wins-fcc-approval-for-orbital-data-centers",
 "outlet": "Bloomberg",
-"updated": "2027-01-01T08:26:16.311841+00:00"
+"updated": "2027-01-01T11:26:28.895530+00:00"
 },
 "261231p2": {
 "first_seen": "2026-12-31T08:26:27.199618+00:00",
@@ -5005,7 +5001,7 @@
 ],
 "original": "https://spacexsi.com/news/grok-5",
 "outlet": "SpaceX Super Intelligence",
-"updated": "2027-01-01T08:26:16.311841+00:00"
+"updated": "2027-01-01T11:26:28.895530+00:00"
 },
 "261231p21": {
 "first_seen": "2026-12-31T23:26:42.993583+00:00",
@@ -5021,7 +5017,7 @@
 ],
 "original": "https://9to5mac.com/2026/12/31/grok-5-beta-access/",
 "outlet": "9to5Mac",
-"updated": "2027-01-01T08:26:16.311841+00:00"
+"updated": "2027-01-01T11:26:28.895530+00:00"
 },
 "261231p22": {
 "first_seen": "2026-12-31T23:26:42.993583+00:00",
@@ -5041,7 +5037,7 @@
 ],
 "original": "https://artificialanalysis.ai/articles/grok-5",
 "outlet": "Artificial Analysis",
-"updated": "2027-01-01T08:26:16.311841+00:00"
+"updated": "2027-01-01T11:26:28.895530+00:00"
 },
 "261231p23": {
 "first_seen": "2026-12-31T23:26:42.993583+00:00",
@@ -5093,25 +5089,34 @@
 {
 "name": "Seoul Economic Daily",
 "url": "https://en.sedaily.com/world/2027/01/01/humanoids-that-play-soccer-tesla-unveils-optimus-gen-3"
+},
+{
+"name": "Business Insider",
+"url": "https://www.businessinsider.com/tesla-optimus-humanoid-robot-soccer-match-deterity-video-2026-12"
 }
 ],
 "original": "https://www.forbes.com/sites/johnkoetsier/2026/12/31/tesla-finally-shows-optimus-gen-3-soccer-sofas-and-sorting-groceries/",
 "outlet": "Forbes",
-"updated": "2027-01-01T08:26:16.311841+00:00"
+"updated": "2027-01-01T11:26:28.895530+00:00"
 },
 "261231p24": {
 "first_seen": "2027-01-01T02:26:26.092928+00:00",
-"more": [],
+"more": [
+{
+"name": "The Hindu BusinessLine",
+"url": "https://www.thehindubusinessline.com/companies/s-chand-to-expand-google-gemini-notebook-powered-books-from-50-to-2000/article71879654.ece"
+}
+],
 "original": "https://www.bloomberg.com/news/articles/2026-12-29/google-labs-team-tries-to-turn-gemini-into-hit-ai-products?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODYwMzkxNiwiZXhwIjoxNzk5MjA4NzE2LCJhcnRpY2xlSWQiOiJUUTk5Qk5UOTZPU0gwMCIsImJjb25uZWN0SWQiOiIwNEFGQkMxQkYyMTA0NUVEODg3MzQxQkQwQzIyNzRBMCJ9.s3AusnrytU9BcC_AMErN0dhde1NtAYwgB5TYiaJBJj0",
 "outlet": "Bloomberg",
-"updated": "2027-01-01T08:26:16.311841+00:00"
+"updated": "2027-01-01T11:26:28.895530+00:00"
 },
 "261231p25": {
 "first_seen": "2027-01-01T02:26:26.092928+00:00",
 "more": [],
 "original": "https://www.semafor.com/article/12/31/2026/ai-labs-hire-outside-safety-auditors-under-white-house-accord",
 "outlet": "Semafor",
-"updated": "2027-01-01T08:26:16.311841+00:00"
+"updated": "2027-01-01T11:26:28.895530+00:00"
 },
 "261231p26": {
 "first_seen": "2027-01-01T05:26:19.280836+00:00",
@@ -5131,7 +5136,7 @@
 ],
 "original": "https://symbolic.software/blog/2026-12-30-whatsapp/",
 "outlet": "Symbolic Software",
-"updated": "2027-01-01T08:26:16.311841+00:00"
+"updated": "2027-01-01T11:26:28.895530+00:00"
 },
 "261231p27": {
 "first_seen": "2027-01-01T05:26:19.280836+00:00",
@@ -5147,11 +5152,19 @@
 {
 "name": "Business Today",
 "url": "https://www.businesstoday.in/technology/story/anthropic-promises-privacy-reset-in-2027-what-claudes-engineering-head-rahul-patil-has-admitted-576730-2027-01-01"
+},
+{
+"name": "IBTimes India",
+"url": "https://www.ibtimes.co.in/anthropics-indian-origin-cto-rahul-patil-apologises-privacy-incident-admits-many-mistakes-909674"
+},
+{
+"name": "iThinkDifferent",
+"url": "https://www.ithinkdiff.com/claude-chat-titles-location-data-sift/"
 }
 ],
 "original": "https://x.com/anthropicai/status/2138823724597948788",
 "outlet": "@anthropicai",
-"updated": "2027-01-01T08:26:16.311841+00:00"
+"updated": "2027-01-01T11:26:28.895530+00:00"
 },
 "261231p3": {
 "first_seen": "2026-12-31T08:26:27.199618+00:00",
@@ -5299,11 +5312,19 @@
 {
 "name": "Forbes",
 "url": "https://www.forbes.com/sites/joetoscano1/2027/01/01/anthropic-says-it-sent-chat-titles-other-data-to-fraud-vendor-sift/"
+},
+{
+"name": "The Hacker News",
+"url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html"
+},
+{
+"name": "The Decoder",
+"url": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/"
 }
 ],
 "original": "https://x.com/davidrbellamy/status/2138458339247833340",
 "outlet": "@davidrbellamy",
-"updated": "2027-01-01T08:26:16.311841+00:00"
+"updated": "2027-01-01T11:26:28.895530+00:00"
 },
 "261231p8": {
 "first_seen": "2026-12-31T11:26:41.688661+00:00",
@@ -5359,18 +5380,30 @@
 {
 "name": "Agence France-Presse",
 "url": "https://gulfnews.com/world/americas/meta-to-pay-texas-150-million-over-cambridge-analytica-scandal-1.500802142"
+},
+{
+"name": "صوت …",
+"url": "https://www.voiceofemirates.com/en/business/2027/01/01/meta-to-pay-150-million-to-texas-in-cambridge-analytica-case/"
+},
+{
+"name": "Türkiye Today",
+"url": "https://www.turkiyetoday.com/business/meta-agrees-to-pay-texas-150-million-to-settle-cambridge-analytica-claims-3235659"
+},
+{
+"name": "Macau Business",
+"url": "https://macaubusiness.com/meta-to-pay-texas-150-mn-over-cambridge-analytica-scandal/"
 }
 ],
 "original": "https://news.bloomberglaw.com/tech-and-telecom-law/meta-texas-reach-150-million-deal-in-cambridge-analytica-saga",
 "outlet": "Bloomberg Law",
-"updated": "2027-01-01T08:26:16.311841+00:00"
+"updated": "2027-01-01T11:26:28.895530+00:00"
 },
 "270101p2": {
 "first_seen": "2027-01-01T08:26:16.311841+00:00",
 "more": [],
 "original": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
 "outlet": "LessWrong",
-"updated": "2027-01-01T08:26:16.311841+00:00"
+"updated": "2027-01-01T11:26:28.895530+00:00"
 },
 "270101p3": {
 "first_seen": "2027-01-01T08:26:16.311841+00:00",
@@ -5450,11 +5483,19 @@
 {
 "name": "Digital Trends",
 "url": "https://www.digitaltrends.com/cars/americas-latest-car-policy-has-been-signed-by-the-president-and-the-ban-will-last-for-15-years/"
+},
+{
+"name": "Washington Post",
+"url": "https://www.washingtonpost.com/politics/2026/12/31/trump-signs-bill-banning-chinese-car-sales-until-least-2042/"
+},
+{
+"name": "France 24",
+"url": "https://www.france24.com/en/asia-pacific/20270101-beijing-vows-countermeasures-after-trump-announces-15-year-ban-on-chinese-car-sales"
 }
 ],
 "original": "https://apnews.com/article/trump-chinese-car-ban-bill-c5a9fdb08871ad61013e6ed2a78d191d",
 "outlet": "Associated Press",
-"updated": "2027-01-01T08:26:16.311841+00:00"
+"updated": "2027-01-01T11:26:28.895530+00:00"
 },
 "270101p4": {
 "first_seen": "2027-01-01T08:26:16.311841+00:00",
@@ -5482,6 +5523,29 @@
 ],
 "original": "https://www.nytimes.com/2026/12/31/science/ai-new-ideas-revisited.html?unlocked_article_code=1.cFE.sxWO.6w4GGQEpfD34&smid=url-share",
 "outlet": "New York Times",
-"updated": "2027-01-01T08:26:16.311841+00:00"
+"updated": "2027-01-01T11:26:28.895530+00:00"
+},
+"270101p5": {
+"first_seen": "2027-01-01T11:26:28.895530+00:00",
+"more": [],
+"original": "https://www.ft.com/content/b6a70e80-7f39-4a6f-84c4-db2ce6c8425c",
+"outlet": "Financial Times",
+"updated": "2027-01-01T11:26:28.895530+00:00"
+},
+"270101p6": {
+"first_seen": "2027-01-01T11:26:28.895530+00:00",
+"more": [
+{
+"name": "Financial Times",
+"url": "https://www.ft.com/content/7d4760de-a28f-4aba-804f-4adae6beb946"
+},
+{
+"name": "Bloomberg",
+"url": "https://www.bloomberg.com/news/articles/2027-01-01/china-draft-safety-human-control-counter-foreign-curbs-ai-bill-law"
+}
+],
+"original": "https://apnews.com/article/china-proposal-ai-regulations-law-security-e34d158cbfe2de7c2b17d6243a0eba77",
+"outlet": "Associated Press",
+"updated": "2027-01-01T11:26:28.895530+00:00"
 }
 }
