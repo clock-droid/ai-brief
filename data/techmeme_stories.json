@@ -1,88 +1,4 @@
 {
-"261228p24": {
-"first_seen": "2026-12-29T05:26:38.912569+00:00",
-"more": [
-{
-"name": "South China Morning Post",
-"url": "https://www.scmp.com/tech/tech-trends/article/3379636/ant-groups-embodied-ai-spin-robbyant-raises-us8962-million-maiden-funding-round"
-},
-{
-"name": "The Information",
-"url": "https://www.theinformation.com/briefings/ant-groups-robotics-arm-raises-840-million"
-},
-{
-"name": "Bloomberg",
-"url": "https://www.bloomberg.com/news/articles/2026-12-29/ant-unit-robbyant-raises-898-million-for-humanoid-expansion"
-},
-{
-"name": "The SaaS News",
-"url": "https://www.thesaasnews.com/news/ant-lingbo-raises-6b-series-a/"
-},
-{
-"name": "TechNode",
-"url": "https://technode.com/2026/12/29/ant-groups-robotics-startup-robbyant-raises-nearly-900-million-in-series-a-funding/"
-},
-{
-"name": "DigiTimes",
-"url": "https://www.digitimes.com/news/a20261229PD226.html"
-},
-{
-"name": "Verdict",
-"url": "https://www.verdict.co.uk/robbyant-raises-898m/"
-},
-{
-"name": "Tech in Asia",
-"url": "https://www.techinasia.com/news/chinese-robot-ai-startup-robbyant-raises-840m-series"
-},
-{
-"name": "Reuters",
-"url": "https://www.dealstreetasia.com/stories/ant-group-founded-ai-firm-robbyant-raises-840m-in-series-a-funding-505114/"
-},
-{
-"name": "Unite.AI",
-"url": "https://www.unite.ai/robbyant-raises-rmb-6b-series-a-to-advance-embodied-ai-models/"
-},
-{
-"name": "Pulse 2.0",
-"url": "https://pulse2.com/robbyant-raises-rmb-6-billion-about-900-million-series-a-for-embodied-ai-models/"
-},
-{
-"name": "AIM",
-"url": "https://analyticsindiamag.com/ai-news/ant-backed-robbyant-raises-nearly-895-mn-to-build-the-ai-brains-behind-humanoids"
-},
-{
-"name": "Ventureburn",
-"url": "https://ventureburn.com/robbyant-raises-898-million-series-a-robotics/"
-},
-{
-"name": "Forbes",
-"url": "https://www.forbes.com/sites/johnkoetsier/2026/12/29/robbyant-raises-900-million-chinas-second-largest-physical-ai-round-ever/"
-},
-{
-"name": "PYMNTS.com",
-"url": "https://www.pymnts.com/news/investment-tracker/2026/ant-groups-robbyant-raises-898-million-for-humanoid-robots/"
-},
-{
-"name": "Caixin Global",
-"url": "https://www.caixinglobal.com/2026-12-29/ants-robbyant-raises-895-million-as-humanoid-robot-funding-slows-102520318.html"
-},
-{
-"name": "SiliconANGLE",
-"url": "https://siliconangle.com/2026/12/29/robbyant-raises-890m-to-build-a-general-purpose-robot-brain/"
-},
-{
-"name": "Wall Street Journal",
-"url": "https://www.wsj.com/pro/private-equity/ant-groups-robbyant-raises-around-900-million-to-develop-humanoid-robot-tech-28bd158b"
-},
-{
-"name": "The Economic Times",
-"url": "https://entrepreneur.economictimes.indiatimes.com/news/funding/ant-group-backed-robbyant-raises-840-mn-series-a-funding/137128790"
-}
-],
-"original": "https://www.reuters.com/world/asia-pacific/ant-group-founded-ai-firm-robbyant-raises-840-million-funding-round-2026-12-29/",
-"outlet": "Reuters",
-"updated": "2026-12-30T17:26:42.065289+00:00"
-},
 "261229p1": {
 "first_seen": "2026-12-29T08:26:40.552219+00:00",
 "more": [
@@ -4029,11 +3945,15 @@
 {
 "name": "BleepingComputer",
 "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/"
+},
+{
+"name": "Techreport",
+"url": "https://techreport.com/news/software/us-agencies-name-four-algorithms-post-quantum-migration/"
 }
 ],
 "original": "https://www.reuters.com/business/finance/after-weeks-speculation-nsa-identifies-vulnerable-cryptographic-algorithms-2026-12-30/",
 "outlet": "Reuters",
-"updated": "2027-01-01T05:26:19.280836+00:00"
+"updated": "2027-01-01T08:26:16.311841+00:00"
 },
 "261230p33": {
 "first_seen": "2026-12-31T02:26:28.125168+00:00",
@@ -4705,7 +4625,7 @@
 ],
 "original": "https://www.reuters.com/markets/commodities/xcel-energy-signs-ai-data-center-power-deal-with-hyperscaler-invest-8-billion-2026-12-31/",
 "outlet": "Reuters",
-"updated": "2027-01-01T05:26:19.280836+00:00"
+"updated": "2027-01-01T08:26:16.311841+00:00"
 },
 "261231p11": {
 "first_seen": "2026-12-31T17:26:52.755624+00:00",
@@ -4725,7 +4645,7 @@
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-31/france-s-id-card-agency-suspends-site-after-cyberattack",
 "outlet": "Bloomberg",
-"updated": "2027-01-01T05:26:19.280836+00:00"
+"updated": "2027-01-01T08:26:16.311841+00:00"
 },
 "261231p12": {
 "first_seen": "2026-12-31T20:26:44.005980+00:00",
@@ -4757,7 +4677,7 @@
 ],
 "original": "https://x.com/drakefjustin/status/2138571461627420929",
 "outlet": "@drakefjustin",
-"updated": "2027-01-01T05:26:19.280836+00:00"
+"updated": "2027-01-01T08:26:16.311841+00:00"
 },
 "261231p13": {
 "first_seen": "2026-12-31T20:26:44.005980+00:00",
@@ -4789,7 +4709,7 @@
 ],
 "original": "https://www.theinformation.com/briefings/exclusive-hackers-breached-datadog-system-accessed-partner-data",
 "outlet": "The Information",
-"updated": "2027-01-01T05:26:19.280836+00:00"
+"updated": "2027-01-01T08:26:16.311841+00:00"
 },
 "261231p14": {
 "first_seen": "2026-12-31T20:26:44.005980+00:00",
@@ -4817,7 +4737,7 @@
 ],
 "original": "https://river.ai/river-1-base",
 "outlet": "River AI",
-"updated": "2027-01-01T05:26:19.280836+00:00"
+"updated": "2027-01-01T08:26:16.311841+00:00"
 },
 "261231p15": {
 "first_seen": "2026-12-31T20:26:44.005980+00:00",
@@ -4841,7 +4761,7 @@
 ],
 "original": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
 "outlet": "Mooth",
-"updated": "2027-01-01T05:26:19.280836+00:00"
+"updated": "2027-01-01T08:26:16.311841+00:00"
 },
 "261231p16": {
 "first_seen": "2026-12-31T20:26:44.005980+00:00",
@@ -4857,7 +4777,7 @@
 ],
 "original": "https://x.com/thsottiaux/status/2138705110570336332",
 "outlet": "@thsottiaux",
-"updated": "2027-01-01T05:26:19.280836+00:00"
+"updated": "2027-01-01T08:26:16.311841+00:00"
 },
 "261231p17": {
 "first_seen": "2026-12-31T20:26:44.005980+00:00",
@@ -4917,7 +4837,7 @@
 ],
 "original": "https://www.wsj.com/business/airlines/faa-inks-deal-for-stake-in-ai-technology-contractor-cae73411?st=nHZ8B6&reflink=article_copyURL_share",
 "outlet": "Wall Street Journal",
-"updated": "2027-01-01T05:26:19.280836+00:00"
+"updated": "2027-01-01T08:26:16.311841+00:00"
 },
 "261231p18": {
 "first_seen": "2026-12-31T20:26:44.005980+00:00",
@@ -4977,7 +4897,7 @@
 ],
 "original": "https://www.theinformation.com/briefings/exclusive-meta-ai-chief-apologizes-employees-leaked-remarks",
 "outlet": "The Information",
-"updated": "2027-01-01T05:26:19.280836+00:00"
+"updated": "2027-01-01T08:26:16.311841+00:00"
 },
 "261231p19": {
 "first_seen": "2026-12-31T20:26:44.005980+00:00",
@@ -5041,7 +4961,7 @@
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-31/nvidia-backed-startup-wins-fcc-approval-for-orbital-data-centers",
 "outlet": "Bloomberg",
-"updated": "2027-01-01T05:26:19.280836+00:00"
+"updated": "2027-01-01T08:26:16.311841+00:00"
 },
 "261231p2": {
 "first_seen": "2026-12-31T08:26:27.199618+00:00",
@@ -5085,7 +5005,7 @@
 ],
 "original": "https://spacexsi.com/news/grok-5",
 "outlet": "SpaceX Super Intelligence",
-"updated": "2027-01-01T05:26:19.280836+00:00"
+"updated": "2027-01-01T08:26:16.311841+00:00"
 },
 "261231p21": {
 "first_seen": "2026-12-31T23:26:42.993583+00:00",
@@ -5101,7 +5021,7 @@
 ],
 "original": "https://9to5mac.com/2026/12/31/grok-5-beta-access/",
 "outlet": "9to5Mac",
-"updated": "2027-01-01T05:26:19.280836+00:00"
+"updated": "2027-01-01T08:26:16.311841+00:00"
 },
 "261231p22": {
 "first_seen": "2026-12-31T23:26:42.993583+00:00",
@@ -5121,7 +5041,7 @@
 ],
 "original": "https://artificialanalysis.ai/articles/grok-5",
 "outlet": "Artificial Analysis",
-"updated": "2027-01-01T05:26:19.280836+00:00"
+"updated": "2027-01-01T08:26:16.311841+00:00"
 },
 "261231p23": {
 "first_seen": "2026-12-31T23:26:42.993583+00:00",
@@ -5169,25 +5089,29 @@
 {
 "name": "Gizmodo",
 "url": "https://gizmodo.com/teslas-robot-soccer-promo-addresses-criticism-raises-more-questions-2000859302"
+},
+{
+"name": "Seoul Economic Daily",
+"url": "https://en.sedaily.com/world/2027/01/01/humanoids-that-play-soccer-tesla-unveils-optimus-gen-3"
 }
 ],
 "original": "https://www.forbes.com/sites/johnkoetsier/2026/12/31/tesla-finally-shows-optimus-gen-3-soccer-sofas-and-sorting-groceries/",
 "outlet": "Forbes",
-"updated": "2027-01-01T05:26:19.280836+00:00"
+"updated": "2027-01-01T08:26:16.311841+00:00"
 },
 "261231p24": {
 "first_seen": "2027-01-01T02:26:26.092928+00:00",
 "more": [],
 "original": "https://www.bloomberg.com/news/articles/2026-12-29/google-labs-team-tries-to-turn-gemini-into-hit-ai-products?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODYwMzkxNiwiZXhwIjoxNzk5MjA4NzE2LCJhcnRpY2xlSWQiOiJUUTk5Qk5UOTZPU0gwMCIsImJjb25uZWN0SWQiOiIwNEFGQkMxQkYyMTA0NUVEODg3MzQxQkQwQzIyNzRBMCJ9.s3AusnrytU9BcC_AMErN0dhde1NtAYwgB5TYiaJBJj0",
 "outlet": "Bloomberg",
-"updated": "2027-01-01T05:26:19.280836+00:00"
+"updated": "2027-01-01T08:26:16.311841+00:00"
 },
 "261231p25": {
 "first_seen": "2027-01-01T02:26:26.092928+00:00",
 "more": [],
 "original": "https://www.semafor.com/article/12/31/2026/ai-labs-hire-outside-safety-auditors-under-white-house-accord",
 "outlet": "Semafor",
-"updated": "2027-01-01T05:26:19.280836+00:00"
+"updated": "2027-01-01T08:26:16.311841+00:00"
 },
 "261231p26": {
 "first_seen": "2027-01-01T05:26:19.280836+00:00",
@@ -5207,7 +5131,7 @@
 ],
 "original": "https://symbolic.software/blog/2026-12-30-whatsapp/",
 "outlet": "Symbolic Software",
-"updated": "2027-01-01T05:26:19.280836+00:00"
+"updated": "2027-01-01T08:26:16.311841+00:00"
 },
 "261231p27": {
 "first_seen": "2027-01-01T05:26:19.280836+00:00",
@@ -5219,11 +5143,15 @@
 {
 "name": "Unite.AI",
 "url": "https://www.unite.ai/anthropic-cto-apologizes-for-claude-privacy-lapses-and-launches-audits/"
+},
+{
+"name": "Business Today",
+"url": "https://www.businesstoday.in/technology/story/anthropic-promises-privacy-reset-in-2027-what-claudes-engineering-head-rahul-patil-has-admitted-576730-2027-01-01"
 }
 ],
 "original": "https://x.com/anthropicai/status/2138823724597948788",
 "outlet": "@anthropicai",
-"updated": "2027-01-01T05:26:19.280836+00:00"
+"updated": "2027-01-01T08:26:16.311841+00:00"
 },
 "261231p3": {
 "first_seen": "2026-12-31T08:26:27.199618+00:00",
@@ -5363,11 +5291,19 @@
 {
 "name": "Breitbart",
 "url": "https://www.breitbart.com/tech/2026/12/31/nsa-and-cybersecurity-agencies-raise-urgency-on-upgrading-encryption-threatened-by-ai/"
+},
+{
+"name": "Business Insider",
+"url": "https://www.businessinsider.com/anthropic-collected-sent-user-data-to-vendor-for-2-years-2026-12"
+},
+{
+"name": "Forbes",
+"url": "https://www.forbes.com/sites/joetoscano1/2027/01/01/anthropic-says-it-sent-chat-titles-other-data-to-fraud-vendor-sift/"
 }
 ],
 "original": "https://x.com/davidrbellamy/status/2138458339247833340",
 "outlet": "@davidrbellamy",
-"updated": "2027-01-01T05:26:19.280836+00:00"
+"updated": "2027-01-01T08:26:16.311841+00:00"
 },
 "261231p8": {
 "first_seen": "2026-12-31T11:26:41.688661+00:00",
@@ -5387,7 +5323,7 @@
 ],
 "original": "https://9to5mac.com/2026/12/30/basecamp-and-hey-maker-discloses-data-breach-affecting-76000-accounts/",
 "outlet": "9to5Mac",
-"updated": "2027-01-01T05:26:19.280836+00:00"
+"updated": "2027-01-01T08:26:16.311841+00:00"
 },
 "261231p9": {
 "first_seen": "2026-12-31T14:26:43.830419+00:00",
@@ -5415,6 +5351,137 @@
 ],
 "original": "https://www.wsj.com/business/retail/americas-car-dealers-have-finally-run-into-a-negotiator-they-cant-wear-down-172b8bab?st=TKvJPE&reflink=desktopwebshare_permalink",
 "outlet": "Wall Street Journal",
-"updated": "2027-01-01T05:26:19.280836+00:00"
+"updated": "2027-01-01T08:26:16.311841+00:00"
+},
+"270101p1": {
+"first_seen": "2027-01-01T08:26:16.311841+00:00",
+"more": [
+{
+"name": "Agence France-Presse",
+"url": "https://gulfnews.com/world/americas/meta-to-pay-texas-150-million-over-cambridge-analytica-scandal-1.500802142"
+}
+],
+"original": "https://news.bloomberglaw.com/tech-and-telecom-law/meta-texas-reach-150-million-deal-in-cambridge-analytica-saga",
+"outlet": "Bloomberg Law",
+"updated": "2027-01-01T08:26:16.311841+00:00"
+},
+"270101p2": {
+"first_seen": "2027-01-01T08:26:16.311841+00:00",
+"more": [],
+"original": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+"outlet": "LessWrong",
+"updated": "2027-01-01T08:26:16.311841+00:00"
+},
+"270101p3": {
+"first_seen": "2027-01-01T08:26:16.311841+00:00",
+"more": [
+{
+"name": "BBC",
+"url": "https://www.bbc.com/news/articles/c6kgxrvmg0m7o"
+},
+{
+"name": "The White House",
+"url": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-7-congressional-bills-into-law/"
+},
+{
+"name": "The Hill",
+"url": "https://thehill.com/homenews/administration/6310107-trump-chinese-car-ban-national-security/"
+},
+{
+"name": "Agence France-Presse",
+"url": "https://www.afp.com/en/trump-signs-bill-banning-chinese-car-sales-us-15-years"
+},
+{
+"name": "South China Morning Post",
+"url": "https://www.scmp.com/economy/china-economy/article/3380010/what-will-us-ban-chinese-cars-mean-auto-industrys-future"
+},
+{
+"name": "Reuters",
+"url": "https://www.nbcnews.com/world/asia/china-vows-countermeasures-us-law-banning-chinese-cars-rcna617333"
+},
+{
+"name": "Australian Financial Review",
+"url": "https://www.afr.com/world/north-america/us-automakers-the-winner-as-trump-slaps-total-ban-on-chinese-cars-20270101-p61plz"
+},
+{
+"name": "CleanTechnica",
+"url": "https://cleantechnica.com/2026/12/31/trump-congress-ban-chinese-cars-in-usa/"
+},
+{
+"name": "Wall Street Journal",
+"url": "https://www.wsj.com/business/autos/the-u-s-has-banned-chinese-cars-here-are-five-things-to-know-264102bd"
+},
+{
+"name": "ABC News",
+"url": "https://abcnews.com/Business/wireStory/trump-signs-bill-banning-chinese-autos-us-15-139280257"
+},
+{
+"name": "Global News",
+"url": "https://globalnews.ca/news/12211552/us-china-vehicle-ban/"
+},
+{
+"name": "Forbes",
+"url": "https://www.forbes.com/sites/zacharyfolk/2026/12/31/trump-signs-chinese-car-ban-into-law/"
+},
+{
+"name": "CNN",
+"url": "https://cnn.com/2026/12/31/business/trump-china-car-ban-hnk"
+},
+{
+"name": "Axios",
+"url": "https://www.axios.com/2026/12/31/trump-china-vehicle-auto-ban"
+},
+{
+"name": "Al Jazeera",
+"url": "https://www.aljazeera.com/economy/2026/12/31/trump-signs-law-targeting-chinese-vehicle-technology-over-us-security-fears"
+},
+{
+"name": "Select Committee on the CCP",
+"url": "https://chinaselectcommittee.house.gov/media/press-releases/president-trump-drives-american-national-security-forward-signs-ban-on-chinese-vehicles"
+},
+{
+"name": "FOX 32 Chicago",
+"url": "https://www.fox32chicago.com/news/trump-signs-law-banning-chinese-vehicles"
+},
+{
+"name": "ZeroHedge News",
+"url": "https://www.zerohedge.com/markets/trump-just-banned-chinese-cars-15-years-after-saying-hed-be-okay-them-being-built-here"
+},
+{
+"name": "Digital Trends",
+"url": "https://www.digitaltrends.com/cars/americas-latest-car-policy-has-been-signed-by-the-president-and-the-ban-will-last-for-15-years/"
+}
+],
+"original": "https://apnews.com/article/trump-chinese-car-ban-bill-c5a9fdb08871ad61013e6ed2a78d191d",
+"outlet": "Associated Press",
+"updated": "2027-01-01T08:26:16.311841+00:00"
+},
+"270101p4": {
+"first_seen": "2027-01-01T08:26:16.311841+00:00",
+"more": [
+{
+"name": "TechCrunch",
+"url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
+},
+{
+"name": "HotAir",
+"url": "https://hotair.com/john-s-2/2026/12/31/ai-is-on-the-verge-of-new-things-some-good-and-some-bad-n3822380"
+},
+{
+"name": "Reason",
+"url": "https://reason.com/volokh/2026/12/31/the-2026-year-end-report/"
+},
+{
+"name": "Mediaite",
+"url": "https://www.mediaite.com/media/tech/experts-believe-ai-has-created-a-new-kind-of-math-looks-totally-strange-to-me/"
+},
+{
+"name": "The Hill",
+"url": "https://thehill.com/newsletters/1230-report/6310157-trumps-dc-projects-face-public-scrutiny/"
+}
+],
+"original": "https://www.nytimes.com/2026/12/31/science/ai-new-ideas-revisited.html?unlocked_article_code=1.cFE.sxWO.6w4GGQEpfD34&smid=url-share",
+"outlet": "New York Times",
+"updated": "2027-01-01T08:26:16.311841+00:00"
 }
 }
