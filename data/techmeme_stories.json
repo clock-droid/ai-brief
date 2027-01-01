@@ -1,40 +1,4 @@
 {
-"261228p21": {
-"first_seen": "2026-12-28T23:27:27.131221+00:00",
-"more": [
-{
-"name": "The Next Web",
-"url": "https://thenextweb.com/news/ansible-galaxy-breach-lava-security-red-hat-offline"
-},
-{
-"name": "RuntimeWire",
-"url": "https://runtimewire.com/article/ansible-community-confirms-security-incident-behind-galaxy-outage"
-},
-{
-"name": "RuntimeWire",
-"url": "https://runtimewire.com/article/ansible-galaxy-returns-http-503-nearly-35-hours-after-maintenance-notice"
-},
-{
-"name": "SiliconANGLE",
-"url": "https://siliconangle.com/2026/12/28/hackers-breach-ansible-galaxy-automation-workflow-registry/"
-},
-{
-"name": "Security Boulevard",
-"url": "https://securityboulevard.com/2026/12/lava-uncovers-major-breach-of-ansibles-official-registry-raising-software-supply-chain-risks/"
-},
-{
-"name": "The Hacker News",
-"url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html"
-},
-{
-"name": "Cyber Security News",
-"url": "https://cybersecuritynews.com/hackers-exploit-ansible-galaxy-zero-day/"
-}
-],
-"original": "https://lava.security/blog/ansible-galaxy-compromise",
-"outlet": "Lava",
-"updated": "2026-12-29T17:27:01.893684+00:00"
-},
 "261228p22": {
 "first_seen": "2026-12-29T02:26:47.077053+00:00",
 "more": [
@@ -3558,7 +3522,7 @@
 ],
 "original": "https://www.axios.com/2026/12/30/snap-meta-social-media-settlement",
 "outlet": "Axios",
-"updated": "2026-12-31T23:26:42.993583+00:00"
+"updated": "2027-01-01T02:26:26.092928+00:00"
 },
 "261230p25": {
 "first_seen": "2026-12-30T17:26:42.065289+00:00",
@@ -4325,11 +4289,27 @@
 {
 "name": "Pushin.eu",
 "url": "https://pushin.eu/blog/2026-12-31-ssh-keys-and-quantum-computers"
+},
+{
+"name": "The Indian Express",
+"url": "https://indianexpress.com/article/technology/tech-news-technology/us-nsa-cryptographic-algorithms-at-risk-future-ai-11028606/"
+},
+{
+"name": "ZeroHedge News",
+"url": "https://www.zerohedge.com/ai/nsa-names-encryption-drop-immediately-after-ai-labs-secret-discoveries"
+},
+{
+"name": "Techaeris",
+"url": "https://techaeris.com/2026/12/31/nsa-post-quantum-cryptography-algorithms/"
+},
+{
+"name": "BleepingComputer",
+"url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/"
 }
 ],
 "original": "https://www.reuters.com/business/finance/after-weeks-speculation-nsa-identifies-vulnerable-cryptographic-algorithms-2026-12-30/",
 "outlet": "Reuters",
-"updated": "2026-12-31T23:26:42.993583+00:00"
+"updated": "2027-01-01T02:26:26.092928+00:00"
 },
 "261230p33": {
 "first_seen": "2026-12-31T02:26:28.125168+00:00",
@@ -4405,7 +4385,7 @@
 ],
 "original": "https://www.coindesk.com/business/2026/12/30/coinbase-says-solana-deposit-bug-behind-usd87-5-million-hack-of-corporate-funds",
 "outlet": "CoinDesk",
-"updated": "2026-12-31T23:26:42.993583+00:00"
+"updated": "2027-01-01T02:26:26.092928+00:00"
 },
 "261230p34": {
 "first_seen": "2026-12-31T02:26:28.125168+00:00",
@@ -4737,7 +4717,7 @@
 ],
 "original": "https://www.theguardian.com/technology/2026/dec/31/woolworths-announces-1bn-in-lost-sales-from-cyber-attacks",
 "outlet": "The Guardian",
-"updated": "2026-12-31T23:26:42.993583+00:00"
+"updated": "2027-01-01T02:26:26.092928+00:00"
 },
 "261230p4": {
 "first_seen": "2026-12-30T08:26:23.645298+00:00",
@@ -5001,7 +4981,7 @@
 ],
 "original": "https://www.reuters.com/markets/commodities/xcel-energy-signs-ai-data-center-power-deal-with-hyperscaler-invest-8-billion-2026-12-31/",
 "outlet": "Reuters",
-"updated": "2026-12-31T23:26:42.993583+00:00"
+"updated": "2027-01-01T02:26:26.092928+00:00"
 },
 "261231p11": {
 "first_seen": "2026-12-31T17:26:52.755624+00:00",
@@ -5021,7 +5001,7 @@
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-31/france-s-id-card-agency-suspends-site-after-cyberattack",
 "outlet": "Bloomberg",
-"updated": "2026-12-31T23:26:42.993583+00:00"
+"updated": "2027-01-01T02:26:26.092928+00:00"
 },
 "261231p12": {
 "first_seen": "2026-12-31T20:26:44.005980+00:00",
@@ -5053,7 +5033,7 @@
 ],
 "original": "https://x.com/drakefjustin/status/2138571461627420929",
 "outlet": "@drakefjustin",
-"updated": "2026-12-31T23:26:42.993583+00:00"
+"updated": "2027-01-01T02:26:26.092928+00:00"
 },
 "261231p13": {
 "first_seen": "2026-12-31T20:26:44.005980+00:00",
@@ -5085,7 +5065,7 @@
 ],
 "original": "https://www.theinformation.com/briefings/exclusive-hackers-breached-datadog-system-accessed-partner-data",
 "outlet": "The Information",
-"updated": "2026-12-31T23:26:42.993583+00:00"
+"updated": "2027-01-01T02:26:26.092928+00:00"
 },
 "261231p14": {
 "first_seen": "2026-12-31T20:26:44.005980+00:00",
@@ -5101,11 +5081,19 @@
 {
 "name": "Implicator.ai",
 "url": "https://www.implicator.ai/river-ai-river-1-base-open-weight-model-license/"
+},
+{
+"name": "Simon Willison's Weblog",
+"url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/"
+},
+{
+"name": "SiliconANGLE",
+"url": "https://siliconangle.com/2026/12/31/river-ai-releases-cutting-edge-river-1-base-model-developed-in-60-days/"
 }
 ],
 "original": "https://river.ai/river-1-base",
 "outlet": "River AI",
-"updated": "2026-12-31T23:26:42.993583+00:00"
+"updated": "2027-01-01T02:26:26.092928+00:00"
 },
 "261231p15": {
 "first_seen": "2026-12-31T20:26:44.005980+00:00",
@@ -5121,11 +5109,15 @@
 {
 "name": "iThinkDifferent",
 "url": "https://www.ithinkdiff.com/chatgpt-desktop-app-uploads-private-code/"
+},
+{
+"name": "SiliconANGLE",
+"url": "https://siliconangle.com/2026/12/31/chatgpt-desktop-bug-sent-users-code-to-openai-servers/"
 }
 ],
 "original": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
 "outlet": "Mooth",
-"updated": "2026-12-31T23:26:42.993583+00:00"
+"updated": "2027-01-01T02:26:26.092928+00:00"
 },
 "261231p16": {
 "first_seen": "2026-12-31T20:26:44.005980+00:00",
@@ -5141,7 +5133,7 @@
 ],
 "original": "https://x.com/thsottiaux/status/2138705110570336332",
 "outlet": "@thsottiaux",
-"updated": "2026-12-31T23:26:42.993583+00:00"
+"updated": "2027-01-01T02:26:26.092928+00:00"
 },
 "261231p17": {
 "first_seen": "2026-12-31T20:26:44.005980+00:00",
@@ -5173,11 +5165,31 @@
 {
 "name": "Channel NewsAsia",
 "url": "https://www.channelnewsasia.com/business/faa-finalizes-deal-potential-stake-in-ai-startup-air-space-intelligence-6745221"
+},
+{
+"name": "TechCrunch",
+"url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/"
+},
+{
+"name": "The Boston Globe",
+"url": "https://www.bostonglobe.com/2026/12/31/business/faa-finalizes-deal-potential-stake-ai-startup-air-space-intelligence/"
+},
+{
+"name": "The Hill",
+"url": "https://thehill.com/policy/transportation/6311124-faa-signs-ai-startup-deal/"
+},
+{
+"name": "Bloomberg",
+"url": "https://www.bloomberg.com/news/articles/2026-12-31/faa-finalizes-deal-for-us-to-acquire-stake-in-contractor-asi"
+},
+{
+"name": "Unite.AI",
+"url": "https://www.unite.ai/faa-secures-cashless-warrant-from-air-space-intelligence/"
 }
 ],
 "original": "https://www.wsj.com/business/airlines/faa-inks-deal-for-stake-in-ai-technology-contractor-cae73411?st=nHZ8B6&reflink=article_copyURL_share",
 "outlet": "Wall Street Journal",
-"updated": "2026-12-31T23:26:42.993583+00:00"
+"updated": "2027-01-01T02:26:26.092928+00:00"
 },
 "261231p18": {
 "first_seen": "2026-12-31T20:26:44.005980+00:00",
@@ -5229,11 +5241,15 @@
 {
 "name": "Silver Bulletin",
 "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future"
+},
+{
+"name": "New York Times",
+"url": "https://www.nytimes.com/2026/12/31/science/meta-ai-chief-apologizes.html?unlocked_article_code=1.cVE.HAMp.Ng3Y8gcd0gZT&smid=url-share"
 }
 ],
 "original": "https://www.theinformation.com/briefings/exclusive-meta-ai-chief-apologizes-employees-leaked-remarks",
 "outlet": "The Information",
-"updated": "2026-12-31T23:26:42.993583+00:00"
+"updated": "2027-01-01T02:26:26.092928+00:00"
 },
 "261231p19": {
 "first_seen": "2026-12-31T20:26:44.005980+00:00",
@@ -5293,7 +5309,7 @@
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-31/nvidia-backed-startup-wins-fcc-approval-for-orbital-data-centers",
 "outlet": "Bloomberg",
-"updated": "2026-12-31T23:26:42.993583+00:00"
+"updated": "2027-01-01T02:26:26.092928+00:00"
 },
 "261231p2": {
 "first_seen": "2026-12-31T08:26:27.199618+00:00",
@@ -5321,11 +5337,19 @@
 {
 "name": "RuntimeWire",
 "url": "https://runtimewire.com/article/spacex-sets-grok-5-long-context-pricing-at-3-standard-rates-after-beta"
+},
+{
+"name": "iClarified",
+"url": "https://www.iclarified.com/104850/spacex-launches-grok-5-in-beta"
+},
+{
+"name": "TestingCatalog AI News",
+"url": "https://www.testingcatalog.com/spacexsi-launches-grok-5-in-closed-beta-and-ultra-users/"
 }
 ],
 "original": "https://spacexsi.com/news/grok-5",
 "outlet": "SpaceX Super Intelligence",
-"updated": "2026-12-31T23:26:42.993583+00:00"
+"updated": "2027-01-01T02:26:26.092928+00:00"
 },
 "261231p21": {
 "first_seen": "2026-12-31T23:26:42.993583+00:00",
@@ -5337,7 +5361,7 @@
 ],
 "original": "https://9to5mac.com/2026/12/31/grok-5-beta-access/",
 "outlet": "9to5Mac",
-"updated": "2026-12-31T23:26:42.993583+00:00"
+"updated": "2027-01-01T02:26:26.092928+00:00"
 },
 "261231p22": {
 "first_seen": "2026-12-31T23:26:42.993583+00:00",
@@ -5345,11 +5369,19 @@
 {
 "name": "Wccftech",
 "url": "https://wccftech.com/are-frontier-ai-models-getting-dumber-gpt-6-3-astra-gemini-neon-claude-users-report-sharp-quality-drops-with-some-evidence-to-back-them-up/"
+},
+{
+"name": "Inven Global",
+"url": "https://www.invenglobal.com/articles/30693/there-is-now-a-clear-path-to-1-musk-touts-spacexs-grok-5"
+},
+{
+"name": "Artificial Analysis",
+"url": "https://artificialanalysis.ai/models/grok-5"
 }
 ],
 "original": "https://artificialanalysis.ai/articles/grok-5",
 "outlet": "Artificial Analysis",
-"updated": "2026-12-31T23:26:42.993583+00:00"
+"updated": "2027-01-01T02:26:26.092928+00:00"
 },
 "261231p23": {
 "first_seen": "2026-12-31T23:26:42.993583+00:00",
@@ -5393,11 +5425,29 @@
 {
 "name": "RuntimeWire",
 "url": "https://runtimewire.com/article/tesla-says-optimus-gen-3-robots-chased-a-soccer-ball-using-onboard-ai"
+},
+{
+"name": "Gizmodo",
+"url": "https://gizmodo.com/teslas-robot-soccer-promo-addresses-criticism-raises-more-questions-2000859302"
 }
 ],
 "original": "https://www.forbes.com/sites/johnkoetsier/2026/12/31/tesla-finally-shows-optimus-gen-3-soccer-sofas-and-sorting-groceries/",
 "outlet": "Forbes",
-"updated": "2026-12-31T23:26:42.993583+00:00"
+"updated": "2027-01-01T02:26:26.092928+00:00"
+},
+"261231p24": {
+"first_seen": "2027-01-01T02:26:26.092928+00:00",
+"more": [],
+"original": "https://www.bloomberg.com/news/articles/2026-12-29/google-labs-team-tries-to-turn-gemini-into-hit-ai-products?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODYwMzkxNiwiZXhwIjoxNzk5MjA4NzE2LCJhcnRpY2xlSWQiOiJUUTk5Qk5UOTZPU0gwMCIsImJjb25uZWN0SWQiOiIwNEFGQkMxQkYyMTA0NUVEODg3MzQxQkQwQzIyNzRBMCJ9.s3AusnrytU9BcC_AMErN0dhde1NtAYwgB5TYiaJBJj0",
+"outlet": "Bloomberg",
+"updated": "2027-01-01T02:26:26.092928+00:00"
+},
+"261231p25": {
+"first_seen": "2027-01-01T02:26:26.092928+00:00",
+"more": [],
+"original": "https://www.semafor.com/article/12/31/2026/ai-labs-hire-outside-safety-auditors-under-white-house-accord",
+"outlet": "Semafor",
+"updated": "2027-01-01T02:26:26.092928+00:00"
 },
 "261231p3": {
 "first_seen": "2026-12-31T08:26:27.199618+00:00",
@@ -5409,7 +5459,7 @@
 ],
 "original": "https://www.reuters.com/world/china/china-reliant-foreign-chipmaking-gear-us-curbs-loom-records-show-2026-12-31/",
 "outlet": "Reuters",
-"updated": "2026-12-31T23:26:42.993583+00:00"
+"updated": "2027-01-01T02:26:26.092928+00:00"
 },
 "261231p4": {
 "first_seen": "2026-12-31T08:26:27.199618+00:00",
@@ -5449,7 +5499,7 @@
 ],
 "original": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
 "outlet": "Soulless",
-"updated": "2026-12-31T23:26:42.993583+00:00"
+"updated": "2027-01-01T02:26:26.092928+00:00"
 },
 "261231p6": {
 "first_seen": "2026-12-31T08:26:27.199618+00:00",
@@ -5481,7 +5531,7 @@
 ],
 "original": "https://www.ft.com/content/49558a5c-5e99-41f9-9659-f0907cbcdb0f?accessToken=zwAAAaLK0uF5kc9JVYpcXplB-dOWWfCQfLzbDw.MEQCIDzPfXbNZ2techOYkG81LSsMj2m6CPhGgHOKuT793MZkAiAQAImFYclwIX1IiuChRY8WFGNjRgOIOCkJFKuVRFVZcQ&sharetype=gift&token=235bf89c-8a3a-462e-8bb7-da41d48acf31",
 "outlet": "Financial Times",
-"updated": "2026-12-31T23:26:42.993583+00:00"
+"updated": "2027-01-01T02:26:26.092928+00:00"
 },
 "261231p7": {
 "first_seen": "2026-12-31T11:26:41.688661+00:00",
@@ -5529,11 +5579,19 @@
 {
 "name": "The Coin Republic",
 "url": "https://www.thecoinrepublic.com/2026/12/31/anthropic-stock-drops-6-today-heres-why/"
+},
+{
+"name": "Wall Street Journal",
+"url": "https://www.wsj.com/tech/ai/u-s-urges-faster-exit-from-older-encryption-after-ai-finds-flaws-2cd3f98c"
+},
+{
+"name": "Breitbart",
+"url": "https://www.breitbart.com/tech/2026/12/31/nsa-and-cybersecurity-agencies-raise-urgency-on-upgrading-encryption-threatened-by-ai/"
 }
 ],
 "original": "https://x.com/davidrbellamy/status/2138458339247833340",
 "outlet": "@davidrbellamy",
-"updated": "2026-12-31T23:26:42.993583+00:00"
+"updated": "2027-01-01T02:26:26.092928+00:00"
 },
 "261231p8": {
 "first_seen": "2026-12-31T11:26:41.688661+00:00",
@@ -5553,7 +5611,7 @@
 ],
 "original": "https://9to5mac.com/2026/12/30/basecamp-and-hey-maker-discloses-data-breach-affecting-76000-accounts/",
 "outlet": "9to5Mac",
-"updated": "2026-12-31T23:26:42.993583+00:00"
+"updated": "2027-01-01T02:26:26.092928+00:00"
 },
 "261231p9": {
 "first_seen": "2026-12-31T14:26:43.830419+00:00",
@@ -5581,6 +5639,6 @@
 ],
 "original": "https://www.wsj.com/business/retail/americas-car-dealers-have-finally-run-into-a-negotiator-they-cant-wear-down-172b8bab?st=TKvJPE&reflink=desktopwebshare_permalink",
 "outlet": "Wall Street Journal",
-"updated": "2026-12-31T23:26:42.993583+00:00"
+"updated": "2027-01-01T02:26:26.092928+00:00"
 }
 }
