@@ -1,260 +1,4 @@
 {
-"261229p14": {
-"first_seen": "2026-12-29T20:26:44.636083+00:00",
-"more": [
-{
-"name": "Reuters",
-"url": "https://www.reuters.com/business/media-telecom/spacex-seeks-us-approval-lunarlink-moon-network-2026-12-29/"
-},
-{
-"name": "PCMag",
-"url": "https://www.pcmag.com/news/starlink-on-the-moon-spacex-asks-fcc-to-approve-605-satellite-lunarlink"
-},
-{
-"name": "Barron's Online",
-"url": "https://www.barrons.com/articles/spacex-stock-lunarlink-moon-satellites-3f94c5f3"
-},
-{
-"name": "NewsMax.com",
-"url": "https://www.newsmax.com/finance/streettalk/spacex-moon-satellites/2026/12/29/id/1281033/"
-},
-{
-"name": "IEEE Spectrum",
-"url": "https://spectrum.ieee.org/moon-radio-spectrum"
-},
-{
-"name": "Dow Jones Newswires",
-"url": "https://www.morningstar.com/news/dow-jones/202612293120/spacex-applies-to-launch-moon-connectivity-service-lunarlink"
-},
-{
-"name": "Yahoo Finance",
-"url": "https://finance.yahoo.com/technology/article/spacex-stock-rises-after-seeking-approval-to-bring-starlink-like-network-to-the-moon-161004502.html"
-},
-{
-"name": "Forbes Middle East",
-"url": "https://www.forbesmiddleeast.com/innovation/technology/spacex-asks-us-to-approve-605-satellites-to-link-the-moon-with-earth"
-},
-{
-"name": "Dow Jones Newswires",
-"url": "https://www.morningstar.com/news/dow-jones/202612294739/communications-services-stocks-fall-communications-services-roundup"
-},
-{
-"name": "Reuters",
-"url": "https://www.arabnews.com/world/spacex-seeks-us-approval-for-lunarlink-satellite-network-around-moon-3018234"
-},
-{
-"name": "Mashable",
-"url": "https://mashable.com/science/spacex-moon-satellite-communications"
-},
-{
-"name": "Gizmodo",
-"url": "https://gizmodo.com/spacex-wants-to-build-a-satellite-network-around-the-moon-2000858318"
-},
-{
-"name": "The Information",
-"url": "https://www.theinformation.com/briefings/spacex-seeks-fcc-approval-605-satellite-moon-network"
-},
-{
-"name": "SiliconANGLE",
-"url": "https://siliconangle.com/2026/12/29/spacex-seeks-regulatory-approval-for-new-lunar-satellite-constellation/"
-},
-{
-"name": "ICFS Portal",
-"url": "https://fccprod.servicenowservices.com/icfs?id=ibfs_application_summary&number=SAT-LOA-20261228-00510"
-},
-{
-"name": "New Atlas",
-"url": "https://newatlas.com/space-systems/spacex-lunarlink-605-satellite-system-fcc-application/"
-}
-],
-"original": "https://www.bloomberg.com/news/articles/2026-12-29/spacex-asks-to-launch-satellite-network-for-moon-communications",
-"outlet": "Bloomberg",
-"updated": "2026-12-30T14:26:43.730535+00:00"
-},
-"261229p15": {
-"first_seen": "2026-12-29T20:26:44.636083+00:00",
-"more": [
-{
-"name": "Financial Times",
-"url": "https://www.ft.com/content/85a8f4da-e83f-4b60-8903-e438df930d54"
-},
-{
-"name": "Türkiye Today",
-"url": "https://www.turkiyetoday.com/business/hacker-steals-code-from-two-of-googles-gemini-4-ai-models-in-cloud-testing-breach-3235526"
-},
-{
-"name": "Futurism",
-"url": "https://futurism.com/artificial-intelligence/google-hacker-stole-ai-models"
-},
-{
-"name": "Khaama Press",
-"url": "https://www.khaama.com/gemini-code-theft-google-mistral-breaches/"
-},
-{
-"name": "Ukrainian National News",
-"url": "https://unn.ua/en/news/google-said-that-a-hacker-stole-the-code-for-two-ai-models-during-the-christmas-holidays"
-},
-{
-"name": "The Stack",
-"url": "https://www.thestack.technology/hackers-make-off-with-googles-gemini-model-code-in-christmas-attack/"
-},
-{
-"name": "Bloomberg",
-"url": "https://www.bloomberg.com/news/videos/2026-12-29/hacker-steals-google-gemini-ai-code-video"
-},
-{
-"name": "Semafor",
-"url": "https://www.semafor.com/article/12/29/2026/google-says-some-gemini-code-stolen"
-},
-{
-"name": "The Independent",
-"url": "https://www.independent.co.uk/news/uk/home-news/google-cyber-attack-christmas-ai-b3109708.html"
-},
-{
-"name": "Bloomberg Law",
-"url": "https://news.bloomberglaw.com/tech-and-telecom-law/google-system-breached-by-hacker-who-stole-gemini-ai-code-1"
-},
-{
-"name": "BBC",
-"url": "https://www.bbc.com/news/articles/cw3dd82971jgo"
-},
-{
-"name": "San Diego Union-Tribune",
-"url": "https://www.sandiegouniontribune.com/2026/12/29/google-system-breached-by-hacker-who-stole-gemini-ai-code/"
-},
-{
-"name": "Kuwait Times",
-"url": "https://kuwaittimes.com/article/56425/business/google-says-hacker-copied-code-from-two-gemini-ai-models/"
-},
-{
-"name": "NZ Herald",
-"url": "https://www.nzherald.co.nz/world/google-says-hacker-accessed-code-from-ai-models-gemini-4-hydrogen-and-carbon/46B4SL7PQRBN3FV3TAYLNFEBEA/"
-},
-{
-"name": "Livemint",
-"url": "https://www.livemint.com/companies/news/fbi-to-investigate-as-google-says-hacker-stole-software-code-from-recently-released-ai-models-11798598159619.html"
-},
-{
-"name": "France 24",
-"url": "https://www.france24.com/en/technology/20261230-hacker-copied-code-for-two-gemini-ai-models-google-says"
-},
-{
-"name": "Euronews",
-"url": "https://www.euronews.com/2026/12/30/google-says-hacker-stole-code-behind-two-of-its-gemini-ai-models"
-},
-{
-"name": "Al Jazeera",
-"url": "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models"
-},
-{
-"name": "RTÉ",
-"url": "https://www.rte.ie/news/business/2026/1230/1604293-google-says-hacker-accessed-code-from-two-ai-models/"
-},
-{
-"name": "Seoul Economic Daily",
-"url": "https://en.sedaily.com/world/2026/12/30/hackers-steal-code-for-two-google-gemini-models"
-},
-{
-"name": "TheJournal.ie",
-"url": "https://www.thejournal.ie/google-ai-code-hack-7271313-Dec2026/"
-},
-{
-"name": "NPowerUser",
-"url": "https://nokiapoweruser.com/google-confirms-gemini-4-hydrogen-carbon-code-theft-breach/"
-},
-{
-"name": "US Securities …",
-"url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm"
-},
-{
-"name": "Tom's Hardware",
-"url": "https://www.tomshardware.com/tech-industry/cyber-security/google-reports-that-hackers-got-their-hands-on-copies-of-code-related-to-its-latest-gemini-4-models-company-stops-short-of-saying-that-crucial-model-weights-were-stolen"
-},
-{
-"name": "Los Angeles Times",
-"url": "https://www.latimes.com/business/story/2026-12-30/ai-encryption-fears-grow-as-google-investigates-gemini-code-theft"
-},
-{
-"name": "CryptoPotato",
-"url": "https://cryptopotato.com/googles-gemini-ai-hacked-over-christmas-what-did-the-attacker-steal/"
-},
-{
-"name": "Newser",
-"url": "https://www.newser.com/story/402464/hackers-breach-google-steal-code-from-new-gemini-models.html"
-},
-{
-"name": "MacRumors",
-"url": "https://www.macrumors.com/2026/12/29/hacker-stole-google-gemini-ai-code/"
-},
-{
-"name": "Google",
-"url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
-},
-{
-"name": "Livemint",
-"url": "https://www.livemint.com/technology/google-cyberattack-gemini-4-hydrogen-gemini-4-carbon-ai-code-stolen-in-hack-why-are-experts-alarmed-11798636429212.html"
-},
-{
-"name": "Fortune",
-"url": "https://fortune.com/2026/12/30/code-for-powerful-google-gemini-ai-models-stolen-in-christmas-cyberattack/"
-},
-{
-"name": "Taipei Times",
-"url": "https://www.taipeitimes.com/News/biz/archives/2026/12/31/2003870355"
-},
-{
-"name": "Seoul Economic Daily",
-"url": "https://en.sedaily.com/world/2026/12/30/hackers-steal-googles-top-ai-code-in-material-security"
-}
-],
-"original": "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/",
-"outlet": "Reuters",
-"updated": "2026-12-30T17:26:42.065289+00:00"
-},
-"261229p16": {
-"first_seen": "2026-12-29T20:26:44.636083+00:00",
-"more": [
-{
-"name": "The Decoder",
-"url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/"
-},
-{
-"name": "RuntimeWire",
-"url": "https://runtimewire.com/article/github-account-posts-more-than-18-million-lines-of-lean-for-a-claimed-proof-of"
-},
-{
-"name": "The Neuron",
-"url": "https://www.theneuron.ai/news/anonymous-langlands-proof-math-ai/"
-},
-{
-"name": "SiliconANGLE",
-"url": "https://siliconangle.com/2026/12/29/ai-assisted-proof-claims-to-settle-part-of-maths-grand-unified-theory-the-langlands-program/"
-},
-{
-"name": "Mashable",
-"url": "https://mashable.com/tech/grand-unified-theory-mathematics-uploaded-github-anonymously-ai"
-},
-{
-"name": "constantterm on GitHub",
-"url": "https://github.com/constantterm/gln"
-},
-{
-"name": "Tech Times",
-"url": "https://www.techtimes.com/articles/333168/20261230/anonymous-langlands-proof-clears-five-eight-mit-checks-math-terms-author-wrote.htm"
-},
-{
-"name": "Decrypt",
-"url": "https://decrypt.co/385827/anonymous-github-user-solved-math-biggest-problems-claude"
-},
-{
-"name": "MIT Mathematics",
-"url": "https://math.mit.edu/~drew/gln/"
-}
-],
-"original": "https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/",
-"outlet": "Scientific American",
-"updated": "2026-12-31T11:26:41.688661+00:00"
-},
 "261229p17": {
 "first_seen": "2026-12-29T23:26:36.295482+00:00",
 "more": [
@@ -3729,7 +3473,7 @@
 ],
 "original": "https://www.wsj.com/business/airlines/faa-inks-deal-for-stake-in-ai-technology-contractor-cae73411?st=nHZ8B6&reflink=article_copyURL_share",
 "outlet": "Wall Street Journal",
-"updated": "2027-01-01T20:26:22.108401+00:00"
+"updated": "2027-01-01T23:26:34.909622+00:00"
 },
 "261231p18": {
 "first_seen": "2026-12-31T20:26:44.005980+00:00",
@@ -3937,11 +3681,15 @@
 {
 "name": "9to5Mac",
 "url": "https://9to5mac.com/2026/12/31/grok-5-beta-access/"
+},
+{
+"name": "RuntimeWire",
+"url": "https://runtimewire.com/article/spacex-bars-grok-5-beta-customers-from-training-other-ai-on-its-outputs"
 }
 ],
 "original": "https://spacexsi.com/news/grok-5",
 "outlet": "SpaceX Super Intelligence",
-"updated": "2027-01-01T20:26:22.108401+00:00"
+"updated": "2027-01-01T23:26:34.909622+00:00"
 },
 "261231p21": {
 "first_seen": "2026-12-31T23:26:42.993583+00:00",
@@ -3965,7 +3713,7 @@
 ],
 "original": "https://9to5mac.com/2026/12/31/grok-5-beta-access/",
 "outlet": "9to5Mac",
-"updated": "2027-01-01T17:26:39.485639+00:00"
+"updated": "2027-01-01T23:26:34.909622+00:00"
 },
 "261231p22": {
 "first_seen": "2026-12-31T23:26:42.993583+00:00",
@@ -3989,7 +3737,7 @@
 ],
 "original": "https://artificialanalysis.ai/articles/grok-5",
 "outlet": "Artificial Analysis",
-"updated": "2027-01-01T20:26:22.108401+00:00"
+"updated": "2027-01-01T23:26:34.909622+00:00"
 },
 "261231p23": {
 "first_seen": "2026-12-31T23:26:42.993583+00:00",
@@ -4061,11 +3809,15 @@
 {
 "name": "Mashable",
 "url": "https://mashable.com/tech/tesla-robots-play-soccer-unitree-robots-dance"
+},
+{
+"name": "Barron's Online",
+"url": "https://www.barrons.com/articles/tesla-stock-optimus-gen-3-ai-78c012ef"
 }
 ],
 "original": "https://www.forbes.com/sites/johnkoetsier/2026/12/31/tesla-finally-shows-optimus-gen-3-soccer-sofas-and-sorting-groceries/",
 "outlet": "Forbes",
-"updated": "2027-01-01T20:26:22.108401+00:00"
+"updated": "2027-01-01T23:26:34.909622+00:00"
 },
 "261231p24": {
 "first_seen": "2027-01-01T02:26:26.092928+00:00",
@@ -4077,14 +3829,14 @@
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-29/google-labs-team-tries-to-turn-gemini-into-hit-ai-products?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODYwMzkxNiwiZXhwIjoxNzk5MjA4NzE2LCJhcnRpY2xlSWQiOiJUUTk5Qk5UOTZPU0gwMCIsImJjb25uZWN0SWQiOiIwNEFGQkMxQkYyMTA0NUVEODg3MzQxQkQwQzIyNzRBMCJ9.s3AusnrytU9BcC_AMErN0dhde1NtAYwgB5TYiaJBJj0",
 "outlet": "Bloomberg",
-"updated": "2027-01-01T20:26:22.108401+00:00"
+"updated": "2027-01-01T23:26:34.909622+00:00"
 },
 "261231p25": {
 "first_seen": "2027-01-01T02:26:26.092928+00:00",
 "more": [],
 "original": "https://www.semafor.com/article/12/31/2026/ai-labs-hire-outside-safety-auditors-under-white-house-accord",
 "outlet": "Semafor",
-"updated": "2027-01-01T20:26:22.108401+00:00"
+"updated": "2027-01-01T23:26:34.909622+00:00"
 },
 "261231p26": {
 "first_seen": "2027-01-01T05:26:19.280836+00:00",
@@ -4104,7 +3856,7 @@
 ],
 "original": "https://symbolic.software/blog/2026-12-30-whatsapp/",
 "outlet": "Symbolic Software",
-"updated": "2027-01-01T20:26:22.108401+00:00"
+"updated": "2027-01-01T23:26:34.909622+00:00"
 },
 "261231p27": {
 "first_seen": "2027-01-01T05:26:19.280836+00:00",
@@ -4140,11 +3892,27 @@
 {
 "name": "RuntimeWire",
 "url": "https://runtimewire.com/article/anthropic-admits-it-sent-years-of-claude-chat-titles-to-fraud-vendor-sift"
+},
+{
+"name": "Sulat AI & Tech News",
+"url": "https://news.sulat.com/2027/01/02/claude-desktop-code-notes/"
+},
+{
+"name": "Bloomberg",
+"url": "https://www.bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data"
+},
+{
+"name": "AMBCrypto",
+"url": "https://ambcrypto.com/all-about-how-anthropics-privacy-controversy-sent-ant-down-by-over-7/"
+},
+{
+"name": "Michael Tsai",
+"url": "https://mjtsai.com/blog/2026/12/31/claude-apps-sift-and-glistening-summit-data-collection/"
 }
 ],
 "original": "https://x.com/anthropicai/status/2138823724597948788",
 "outlet": "@anthropicai",
-"updated": "2027-01-01T20:26:22.108401+00:00"
+"updated": "2027-01-01T23:26:34.909622+00:00"
 },
 "261231p3": {
 "first_seen": "2026-12-31T08:26:27.199618+00:00",
@@ -4388,7 +4156,7 @@
 ],
 "original": "https://news.bloomberglaw.com/tech-and-telecom-law/meta-texas-reach-150-million-deal-in-cambridge-analytica-saga",
 "outlet": "Bloomberg Law",
-"updated": "2027-01-01T20:26:22.108401+00:00"
+"updated": "2027-01-01T23:26:34.909622+00:00"
 },
 "270101p10": {
 "first_seen": "2027-01-01T20:26:22.108401+00:00",
@@ -4440,11 +4208,19 @@
 {
 "name": "Unite.AI",
 "url": "https://www.unite.ai/anthropic-discloses-erroneous-sharing-of-claude-data-with-sift/"
+},
+{
+"name": "Engadget",
+"url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/"
+},
+{
+"name": "Axios",
+"url": "https://www.axios.com/2027/01/01/anthropics-data-tracking-scandal-claude"
 }
 ],
 "original": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
 "outlet": "Claude Support",
-"updated": "2027-01-01T20:26:22.108401+00:00"
+"updated": "2027-01-01T23:26:34.909622+00:00"
 },
 "270101p11": {
 "first_seen": "2027-01-01T20:26:22.108401+00:00",
@@ -4468,11 +4244,19 @@
 {
 "name": "RuntimeWire",
 "url": "https://runtimewire.com/article/plaud-says-intruder-accessed-some-customers-recordings-transcripts-and-ai"
+},
+{
+"name": "The Verge",
+"url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
+},
+{
+"name": "Digital Trends",
+"url": "https://www.digitaltrends.com/computing/plaud-data-breach-private-recordings/"
 }
 ],
 "original": "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/",
 "outlet": "Engadget",
-"updated": "2027-01-01T20:26:22.108401+00:00"
+"updated": "2027-01-01T23:26:34.909622+00:00"
 },
 "270101p12": {
 "first_seen": "2027-01-01T20:26:22.108401+00:00",
@@ -4516,18 +4300,59 @@
 {
 "name": "New York Times",
 "url": "https://www.nytimes.com/2027/01/01/us/new-laws-taking-effect-january-2027.html"
+},
+{
+"name": "RuntimeWire",
+"url": "https://runtimewire.com/article/new-york-requires-large-frontier-ai-developers-to-register-by-jan-1-or-risk-1"
 }
 ],
 "original": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
 "outlet": "The Verge",
-"updated": "2027-01-01T20:26:22.108401+00:00"
+"updated": "2027-01-01T23:26:34.909622+00:00"
+},
+"270101p13": {
+"first_seen": "2027-01-01T23:26:34.909622+00:00",
+"more": [
+{
+"name": "Hugging Face",
+"url": "https://huggingface.co/arcee-ai/Neo-Flash-Base"
+},
+{
+"name": "Unite.AI",
+"url": "https://www.unite.ai/arcee-ai-makes-two-neo-base-models-available-for-fine-tuning/"
+}
+],
+"original": "https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base",
+"outlet": "Arcee AI",
+"updated": "2027-01-01T23:26:34.909622+00:00"
+},
+"270101p14": {
+"first_seen": "2027-01-01T23:26:34.909622+00:00",
+"more": [
+{
+"name": "TechCrunch",
+"url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/"
+},
+{
+"name": "PitchBook",
+"url": "https://pitchbook.com/news/reports/q4-2026-global-vc-first-look"
+}
+],
+"original": "https://www.geekwire.com/2027/blue-origins-10b-round-drove-more-than-half-the-growth-in-u-s-venture-funding-in-q4/",
+"outlet": "GeekWire",
+"updated": "2027-01-01T23:26:34.909622+00:00"
 },
 "270101p2": {
 "first_seen": "2027-01-01T08:26:16.311841+00:00",
-"more": [],
+"more": [
+{
+"name": "RuntimeWire",
+"url": "https://runtimewire.com/article/claude-opus-5-6-added-user-tracking-in-all-25-test-runs-researcher-says"
+}
+],
 "original": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
 "outlet": "LessWrong",
-"updated": "2027-01-01T20:26:22.108401+00:00"
+"updated": "2027-01-01T23:26:34.909622+00:00"
 },
 "270101p3": {
 "first_seen": "2027-01-01T08:26:16.311841+00:00",
@@ -4635,7 +4460,7 @@
 ],
 "original": "https://apnews.com/article/trump-chinese-car-ban-bill-c5a9fdb08871ad61013e6ed2a78d191d",
 "outlet": "Associated Press",
-"updated": "2027-01-01T20:26:22.108401+00:00"
+"updated": "2027-01-01T23:26:34.909622+00:00"
 },
 "270101p4": {
 "first_seen": "2027-01-01T08:26:16.311841+00:00",
@@ -4667,14 +4492,14 @@
 ],
 "original": "https://www.nytimes.com/2026/12/31/science/ai-new-ideas-revisited.html?unlocked_article_code=1.cFE.sxWO.6w4GGQEpfD34&smid=url-share",
 "outlet": "New York Times",
-"updated": "2027-01-01T20:26:22.108401+00:00"
+"updated": "2027-01-01T23:26:34.909622+00:00"
 },
 "270101p5": {
 "first_seen": "2027-01-01T11:26:28.895530+00:00",
 "more": [],
 "original": "https://www.ft.com/content/b6a70e80-7f39-4a6f-84c4-db2ce6c8425c",
 "outlet": "Financial Times",
-"updated": "2027-01-01T20:26:22.108401+00:00"
+"updated": "2027-01-01T23:26:34.909622+00:00"
 },
 "270101p6": {
 "first_seen": "2027-01-01T11:26:28.895530+00:00",
@@ -4702,18 +4527,26 @@
 {
 "name": "Washington Examiner",
 "url": "https://www.washingtonexaminer.com/policy/technology/4849694/china-ai-draft-law-extreme-risks/"
+},
+{
+"name": "The Guardian",
+"url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact"
+},
+{
+"name": "The Verge",
+"url": "https://www.theverge.com/ai-artificial-intelligence/1063977/china-drafts-rules-to-address-extreme-risks-posed-by-ai"
 }
 ],
 "original": "https://apnews.com/article/china-proposal-ai-regulations-law-security-e34d158cbfe2de7c2b17d6243a0eba77",
 "outlet": "Associated Press",
-"updated": "2027-01-01T20:26:22.108401+00:00"
+"updated": "2027-01-01T23:26:34.909622+00:00"
 },
 "270101p7": {
 "first_seen": "2027-01-01T14:26:39.397124+00:00",
 "more": [],
 "original": "https://www.ft.com/content/84b9f1f5-aef7-4928-aee5-cdf6ecde97e5",
 "outlet": "Financial Times",
-"updated": "2027-01-01T20:26:22.108401+00:00"
+"updated": "2027-01-01T23:26:34.909622+00:00"
 },
 "270101p8": {
 "first_seen": "2027-01-01T17:26:39.485639+00:00",
@@ -4809,11 +4642,15 @@
 {
 "name": "Gizmodo",
 "url": "https://gizmodo.com/virginia-becomes-the-latest-state-to-declare-a-state-of-emergency-over-cyberattacks-2000859372"
+},
+{
+"name": "Breitbart",
+"url": "https://www.breitbart.com/tech/2027/01/01/virginia-becomes-fifth-state-hit-with-ai-cyberattacks-in-december/"
 }
 ],
 "original": "https://www.nbcnews.com/news/us-news/virginia-governor-declares-state-emergency-escalating-cyber-threats-rcna617261",
 "outlet": "NBC News",
-"updated": "2027-01-01T20:26:22.108401+00:00"
+"updated": "2027-01-01T23:26:34.909622+00:00"
 },
 "270101p9": {
 "first_seen": "2027-01-01T17:26:39.485639+00:00",
@@ -4841,10 +4678,18 @@
 {
 "name": "Politico",
 "url": "https://www.politico.com/news/2027/01/01/hakeem-jeffries-ai-slowdown-01232368"
+},
+{
+"name": "USA Today",
+"url": "https://www.usatoday.com/story/news/politics/2027/01/01/hakeem-jeffries-advanced-ai-development-pause/93450241007/"
+},
+{
+"name": "New York Post",
+"url": "https://nypost.com/2027/01/01/us-news/hakeem-jeffries-calls-for-pause-on-advanced-ai-development-days-before-democrats-take-control-of-congress/"
 }
 ],
 "original": "https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38",
 "outlet": "Financial Times",
-"updated": "2027-01-01T20:26:22.108401+00:00"
+"updated": "2027-01-01T23:26:34.909622+00:00"
 }
 }
