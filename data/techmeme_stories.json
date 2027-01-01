@@ -1599,86 +1599,6 @@
 "outlet": "CTech",
 "updated": "2026-12-31T02:26:28.125168+00:00"
 },
-"261229p4": {
-"first_seen": "2026-12-29T14:27:13.604234+00:00",
-"more": [
-{
-"name": "TechRadar",
-"url": "https://www.techradar.com/pro/space-is-not-an-environment-in-which-we-can-afford-to-have-robots-learning-through-trial-and-error-saturn-dynamics-ceo-tells-us-why-europe-will-win-the-space-race-with-robots-not-rockets"
-},
-{
-"name": "CTech",
-"url": "https://www.calcalistech.com/ctechnews/article/hjjvjmlg7e"
-},
-{
-"name": "VINnews",
-"url": "https://vinnews.com/2026/12/28/idf-inaugurates-fourth-branch-focused-on-robotics-and-artificial-intelligence/"
-},
-{
-"name": "DroneXL",
-"url": "https://dronexl.co/2026/12/29/idf-robotics-branch-one-million-drones-2028/"
-},
-{
-"name": "SiliconANGLE",
-"url": "https://siliconangle.com/2026/12/29/israel-china-reportedly-doubling-down-on-military-robots/"
-},
-{
-"name": "MoneyToday",
-"url": "https://www.mt.co.kr/en/industry/2026/12/30/2026122916011715134"
-}
-],
-"original": "https://www.bloomberg.com/news/articles/2026-12-29/israel-plans-one-million-drones-in-robotics-warfare-push",
-"outlet": "Bloomberg",
-"updated": "2026-12-30T08:26:23.645298+00:00"
-},
-"261229p5": {
-"first_seen": "2026-12-29T14:27:13.604234+00:00",
-"more": [
-{
-"name": "Bloomberg",
-"url": "https://www.bloomberg.com/news/articles/2026-12-29/liberty-global-to-sell-stake-in-belgium-s-wyre-for-711-million"
-},
-{
-"name": "Pulse 2.0",
-"url": "https://pulse2.com/ardian-to-acquire-56-8-stake-in-wyre-from-liberty-global-for-e711-million-830-million/"
-},
-{
-"name": "GlobeNewswire News Room",
-"url": "https://www.globenewswire.com/news-release/2026/12/29/3427977/34554/en/liberty-global-announces-sale-of-stake-in-wyre.html"
-},
-{
-"name": "Telecompaper",
-"url": "https://www.telecompaper.com/news/ardian-buys-57-of-belgian-fibre-operator-wyre-for-eur-711-mln--1593059"
-},
-{
-"name": "Broadband TV News",
-"url": "https://www.broadbandtvnews.com/2026/12/29/liberty-global-sells-majority-stake-in-wyre-to-ardian-for-e711-million/"
-},
-{
-"name": "Denver Business Journal",
-"url": "https://www.bizjournals.com/denver/news/2026/12/29/liberty-global-sells-stake-in-beligan-venture.html?page=all"
-}
-],
-"original": "https://www.ft.com/content/2fece22d-2002-4327-afda-dcd588b94f84",
-"outlet": "Financial Times",
-"updated": "2026-12-30T08:26:23.645298+00:00"
-},
-"261229p6": {
-"first_seen": "2026-12-29T14:27:13.604234+00:00",
-"more": [
-{
-"name": "Australian Financial Review",
-"url": "https://www.afr.com/technology/google-system-breached-by-hacker-who-stole-gemini-ai-code-20261230-p61pab"
-},
-{
-"name": "TheDesk.net",
-"url": "https://thedesk.net/2026/12/google-hackers-stole-gemini-source-code/"
-}
-],
-"original": "https://www.scmp.com/tech/tech-trends/article/3379695/minimax-overhauls-cybersecurity-after-ai-systems-repeatedly-breach-its-defences",
-"outlet": "South China Morning Post",
-"updated": "2026-12-30T08:26:23.645298+00:00"
-},
 "261229p7": {
 "first_seen": "2026-12-29T17:27:01.893684+00:00",
 "more": [
@@ -4657,11 +4577,19 @@
 {
 "name": "SiliconANGLE",
 "url": "https://siliconangle.com/2026/12/31/river-ai-releases-cutting-edge-river-1-base-model-developed-in-60-days/"
+},
+{
+"name": "The Decoder",
+"url": "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/"
+},
+{
+"name": "Euronews",
+"url": "https://www.euronews.com/2027/01/01/four-people-60-days-could-this-new-ai-model-challenge-the-tech-giants"
 }
 ],
 "original": "https://river.ai/river-1-base",
 "outlet": "River AI",
-"updated": "2027-01-01T14:26:39.397124+00:00"
+"updated": "2027-01-01T17:26:39.485639+00:00"
 },
 "261231p15": {
 "first_seen": "2026-12-31T20:26:44.005980+00:00",
@@ -4689,7 +4617,7 @@
 ],
 "original": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
 "outlet": "Mooth",
-"updated": "2027-01-01T14:26:39.397124+00:00"
+"updated": "2027-01-01T17:26:39.485639+00:00"
 },
 "261231p16": {
 "first_seen": "2026-12-31T20:26:44.005980+00:00",
@@ -4713,7 +4641,7 @@
 ],
 "original": "https://x.com/thsottiaux/status/2138705110570336332",
 "outlet": "@thsottiaux",
-"updated": "2027-01-01T14:26:39.397124+00:00"
+"updated": "2027-01-01T17:26:39.485639+00:00"
 },
 "261231p17": {
 "first_seen": "2026-12-31T20:26:44.005980+00:00",
@@ -4773,7 +4701,7 @@
 ],
 "original": "https://www.wsj.com/business/airlines/faa-inks-deal-for-stake-in-ai-technology-contractor-cae73411?st=nHZ8B6&reflink=article_copyURL_share",
 "outlet": "Wall Street Journal",
-"updated": "2027-01-01T14:26:39.397124+00:00"
+"updated": "2027-01-01T17:26:39.485639+00:00"
 },
 "261231p18": {
 "first_seen": "2026-12-31T20:26:44.005980+00:00",
@@ -4837,7 +4765,7 @@
 ],
 "original": "https://www.theinformation.com/briefings/exclusive-meta-ai-chief-apologizes-employees-leaked-remarks",
 "outlet": "The Information",
-"updated": "2027-01-01T14:26:39.397124+00:00"
+"updated": "2027-01-01T17:26:39.485639+00:00"
 },
 "261231p19": {
 "first_seen": "2026-12-31T20:26:44.005980+00:00",
@@ -4945,11 +4873,15 @@
 {
 "name": "Business Insider",
 "url": "https://www.businessinsider.com/elon-musk-grok-5-building-rival-ai-research-spacex-anthropic-2027-1"
+},
+{
+"name": "WeRSM",
+"url": "https://wersm.com/grok-5-beta-limited-access-benchmarks/"
 }
 ],
 "original": "https://spacexsi.com/news/grok-5",
 "outlet": "SpaceX Super Intelligence",
-"updated": "2027-01-01T14:26:39.397124+00:00"
+"updated": "2027-01-01T17:26:39.485639+00:00"
 },
 "261231p21": {
 "first_seen": "2026-12-31T23:26:42.993583+00:00",
@@ -4973,7 +4905,7 @@
 ],
 "original": "https://9to5mac.com/2026/12/31/grok-5-beta-access/",
 "outlet": "9to5Mac",
-"updated": "2027-01-01T14:26:39.397124+00:00"
+"updated": "2027-01-01T17:26:39.485639+00:00"
 },
 "261231p22": {
 "first_seen": "2026-12-31T23:26:42.993583+00:00",
@@ -4989,11 +4921,15 @@
 {
 "name": "Artificial Analysis",
 "url": "https://artificialanalysis.ai/models/grok-5"
+},
+{
+"name": "Implicator.ai",
+"url": "https://www.implicator.ai/spacex-grok-5-fourth-independent-ai-tests/"
 }
 ],
 "original": "https://artificialanalysis.ai/articles/grok-5",
 "outlet": "Artificial Analysis",
-"updated": "2027-01-01T14:26:39.397124+00:00"
+"updated": "2027-01-01T17:26:39.485639+00:00"
 },
 "261231p23": {
 "first_seen": "2026-12-31T23:26:42.993583+00:00",
@@ -5053,11 +4989,19 @@
 {
 "name": "TechRadar",
 "url": "https://www.techradar.com/science/robotics/every-week-they-get-faster-they-get-smarter-tesla-showcases-its-optimus-gen-3-robots-for-the-first-time-as-they-play-soccer-carry-sofas-and-pick-up-apples"
+},
+{
+"name": "New York Post",
+"url": "https://nypost.com/video/tesla-unveils-human-like-optimus-robots-with-shocking-soccer-demo/"
+},
+{
+"name": "RuntimeWire",
+"url": "https://runtimewire.com/article/tesla-s-optimus-played-soccer-on-its-own-four-humanoid-robots-to-try-at-home"
 }
 ],
 "original": "https://www.forbes.com/sites/johnkoetsier/2026/12/31/tesla-finally-shows-optimus-gen-3-soccer-sofas-and-sorting-groceries/",
 "outlet": "Forbes",
-"updated": "2027-01-01T14:26:39.397124+00:00"
+"updated": "2027-01-01T17:26:39.485639+00:00"
 },
 "261231p24": {
 "first_seen": "2027-01-01T02:26:26.092928+00:00",
@@ -5069,14 +5013,14 @@
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-29/google-labs-team-tries-to-turn-gemini-into-hit-ai-products?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODYwMzkxNiwiZXhwIjoxNzk5MjA4NzE2LCJhcnRpY2xlSWQiOiJUUTk5Qk5UOTZPU0gwMCIsImJjb25uZWN0SWQiOiIwNEFGQkMxQkYyMTA0NUVEODg3MzQxQkQwQzIyNzRBMCJ9.s3AusnrytU9BcC_AMErN0dhde1NtAYwgB5TYiaJBJj0",
 "outlet": "Bloomberg",
-"updated": "2027-01-01T14:26:39.397124+00:00"
+"updated": "2027-01-01T17:26:39.485639+00:00"
 },
 "261231p25": {
 "first_seen": "2027-01-01T02:26:26.092928+00:00",
 "more": [],
 "original": "https://www.semafor.com/article/12/31/2026/ai-labs-hire-outside-safety-auditors-under-white-house-accord",
 "outlet": "Semafor",
-"updated": "2027-01-01T14:26:39.397124+00:00"
+"updated": "2027-01-01T17:26:39.485639+00:00"
 },
 "261231p26": {
 "first_seen": "2027-01-01T05:26:19.280836+00:00",
@@ -5096,7 +5040,7 @@
 ],
 "original": "https://symbolic.software/blog/2026-12-30-whatsapp/",
 "outlet": "Symbolic Software",
-"updated": "2027-01-01T14:26:39.397124+00:00"
+"updated": "2027-01-01T17:26:39.485639+00:00"
 },
 "261231p27": {
 "first_seen": "2027-01-01T05:26:19.280836+00:00",
@@ -5132,7 +5076,7 @@
 ],
 "original": "https://x.com/anthropicai/status/2138823724597948788",
 "outlet": "@anthropicai",
-"updated": "2027-01-01T14:26:39.397124+00:00"
+"updated": "2027-01-01T17:26:39.485639+00:00"
 },
 "261231p3": {
 "first_seen": "2026-12-31T08:26:27.199618+00:00",
@@ -5296,11 +5240,15 @@
 {
 "name": "Axios",
 "url": "https://www.axios.com/2027/01/01/anthropics-data-tracking-scandal-claude"
+},
+{
+"name": "The Verge",
+"url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
 }
 ],
 "original": "https://x.com/davidrbellamy/status/2138458339247833340",
 "outlet": "@davidrbellamy",
-"updated": "2027-01-01T14:26:39.397124+00:00"
+"updated": "2027-01-01T17:26:39.485639+00:00"
 },
 "261231p8": {
 "first_seen": "2026-12-31T11:26:41.688661+00:00",
@@ -5372,14 +5320,14 @@
 ],
 "original": "https://news.bloomberglaw.com/tech-and-telecom-law/meta-texas-reach-150-million-deal-in-cambridge-analytica-saga",
 "outlet": "Bloomberg Law",
-"updated": "2027-01-01T14:26:39.397124+00:00"
+"updated": "2027-01-01T17:26:39.485639+00:00"
 },
 "270101p2": {
 "first_seen": "2027-01-01T08:26:16.311841+00:00",
 "more": [],
 "original": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
 "outlet": "LessWrong",
-"updated": "2027-01-01T14:26:39.397124+00:00"
+"updated": "2027-01-01T17:26:39.485639+00:00"
 },
 "270101p3": {
 "first_seen": "2027-01-01T08:26:16.311841+00:00",
@@ -5467,11 +5415,19 @@
 {
 "name": "France 24",
 "url": "https://www.france24.com/en/asia-pacific/20270101-beijing-vows-countermeasures-after-trump-announces-15-year-ban-on-chinese-car-sales"
+},
+{
+"name": "Implicator.ai",
+"url": "https://www.implicator.ai/trump-signs-bill-banning-imports-production-sales-cars/"
+},
+{
+"name": "Reuters",
+"url": "https://www.reuters.com/world/china/china-vows-countermeasures-over-us-law-banning-chinese-cars-2027-01-01/"
 }
 ],
 "original": "https://apnews.com/article/trump-chinese-car-ban-bill-c5a9fdb08871ad61013e6ed2a78d191d",
 "outlet": "Associated Press",
-"updated": "2027-01-01T14:26:39.397124+00:00"
+"updated": "2027-01-01T17:26:39.485639+00:00"
 },
 "270101p4": {
 "first_seen": "2027-01-01T08:26:16.311841+00:00",
@@ -5499,14 +5455,14 @@
 ],
 "original": "https://www.nytimes.com/2026/12/31/science/ai-new-ideas-revisited.html?unlocked_article_code=1.cFE.sxWO.6w4GGQEpfD34&smid=url-share",
 "outlet": "New York Times",
-"updated": "2027-01-01T14:26:39.397124+00:00"
+"updated": "2027-01-01T17:26:39.485639+00:00"
 },
 "270101p5": {
 "first_seen": "2027-01-01T11:26:28.895530+00:00",
 "more": [],
 "original": "https://www.ft.com/content/b6a70e80-7f39-4a6f-84c4-db2ce6c8425c",
 "outlet": "Financial Times",
-"updated": "2027-01-01T14:26:39.397124+00:00"
+"updated": "2027-01-01T17:26:39.485639+00:00"
 },
 "270101p6": {
 "first_seen": "2027-01-01T11:26:28.895530+00:00",
@@ -5522,17 +5478,133 @@
 {
 "name": "Seoul Economic Daily",
 "url": "https://en.sedaily.com/world/2027/01/01/china-unveils-first-comprehensive-ai-law-draft-to-curb"
+},
+{
+"name": "ResearchBuzz",
+"url": "https://researchbuzz.me/2027/01/01/underwater-data-centers-low-earth-orbit-data-centers-spacex-more-researchbuzz-ai-update-january-1-2027/"
 }
 ],
 "original": "https://apnews.com/article/china-proposal-ai-regulations-law-security-e34d158cbfe2de7c2b17d6243a0eba77",
 "outlet": "Associated Press",
-"updated": "2027-01-01T14:26:39.397124+00:00"
+"updated": "2027-01-01T17:26:39.485639+00:00"
 },
 "270101p7": {
 "first_seen": "2027-01-01T14:26:39.397124+00:00",
 "more": [],
 "original": "https://www.ft.com/content/84b9f1f5-aef7-4928-aee5-cdf6ecde97e5",
 "outlet": "Financial Times",
-"updated": "2027-01-01T14:26:39.397124+00:00"
+"updated": "2027-01-01T17:26:39.485639+00:00"
+},
+"270101p8": {
+"first_seen": "2027-01-01T17:26:39.485639+00:00",
+"more": [
+{
+"name": "Governor of Virginia",
+"url": "https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131771-en.html"
+},
+{
+"name": "Reuters",
+"url": "https://www.reuters.com/legal/government/virginia-governor-declares-state-emergency-response-escalating-cyber-threats-2026-12-31/"
+},
+{
+"name": "RedState",
+"url": "https://redstate.com/kyle-becker/2027/01/01/virginia-gov-calls-for-sweeping-emergency-powers-over-ai-hacks-sends-in-national-guard-n2211124"
+},
+{
+"name": "Business Insider",
+"url": "https://www.businessinsider.com/ai-cyberattack-state-of-emergency-virginia-2027-1"
+},
+{
+"name": "Washington Post",
+"url": "https://www.washingtonpost.com/dc-md-va/2026/12/31/virginia-declares-state-emergency-deploys-national-guard-over-cyberattacks"
+},
+{
+"name": "Neowin",
+"url": "https://www.neowin.net/news/state-of-virginia-announces-state-of-emergency-amid-ai-powered-cyberattacks/"
+},
+{
+"name": "WLT Report",
+"url": "https://wltreport.com/2026/12/31/virginia-governor-declares-state-of-emergency-due-to-cyberattacks-activates-the-national-guard/"
+},
+{
+"name": "The Washington Sun",
+"url": "https://www.washingtonsun.com/metro/virginia-governor-emergency-order-cyber-attacks"
+},
+{
+"name": "NewsMax.com",
+"url": "https://www.newsmax.com/newsfront/virginia-governor-state-of-emergency/2026/12/31/id/1281295/"
+},
+{
+"name": "The Information",
+"url": "https://www.theinformation.com/briefings/virginia-declares-state-emergency-ongoing-cyberattacks-ai"
+},
+{
+"name": "Axios",
+"url": "https://www.axios.com/2026/12/31/ai-hacking-cyber-emergency-states-virginia"
+},
+{
+"name": "WTOP News",
+"url": "https://wtop.com/virginia/2026/12/virginia-governor-declares-state-of-emergency-over-escalating-cyberattacks/"
+},
+{
+"name": "The Hill",
+"url": "https://thehill.com/policy/technology/6310606-ai-states-of-emergency-cyberattacks-virginia-wyoming-kansas/"
+},
+{
+"name": "Fox News",
+"url": "https://www.foxnews.com/politics/virginia-governor-declares-state-of-emergency-cyberattacks-plague-government-agencies"
+},
+{
+"name": "Daily Mail",
+"url": "https://www.dailymail.com/sciencetech/article-16404173/state-emergency-cyberattacks-virginia-spanberger.html"
+},
+{
+"name": "CBS News",
+"url": "https://www.cbsnews.com/news/virginia-cyberattack-emergency-ai-unemployment-systems/"
+},
+{
+"name": "USA Today",
+"url": "https://www.usatoday.com/story/news/nation/2026/12/31/virginia-state-of-emergency-cyberattacks/93439328007/"
+},
+{
+"name": "New York Post",
+"url": "https://nypost.com/2026/12/31/us-news/virginia-gov-deploys-national-guard-declares-state-of-emergency-over-cyber-threats/"
+},
+{
+"name": "Bloomberg",
+"url": "https://www.bloomberg.com/news/articles/2026-12-31/virginia-is-fifth-state-to-declare-emergency-after-cyberattacks"
+},
+{
+"name": "Newser",
+"url": "https://www.newser.com/story/402564/virginia-joins-states-declaring-cyber-emergency-after-attacks.html"
+},
+{
+"name": "Mashable",
+"url": "https://mashable.com/tech/wyoming-ai-cyberattack-state-of-emergency"
+},
+{
+"name": "Washington Examiner",
+"url": "https://www.washingtonexaminer.com/policy/technology/4848966/spanberger-state-of-emergency-cyberattack-virginia/"
+}
+],
+"original": "https://www.nbcnews.com/news/us-news/virginia-governor-declares-state-emergency-escalating-cyber-threats-rcna617261",
+"outlet": "NBC News",
+"updated": "2027-01-01T17:26:39.485639+00:00"
+},
+"270101p9": {
+"first_seen": "2027-01-01T17:26:39.485639+00:00",
+"more": [
+{
+"name": "The Guardian",
+"url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact"
+},
+{
+"name": "International Business Times",
+"url": "https://www.ibtimes.com/new-york-ai-safety-law-reporting-rules-3811496"
+}
+],
+"original": "https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38",
+"outlet": "Financial Times",
+"updated": "2027-01-01T17:26:39.485639+00:00"
 }
 }
