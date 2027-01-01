@@ -1047,54 +1047,6 @@
 "outlet": "glib*hit",
 "updated": "2026-12-30T17:26:42.065289+00:00"
 },
-"261229p2": {
-"first_seen": "2026-12-29T11:27:19.156665+00:00",
-"more": [
-{
-"name": "How-To Geek",
-"url": "https://www.howtogeek.com/windows-31-source-code-just-leaked-and-developers-have-already-rebuilt-it/"
-},
-{
-"name": "OSnews",
-"url": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/"
-},
-{
-"name": "Internet Archive",
-"url": "https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code"
-},
-{
-"name": "Tom's Hardware",
-"url": "https://www.tomshardware.com/software/windows/34-year-old-windows-3-1-source-code-leaks-includes-jokes-about-donald-trumps-old-sex-scandals-bill-gates-and-gabe-newell-at-least-two-coders-have-already-shared-os-build-and-booting-guides"
-},
-{
-"name": "TechSpot",
-"url": "https://www.techspot.com/news/115133-windows-31-source-code-leaks-online-unexpected-ibm.html"
-},
-{
-"name": "XDA Developers",
-"url": "https://www.xda-developers.com/someone-just-leaked-windows-31s-source-code-from-an-ibm-os2-disc/"
-},
-{
-"name": "Windows Forum",
-"url": "https://windowsforum.com/news/reported-windows-3-1-source-code-found-on-os-2-disc-enthusiasts-build-and-boot-it-from-dos.458653/"
-},
-{
-"name": "Thurrott",
-"url": "https://www.thurrott.com/classic-technology/345303/windows-3-1-source-code-leaks"
-},
-{
-"name": "RuntimeWire",
-"url": "https://runtimewire.com/article/guide-reports-building-and-booting-windows-3-1-in-dosbox-x-using-code-attributed"
-},
-{
-"name": "Futurism",
-"url": "https://futurism.com/robots-and-machines/microsoft-cd-90s-trump-sex-life"
-}
-],
-"original": "https://www.notebookcheck.net/Windows-3-1-source-code-leaks-on-the-Internet-Archive-via-an-old-IBM-OS-2-disc.1488345.0.html",
-"outlet": "Notebookcheck",
-"updated": "2026-12-30T05:26:28.262177+00:00"
-},
 "261229p20": {
 "first_seen": "2026-12-29T23:26:36.295482+00:00",
 "more": [
@@ -1646,22 +1598,6 @@
 "original": "https://www.calcalistech.com/ctechnews/article/rk00igvbmxl",
 "outlet": "CTech",
 "updated": "2026-12-31T02:26:28.125168+00:00"
-},
-"261229p3": {
-"first_seen": "2026-12-29T11:27:19.156665+00:00",
-"more": [
-{
-"name": "Tech in Asia",
-"url": "https://www.techinasia.com/news/chinese-ai-companion-tipsy-chat-doubled-valuation-1b"
-},
-{
-"name": "Ventureburn",
-"url": "https://ventureburn.com/tipsy-chat-raises-30m-funding-billion-valuation/"
-}
-],
-"original": "https://www.bloomberg.com/news/articles/2026-12-29/chinese-ai-companion-app-barred-by-apple-scores-1-billion-value",
-"outlet": "Bloomberg",
-"updated": "2026-12-30T05:26:28.262177+00:00"
 },
 "261229p4": {
 "first_seen": "2026-12-29T14:27:13.604234+00:00",
@@ -3933,7 +3869,7 @@
 ],
 "original": "https://www.reuters.com/business/finance/after-weeks-speculation-nsa-identifies-vulnerable-cryptographic-algorithms-2026-12-30/",
 "outlet": "Reuters",
-"updated": "2027-01-01T11:26:28.895530+00:00"
+"updated": "2027-01-01T14:26:39.397124+00:00"
 },
 "261230p33": {
 "first_seen": "2026-12-31T02:26:28.125168+00:00",
@@ -4629,7 +4565,7 @@
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-31/france-s-id-card-agency-suspends-site-after-cyberattack",
 "outlet": "Bloomberg",
-"updated": "2027-01-01T11:26:28.895530+00:00"
+"updated": "2027-01-01T14:26:39.397124+00:00"
 },
 "261231p12": {
 "first_seen": "2026-12-31T20:26:44.005980+00:00",
@@ -4657,11 +4593,15 @@
 {
 "name": "Unite.AI",
 "url": "https://www.unite.ai/justin-drake-urges-withdrawals-from-bn254-pools-citing-ai-risk/"
+},
+{
+"name": "Tom's Hardware",
+"url": "https://www.tomshardware.com/tech-industry/cyber-security/ethereum-foundation-researcher-warns-crypto-privacy-pools-with-half-a-billion-dollars-are-ticking-time-bombs-claims-pools-could-be-drained-in-days-bn254-hashing-cooked-even-burnt-to-a-crisp"
 }
 ],
 "original": "https://x.com/drakefjustin/status/2138571461627420929",
 "outlet": "@drakefjustin",
-"updated": "2027-01-01T11:26:28.895530+00:00"
+"updated": "2027-01-01T14:26:39.397124+00:00"
 },
 "261231p13": {
 "first_seen": "2026-12-31T20:26:44.005980+00:00",
@@ -4693,7 +4633,7 @@
 ],
 "original": "https://www.theinformation.com/briefings/exclusive-hackers-breached-datadog-system-accessed-partner-data",
 "outlet": "The Information",
-"updated": "2027-01-01T11:26:28.895530+00:00"
+"updated": "2027-01-01T14:26:39.397124+00:00"
 },
 "261231p14": {
 "first_seen": "2026-12-31T20:26:44.005980+00:00",
@@ -4721,7 +4661,7 @@
 ],
 "original": "https://river.ai/river-1-base",
 "outlet": "River AI",
-"updated": "2027-01-01T11:26:28.895530+00:00"
+"updated": "2027-01-01T14:26:39.397124+00:00"
 },
 "261231p15": {
 "first_seen": "2026-12-31T20:26:44.005980+00:00",
@@ -4749,7 +4689,7 @@
 ],
 "original": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
 "outlet": "Mooth",
-"updated": "2027-01-01T11:26:28.895530+00:00"
+"updated": "2027-01-01T14:26:39.397124+00:00"
 },
 "261231p16": {
 "first_seen": "2026-12-31T20:26:44.005980+00:00",
@@ -4765,11 +4705,15 @@
 {
 "name": "The Decoder",
 "url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/"
+},
+{
+"name": "RuntimeWire",
+"url": "https://runtimewire.com/article/codex-vs-code-extension-sent-code-to-a-test-server-with-analytics-off"
 }
 ],
 "original": "https://x.com/thsottiaux/status/2138705110570336332",
 "outlet": "@thsottiaux",
-"updated": "2027-01-01T11:26:28.895530+00:00"
+"updated": "2027-01-01T14:26:39.397124+00:00"
 },
 "261231p17": {
 "first_seen": "2026-12-31T20:26:44.005980+00:00",
@@ -4829,7 +4773,7 @@
 ],
 "original": "https://www.wsj.com/business/airlines/faa-inks-deal-for-stake-in-ai-technology-contractor-cae73411?st=nHZ8B6&reflink=article_copyURL_share",
 "outlet": "Wall Street Journal",
-"updated": "2027-01-01T11:26:28.895530+00:00"
+"updated": "2027-01-01T14:26:39.397124+00:00"
 },
 "261231p18": {
 "first_seen": "2026-12-31T20:26:44.005980+00:00",
@@ -4893,7 +4837,7 @@
 ],
 "original": "https://www.theinformation.com/briefings/exclusive-meta-ai-chief-apologizes-employees-leaked-remarks",
 "outlet": "The Information",
-"updated": "2027-01-01T11:26:28.895530+00:00"
+"updated": "2027-01-01T14:26:39.397124+00:00"
 },
 "261231p19": {
 "first_seen": "2026-12-31T20:26:44.005980+00:00",
@@ -4957,7 +4901,7 @@
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-31/nvidia-backed-startup-wins-fcc-approval-for-orbital-data-centers",
 "outlet": "Bloomberg",
-"updated": "2027-01-01T11:26:28.895530+00:00"
+"updated": "2027-01-01T14:26:39.397124+00:00"
 },
 "261231p2": {
 "first_seen": "2026-12-31T08:26:27.199618+00:00",
@@ -4997,11 +4941,15 @@
 {
 "name": "Digital Trends",
 "url": "https://www.digitaltrends.com/computing/musks-smartest-grok-yet-is-finally-here-but-youll-need-an-invite-or-200-a-month-to-touch-it-for-now/"
+},
+{
+"name": "Business Insider",
+"url": "https://www.businessinsider.com/elon-musk-grok-5-building-rival-ai-research-spacex-anthropic-2027-1"
 }
 ],
 "original": "https://spacexsi.com/news/grok-5",
 "outlet": "SpaceX Super Intelligence",
-"updated": "2027-01-01T11:26:28.895530+00:00"
+"updated": "2027-01-01T14:26:39.397124+00:00"
 },
 "261231p21": {
 "first_seen": "2026-12-31T23:26:42.993583+00:00",
@@ -5013,11 +4961,19 @@
 {
 "name": "TechEBlog",
 "url": "https://www.techeblog.com/grok-5-beta-release-demo-features/"
+},
+{
+"name": "The Decoder",
+"url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/"
+},
+{
+"name": "24/7 Wall St.",
+"url": "https://247wallst.com/investing/2027/01/01/spacex-is-selling-grok-5-at-half-price-to-chase-claude-and-gpt/"
 }
 ],
 "original": "https://9to5mac.com/2026/12/31/grok-5-beta-access/",
 "outlet": "9to5Mac",
-"updated": "2027-01-01T11:26:28.895530+00:00"
+"updated": "2027-01-01T14:26:39.397124+00:00"
 },
 "261231p22": {
 "first_seen": "2026-12-31T23:26:42.993583+00:00",
@@ -5037,7 +4993,7 @@
 ],
 "original": "https://artificialanalysis.ai/articles/grok-5",
 "outlet": "Artificial Analysis",
-"updated": "2027-01-01T11:26:28.895530+00:00"
+"updated": "2027-01-01T14:26:39.397124+00:00"
 },
 "261231p23": {
 "first_seen": "2026-12-31T23:26:42.993583+00:00",
@@ -5093,11 +5049,15 @@
 {
 "name": "Business Insider",
 "url": "https://www.businessinsider.com/tesla-optimus-humanoid-robot-soccer-match-deterity-video-2026-12"
+},
+{
+"name": "TechRadar",
+"url": "https://www.techradar.com/science/robotics/every-week-they-get-faster-they-get-smarter-tesla-showcases-its-optimus-gen-3-robots-for-the-first-time-as-they-play-soccer-carry-sofas-and-pick-up-apples"
 }
 ],
 "original": "https://www.forbes.com/sites/johnkoetsier/2026/12/31/tesla-finally-shows-optimus-gen-3-soccer-sofas-and-sorting-groceries/",
 "outlet": "Forbes",
-"updated": "2027-01-01T11:26:28.895530+00:00"
+"updated": "2027-01-01T14:26:39.397124+00:00"
 },
 "261231p24": {
 "first_seen": "2027-01-01T02:26:26.092928+00:00",
@@ -5109,14 +5069,14 @@
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-29/google-labs-team-tries-to-turn-gemini-into-hit-ai-products?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODYwMzkxNiwiZXhwIjoxNzk5MjA4NzE2LCJhcnRpY2xlSWQiOiJUUTk5Qk5UOTZPU0gwMCIsImJjb25uZWN0SWQiOiIwNEFGQkMxQkYyMTA0NUVEODg3MzQxQkQwQzIyNzRBMCJ9.s3AusnrytU9BcC_AMErN0dhde1NtAYwgB5TYiaJBJj0",
 "outlet": "Bloomberg",
-"updated": "2027-01-01T11:26:28.895530+00:00"
+"updated": "2027-01-01T14:26:39.397124+00:00"
 },
 "261231p25": {
 "first_seen": "2027-01-01T02:26:26.092928+00:00",
 "more": [],
 "original": "https://www.semafor.com/article/12/31/2026/ai-labs-hire-outside-safety-auditors-under-white-house-accord",
 "outlet": "Semafor",
-"updated": "2027-01-01T11:26:28.895530+00:00"
+"updated": "2027-01-01T14:26:39.397124+00:00"
 },
 "261231p26": {
 "first_seen": "2027-01-01T05:26:19.280836+00:00",
@@ -5136,7 +5096,7 @@
 ],
 "original": "https://symbolic.software/blog/2026-12-30-whatsapp/",
 "outlet": "Symbolic Software",
-"updated": "2027-01-01T11:26:28.895530+00:00"
+"updated": "2027-01-01T14:26:39.397124+00:00"
 },
 "261231p27": {
 "first_seen": "2027-01-01T05:26:19.280836+00:00",
@@ -5160,11 +5120,19 @@
 {
 "name": "iThinkDifferent",
 "url": "https://www.ithinkdiff.com/claude-chat-titles-location-data-sift/"
+},
+{
+"name": "CryptoPotato",
+"url": "https://cryptopotato.com/anthropic-engineering-chief-apologizes-says-company-was-too-slow-to-tell-users/"
+},
+{
+"name": "The Rundown AI",
+"url": "https://www.therundown.ai/articles/the-rundown-s-2027-ai-predictions"
 }
 ],
 "original": "https://x.com/anthropicai/status/2138823724597948788",
 "outlet": "@anthropicai",
-"updated": "2027-01-01T11:26:28.895530+00:00"
+"updated": "2027-01-01T14:26:39.397124+00:00"
 },
 "261231p3": {
 "first_seen": "2026-12-31T08:26:27.199618+00:00",
@@ -5320,11 +5288,19 @@
 {
 "name": "The Decoder",
 "url": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/"
+},
+{
+"name": "Claude Support",
+"url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider"
+},
+{
+"name": "Axios",
+"url": "https://www.axios.com/2027/01/01/anthropics-data-tracking-scandal-claude"
 }
 ],
 "original": "https://x.com/davidrbellamy/status/2138458339247833340",
 "outlet": "@davidrbellamy",
-"updated": "2027-01-01T11:26:28.895530+00:00"
+"updated": "2027-01-01T14:26:39.397124+00:00"
 },
 "261231p8": {
 "first_seen": "2026-12-31T11:26:41.688661+00:00",
@@ -5396,14 +5372,14 @@
 ],
 "original": "https://news.bloomberglaw.com/tech-and-telecom-law/meta-texas-reach-150-million-deal-in-cambridge-analytica-saga",
 "outlet": "Bloomberg Law",
-"updated": "2027-01-01T11:26:28.895530+00:00"
+"updated": "2027-01-01T14:26:39.397124+00:00"
 },
 "270101p2": {
 "first_seen": "2027-01-01T08:26:16.311841+00:00",
 "more": [],
 "original": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
 "outlet": "LessWrong",
-"updated": "2027-01-01T11:26:28.895530+00:00"
+"updated": "2027-01-01T14:26:39.397124+00:00"
 },
 "270101p3": {
 "first_seen": "2027-01-01T08:26:16.311841+00:00",
@@ -5495,7 +5471,7 @@
 ],
 "original": "https://apnews.com/article/trump-chinese-car-ban-bill-c5a9fdb08871ad61013e6ed2a78d191d",
 "outlet": "Associated Press",
-"updated": "2027-01-01T11:26:28.895530+00:00"
+"updated": "2027-01-01T14:26:39.397124+00:00"
 },
 "270101p4": {
 "first_seen": "2027-01-01T08:26:16.311841+00:00",
@@ -5523,14 +5499,14 @@
 ],
 "original": "https://www.nytimes.com/2026/12/31/science/ai-new-ideas-revisited.html?unlocked_article_code=1.cFE.sxWO.6w4GGQEpfD34&smid=url-share",
 "outlet": "New York Times",
-"updated": "2027-01-01T11:26:28.895530+00:00"
+"updated": "2027-01-01T14:26:39.397124+00:00"
 },
 "270101p5": {
 "first_seen": "2027-01-01T11:26:28.895530+00:00",
 "more": [],
 "original": "https://www.ft.com/content/b6a70e80-7f39-4a6f-84c4-db2ce6c8425c",
 "outlet": "Financial Times",
-"updated": "2027-01-01T11:26:28.895530+00:00"
+"updated": "2027-01-01T14:26:39.397124+00:00"
 },
 "270101p6": {
 "first_seen": "2027-01-01T11:26:28.895530+00:00",
@@ -5542,10 +5518,21 @@
 {
 "name": "Bloomberg",
 "url": "https://www.bloomberg.com/news/articles/2027-01-01/china-draft-safety-human-control-counter-foreign-curbs-ai-bill-law"
+},
+{
+"name": "Seoul Economic Daily",
+"url": "https://en.sedaily.com/world/2027/01/01/china-unveils-first-comprehensive-ai-law-draft-to-curb"
 }
 ],
 "original": "https://apnews.com/article/china-proposal-ai-regulations-law-security-e34d158cbfe2de7c2b17d6243a0eba77",
 "outlet": "Associated Press",
-"updated": "2027-01-01T11:26:28.895530+00:00"
+"updated": "2027-01-01T14:26:39.397124+00:00"
+},
+"270101p7": {
+"first_seen": "2027-01-01T14:26:39.397124+00:00",
+"more": [],
+"original": "https://www.ft.com/content/84b9f1f5-aef7-4928-aee5-cdf6ecde97e5",
+"outlet": "Financial Times",
+"updated": "2027-01-01T14:26:39.397124+00:00"
 }
 }
