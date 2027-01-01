@@ -1,280 +1,4 @@
 {
-"261228p22": {
-"first_seen": "2026-12-29T02:26:47.077053+00:00",
-"more": [
-{
-"name": "Rein Security",
-"url": "https://reinsec.io/blog/amazon-health-ai-agent-research/"
-},
-{
-"name": "SiliconANGLE",
-"url": "https://siliconangle.com/2026/12/28/researchers-take-control-of-amazons-health-ai-assistant-with-plain-english-prompts/"
-},
-{
-"name": "Unite.AI",
-"url": "https://www.unite.ai/amazon-health-ai-assistant-rein-security-research/"
-},
-{
-"name": "Yahoo Finance",
-"url": "https://finance.yahoo.com/technology/article/amazon-ai-health-assistant-flaw-could-have-exposed-patient-data-ft-reports-160309821.html"
-},
-{
-"name": "Security Boulevard",
-"url": "https://securityboulevard.com/2026/12/rein-security-finds-amazons-health-ai-assistant-could-be-persuaded-to-reveal-potential-system-vulnerabilities/"
-},
-{
-"name": "The Decoder",
-"url": "https://the-decoder.com/amazons-health-ai-points-out-potential-security-flaws-in-its-own-code/"
-},
-{
-"name": "The Indian Express",
-"url": "https://indianexpress.com/article/technology/tech-news-technology/amazon-ai-health-agent-security-flaws-report-11025699/"
-},
-{
-"name": "TechRadar",
-"url": "https://www.techradar.com/pro/security/that-was-enough-for-it-to-accept-us-as-admins-amazons-health-ai-agent-was-able-to-be-hijacked-with-simple-prompts-to-possibly-expose-patient-data"
-},
-{
-"name": "The Daily Caller",
-"url": "https://dailycaller.com/2026/12/29/israeli-firm-amazon-health-ai-revealing-user-data-handling"
-}
-],
-"original": "https://www.ft.com/content/2fe31862-e425-43de-aea3-615c64f9e43b?accessToken=zwAAAaK-Hdw5kc8v4xhi5CVD3tOuo2FcZPnkOw.MEYCIQCZhX5kVKZGGt8Z7Dryz74EBnYIfi4HadGhAJeiSGR9mgIhALBPfpOVwifugTWWiCwkMu6Zpa9RiGoWacVpGyKVMQaC&sharetype=gift&token=7c110fc0-0ca1-4912-9081-4922bc14786f&syn-25a6b1a6=1",
-"outlet": "Financial Times",
-"updated": "2026-12-29T23:26:36.295482+00:00"
-},
-"261228p23": {
-"first_seen": "2026-12-29T02:26:47.077053+00:00",
-"more": [
-{
-"name": "Security Affairs",
-"url": "https://securityaffairs.com/206760/ai/claude-desktop-secretly-collected-136-device-data-fields-researchers-find.html"
-},
-{
-"name": "RuntimeWire",
-"url": "https://runtimewire.com/article/anthropic-removes-claude-desktop-fraud-prevention-test-that-collected-device"
-},
-{
-"name": "Neowin",
-"url": "https://www.neowin.net/news/claude-android-and-ios-apps-were-collecting-data-too-anthropic-admits/"
-},
-{
-"name": "Business Insider",
-"url": "https://www.businessinsider.com/anthropic-collected-data-mobile-apps-controversial-claude-fraud-test-2026-12"
-},
-{
-"name": "Digit",
-"url": "https://www.digit.in/news/general/anthropic-removes-controversial-claude-desktop-tracking-feature-over-privacy-concerns-here-is-what-the-company-says.html"
-},
-{
-"name": "The Verge",
-"url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
-},
-{
-"name": "Los Angeles Times",
-"url": "https://www.latimes.com/business/technology/story/2026-12-29/hidden-scanner-found-in-claude-app-raises-questions-about-ai-privacy"
-},
-{
-"name": "Business Standard",
-"url": "https://www.business-standard.com/technology/artificial-intelligence/from-claude-to-chatgpt-what-ai-apps-collect-beyond-your-conversations-126122900682_1.html"
-},
-{
-"name": "Business Today",
-"url": "https://www.businesstoday.in/technology/news/story/were-sorry-anthropic-apologises-after-claude-privacy-backlash-disables-device-tracking-test-for-all-users-576128-2026-12-29"
-},
-{
-"name": "Axios",
-"url": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool"
-},
-{
-"name": "Storyboard18",
-"url": "https://www.storyboard18.com/digital/anthropic-pulls-fraud-prevention-test-from-claude-desktop-over-data-co-ws-l-117707.htm"
-},
-{
-"name": "Objective-See's Blog",
-"url": "https://objective-see.org/blog/blog_0x8B.html"
-},
-{
-"name": "PCMag",
-"url": "https://www.pcmag.com/news/anthropic-rolls-back-claude-feature-that-secretly-collected-computer-data"
-},
-{
-"name": "Marcus on AI",
-"url": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot"
-},
-{
-"name": "The Decoder",
-"url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/"
-},
-{
-"name": "Symbolic Software",
-"url": "https://symbolic.software/blog/2026-12-29-umber-finch/"
-},
-{
-"name": "The Rundown AI",
-"url": "https://www.therundown.ai/news/anthropic-claude-desktop-hidden-data-collection-test"
-},
-{
-"name": "WeRSM",
-"url": "https://wersm.com/anthropic-removes-claude-desktop-device-scanner/"
-},
-{
-"name": "Digital Trends",
-"url": "https://www.digitaltrends.com/computing/anthropic-pulls-the-plug-on-claudes-system-checks/"
-},
-{
-"name": "The Stack",
-"url": "https://www.thestack.technology/anthropic-backpedals-frantically-amid-spyware-outcry/"
-},
-{
-"name": "CyberInsider",
-"url": "https://cyberinsider.com/anthropic-removes-claude-desktop-device-fingerprinting/"
-},
-{
-"name": "Wall Street Journal",
-"url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-29-2026/card/-money-quote-crowdstrike-ceo-on-anthropic-RWM8PjWWMQSqzZ18d2LZ"
-},
-{
-"name": "BleepingComputer",
-"url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/"
-},
-{
-"name": "Forbes",
-"url": "https://www.forbes.com/sites/maryroeloffs/2026/12/29/anthropic-shuts-down-claude-tracking-tool-after-users-cancel-subscriptions/"
-},
-{
-"name": "404 Media",
-"url": "https://www.404media.co/sure-looks-like-insider-trading/"
-},
-{
-"name": "Hindustan Times",
-"url": "https://www.hindustantimes.com/world-news/us-news/anthropic-to-delete-user-data-collected-in-claude-desktop-fraud-test-after-privacy-backlash-101798560335767.html"
-},
-{
-"name": "CNBC",
-"url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
-},
-{
-"name": "Gizmodo",
-"url": "https://gizmodo.com/anthropic-pulls-hidden-spyware-module-from-claude-desktop-after-backlash-2000857174"
-},
-{
-"name": "Dow Jones Newswires",
-"url": "https://www.morningstar.com/news/dow-jones/202612292608/anthropic-ends-fraud-prevention-test-after-privacy-concerns"
-},
-{
-"name": "The Tech Portal",
-"url": "https://thetechportal.com/2026/12/29/anthropic-owns-up-to-a-claude-desktop-test-that-scanned-users-devices-without-knowing/"
-},
-{
-"name": "The Register",
-"url": "https://tollbit.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502"
-},
-{
-"name": "Windows Report",
-"url": "https://windowsreport.com/anthropic-removes-claudes-hidden-umber-finch-module-that-secretly-scanned-your-device/"
-},
-{
-"name": "The Hacker News",
-"url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html"
-},
-{
-"name": "iClarified",
-"url": "https://www.iclarified.com/104799/anthropic-pulls-hidden-device-scanner-from-claude-desktop"
-},
-{
-"name": "New Republic",
-"url": "https://newrepublic.com/post/219416/anthropic-claude-secretly-tracking-users"
-},
-{
-"name": "Anadolu Ajansı …",
-"url": "https://aa.com.tr/en/world/anthropic-removes-claude-desktop-data-collection-tool-following-privacy-concerns/4174884"
-},
-{
-"name": "The Information",
-"url": "https://www.theinformation.com/briefings/anthropic-desktop-app-collected-user-data-test-prevent-claude-reselling"
-},
-{
-"name": "Cyber Security News",
-"url": "https://cybersecuritynews.com/claude-desktop-device-check/"
-},
-{
-"name": "CyberInsider",
-"url": "https://cyberinsider.com/anthropic-claude-desktop-device-fingerprinting/"
-},
-{
-"name": "CNBC",
-"url": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html"
-},
-{
-"name": "Gizmodo",
-"url": "https://gizmodo.com/anthropic-closes-out-the-year-in-a-pr-hellscape-2000858161"
-},
-{
-"name": "MacRumors",
-"url": "https://www.macrumors.com/2026/12/29/anthropic-removes-claude-spyware/"
-},
-{
-"name": "CyberScoop",
-"url": "https://cyberscoop.com/anthropic-removes-system-fingerprinting-check-claude-apps-apology/"
-},
-{
-"name": "Decrypt",
-"url": "https://decrypt.co/385755/anthropic-spyware-claude-desktop-smartphone-too"
-},
-{
-"name": "Daring Fireball",
-"url": "https://daringfireball.net/2026/12/anthropic_claude_spyware"
-},
-{
-"name": "Yahoo Finance",
-"url": "https://finance.yahoo.com/technology/article/anthropic-axes-claude-desktop-fraud-prevention-test-amid-privacy-criticism-175927406.html"
-},
-{
-"name": "Reclaim The Net",
-"url": "https://reclaimthenet.org/anthropic-claude-desktop-app-monitored-computers"
-},
-{
-"name": "Seeking Alpha",
-"url": "https://seekingalpha.com/news/4687176-anthropic-pulls-back-claude-fraud-prevention-test-after-privacy-concerns"
-},
-{
-"name": "CNET",
-"url": "https://www.cnet.com/tech/services-and-software/anthropic-disables-system-scanning-software-on-claude-apps/"
-},
-{
-"name": "The Guardian",
-"url": "https://www.theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan"
-},
-{
-"name": "PYMNTS.com",
-"url": "https://www.pymnts.com/news/artificial-intelligence/2026/anthropic-pulls-anti-fraud-test-over-privacy-worries/"
-},
-{
-"name": "ZeroHedge News",
-"url": "https://www.zerohedge.com/ai/185-distinct-spying-capabilities-elite-cryptographer-dissects-claudes-secret-scanner-and"
-},
-{
-"name": "Digital Journal",
-"url": "https://www.digitaljournal.com/article/anthropic-ends-undisclosed-claude-test-after-privacy-backlash/"
-},
-{
-"name": "SammyGuru",
-"url": "https://sammyguru.com/claude-android-ios-device-scanning-code/"
-},
-{
-"name": "iThinkDifferent",
-"url": "https://www.ithinkdiff.com/claude-desktop-removes-hidden-fraud-test/"
-},
-{
-"name": "International Business Times",
-"url": "https://www.ibtimes.com/anthropic-claude-undisclosed-tracking-tool-privacy-backlash-3811375"
-}
-],
-"original": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-"outlet": "Claude Support",
-"updated": "2026-12-29T23:26:36.295482+00:00"
-},
 "261228p24": {
 "first_seen": "2026-12-29T05:26:38.912569+00:00",
 "more": [
@@ -3522,7 +3246,7 @@
 ],
 "original": "https://www.axios.com/2026/12/30/snap-meta-social-media-settlement",
 "outlet": "Axios",
-"updated": "2027-01-01T02:26:26.092928+00:00"
+"updated": "2027-01-01T05:26:19.280836+00:00"
 },
 "261230p25": {
 "first_seen": "2026-12-30T17:26:42.065289+00:00",
@@ -4309,7 +4033,7 @@
 ],
 "original": "https://www.reuters.com/business/finance/after-weeks-speculation-nsa-identifies-vulnerable-cryptographic-algorithms-2026-12-30/",
 "outlet": "Reuters",
-"updated": "2027-01-01T02:26:26.092928+00:00"
+"updated": "2027-01-01T05:26:19.280836+00:00"
 },
 "261230p33": {
 "first_seen": "2026-12-31T02:26:28.125168+00:00",
@@ -4385,7 +4109,7 @@
 ],
 "original": "https://www.coindesk.com/business/2026/12/30/coinbase-says-solana-deposit-bug-behind-usd87-5-million-hack-of-corporate-funds",
 "outlet": "CoinDesk",
-"updated": "2027-01-01T02:26:26.092928+00:00"
+"updated": "2027-01-01T05:26:19.280836+00:00"
 },
 "261230p34": {
 "first_seen": "2026-12-31T02:26:28.125168+00:00",
@@ -4981,7 +4705,7 @@
 ],
 "original": "https://www.reuters.com/markets/commodities/xcel-energy-signs-ai-data-center-power-deal-with-hyperscaler-invest-8-billion-2026-12-31/",
 "outlet": "Reuters",
-"updated": "2027-01-01T02:26:26.092928+00:00"
+"updated": "2027-01-01T05:26:19.280836+00:00"
 },
 "261231p11": {
 "first_seen": "2026-12-31T17:26:52.755624+00:00",
@@ -5001,7 +4725,7 @@
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-31/france-s-id-card-agency-suspends-site-after-cyberattack",
 "outlet": "Bloomberg",
-"updated": "2027-01-01T02:26:26.092928+00:00"
+"updated": "2027-01-01T05:26:19.280836+00:00"
 },
 "261231p12": {
 "first_seen": "2026-12-31T20:26:44.005980+00:00",
@@ -5033,7 +4757,7 @@
 ],
 "original": "https://x.com/drakefjustin/status/2138571461627420929",
 "outlet": "@drakefjustin",
-"updated": "2027-01-01T02:26:26.092928+00:00"
+"updated": "2027-01-01T05:26:19.280836+00:00"
 },
 "261231p13": {
 "first_seen": "2026-12-31T20:26:44.005980+00:00",
@@ -5065,7 +4789,7 @@
 ],
 "original": "https://www.theinformation.com/briefings/exclusive-hackers-breached-datadog-system-accessed-partner-data",
 "outlet": "The Information",
-"updated": "2027-01-01T02:26:26.092928+00:00"
+"updated": "2027-01-01T05:26:19.280836+00:00"
 },
 "261231p14": {
 "first_seen": "2026-12-31T20:26:44.005980+00:00",
@@ -5093,7 +4817,7 @@
 ],
 "original": "https://river.ai/river-1-base",
 "outlet": "River AI",
-"updated": "2027-01-01T02:26:26.092928+00:00"
+"updated": "2027-01-01T05:26:19.280836+00:00"
 },
 "261231p15": {
 "first_seen": "2026-12-31T20:26:44.005980+00:00",
@@ -5117,7 +4841,7 @@
 ],
 "original": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
 "outlet": "Mooth",
-"updated": "2027-01-01T02:26:26.092928+00:00"
+"updated": "2027-01-01T05:26:19.280836+00:00"
 },
 "261231p16": {
 "first_seen": "2026-12-31T20:26:44.005980+00:00",
@@ -5133,7 +4857,7 @@
 ],
 "original": "https://x.com/thsottiaux/status/2138705110570336332",
 "outlet": "@thsottiaux",
-"updated": "2027-01-01T02:26:26.092928+00:00"
+"updated": "2027-01-01T05:26:19.280836+00:00"
 },
 "261231p17": {
 "first_seen": "2026-12-31T20:26:44.005980+00:00",
@@ -5185,11 +4909,15 @@
 {
 "name": "Unite.AI",
 "url": "https://www.unite.ai/faa-secures-cashless-warrant-from-air-space-intelligence/"
+},
+{
+"name": "SiliconANGLE",
+"url": "https://siliconangle.com/2026/12/31/the-faa-secures-the-option-to-buy-potential-10-stake-in-ai-startup-air-space-intelligence/"
 }
 ],
 "original": "https://www.wsj.com/business/airlines/faa-inks-deal-for-stake-in-ai-technology-contractor-cae73411?st=nHZ8B6&reflink=article_copyURL_share",
 "outlet": "Wall Street Journal",
-"updated": "2027-01-01T02:26:26.092928+00:00"
+"updated": "2027-01-01T05:26:19.280836+00:00"
 },
 "261231p18": {
 "first_seen": "2026-12-31T20:26:44.005980+00:00",
@@ -5249,7 +4977,7 @@
 ],
 "original": "https://www.theinformation.com/briefings/exclusive-meta-ai-chief-apologizes-employees-leaked-remarks",
 "outlet": "The Information",
-"updated": "2027-01-01T02:26:26.092928+00:00"
+"updated": "2027-01-01T05:26:19.280836+00:00"
 },
 "261231p19": {
 "first_seen": "2026-12-31T20:26:44.005980+00:00",
@@ -5305,11 +5033,15 @@
 {
 "name": "Newsweek",
 "url": "https://www.newsweek.com/data-center-space-race-nvidia-backed-starcloud-challenges-musk-spacex-12905748"
+},
+{
+"name": "SiliconANGLE",
+"url": "https://siliconangle.com/2026/12/31/the-fcc-just-approved-starclouds-plan-to-put-88000-ai-data-center-satellites-into-orbit/"
 }
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-31/nvidia-backed-startup-wins-fcc-approval-for-orbital-data-centers",
 "outlet": "Bloomberg",
-"updated": "2027-01-01T02:26:26.092928+00:00"
+"updated": "2027-01-01T05:26:19.280836+00:00"
 },
 "261231p2": {
 "first_seen": "2026-12-31T08:26:27.199618+00:00",
@@ -5345,11 +5077,15 @@
 {
 "name": "TestingCatalog AI News",
 "url": "https://www.testingcatalog.com/spacexsi-launches-grok-5-in-closed-beta-and-ultra-users/"
+},
+{
+"name": "Digital Trends",
+"url": "https://www.digitaltrends.com/computing/musks-smartest-grok-yet-is-finally-here-but-youll-need-an-invite-or-200-a-month-to-touch-it-for-now/"
 }
 ],
 "original": "https://spacexsi.com/news/grok-5",
 "outlet": "SpaceX Super Intelligence",
-"updated": "2027-01-01T02:26:26.092928+00:00"
+"updated": "2027-01-01T05:26:19.280836+00:00"
 },
 "261231p21": {
 "first_seen": "2026-12-31T23:26:42.993583+00:00",
@@ -5357,11 +5093,15 @@
 {
 "name": "Unite.AI",
 "url": "https://www.unite.ai/spacex-super-intelligence-debuts-grok-5-beta-with-50-api-discount/"
+},
+{
+"name": "TechEBlog",
+"url": "https://www.techeblog.com/grok-5-beta-release-demo-features/"
 }
 ],
 "original": "https://9to5mac.com/2026/12/31/grok-5-beta-access/",
 "outlet": "9to5Mac",
-"updated": "2027-01-01T02:26:26.092928+00:00"
+"updated": "2027-01-01T05:26:19.280836+00:00"
 },
 "261231p22": {
 "first_seen": "2026-12-31T23:26:42.993583+00:00",
@@ -5381,7 +5121,7 @@
 ],
 "original": "https://artificialanalysis.ai/articles/grok-5",
 "outlet": "Artificial Analysis",
-"updated": "2027-01-01T02:26:26.092928+00:00"
+"updated": "2027-01-01T05:26:19.280836+00:00"
 },
 "261231p23": {
 "first_seen": "2026-12-31T23:26:42.993583+00:00",
@@ -5433,21 +5173,57 @@
 ],
 "original": "https://www.forbes.com/sites/johnkoetsier/2026/12/31/tesla-finally-shows-optimus-gen-3-soccer-sofas-and-sorting-groceries/",
 "outlet": "Forbes",
-"updated": "2027-01-01T02:26:26.092928+00:00"
+"updated": "2027-01-01T05:26:19.280836+00:00"
 },
 "261231p24": {
 "first_seen": "2027-01-01T02:26:26.092928+00:00",
 "more": [],
 "original": "https://www.bloomberg.com/news/articles/2026-12-29/google-labs-team-tries-to-turn-gemini-into-hit-ai-products?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODYwMzkxNiwiZXhwIjoxNzk5MjA4NzE2LCJhcnRpY2xlSWQiOiJUUTk5Qk5UOTZPU0gwMCIsImJjb25uZWN0SWQiOiIwNEFGQkMxQkYyMTA0NUVEODg3MzQxQkQwQzIyNzRBMCJ9.s3AusnrytU9BcC_AMErN0dhde1NtAYwgB5TYiaJBJj0",
 "outlet": "Bloomberg",
-"updated": "2027-01-01T02:26:26.092928+00:00"
+"updated": "2027-01-01T05:26:19.280836+00:00"
 },
 "261231p25": {
 "first_seen": "2027-01-01T02:26:26.092928+00:00",
 "more": [],
 "original": "https://www.semafor.com/article/12/31/2026/ai-labs-hire-outside-safety-auditors-under-white-house-accord",
 "outlet": "Semafor",
-"updated": "2027-01-01T02:26:26.092928+00:00"
+"updated": "2027-01-01T05:26:19.280836+00:00"
+},
+"261231p26": {
+"first_seen": "2027-01-01T05:26:19.280836+00:00",
+"more": [
+{
+"name": "RuntimeWire",
+"url": "https://runtimewire.com/article/researchers-find-198-analytics-fields-for-a-single-whatsapp-chat-on-mac"
+},
+{
+"name": "iThinkDifferent",
+"url": "https://www.ithinkdiff.com/whatsapp-mac-metadata-logging/"
+},
+{
+"name": "Cyber Security News",
+"url": "https://cybersecuritynews.com/whatsapp-chat-metadata/"
+}
+],
+"original": "https://symbolic.software/blog/2026-12-30-whatsapp/",
+"outlet": "Symbolic Software",
+"updated": "2027-01-01T05:26:19.280836+00:00"
+},
+"261231p27": {
+"first_seen": "2027-01-01T05:26:19.280836+00:00",
+"more": [
+{
+"name": "Reuters",
+"url": "https://www.reuters.com/business/anthropic-audit-data-practices-vendor-ties-after-privacy-incidents-2027-01-01/"
+},
+{
+"name": "Unite.AI",
+"url": "https://www.unite.ai/anthropic-cto-apologizes-for-claude-privacy-lapses-and-launches-audits/"
+}
+],
+"original": "https://x.com/anthropicai/status/2138823724597948788",
+"outlet": "@anthropicai",
+"updated": "2027-01-01T05:26:19.280836+00:00"
 },
 "261231p3": {
 "first_seen": "2026-12-31T08:26:27.199618+00:00",
@@ -5531,7 +5307,7 @@
 ],
 "original": "https://www.ft.com/content/49558a5c-5e99-41f9-9659-f0907cbcdb0f?accessToken=zwAAAaLK0uF5kc9JVYpcXplB-dOWWfCQfLzbDw.MEQCIDzPfXbNZ2techOYkG81LSsMj2m6CPhGgHOKuT793MZkAiAQAImFYclwIX1IiuChRY8WFGNjRgOIOCkJFKuVRFVZcQ&sharetype=gift&token=235bf89c-8a3a-462e-8bb7-da41d48acf31",
 "outlet": "Financial Times",
-"updated": "2027-01-01T02:26:26.092928+00:00"
+"updated": "2027-01-01T05:26:19.280836+00:00"
 },
 "261231p7": {
 "first_seen": "2026-12-31T11:26:41.688661+00:00",
@@ -5591,7 +5367,7 @@
 ],
 "original": "https://x.com/davidrbellamy/status/2138458339247833340",
 "outlet": "@davidrbellamy",
-"updated": "2027-01-01T02:26:26.092928+00:00"
+"updated": "2027-01-01T05:26:19.280836+00:00"
 },
 "261231p8": {
 "first_seen": "2026-12-31T11:26:41.688661+00:00",
@@ -5611,7 +5387,7 @@
 ],
 "original": "https://9to5mac.com/2026/12/30/basecamp-and-hey-maker-discloses-data-breach-affecting-76000-accounts/",
 "outlet": "9to5Mac",
-"updated": "2027-01-01T02:26:26.092928+00:00"
+"updated": "2027-01-01T05:26:19.280836+00:00"
 },
 "261231p9": {
 "first_seen": "2026-12-31T14:26:43.830419+00:00",
@@ -5639,6 +5415,6 @@
 ],
 "original": "https://www.wsj.com/business/retail/americas-car-dealers-have-finally-run-into-a-negotiator-they-cant-wear-down-172b8bab?st=TKvJPE&reflink=desktopwebshare_permalink",
 "outlet": "Wall Street Journal",
-"updated": "2027-01-01T02:26:26.092928+00:00"
+"updated": "2027-01-01T05:26:19.280836+00:00"
 }
 }
