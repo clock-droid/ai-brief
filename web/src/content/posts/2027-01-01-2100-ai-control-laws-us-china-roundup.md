@@ -3,10 +3,10 @@ title: "'AI를 멈출 권한'…美·中 입법, 보름 새 무슨 일이 있었
 date: 2027-01-01T21:00:00+09:00
 category: policy
 format: 정리
-updated: 2027-01-02T06:00:00+09:00
+updated: 2027-01-02T21:00:00+09:00
 summary:
   - "12월 중순부터 보름 사이 미국과 중국이 잇따라 AI 통제 입법의 밑그림을 내놨어요. 공통 질문은 '위험한 AI를 누가, 어떻게 멈추게 하나'예요."
-  - "중국은 12월 31일 81개 조 AI법 초안을 공개했어요. 정부가 '핵심 AI'를 지정해 감독하고 중대 사고 땐 가동을 멈출 수 있지만, 독립 기관의 출시 전 검사는 빠졌어요."
+  - "중국은 12월 31일 81개 조 AI법 초안을 공개했어요. 정부가 '핵심 AI'를 지정해 감독하고 중대 사고 땐 가동을 멈출 수 있지만, 독립 기관의 출시 전 검사는 빠졌어요. 오픈소스 개발자는 남의 악용에 대한 배상 책임을 면제받을 수 있어요(제74조)."
   - "미국은 1월 1일 제프리스 차기 하원의장이 FT 인터뷰에서 첨단 AI 개발 '일시 중단'까지 꺼냈어요. 연방 법은 아직 없고, 먼저 시행된 뉴욕 RAISE 법은 원안보다 벌금이 10분의 1로 줄어든 채 발효됐어요."
 sources:
   - name: 한겨레 — 중국, AI 통제법 초안 내놔…중대 사고 땐 정부가 '가동 중단'
@@ -21,6 +21,12 @@ sources:
   - name: AI타임스 — 중국, AI 종합법 제정 착수...산업 육성·안전 규제 통합
     url: https://www.aitimes.com/news/articleView.html?idxno=218940
     published: 2026-12-28T08:03:56+00:00
+  - name: The Decoder — China's proposed AI law would protect open-source developers from liability
+    url: https://the-decoder.com/chinas-proposed-ai-law-would-protect-open-source-developers-from-liability/
+    published: 2027-01-02T11:21:22+00:00
+  - name: China Fact Check — China Releases Its Draft AI Law (81개 조 영어 번역, AI 보조)
+    url: https://chinafactcheck.substack.com/p/china-releases-its-draft-ai-law-full
+    published: 2026-12-31
   - name: CNBC — Jeffries releases AI Bill of Rights
     url: https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html
     published: 2026-12-16T17:45:01+00:00
@@ -101,3 +107,15 @@ AI 모델 자체가 아니라 AI를 둘러싼 것들을 다루는 법도 함께 
 **1월 2일 06시 기준 현황**
 
 연방에선 '중단'까지 말이 나오지만, 실제로 효력이 있는 건 주 법이고 그중 가장 센 뉴욕 법도 협상 끝에 벌금과 대상이 줄었어요. 다음 일정은 1월 3일 새 의회 출범, 1월 25일 뉴욕 10대 중독성 피드 금지법 시행, 1월 29일 중국 초안 의견 수렴 마감, 2월 9일 하원 AI CEO 청문회예요.
+
+## 1월 2일 21시
+
+**중국 초안의 다른 조항들 (1월 2일, The Decoder·China Fact Check)**
+
+3번 항목의 중국 초안을 조문 단위로 읽은 The Decoder는 '멈출 권한' 말고도 산업 쪽 조항을 짚었어요(카드: 2027-01-02-2100-china-ai-law-open-source-liability). 제74조는 모델·부품을 라이선스로 무료 공개하고 기능과 안전 위험을 공개 설명한 오픈소스 개발자를, 다른 사람이 그걸로 낸 피해의 불법행위 책임에서 면제할 수 있게 했어요. 고의나 중대한 과실은 빠져요. 제25조는 합법적으로 얻은 데이터로 학습할 수 있게 했지만 AI 학습용 저작권 예외는 두지 않았고, 제71조는 다른 나라의 차별적 AI 조치에 차단·대응·제한 조치로 맞설 수 있게 했어요.
+
+▶ 미국과 견주면 — 미국 쪽 논의(1번 권리장전, 2번 프런티어법안 2.0)는 출시 전 심사와 책임을 어떻게 지울지에 쏠려 있는데, 중국 초안은 정부 감독을 세게 하면서 공개 모델 개발자의 배상 책임은 덜어 주는 방향이에요. 다만 The Decoder는 면제가 외국 기업·정부의 청구에도 통하는지, 어떤 주의를 해야 '중대한 과실'을 피하는지는 초안에 없다고 지적했어요.
+
+**1월 2일 21시 기준 현황**
+
+중국 초안은 '통제'와 '오픈소스 보호'를 함께 담았고, 학습 데이터 저작권은 비워 뒀어요. 다음 일정은 그대로예요. 1월 3일 미국 새 의회 출범, 1월 29일 중국 초안 의견 수렴 마감, 2월 9일 하원 AI CEO 청문회.

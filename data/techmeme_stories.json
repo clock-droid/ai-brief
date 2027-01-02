@@ -2961,11 +2961,35 @@
 {
 "name": "WOWTALE",
 "url": "https://en.wowtale.net/2027/01/02/236809/"
+},
+{
+"name": "Sulat AI & Tech News",
+"url": "https://news.sulat.com/2027/01/02/anthropic-sift-lawsuit/"
+},
+{
+"name": "Gizmodo",
+"url": "https://gizmodo.com/anthropic-apologizes-for-another-privacy-mishap-while-everyones-celebrating-the-new-year-2000859371"
+},
+{
+"name": "CryptoPotato",
+"url": "https://cryptopotato.com/anthropic-engineering-chief-apologizes-says-company-was-too-slow-to-tell-users/"
+},
+{
+"name": "The Rundown AI",
+"url": "https://www.therundown.ai/articles/the-rundown-s-2027-ai-predictions"
+},
+{
+"name": "Unite.AI",
+"url": "https://www.unite.ai/anthropic-cto-apologizes-for-claude-privacy-lapses-and-launches-audits/"
+},
+{
+"name": "Michael Tsai",
+"url": "https://mjtsai.com/blog/2026/12/31/claude-apps-sift-and-glistening-summit-data-collection/"
 }
 ],
 "original": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
 "outlet": "Claude Support",
-"updated": "2027-01-02T08:26:27.254426+00:00"
+"updated": "2027-01-02T11:26:35.508834+00:00"
 },
 "270101p11": {
 "first_seen": "2027-01-01T20:26:22.108401+00:00",
@@ -2997,11 +3021,15 @@
 {
 "name": "Digital Trends",
 "url": "https://www.digitaltrends.com/computing/plaud-data-breach-private-recordings/"
+},
+{
+"name": "CyberInsider",
+"url": "https://cyberinsider.com/plaud-data-breach-exposes-recordings-transcripts/"
 }
 ],
 "original": "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/",
 "outlet": "Engadget",
-"updated": "2027-01-02T08:26:27.254426+00:00"
+"updated": "2027-01-02T11:26:35.508834+00:00"
 },
 "270101p12": {
 "first_seen": "2027-01-01T20:26:22.108401+00:00",
@@ -3061,7 +3089,7 @@
 ],
 "original": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
 "outlet": "The Verge",
-"updated": "2027-01-02T08:26:27.254426+00:00"
+"updated": "2027-01-02T11:26:35.508834+00:00"
 },
 "270101p13": {
 "first_seen": "2027-01-01T23:26:34.909622+00:00",
@@ -3077,7 +3105,7 @@
 ],
 "original": "https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base",
 "outlet": "Arcee AI",
-"updated": "2027-01-02T08:26:27.254426+00:00"
+"updated": "2027-01-02T11:26:35.508834+00:00"
 },
 "270101p14": {
 "first_seen": "2027-01-01T23:26:34.909622+00:00",
@@ -3097,7 +3125,7 @@
 ],
 "original": "https://www.geekwire.com/2027/blue-origins-10b-round-drove-more-than-half-the-growth-in-u-s-venture-funding-in-q4/",
 "outlet": "GeekWire",
-"updated": "2027-01-02T08:26:27.254426+00:00"
+"updated": "2027-01-02T11:26:35.508834+00:00"
 },
 "270101p15": {
 "first_seen": "2027-01-02T02:26:25.158998+00:00",
@@ -3109,25 +3137,29 @@
 {
 "name": "South China Morning Post",
 "url": "https://www.scmp.com/tech/tech-trends/article/3379964/china-issues-second-urgent-alert-three-days-over-ai-hackers-draining-corporate-accounts"
+},
+{
+"name": "Cointelegraph",
+"url": "https://cointelegraph.com/news/china-proposes-ai-law-requiring-companies-to-keep-systems-under-control"
 }
 ],
 "original": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
 "outlet": "The Guardian",
-"updated": "2027-01-02T08:26:27.254426+00:00"
+"updated": "2027-01-02T11:26:35.508834+00:00"
 },
 "270101p16": {
 "first_seen": "2027-01-02T02:26:25.158998+00:00",
 "more": [],
 "original": "https://apnews.com/article/ai-scams-scam-compound-cambodia-trafficking-518b7dad9009e992d5f9df55733250d1",
 "outlet": "Associated Press",
-"updated": "2027-01-02T08:26:27.254426+00:00"
+"updated": "2027-01-02T11:26:35.508834+00:00"
 },
 "270101p17": {
 "first_seen": "2027-01-02T05:26:42.402171+00:00",
 "more": [],
 "original": "https://danwang.co/2026-letter/",
 "outlet": "Dan Wang",
-"updated": "2027-01-02T08:26:27.254426+00:00"
+"updated": "2027-01-02T11:26:35.508834+00:00"
 },
 "270101p18": {
 "first_seen": "2027-01-02T05:26:42.402171+00:00",
@@ -3139,11 +3171,15 @@
 {
 "name": "Los Angeles Times",
 "url": "https://www.latimes.com/california/story/2027-01-01/stewart-brand-noted-futurist-who-published-whole-earth-catalog-dies"
+},
+{
+"name": "Matt Mullenweg",
+"url": "https://ma.tt/2027/01/rip-stewart-brand/"
 }
 ],
 "original": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html?unlocked_article_code=1.clE.4t1h._p5kO8VjAkkF&smid=url-share",
 "outlet": "New York Times",
-"updated": "2027-01-02T08:26:27.254426+00:00"
+"updated": "2027-01-02T11:26:35.508834+00:00"
 },
 "270101p2": {
 "first_seen": "2027-01-01T08:26:16.311841+00:00",
@@ -3151,11 +3187,15 @@
 {
 "name": "RuntimeWire",
 "url": "https://runtimewire.com/article/claude-opus-5-6-added-user-tracking-in-all-25-test-runs-researcher-says"
+},
+{
+"name": "Sulat AI & Tech News",
+"url": "https://news.sulat.com/2027/01/02/claude-user-tracking/"
 }
 ],
 "original": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
 "outlet": "LessWrong",
-"updated": "2027-01-02T08:26:27.254426+00:00"
+"updated": "2027-01-02T11:26:35.508834+00:00"
 },
 "270101p3": {
 "first_seen": "2027-01-01T08:26:16.311841+00:00",
@@ -3279,7 +3319,7 @@
 ],
 "original": "https://apnews.com/article/trump-chinese-car-ban-bill-c5a9fdb08871ad61013e6ed2a78d191d",
 "outlet": "Associated Press",
-"updated": "2027-01-02T08:26:27.254426+00:00"
+"updated": "2027-01-02T11:26:35.508834+00:00"
 },
 "270101p4": {
 "first_seen": "2027-01-01T08:26:16.311841+00:00",
@@ -3311,7 +3351,7 @@
 ],
 "original": "https://www.nytimes.com/2026/12/31/science/ai-new-ideas-revisited.html?unlocked_article_code=1.cFE.sxWO.6w4GGQEpfD34&smid=url-share",
 "outlet": "New York Times",
-"updated": "2027-01-02T08:26:27.254426+00:00"
+"updated": "2027-01-02T11:26:35.508834+00:00"
 },
 "270101p5": {
 "first_seen": "2027-01-01T11:26:28.895530+00:00",
@@ -3362,7 +3402,7 @@
 ],
 "original": "https://apnews.com/article/china-proposal-ai-regulations-law-security-e34d158cbfe2de7c2b17d6243a0eba77",
 "outlet": "Associated Press",
-"updated": "2027-01-02T08:26:27.254426+00:00"
+"updated": "2027-01-02T11:26:35.508834+00:00"
 },
 "270101p7": {
 "first_seen": "2027-01-01T14:26:39.397124+00:00",
@@ -3374,7 +3414,7 @@
 ],
 "original": "https://www.ft.com/content/84b9f1f5-aef7-4928-aee5-cdf6ecde97e5",
 "outlet": "Financial Times",
-"updated": "2027-01-02T08:26:27.254426+00:00"
+"updated": "2027-01-02T11:26:35.508834+00:00"
 },
 "270101p8": {
 "first_seen": "2027-01-01T17:26:39.485639+00:00",
@@ -3490,7 +3530,7 @@
 ],
 "original": "https://www.nbcnews.com/news/us-news/virginia-governor-declares-state-emergency-escalating-cyber-threats-rcna617261",
 "outlet": "NBC News",
-"updated": "2027-01-02T08:26:27.254426+00:00"
+"updated": "2027-01-02T11:26:35.508834+00:00"
 },
 "270101p9": {
 "first_seen": "2027-01-01T17:26:39.485639+00:00",
@@ -3538,7 +3578,7 @@
 ],
 "original": "https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38",
 "outlet": "Financial Times",
-"updated": "2027-01-02T08:26:27.254426+00:00"
+"updated": "2027-01-02T11:26:35.508834+00:00"
 },
 "270102p1": {
 "first_seen": "2027-01-02T08:26:27.254426+00:00",
@@ -3590,27 +3630,32 @@
 ],
 "original": "https://www.livemint.com/technology/tech-news/india-clears-starlink-jio-and-oneweb-for-satellite-internet-services-but-spectrum-approval-is-still-pending-11798621232895.html",
 "outlet": "Livemint",
-"updated": "2027-01-02T08:26:27.254426+00:00"
+"updated": "2027-01-02T11:26:35.508834+00:00"
 },
 "270102p2": {
 "first_seen": "2027-01-02T08:26:27.254426+00:00",
-"more": [],
+"more": [
+{
+"name": "Neowin",
+"url": "https://www.neowin.net/news/eu-to-rewrite-copyright-law-so-creators-get-paid-for-ai-training/"
+}
+],
 "original": "https://www.ft.com/content/cdfa4334-6bc9-40e4-bce1-748165357bf0",
 "outlet": "Financial Times",
-"updated": "2027-01-02T08:26:27.254426+00:00"
+"updated": "2027-01-02T11:26:35.508834+00:00"
 },
 "270102p3": {
 "first_seen": "2027-01-02T08:26:27.254426+00:00",
 "more": [],
 "original": "https://www.scmp.com/tech/tech-trends/article/3379950/chinas-lifestyle-app-rednote-quietly-makes-ai-push-dots-models",
 "outlet": "South China Morning Post",
-"updated": "2027-01-02T08:26:27.254426+00:00"
+"updated": "2027-01-02T11:26:35.508834+00:00"
 },
 "270102p4": {
 "first_seen": "2027-01-02T08:26:27.254426+00:00",
 "more": [],
 "original": "https://www.ft.com/content/ce45d2a7-d097-4354-b521-0bc5d2c99e72",
 "outlet": "Financial Times",
-"updated": "2027-01-02T08:26:27.254426+00:00"
+"updated": "2027-01-02T11:26:35.508834+00:00"
 }
 }

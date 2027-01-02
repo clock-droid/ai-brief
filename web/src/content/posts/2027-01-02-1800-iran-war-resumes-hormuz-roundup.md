@@ -3,14 +3,30 @@ title: "이란 전쟁 재개 이틀, 호르무즈·유가에 무슨 일이 있�
 date: 2027-01-02T18:00:00+09:00
 category: trade
 format: 정리
+updated: 2027-01-02T21:00:00+09:00
 summary:
   - "2026년 2월 말 시작해 6월 양해각서 뒤 교착됐던 미·이란 전쟁이 1월 1일 미국·이스라엘의 대규모 공습으로 다시 전면전이 됐어요."
-  - "2일엔 이란 혁명수비대가 걸프 원유 터미널 유조선 접안을 금지했고, 미군은 호르무즈 통과 선박 안보 지원을 중단했어요. 전쟁 전 세계 석유 물동량의 약 20%가 지나던 길이에요."
+  - "2일엔 이란 혁명수비대가 걸프 원유 터미널 유조선 접안을 금지했고, 미군은 호르무즈 통과 선박 안보 지원을 중단했어요. 카타르에너지는 라스라판·메사이드 항구 운영을 멈췄고, 해협 밖 우회 항구(오만 소하르·UAE 푸자이라)도 선적이 멎었어요."
   - "뉴욕 시장은 휴장 중이라 24시간 시장이 먼저 반응했어요(WTI 장외 약 8%↑, 비트코인 약 4%↓). 공식 선물은 한국 시각 4일 오전 8시에 다시 열려요."
 sources:
   - name: Bloomberg — US Suspends Hormuz Transit Support as Iran Conflict Reignites (유료)
     url: https://www.bloomberg.com/news/articles/2027-01-02/us-suspends-hormuz-transit-support-as-iran-conflict-reignites
     published: 2027-01-02T07:44:37+00:00
+  - name: Bloomberg — QatarEnergy Suspends Port Operations After Iranian Threat (유료)
+    url: https://www.bloomberg.com/news/articles/2027-01-02/qatarenergy-suspends-port-operations-after-iranian-threat
+    published: 2027-01-02T09:06:58+00:00
+  - name: Bloomberg — Modi Calls for Energy Security Measures as Iran War Flares Up (유료)
+    url: https://www.bloomberg.com/news/articles/2027-01-02/modi-calls-for-energy-security-measures-as-iran-war-flares-up
+    published: 2027-01-02T10:35:15+00:00
+  - name: 뉴스1 — 카타르에너지, 항만 운영 중단…모든 선박에 즉시 출항 지시
+    url: https://www.news1.kr/world/middleeast-africa/6405733
+    published: 2027-01-02T18:47:00+09:00
+  - name: 머니투데이 — "美, 호르무즈 선박 보호 중단…해상운송 다시 차질"
+    url: https://www.mt.co.kr/world/2027/01/02/2027010220030962655
+    published: 2027-01-02T20:37:00+09:00
+  - name: 천지일보 — 이란, 8개국 미군기지 등 타격 주장… 중동 전역 확전 우려
+    url: https://www.newscj.com/news/articleView.html?idxno=3463083
+    published: 2027-01-02T17:06:00+09:00
   - name: Bloomberg — Iran Threatens Gulf Oil Ports After Renewed US-Israel Attack (유료)
     url: https://www.bloomberg.com/news/articles/2027-01-02/iran-says-will-target-gulf-oil-terminals-if-ship-dock-after-5pm
     published: 2027-01-02T05:25:12+00:00
@@ -68,3 +84,19 @@ sources:
 **지금 상황 (1월 2일 18시 기준)**
 
 공식 원유·주가지수 선물은 한국 시각 4일 오전 8시에 거래를 다시 시작해요. 그때 유가가 장외 시세만큼 오르는지, 연말 5%를 넘긴 미국 10년물 금리가 어떻게 반응하는지가 다음 확인거리예요. 미국 안에선 로이터·입소스 12월 조사에서 트럼프의 이란 전쟁 대응 지지율이 23%였고, 차기 하원의장이 될 하킴 제프리스는 전쟁을 끝내는 구속력 있는 법안을 밀겠다고 했어요(이투데이). 블룸버그 기사(유료)는 기사 요약만 확인했고, 나머지는 이투데이·뉴스핌 보도 기준이에요.
+
+## 1월 2일 21시
+
+**우회로까지 막히다 (1월 2일, 블룸버그·뉴스1·머니투데이)**
+
+3번 항목의 터미널 접안 금지가 실제 항구 운영 중단으로 번졌어요. 카타르에너지는 기반시설에 대한 "직접적 위협"을 이유로 걸프 연안 항구 운영을 별도 공지 때까지 멈추고, 라스라판·메사이드 항구의 유조선과 가스 운반선에 즉시 떠나라고 지시했어요(카드: 2027-01-02-2100-qatarenergy-ports-halt-ras-laffan). 오만 소하르항도 정박 선박을 공해로 내보냈고, 머니투데이는 UAE 푸자이라항 선적도 멈춘 것으로 보인다고 전했어요. 두 항구는 호르무즈 해협 밖에 있어, 지난 몇 달 해운사들이 셔틀 유조선으로 해협 안 원유를 옮겨 싣던 우회로였어요. 머니투데이가 전한 블룸버그 집계로는 12월 27~30일 미군 지원을 받은 해협 통항이 양방향 하루 평균 39회로 몇 달 만에 가장 많았는데, 그 지원이 끊긴 거예요.
+
+▶ 에너지 데이터 업체 보텍사(Vortexa)의 클레어 정먼(Clare Jungman)은 작년 2월과 달리 이번엔 "수개월에 걸쳐 구축한 대체 수송망이 지장을 받을 가능성"이 문제라며, 해협이 공식 봉쇄되지 않아도 통항 감소와 선적 지연으로 원유 수급이 다시 빠듯해질 수 있다고 봤어요.
+
+**수입국의 대응 (1월 2일, 블룸버그·천지일보)**
+
+중동 원유 의존이 큰 인도에선 나렌드라 모디(Narendra Modi) 총리가 에너지 안보를 지킬 대책을 주문했어요. 블룸버그는 중동 교전이 세계 연료 공급과 해상 교역을 흔들 수 있다는 우려 속에 나온 지시라고 전했어요. 24시간 시장에서는 하이퍼리퀴드의 브렌트유 무기한 선물이 정규 시장 직전 종가보다 약 7.5% 높은 배럴당 97.10달러에 거래됐다고 머니투데이가 전했어요. 다만 거래량과 미결제약정은 주요 거래소보다 훨씬 적어요.
+
+**1월 2일 21시 기준 현황**
+
+해협 자체보다 해협을 피해 가던 길과 LNG 수출 항구가 먼저 멈췄어요. 공식 원유·주가지수 선물이 다시 열리는 한국 시각 4일 오전 8시, 그리고 카타르에너지가 항구 운영을 언제 재개하는지가 다음 확인거리예요. 블룸버그 기사(유료)는 요약만 확인했고 나머지는 국내 보도 기준이에요.
