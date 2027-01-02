@@ -2,6 +2,7 @@
 title: "이란 공습 뒤 휴장 중 WTI 6.6%↑·비트코인 4%↓…24시간 시장이 먼저 반응"
 date: 2027-01-02T12:00:00+09:00
 category: commodities
+post: 2027-01-02-1800-iran-war-resumes-hormuz-roundup
 sources:
   - name: 뉴스핌 — 美 이란 공격에 월가 '블랙 먼데이' 오나…유가·국채금리 동반 급등 경계
     url: https://www.newspim.com/news/view/20270102000036

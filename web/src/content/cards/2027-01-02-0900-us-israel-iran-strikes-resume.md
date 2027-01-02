@@ -2,6 +2,7 @@
 title: "미국·이스라엘, 새해 첫날 이란 공습 재개…트럼프 \"에너지 건드리면 초토화\""
 date: 2027-01-02T09:00:00+09:00
 category: trade
+post: 2027-01-02-1800-iran-war-resumes-hormuz-roundup
 sources:
   - name: Bloomberg — US, Israel Launch Fresh Air Strikes in Iran, Axios Reports (유료)
     url: https://www.bloomberg.com/news/articles/2027-01-01/us-israel-launch-major-strikes-against-iran-axios

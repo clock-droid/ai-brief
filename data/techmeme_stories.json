@@ -1,47 +1,4 @@
 {
-"261230p10": {
-"first_seen": "2026-12-30T08:26:23.645298+00:00",
-"more": [
-{
-"name": "Livemint",
-"url": "https://www.livemint.com/ai/anthropic-disables-hidden-claude-desktop-tracker-after-scanning-users-devices-without-consent-what-we-know-11798600640714.html"
-},
-{
-"name": "The Guardian",
-"url": "https://www.theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan"
-},
-{
-"name": "Trak.in",
-"url": "https://trak.in/stories/anthropic-delete-claude-desktop-fraud-test-data-privacy-backlash/"
-},
-{
-"name": "Claude Support",
-"url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
-},
-{
-"name": "JusttheNews.com",
-"url": "https://justthenews.com/nation/technology/anthropic-ends-claude-data-collection-test-over-privacy-concerns"
-},
-{
-"name": "USA Today",
-"url": "https://www.usatoday.com/story/tech/2026/12/30/sony-playstation-ai-data-privacy/93422442007/"
-},
-{
-"name": "The Verge",
-"url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
-}
-],
-"original": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
-"outlet": "CNBC",
-"updated": "2026-12-31T05:26:37.243604+00:00"
-},
-"261230p11": {
-"first_seen": "2026-12-30T08:26:23.645298+00:00",
-"more": [],
-"original": "https://www.wsj.com/world/europe/the-online-gig-economy-is-supercharging-organized-crime-1ca69ed0?st=tDsxwv&reflink=desktopwebshare_permalink",
-"outlet": "Wall Street Journal",
-"updated": "2026-12-31T02:26:28.125168+00:00"
-},
 "261230p12": {
 "first_seen": "2026-12-30T11:26:39.154624+00:00",
 "more": [
@@ -344,18 +301,6 @@
 "original": "https://qwen.ai/blog?id=qwen-image-3.5",
 "outlet": "Qwen",
 "updated": "2026-12-31T05:26:37.243604+00:00"
-},
-"261230p2": {
-"first_seen": "2026-12-30T08:26:23.645298+00:00",
-"more": [
-{
-"name": "AIM",
-"url": "https://analyticsindiamag.com/ai-news/openai-foundation-crosses-1-billion-grant-target-ahead-of-schedule"
-}
-],
-"original": "https://www.ft.com/content/9501090c-d801-4741-a4af-e69341dad080",
-"outlet": "Financial Times",
-"updated": "2026-12-31T02:26:28.125168+00:00"
 },
 "261230p20": {
 "first_seen": "2026-12-30T14:26:43.730535+00:00",
@@ -1167,42 +1112,6 @@
 "outlet": "Reuters",
 "updated": "2026-12-31T17:26:52.755624+00:00"
 },
-"261230p3": {
-"first_seen": "2026-12-30T08:26:23.645298+00:00",
-"more": [
-{
-"name": "The Business Times",
-"url": "https://www.businesstimes.com.sg/companies-markets/singapore-banks-take-additional-precautions-compensate-losses-amid-wave-cyberattacks-abs"
-},
-{
-"name": "Globe and Mail",
-"url": "https://www.theglobeandmail.com/business/technology/article-ai-driven-cyberattacks-security-aging-tech/"
-},
-{
-"name": "Yahoo Finance",
-"url": "https://finance.yahoo.com/markets/article/wyomings-cyberattack-emergency-puts-cybersecurity-stocks-in-the-spotlight-122933664.html"
-},
-{
-"name": "TechCrunch",
-"url": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/"
-},
-{
-"name": "Reuters",
-"url": "https://www.reuters.com/legal/government/maybank-singapore-cyberattack-caused-by-authentication-flaws-central-bank-says-2026-12-30/"
-},
-{
-"name": "The Business Times",
-"url": "https://www.businesstimes.com.sg/companies-markets/banking-finance/singapore-banks-may-lower-transaction-limits-will-compensate-cyberattack-linked-losses-abs"
-},
-{
-"name": "The Record",
-"url": "https://therecord.media/singapore-cyberattacks-hiv-ai"
-}
-],
-"original": "https://www.bloomberg.com/news/articles/2026-12-30/singapore-cyberattacks-expose-millions-of-records-as-ai-fuels-hacking-threats",
-"outlet": "Bloomberg",
-"updated": "2026-12-31T02:26:28.125168+00:00"
-},
 "261230p30": {
 "first_seen": "2026-12-30T23:26:34.878794+00:00",
 "more": [
@@ -1939,226 +1848,6 @@
 "outlet": "The Guardian",
 "updated": "2027-01-01T02:26:26.092928+00:00"
 },
-"261230p4": {
-"first_seen": "2026-12-30T08:26:23.645298+00:00",
-"more": [
-{
-"name": "CNBC",
-"url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html"
-},
-{
-"name": "Seeking Alpha",
-"url": "https://seekingalpha.com/news/4687387-oracle-to-secure-up-to-157b-from-broadcom-for-openais-jalapeno-chips---report"
-},
-{
-"name": "Reuters",
-"url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/oracle-borrowing-up-to-16-billion-to-buy-openais-jalapeno-chips-report/articleshow/137157195.cms"
-},
-{
-"name": "Reuters",
-"url": "https://www.reuters.com/world/asia-pacific/indonesia-says-it-does-not-re-export-nvidia-chips-2026-12-30/"
-},
-{
-"name": "Verdict",
-"url": "https://www.verdict.co.uk/oracle-16bn-broadcom-loan-openai/"
-},
-{
-"name": "AIM",
-"url": "https://analyticsindiamag.com/ai-news/oracle-lines-up-157-billion-broadcom-loan-for-openais-jalapeo-chips-report"
-},
-{
-"name": "Barron's Online",
-"url": "https://www.barrons.com/articles/oracle-stock-openai-ai-chips-5dc2589a"
-},
-{
-"name": "24/7 Wall St.",
-"url": "https://247wallst.com/investing/2026/12/30/why-broadcom-bankrolling-oracles-chip-purchases-for-openai-would-matter/"
-},
-{
-"name": "CNBC",
-"url": "https://www.cnbc.com/2026/12/30/briefing-room-fed-reserve-minutes-rates.html"
-},
-{
-"name": "Yahoo Finance",
-"url": "https://finance.yahoo.com/technology/article/broadcom-not-nvidia-is-financing-oracles-157-billion-ai-chip-deal-report-125958447.html"
-},
-{
-"name": "Semafor",
-"url": "https://www.semafor.com/article/12/30/2026/openais-chip-guru-considers-going-full-vertical"
-},
-{
-"name": "24/7 Wall St.",
-"url": "https://247wallst.com/investing/2026/12/30/oracle-is-getting-squeezed-by-rising-borrowing-costs-says-big-short-investor-steve-eisman-the-stock-is-down-40-this-year-as-a-16-billion-broadcom-loan-surfaces/"
-},
-{
-"name": "TheStreet",
-"url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-blunt-warning-oracle-163300996.html"
-},
-{
-"name": "Ventureburn",
-"url": "https://ventureburn.com/oracle-secures-15-7-billion-broadcom-openai-jalapeno-chips/"
-},
-{
-"name": "Proactive",
-"url": "https://www.proactiveinvestors.com/companies/news/1104145/oracle-said-to-be-exploring-15-7-billion-broadcom-loan-for-openai-s-jalapeno-chips-1104145.html"
-},
-{
-"name": "ZeroHedge News",
-"url": "https://www.zerohedge.com/markets/oracle-borrows-157-billion-broadcom-buy-broadcoms-own-chips"
-},
-{
-"name": "Reuters",
-"url": "https://nypost.com/2026/12/30/business/oracle-borrowing-up-to-16b-to-buy-openais-jalapeno-chips-report/"
-},
-{
-"name": "SiliconANGLE",
-"url": "https://siliconangle.com/2026/12/30/oracle-reportedly-borrowing-up-to-15-7b-from-broadcom-to-buy-openai-chips/"
-},
-{
-"name": "24/7 Wall St.",
-"url": "https://finance.yahoo.com/technology/ai/articles/why-broadcom-bankrolling-oracle-chip-131101928.html"
-},
-{
-"name": "Business Today",
-"url": "https://www.businesstoday.in/technology/news/story/openai-may-rent-its-own-jalapeno-chips-inside-oracles-reported-15-7-billion-deal-with-broadcom-576469-2026-12-31"
-},
-{
-"name": "Motley Fool",
-"url": "https://www.fool.com/investing/2026/12/30/should-you-buy-broadcom-stock-after-it-reportedly-agreed-to-lend-oracle-up-to-usd15-7-billion/"
-},
-{
-"name": "Reuters",
-"url": "https://www.reuters.com/technology/oracle-borrowing-up-16-billion-buy-openais-jalapeo-chips-information-reports-2026-12-30/"
-}
-],
-"original": "https://www.theinformation.com/articles/oracle-borrowing-16-billion-buy-openais-jalapeno-chips",
-"outlet": "The Information",
-"updated": "2026-12-31T02:26:28.125168+00:00"
-},
-"261230p5": {
-"first_seen": "2026-12-30T08:26:23.645298+00:00",
-"more": [
-{
-"name": "Euronews",
-"url": "https://www.euronews.com/2026/12/30/taiwan-says-trumps-repeated-suggestions-the-island-is-part-of-china-hurt-chip-supply-chain"
-},
-{
-"name": "Fortune",
-"url": "https://fortune.com/article/trump-ai-chip-bill-beijing-broken-promises-export-controls/"
-},
-{
-"name": "Bloomberg",
-"url": "https://www.bloomberg.com/news/articles/2026-12-30/trump-and-taiwan-how-us-policy-is-shifting"
-},
-{
-"name": "HuffPost",
-"url": "https://www.huffingtonpost.co.uk/entry/taiwan-china-donald-trump-communism_uk_6b34d70ee4b0871b5abf2369"
-},
-{
-"name": "Implicator.ai",
-"url": "https://www.implicator.ai/china-accuses-taiwan-betraying-own-interests-us-bill-curb/"
-},
-{
-"name": "Financial Times",
-"url": "https://www.ft.com/content/57666aba-8ea5-4edf-ae60-21bf45c1bf31"
-},
-{
-"name": "Al Jazeera",
-"url": "https://www.aljazeera.com/video/inside-story/2026/12/30/will-the-us-strike-on-cuba-bolster-chinas-claim-on-taiwan"
-}
-],
-"original": "https://www.reuters.com/world/china/china-blames-taiwan-betraying-its-own-interests-over-us-chip-bill-2026-12-30/",
-"outlet": "Reuters",
-"updated": "2026-12-31T02:26:28.125168+00:00"
-},
-"261230p6": {
-"first_seen": "2026-12-30T08:26:23.645298+00:00",
-"more": [
-{
-"name": "The Information",
-"url": "https://www.theinformation.com/articles/smugglers-found-new-ways-get-nvidia-chips-china"
-},
-{
-"name": "New York Times",
-"url": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html?unlocked_article_code=1.blE.nSDZ.bYePCs_Y8Uah&smid=url-share"
-}
-],
-"original": "https://www.ft.com/content/57666aba-8ea5-4edf-ae60-21bf45c1bf31",
-"outlet": "Financial Times",
-"updated": "2026-12-30T17:26:42.065289+00:00"
-},
-"261230p7": {
-"first_seen": "2026-12-30T08:26:23.645298+00:00",
-"more": [
-{
-"name": "Forbes Middle East",
-"url": "https://www.forbesmiddleeast.com/innovation/artificial-intelligence-machine-learning/nvidia-faces-competition-in-ai-market-amid-recent-troubles"
-},
-{
-"name": "Livemint",
-"url": "https://www.livemint.com/companies/news/google-microsoft-and-meta-turn-away-from-nvidia-how-jensen-huangs-chip-empire-is-losing-its-grip-11798636694473.html"
-},
-{
-"name": "Seeking Alpha",
-"url": "https://seekingalpha.com/news/4687526-google-expects-ai-chip-production-to-match-nvidias-volume-next-year-report"
-},
-{
-"name": "RedState",
-"url": "https://redstate.com/ben-smith/2026/12/30/jensen-huangs-megaspeed-nightmare-just-got-a-whole-lot-worse-n2211052"
-},
-{
-"name": "Tech Times",
-"url": "https://www.techtimes.com/articles/333174/20261230/google-expects-2027-tpu-output-match-nvidia-rubin-chip-lists-nearly-triple-training-peak.htm"
-}
-],
-"original": "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/",
-"outlet": "Reuters",
-"updated": "2026-12-31T02:26:28.125168+00:00"
-},
-"261230p8": {
-"first_seen": "2026-12-30T08:26:23.645298+00:00",
-"more": [
-{
-"name": "PYMNTS.com",
-"url": "https://www.pymnts.com/big-tech/2026/tech-giants-2027-capital-spending-could-hit-1-2-trillion/"
-},
-{
-"name": "24/7 Wall St.",
-"url": "https://247wallst.com/investing/2026/12/30/wall-street-sees-40-upside-in-amazon-heres-why/"
-},
-{
-"name": "Washington Post",
-"url": "https://www.washingtonpost.com/technology/2026/12/30/this-one-number-explains-fears-ai-boom-going-bust/"
-}
-],
-"original": "https://www.ft.com/content/ff4d3c82-e08a-4ffb-958d-26a6047f9a55",
-"outlet": "Financial Times",
-"updated": "2026-12-31T02:26:28.125168+00:00"
-},
-"261230p9": {
-"first_seen": "2026-12-30T08:26:23.645298+00:00",
-"more": [
-{
-"name": "The Block",
-"url": "https://www.theblock.co/news/regulation/2026-12-29-massachusetts-judge-firm-denies-kalshis-bid-dismiss-states-sports-betting-lawsuit-458013"
-},
-{
-"name": "Politico",
-"url": "https://www.politico.com/news/2026/12/30/prediction-markets-2028-contenders-criticism-01221346"
-},
-{
-"name": "The Daily Caller",
-"url": "https://dailycaller.com/2026/12/30/chicago-hikes-sports-betting-tax-as-states-demand-bigger-cut-of-gambling-boom"
-},
-{
-"name": "TechCrunch",
-"url": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/"
-}
-],
-"original": "https://www.wsj.com/finance/inside-the-truth-machine-what-kalshi-doesnt-tell-you-65d5ec67?st=q55kgo&reflink=desktopwebshare_permalink",
-"outlet": "Wall Street Journal",
-"updated": "2026-12-31T05:26:37.243604+00:00"
-},
 "261231p1": {
 "first_seen": "2026-12-31T08:26:27.199618+00:00",
 "more": [
@@ -2844,7 +2533,7 @@
 "more": [],
 "original": "https://www.semafor.com/article/12/31/2026/ai-labs-hire-outside-safety-auditors-under-white-house-accord",
 "outlet": "Semafor",
-"updated": "2027-01-02T05:26:42.402171+00:00"
+"updated": "2027-01-02T08:26:27.254426+00:00"
 },
 "261231p26": {
 "first_seen": "2027-01-01T05:26:19.280836+00:00",
@@ -2864,11 +2553,15 @@
 {
 "name": "MacRumors",
 "url": "https://www.macrumors.com/2026/12/31/whatsapp-make-lost-photos-and-links-easier-to-find/"
+},
+{
+"name": "Storyboard18",
+"url": "https://www.storyboard18.com/digital/telegram-calls-out-whatsapp-over-chat-backup-costs-says-its-totally-free-on-its-platform-117911.htm"
 }
 ],
 "original": "https://symbolic.software/blog/2026-12-30-whatsapp/",
 "outlet": "Symbolic Software",
-"updated": "2027-01-02T05:26:42.402171+00:00"
+"updated": "2027-01-02T08:26:27.254426+00:00"
 },
 "261231p27": {
 "first_seen": "2027-01-01T05:26:19.280836+00:00",
@@ -2940,7 +2633,7 @@
 ],
 "original": "https://x.com/anthropicai/status/2138823724597948788",
 "outlet": "@anthropicai",
-"updated": "2027-01-02T05:26:42.402171+00:00"
+"updated": "2027-01-02T08:26:27.254426+00:00"
 },
 "261231p3": {
 "first_seen": "2026-12-31T08:26:27.199618+00:00",
@@ -3184,7 +2877,7 @@
 ],
 "original": "https://news.bloomberglaw.com/tech-and-telecom-law/meta-texas-reach-150-million-deal-in-cambridge-analytica-saga",
 "outlet": "Bloomberg Law",
-"updated": "2027-01-02T05:26:42.402171+00:00"
+"updated": "2027-01-02T08:26:27.254426+00:00"
 },
 "270101p10": {
 "first_seen": "2027-01-01T20:26:22.108401+00:00",
@@ -3260,11 +2953,19 @@
 {
 "name": "Wall Street Journal",
 "url": "https://www.wsj.com/tech/ai/ai-companies-face-backlash-over-mishandling-of-user-data-e7187356"
+},
+{
+"name": "Neowin",
+"url": "https://www.neowin.net/news/anthropic-admits-sharing-claude-chat-titles-and-users-location-data-with-a-third-party/"
+},
+{
+"name": "WOWTALE",
+"url": "https://en.wowtale.net/2027/01/02/236809/"
 }
 ],
 "original": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
 "outlet": "Claude Support",
-"updated": "2027-01-02T05:26:42.402171+00:00"
+"updated": "2027-01-02T08:26:27.254426+00:00"
 },
 "270101p11": {
 "first_seen": "2027-01-01T20:26:22.108401+00:00",
@@ -3300,7 +3001,7 @@
 ],
 "original": "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/",
 "outlet": "Engadget",
-"updated": "2027-01-02T05:26:42.402171+00:00"
+"updated": "2027-01-02T08:26:27.254426+00:00"
 },
 "270101p12": {
 "first_seen": "2027-01-01T20:26:22.108401+00:00",
@@ -3360,7 +3061,7 @@
 ],
 "original": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
 "outlet": "The Verge",
-"updated": "2027-01-02T05:26:42.402171+00:00"
+"updated": "2027-01-02T08:26:27.254426+00:00"
 },
 "270101p13": {
 "first_seen": "2027-01-01T23:26:34.909622+00:00",
@@ -3376,7 +3077,7 @@
 ],
 "original": "https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base",
 "outlet": "Arcee AI",
-"updated": "2027-01-02T05:26:42.402171+00:00"
+"updated": "2027-01-02T08:26:27.254426+00:00"
 },
 "270101p14": {
 "first_seen": "2027-01-01T23:26:34.909622+00:00",
@@ -3388,11 +3089,15 @@
 {
 "name": "PitchBook",
 "url": "https://pitchbook.com/news/reports/q4-2026-global-vc-first-look"
+},
+{
+"name": "TechCrunch",
+"url": "https://finance.yahoo.com/small-business/articles/nearly-190-unicorns-were-minted-160000981.html"
 }
 ],
 "original": "https://www.geekwire.com/2027/blue-origins-10b-round-drove-more-than-half-the-growth-in-u-s-venture-funding-in-q4/",
 "outlet": "GeekWire",
-"updated": "2027-01-02T05:26:42.402171+00:00"
+"updated": "2027-01-02T08:26:27.254426+00:00"
 },
 "270101p15": {
 "first_seen": "2027-01-02T02:26:25.158998+00:00",
@@ -3400,25 +3105,29 @@
 {
 "name": "Cambridge Independent",
 "url": "https://www.cambridgeindependent.co.uk/business/arm-calls-ai-guardrails-shared-responsibility-in-partnersh-9497593/"
+},
+{
+"name": "South China Morning Post",
+"url": "https://www.scmp.com/tech/tech-trends/article/3379964/china-issues-second-urgent-alert-three-days-over-ai-hackers-draining-corporate-accounts"
 }
 ],
 "original": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
 "outlet": "The Guardian",
-"updated": "2027-01-02T05:26:42.402171+00:00"
+"updated": "2027-01-02T08:26:27.254426+00:00"
 },
 "270101p16": {
 "first_seen": "2027-01-02T02:26:25.158998+00:00",
 "more": [],
 "original": "https://apnews.com/article/ai-scams-scam-compound-cambodia-trafficking-518b7dad9009e992d5f9df55733250d1",
 "outlet": "Associated Press",
-"updated": "2027-01-02T05:26:42.402171+00:00"
+"updated": "2027-01-02T08:26:27.254426+00:00"
 },
 "270101p17": {
 "first_seen": "2027-01-02T05:26:42.402171+00:00",
 "more": [],
 "original": "https://danwang.co/2026-letter/",
 "outlet": "Dan Wang",
-"updated": "2027-01-02T05:26:42.402171+00:00"
+"updated": "2027-01-02T08:26:27.254426+00:00"
 },
 "270101p18": {
 "first_seen": "2027-01-02T05:26:42.402171+00:00",
@@ -3434,7 +3143,7 @@
 ],
 "original": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html?unlocked_article_code=1.clE.4t1h._p5kO8VjAkkF&smid=url-share",
 "outlet": "New York Times",
-"updated": "2027-01-02T05:26:42.402171+00:00"
+"updated": "2027-01-02T08:26:27.254426+00:00"
 },
 "270101p2": {
 "first_seen": "2027-01-01T08:26:16.311841+00:00",
@@ -3446,7 +3155,7 @@
 ],
 "original": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
 "outlet": "LessWrong",
-"updated": "2027-01-02T05:26:42.402171+00:00"
+"updated": "2027-01-02T08:26:27.254426+00:00"
 },
 "270101p3": {
 "first_seen": "2027-01-01T08:26:16.311841+00:00",
@@ -3562,11 +3271,15 @@
 {
 "name": "Gulf News",
 "url": "https://gulfnews.com/business/trump-signs-15-year-ban-on-chinese-cars-in-us-sparks-backlash-from-beijing-1.500801762"
+},
+{
+"name": "ABC7",
+"url": "https://abc7news.com/story/president-trump-signs-law-banning-chinese-cars-us-15-years/20213028/"
 }
 ],
 "original": "https://apnews.com/article/trump-chinese-car-ban-bill-c5a9fdb08871ad61013e6ed2a78d191d",
 "outlet": "Associated Press",
-"updated": "2027-01-02T05:26:42.402171+00:00"
+"updated": "2027-01-02T08:26:27.254426+00:00"
 },
 "270101p4": {
 "first_seen": "2027-01-01T08:26:16.311841+00:00",
@@ -3598,14 +3311,14 @@
 ],
 "original": "https://www.nytimes.com/2026/12/31/science/ai-new-ideas-revisited.html?unlocked_article_code=1.cFE.sxWO.6w4GGQEpfD34&smid=url-share",
 "outlet": "New York Times",
-"updated": "2027-01-02T05:26:42.402171+00:00"
+"updated": "2027-01-02T08:26:27.254426+00:00"
 },
 "270101p5": {
 "first_seen": "2027-01-01T11:26:28.895530+00:00",
 "more": [],
 "original": "https://www.ft.com/content/b6a70e80-7f39-4a6f-84c4-db2ce6c8425c",
 "outlet": "Financial Times",
-"updated": "2027-01-02T05:26:42.402171+00:00"
+"updated": "2027-01-02T08:26:27.254426+00:00"
 },
 "270101p6": {
 "first_seen": "2027-01-01T11:26:28.895530+00:00",
@@ -3649,7 +3362,7 @@
 ],
 "original": "https://apnews.com/article/china-proposal-ai-regulations-law-security-e34d158cbfe2de7c2b17d6243a0eba77",
 "outlet": "Associated Press",
-"updated": "2027-01-02T05:26:42.402171+00:00"
+"updated": "2027-01-02T08:26:27.254426+00:00"
 },
 "270101p7": {
 "first_seen": "2027-01-01T14:26:39.397124+00:00",
@@ -3661,7 +3374,7 @@
 ],
 "original": "https://www.ft.com/content/84b9f1f5-aef7-4928-aee5-cdf6ecde97e5",
 "outlet": "Financial Times",
-"updated": "2027-01-02T05:26:42.402171+00:00"
+"updated": "2027-01-02T08:26:27.254426+00:00"
 },
 "270101p8": {
 "first_seen": "2027-01-01T17:26:39.485639+00:00",
@@ -3777,7 +3490,7 @@
 ],
 "original": "https://www.nbcnews.com/news/us-news/virginia-governor-declares-state-emergency-escalating-cyber-threats-rcna617261",
 "outlet": "NBC News",
-"updated": "2027-01-02T05:26:42.402171+00:00"
+"updated": "2027-01-02T08:26:27.254426+00:00"
 },
 "270101p9": {
 "first_seen": "2027-01-01T17:26:39.485639+00:00",
@@ -3825,6 +3538,79 @@
 ],
 "original": "https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38",
 "outlet": "Financial Times",
-"updated": "2027-01-02T05:26:42.402171+00:00"
+"updated": "2027-01-02T08:26:27.254426+00:00"
+},
+"270102p1": {
+"first_seen": "2027-01-02T08:26:27.254426+00:00",
+"more": [
+{
+"name": "TechRadar",
+"url": "https://www.techradar.com/pro/starlink-rival-eutelsat-has-sold-ukraine-all-of-its-available-oneweb-capacity-but-its-ceo-admits-we-are-not-starshield"
+},
+{
+"name": "The Economic Times",
+"url": "https://economictimes.indiatimes.com/industry/telecom/telecom-policy/starlink-jio-satellite-and-oneweb-get-licences-govt-defends-administrative-spectrum-allocation/articleshow/137165797.cms"
+},
+{
+"name": "Telegraph India",
+"url": "https://www.telegraphindia.com/business/starlink-gets-satellite-communication-licence-in-india-government-tells-rajya-sabha/cid/2196807"
+},
+{
+"name": "Deccan Herald",
+"url": "https://www.deccanherald.com/business/centre-grants-satellite-licences-to-starlink-jio-and-oneweb-spectrum-still-pending-4272634"
+},
+{
+"name": "Scroll.in",
+"url": "https://scroll.in/latest/1098107/elon-musks-starlink-gets-licence-to-operate-in-india"
+},
+{
+"name": "The Tribune",
+"url": "https://www.tribuneindia.com/news/india/starlink-among-3-granted-satcom-licences-confirms-govt/"
+},
+{
+"name": "Fortune India",
+"url": "https://www.fortuneindia.com/business-news/govt-grants-satcom-licences-to-jio-starlink-oneweb-spectrum-allocation-still-pending/178644"
+},
+{
+"name": "Trak.in",
+"url": "https://trak.in/stories/elon-musks-starlink-gets-indian-licence-jio-oneweb/"
+},
+{
+"name": "AIM",
+"url": "https://analyticsindiamag.com/ai-news/starlinks-india-entry-moves-ahead-but-spectrum-allocation-remains-pending"
+},
+{
+"name": "Fortune India",
+"url": "https://www.fortuneindia.com/business-news/starlink-meets-security-requirements-for-india-launch-but-spectrum-allocation-remains-the-hurdle/178486"
+},
+{
+"name": "The Tech Portal",
+"url": "https://thetechportal.com/2026/12/30/starlink-jio-oneweb-have-india-licences-and-security-nod-but-no-airwaves/"
+}
+],
+"original": "https://www.livemint.com/technology/tech-news/india-clears-starlink-jio-and-oneweb-for-satellite-internet-services-but-spectrum-approval-is-still-pending-11798621232895.html",
+"outlet": "Livemint",
+"updated": "2027-01-02T08:26:27.254426+00:00"
+},
+"270102p2": {
+"first_seen": "2027-01-02T08:26:27.254426+00:00",
+"more": [],
+"original": "https://www.ft.com/content/cdfa4334-6bc9-40e4-bce1-748165357bf0",
+"outlet": "Financial Times",
+"updated": "2027-01-02T08:26:27.254426+00:00"
+},
+"270102p3": {
+"first_seen": "2027-01-02T08:26:27.254426+00:00",
+"more": [],
+"original": "https://www.scmp.com/tech/tech-trends/article/3379950/chinas-lifestyle-app-rednote-quietly-makes-ai-push-dots-models",
+"outlet": "South China Morning Post",
+"updated": "2027-01-02T08:26:27.254426+00:00"
+},
+"270102p4": {
+"first_seen": "2027-01-02T08:26:27.254426+00:00",
+"more": [],
+"original": "https://www.ft.com/content/ce45d2a7-d097-4354-b521-0bc5d2c99e72",
+"outlet": "Financial Times",
+"updated": "2027-01-02T08:26:27.254426+00:00"
 }
 }
