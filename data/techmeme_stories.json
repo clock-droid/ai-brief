@@ -1,232 +1,4 @@
 {
-"261230p12": {
-"first_seen": "2026-12-30T11:26:39.154624+00:00",
-"more": [
-{
-"name": "Business Standard",
-"url": "https://www.business-standard.com/technology/artificial-intelligence/how-far-could-ai-go-in-2027-microsoft-ai-ceo-shares-outlook-126123000608_1.html"
-},
-{
-"name": "Digit",
-"url": "https://www.digit.in/features/general/ai-predictions-2027-5-big-calls-by-microsoft-ai-ceo.html"
-},
-{
-"name": "The Indian Express",
-"url": "https://indianexpress.com/article/technology/tech-news-technology/microsoft-mustafa-suleyman-big-ai-shifts-of-2027-predictions-11026874/"
-},
-{
-"name": "Business Today",
-"url": "https://www.businesstoday.in/technology/news/story/ais-dangerous-next-phase-microsofts-mustafa-suleyman-makes-15-predictions-for-2027-576323-2026-12-30"
-},
-{
-"name": "Amol Rajan Connection on YouTube",
-"url": "https://www.youtube.com/watch?v=fg_Wn7UjZDg"
-},
-{
-"name": "International Business Times",
-"url": "https://www.ibtimes.com/mustafa-suleyman-ai-predictions-2027-superintelligence-3811410"
-},
-{
-"name": "The Guardian",
-"url": "https://www.theguardian.com/technology/2026/dec/30/ai-will-bring-magical-medical-advances-in-2027-but-humans-risk-of-losing-control-mustafa-suleyman"
-},
-{
-"name": "Neowin",
-"url": "https://www.neowin.net/news/microsoft-ai-chief-says-superintelligence-could-arrive-by-the-end-of-2027/"
-},
-{
-"name": "Seeking Alpha",
-"url": "https://seekingalpha.com/news/4687420-15-ai-predictions-for-2027-from-microsofts-suleyman"
-},
-{
-"name": "Gizmodo",
-"url": "https://gizmodo.com/microsofts-ai-chief-just-outlined-his-2027-predictions-theyre-pretty-bleak-2000858875"
-},
-{
-"name": "Wall Street Journal",
-"url": "https://www.wsj.com/tech/ai/metas-ai-chief-under-fire-for-remarks-disparaging-humans-fed8d3df"
-},
-{
-"name": "Talking Points Memo",
-"url": "https://talkingpointsmemo.com/edblog/clear-and-present-danger-the-ai-broligarchy/sharetoken/55f8c471-9d85-4531-891b-8bff8e26565a"
-},
-{
-"name": "Yahoo Finance",
-"url": "https://finance.yahoo.com/technology/ai/articles/anthropics-43-000-ai-agents-175000631.html"
-},
-{
-"name": "Windows Report",
-"url": "https://windowsreport.com/mustafa-suleyman-predicts-superintelligence-by-the-end-of-2027-shares-15-bold-ai-predictions/"
-},
-{
-"name": "Cautious Optimism",
-"url": "https://www.cautiousoptimism.news/ai-guesses"
-},
-{
-"name": "Mashable",
-"url": "https://mashable.com/tech/microsoft-ceo-mustafa-suleyman-ai-predictions-2027"
-},
-{
-"name": "ZeroHedge News",
-"url": "https://www.zerohedge.com/ai/deeply-shaken-microsoft-ai-boss-says-alien-intelligence-coming-his-15-predictions-2027"
-},
-{
-"name": "UnHerd",
-"url": "https://unherd.com/2026/12/2027-the-year-ai-takes-over/"
-},
-{
-"name": "Business Today",
-"url": "https://www.businesstoday.in/bt-tv/market-today/video/microsoft-ai-ceo-predicts-ai-could-surpass-human-intelligence-by-2027-what-lies-ahead-576459-2026-12-31"
-},
-{
-"name": "People Matters",
-"url": "https://www.peoplematters.in/article/ai-and-emerging-tech/mustafa-suleymans-15-ai-predictions-for-2027-medical-breakthroughs-job-automation-and-loss-of-control-54208"
-},
-{
-"name": "Hindustan Times",
-"url": "https://www.hindustantimes.com/world-news/us-news/ai-could-become-smarter-than-humans-in-2027-microsoft-ai-chief-warns-of-safety-risks-101798676505559.html"
-}
-],
-"original": "https://x.com/mustafasuleyman/status/2137942334503370810",
-"outlet": "@mustafasuleyman",
-"updated": "2026-12-31T05:26:37.243604+00:00"
-},
-"261230p13": {
-"first_seen": "2026-12-30T11:26:39.154624+00:00",
-"more": [
-{
-"name": "Channel NewsAsia",
-"url": "https://www.channelnewsasia.com/business/sk-hynix-buy-69-billion-worth-duv-chipmaking-tools-asml-6742796"
-},
-{
-"name": "Seeking Alpha",
-"url": "https://seekingalpha.com/news/4687418-sk-hynix-to-spend-7b-on-asml-equipment-to-boost-ai-chip-output"
-},
-{
-"name": "Wall Street Journal",
-"url": "https://www.wsj.com/business/deals/sk-hynix-to-buy-about-7-billion-of-equipment-from-asml-ce538762"
-},
-{
-"name": "Unite.AI",
-"url": "https://www.unite.ai/sk-hynix-plans-two-year-asml-duv-purchase-as-ai-memory-demand-grows/"
-},
-{
-"name": "RuntimeWire",
-"url": "https://runtimewire.com/article/sk-hynix-discloses-6-53-billion-asml-duv-equipment-deal"
-},
-{
-"name": "Barron's Online",
-"url": "https://www.barrons.com/articles/micron-stock-sk-hynix-asml-chips-7608b374"
-},
-{
-"name": "Seoul Economic Daily",
-"url": "https://en.sedaily.com/business/2026/12/30/sk-hynix-adds-93-trillion-won-in-duv-lithography-tools"
-},
-{
-"name": "Yahoo Finance",
-"url": "https://finance.yahoo.com/markets/stocks/article/sk-hynix-to-buy-7-billion-of-asml-lithography-machines-to-boost-ai-chip-output-152120310.html"
-},
-{
-"name": "Motley Fool",
-"url": "https://www.fool.com/investing/2026/12/30/sk-hynix-s-usd7-billion-asml-deal-raises-the-stakes-for-micron-as-ai-memory-race-intensifies/"
-},
-{
-"name": "ETNEWS",
-"url": "https://en.etnews.com/20261231200005"
-},
-{
-"name": "SiliconANGLE",
-"url": "https://siliconangle.com/2026/12/30/sk-hynix-to-procure-almost-7b-worth-of-advanced-chipmaking-equipment-from-asml/"
-}
-],
-"original": "https://www.bloomberg.com/news/articles/2026-12-30/sk-hynix-plans-to-spend-7-billion-on-asml-chipmaking-gear",
-"outlet": "Bloomberg",
-"updated": "2026-12-31T05:26:37.243604+00:00"
-},
-"261230p14": {
-"first_seen": "2026-12-30T11:26:39.154624+00:00",
-"more": [
-{
-"name": "Washington Post",
-"url": "https://www.washingtonpost.com/technology/2026/12/29/year-that-ai-broke-mathematics/"
-},
-{
-"name": "Scientific American",
-"url": "https://www.scientificamerican.com/article/what-happened-to-ai-that-made-it-so-good-at-math-this-year/"
-}
-],
-"original": "https://www.wsj.com/articles/ai-math-problems-2026-openai-anthropic-d1c8b313?st=Yf7uYN&reflink=desktopwebshare_permalink",
-"outlet": "Wall Street Journal",
-"updated": "2026-12-31T05:26:37.243604+00:00"
-},
-"261230p15": {
-"first_seen": "2026-12-30T11:26:39.154624+00:00",
-"more": [
-{
-"name": "Mirror",
-"url": "https://www.mirror.co.uk/news/health/heart-attacks-symptoms-ai-warning-38023498"
-},
-{
-"name": "Euronews",
-"url": "https://www.euronews.com/2026/12/30/oxford-researchers-ai-tool-heart-attack-risk"
-},
-{
-"name": "JAMA Cardiology",
-"url": "https://jamanetwork.com/journals/jamacardiology/fullarticle/2856456"
-}
-],
-"original": "https://www.theguardian.com/society/2026/dec/29/new-ai-tool-spots-heart-inflammation-years-before-it-can-cause-heart-attack",
-"outlet": "The Guardian",
-"updated": "2026-12-31T02:26:28.125168+00:00"
-},
-"261230p16": {
-"first_seen": "2026-12-30T11:26:39.154624+00:00",
-"more": [
-{
-"name": "Kyiv Post",
-"url": "https://www.kyivpost.com/post/94210"
-},
-{
-"name": "Kyiv Post",
-"url": "https://www.kyivpost.com/opinion/94242"
-},
-{
-"name": "New York Post",
-"url": "https://nypost.com/2026/12/30/business/russia-warned-elon-musk-that-spacex-satellites-could-become-targets-over-ukraines-use-of-starlink-report/"
-},
-{
-"name": "Above the Law",
-"url": "https://abovethelaw.com/2026/12/elon-musk-will-arbitrarily-switch-off-your-cybercab-just-like-he-arbitrarily-switched-off-ukraines-starlink-access/"
-},
-{
-"name": "Meduza",
-"url": "https://meduza.io/en/news/2026/12/30/kremlin-warned-elon-musk-that-russia-could-target-starlink-satellites-over-ukrainian-strikes-wsj-reports"
-},
-{
-"name": "CircleID",
-"url": "https://circleid.com/posts/kremlin-warned-musk-that-starlink-satellites-could-become-targets-wsj-reports"
-},
-{
-"name": "New Republic",
-"url": "https://newrepublic.com/post/219452/trump-elon-musk-spacex-ukraine"
-},
-{
-"name": "SiliconANGLE",
-"url": "https://siliconangle.com/2026/12/30/russia-reportedly-threatened-to-target-starlink-satellites-over-drone-strikes/"
-},
-{
-"name": "twitchy.com",
-"url": "https://twitchy.com/brettt/2026/12/30/senate-foreign-relations-committee-member-ruben-gallego-tells-elon-musk-to-get-ready-for-questions-n2435940"
-},
-{
-"name": "HotAir",
-"url": "https://hotair.com/david-strom/2026/12/30/elon-musk-is-right-to-limit-ukrainian-use-of-starlink-for-some-purposes-n3822346"
-}
-],
-"original": "https://www.wsj.com/world/elon-musk-superpower-ukraine-3e9fbe8a?st=12Z5cV",
-"outlet": "Wall Street Journal",
-"updated": "2026-12-31T08:26:27.199618+00:00"
-},
 "261230p17": {
 "first_seen": "2026-12-30T14:26:43.730535+00:00",
 "more": [
@@ -2985,11 +2757,23 @@
 {
 "name": "Michael Tsai",
 "url": "https://mjtsai.com/blog/2026/12/31/claude-apps-sift-and-glistening-summit-data-collection/"
+},
+{
+"name": "PCMag",
+"url": "https://www.pcmag.com/news/anthropic-oops-we-shared-your-claude-data-by-accident"
+},
+{
+"name": "TechCity",
+"url": "https://www.techcityng.com/claude-chat-titles-sift/"
+},
+{
+"name": "Ukrainian National News",
+"url": "https://unn.ua/en/news/anthropic-accidentally-shared-claude-users-data-with-a-third-party-company-what-we-know"
 }
 ],
 "original": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
 "outlet": "Claude Support",
-"updated": "2027-01-02T11:26:35.508834+00:00"
+"updated": "2027-01-02T14:26:32.300074+00:00"
 },
 "270101p11": {
 "first_seen": "2027-01-01T20:26:22.108401+00:00",
@@ -3029,7 +2813,7 @@
 ],
 "original": "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/",
 "outlet": "Engadget",
-"updated": "2027-01-02T11:26:35.508834+00:00"
+"updated": "2027-01-02T14:26:32.300074+00:00"
 },
 "270101p12": {
 "first_seen": "2027-01-01T20:26:22.108401+00:00",
@@ -3089,7 +2873,7 @@
 ],
 "original": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
 "outlet": "The Verge",
-"updated": "2027-01-02T11:26:35.508834+00:00"
+"updated": "2027-01-02T14:26:32.300074+00:00"
 },
 "270101p13": {
 "first_seen": "2027-01-01T23:26:34.909622+00:00",
@@ -3105,7 +2889,7 @@
 ],
 "original": "https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base",
 "outlet": "Arcee AI",
-"updated": "2027-01-02T11:26:35.508834+00:00"
+"updated": "2027-01-02T14:26:32.300074+00:00"
 },
 "270101p14": {
 "first_seen": "2027-01-01T23:26:34.909622+00:00",
@@ -3125,7 +2909,7 @@
 ],
 "original": "https://www.geekwire.com/2027/blue-origins-10b-round-drove-more-than-half-the-growth-in-u-s-venture-funding-in-q4/",
 "outlet": "GeekWire",
-"updated": "2027-01-02T11:26:35.508834+00:00"
+"updated": "2027-01-02T14:26:32.300074+00:00"
 },
 "270101p15": {
 "first_seen": "2027-01-02T02:26:25.158998+00:00",
@@ -3145,21 +2929,21 @@
 ],
 "original": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
 "outlet": "The Guardian",
-"updated": "2027-01-02T11:26:35.508834+00:00"
+"updated": "2027-01-02T14:26:32.300074+00:00"
 },
 "270101p16": {
 "first_seen": "2027-01-02T02:26:25.158998+00:00",
 "more": [],
 "original": "https://apnews.com/article/ai-scams-scam-compound-cambodia-trafficking-518b7dad9009e992d5f9df55733250d1",
 "outlet": "Associated Press",
-"updated": "2027-01-02T11:26:35.508834+00:00"
+"updated": "2027-01-02T14:26:32.300074+00:00"
 },
 "270101p17": {
 "first_seen": "2027-01-02T05:26:42.402171+00:00",
 "more": [],
 "original": "https://danwang.co/2026-letter/",
 "outlet": "Dan Wang",
-"updated": "2027-01-02T11:26:35.508834+00:00"
+"updated": "2027-01-02T14:26:32.300074+00:00"
 },
 "270101p18": {
 "first_seen": "2027-01-02T05:26:42.402171+00:00",
@@ -3175,11 +2959,15 @@
 {
 "name": "Matt Mullenweg",
 "url": "https://ma.tt/2027/01/rip-stewart-brand/"
+},
+{
+"name": "GamesBeat",
+"url": "https://gamesbeat.com/counterculture-tech-pioneer-steward-brand-passes-away-at-88/"
 }
 ],
 "original": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html?unlocked_article_code=1.clE.4t1h._p5kO8VjAkkF&smid=url-share",
 "outlet": "New York Times",
-"updated": "2027-01-02T11:26:35.508834+00:00"
+"updated": "2027-01-02T14:26:32.300074+00:00"
 },
 "270101p2": {
 "first_seen": "2027-01-01T08:26:16.311841+00:00",
@@ -3398,11 +3186,15 @@
 {
 "name": "Gizmodo",
 "url": "https://gizmodo.com/chinas-draft-ai-law-would-let-beijing-order-dangerous-models-destroyed-2000859421"
+},
+{
+"name": "Implicator.ai",
+"url": "https://www.implicator.ai/trump-signs-bill-banning-imports-production-sales-cars/"
 }
 ],
 "original": "https://apnews.com/article/china-proposal-ai-regulations-law-security-e34d158cbfe2de7c2b17d6243a0eba77",
 "outlet": "Associated Press",
-"updated": "2027-01-02T11:26:35.508834+00:00"
+"updated": "2027-01-02T14:26:32.300074+00:00"
 },
 "270101p7": {
 "first_seen": "2027-01-01T14:26:39.397124+00:00",
@@ -3410,11 +3202,15 @@
 {
 "name": "Gizmodo",
 "url": "https://gizmodo.com/in-2026-the-ai-industry-bet-its-future-on-data-centers-now-its-getting-nervous-2000855153"
+},
+{
+"name": "Tom's Hardware",
+"url": "https://www.tomshardware.com/tech-industry/data-centers/ai-data-center-firms-dangle-usd10-000-per-household-payouts-and-10-year-rebates-to-quell-public-backlash-openai-anthropic-and-meta-also-paying-up-to-usd295-000-for-community-outreach"
 }
 ],
 "original": "https://www.ft.com/content/84b9f1f5-aef7-4928-aee5-cdf6ecde97e5",
 "outlet": "Financial Times",
-"updated": "2027-01-02T11:26:35.508834+00:00"
+"updated": "2027-01-02T14:26:32.300074+00:00"
 },
 "270101p8": {
 "first_seen": "2027-01-01T17:26:39.485639+00:00",
@@ -3526,11 +3322,15 @@
 {
 "name": "Richmond Times-Dispatch",
 "url": "https://richmond.com/news/state-regional/article_ec4cf375-0a19-4a42-b61f-2601aa5318e4.html"
+},
+{
+"name": "BleepingComputer",
+"url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/"
 }
 ],
 "original": "https://www.nbcnews.com/news/us-news/virginia-governor-declares-state-emergency-escalating-cyber-threats-rcna617261",
 "outlet": "NBC News",
-"updated": "2027-01-02T11:26:35.508834+00:00"
+"updated": "2027-01-02T14:26:32.300074+00:00"
 },
 "270101p9": {
 "first_seen": "2027-01-01T17:26:39.485639+00:00",
@@ -3578,7 +3378,7 @@
 ],
 "original": "https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38",
 "outlet": "Financial Times",
-"updated": "2027-01-02T11:26:35.508834+00:00"
+"updated": "2027-01-02T14:26:32.300074+00:00"
 },
 "270102p1": {
 "first_seen": "2027-01-02T08:26:27.254426+00:00",
@@ -3630,7 +3430,7 @@
 ],
 "original": "https://www.livemint.com/technology/tech-news/india-clears-starlink-jio-and-oneweb-for-satellite-internet-services-but-spectrum-approval-is-still-pending-11798621232895.html",
 "outlet": "Livemint",
-"updated": "2027-01-02T11:26:35.508834+00:00"
+"updated": "2027-01-02T14:26:32.300074+00:00"
 },
 "270102p2": {
 "first_seen": "2027-01-02T08:26:27.254426+00:00",
@@ -3642,20 +3442,27 @@
 ],
 "original": "https://www.ft.com/content/cdfa4334-6bc9-40e4-bce1-748165357bf0",
 "outlet": "Financial Times",
-"updated": "2027-01-02T11:26:35.508834+00:00"
+"updated": "2027-01-02T14:26:32.300074+00:00"
 },
 "270102p3": {
 "first_seen": "2027-01-02T08:26:27.254426+00:00",
 "more": [],
 "original": "https://www.scmp.com/tech/tech-trends/article/3379950/chinas-lifestyle-app-rednote-quietly-makes-ai-push-dots-models",
 "outlet": "South China Morning Post",
-"updated": "2027-01-02T11:26:35.508834+00:00"
+"updated": "2027-01-02T14:26:32.300074+00:00"
 },
 "270102p4": {
 "first_seen": "2027-01-02T08:26:27.254426+00:00",
 "more": [],
 "original": "https://www.ft.com/content/ce45d2a7-d097-4354-b521-0bc5d2c99e72",
 "outlet": "Financial Times",
-"updated": "2027-01-02T11:26:35.508834+00:00"
+"updated": "2027-01-02T14:26:32.300074+00:00"
+},
+"270102p5": {
+"first_seen": "2027-01-02T14:26:32.300074+00:00",
+"more": [],
+"original": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
+"outlet": "TechCrunch",
+"updated": "2027-01-02T14:26:32.300074+00:00"
 }
 }

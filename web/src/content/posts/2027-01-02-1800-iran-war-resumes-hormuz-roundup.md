@@ -3,11 +3,11 @@ title: "이란 전쟁 재개 이틀, 호르무즈·유가에 무슨 일이 있�
 date: 2027-01-02T18:00:00+09:00
 category: trade
 format: 정리
-updated: 2027-01-02T21:00:00+09:00
+updated: 2027-01-03T00:00:00+09:00
 summary:
-  - "2026년 2월 말 시작해 6월 양해각서 뒤 교착됐던 미·이란 전쟁이 1월 1일 미국·이스라엘의 대규모 공습으로 다시 전면전이 됐어요."
-  - "2일엔 이란 혁명수비대가 걸프 원유 터미널 유조선 접안을 금지했고, 미군은 호르무즈 통과 선박 안보 지원을 중단했어요. 카타르에너지는 라스라판·메사이드 항구 운영을 멈췄고, 해협 밖 우회 항구(오만 소하르·UAE 푸자이라)도 선적이 멎었어요."
-  - "뉴욕 시장은 휴장 중이라 24시간 시장이 먼저 반응했어요(WTI 장외 약 8%↑, 비트코인 약 4%↓). 공식 선물은 한국 시각 4일 오전 8시에 다시 열려요."
+  - "2026년 2월 말 시작해 6월 양해각서 뒤 교착됐던 미·이란 전쟁이 1월 1일 미국·이스라엘의 대규모 공습으로 다시 전면전이 됐어요. 미국은 파르시섬에 초대형 비핵폭탄 '모압'까지 떨어뜨렸어요."
+  - "이란 혁명수비대의 유조선 접안 금지와 미군의 호르무즈 안보 지원 중단 뒤 카타르·오만·UAE 항구 선적이 멎었고, 2일엔 이란 아바단·샤잔드 정유소와 마흐샤흐르 석유화학단지도 피해를 입었어요."
+  - "뉴욕 시장은 휴장 중이라 24시간 시장이 먼저 반응했어요(WTI 장외 약 8%↑, 비트코인 약 4%↓). 공식 선물은 한국 시각 4일 오전 8시에 다시 열리고, 3일엔 전쟁 종식을 내건 민주당 의회가 출범해요."
 sources:
   - name: Bloomberg — US Suspends Hormuz Transit Support as Iran Conflict Reignites (유료)
     url: https://www.bloomberg.com/news/articles/2027-01-02/us-suspends-hormuz-transit-support-as-iran-conflict-reignites
@@ -51,6 +51,18 @@ sources:
   - name: The Defense Post — US Pauses Hormuz Escorts in Bid for Deal (배경)
     url: https://thedefensepost.com/2026/05/06/us-pauses-hormuz-escorts/
     published: 2026-05-06
+  - name: 이데일리 — [美이란재공습]이란, 중동 전역 보복 공격…호르무즈 사실상 멈춰
+    url: https://www.edaily.co.kr/News/Read?newsId=01577686648593784&mediaCodeNo=257
+    published: 2027-01-02T13:14:00+00:00
+  - name: Bloomberg — US Drops 'Mother of All Bombs' as Iran War Escalates (영상, 유료)
+    url: https://www.bloomberg.com/news/videos/2027-01-02/us-drops-mother-of-all-bombs-as-iran-war-escalates-video
+    published: 2027-01-02T12:51:50+00:00
+  - name: Bloomberg — Middle East Hubs Saudi Arabia, UAE Face Fresh Shock as Iran War Resumes (유료)
+    url: https://www.bloomberg.com/news/articles/2027-01-02/middle-east-hubs-saudi-arabia-uae-face-fresh-shock-as-iran-war-resumes
+    published: 2027-01-02T13:17:21+00:00
+  - name: Bloomberg — Iran's Leadership Proves Resilient Amid US Strikes (영상, 유료)
+    url: https://www.bloomberg.com/news/videos/2027-01-02/iran-s-leadership-proves-resilient-amid-us-strikes-video
+    published: 2027-01-02T13:07:57+00:00
   - name: FRED — 10-Year Treasury Constant Maturity (DGS10)
     url: https://fred.stlouisfed.org/series/DGS10
 ---
@@ -100,3 +112,21 @@ sources:
 **1월 2일 21시 기준 현황**
 
 해협 자체보다 해협을 피해 가던 길과 LNG 수출 항구가 먼저 멈췄어요. 공식 원유·주가지수 선물이 다시 열리는 한국 시각 4일 오전 8시, 그리고 카타르에너지가 항구 운영을 언제 재개하는지가 다음 확인거리예요. 블룸버그 기사(유료)는 요약만 확인했고 나머지는 국내 보도 기준이에요.
+
+## 1월 3일 00시
+
+**에너지 시설을 직접 치다 (1월 2일, 이데일리·블룸버그)**
+
+이란 안의 에너지 시설도 피해를 입기 시작했어요. 이란 국영 매체는 아바단·샤잔드 정유소와 마흐샤흐르 석유화학단지, 철도와 교량이 피해를 입었다고 전했고, 혁명수비대는 정유·석유화학 시설 공격에 대응하겠다고 경고했어요. 미국은 호르무즈 선박 위협에 쓰인다며 페르시아만 파르시섬에 초대형 비핵폭탄 GBU-43/B(모압)를 떨어뜨렸어요(카드: 2027-01-03-0000-moab-farsi-refineries-hit). 블룸버그는 영상 설명에서 군사 전문가들이 그 군사적 효과는 크지 않았을 것으로 본다고 전했어요. 이란은 카타르·사우디·쿠웨이트의 미군 기지를 공격했다고 밝혔고, 리야드에선 요격 잔해로 12명이 숨졌어요(이데일리).
+
+▶ 걸프 산유국 — 블룸버그는 지난해 전쟁에서 이란 공격을 가장 많이 받고도 버텨 낸 UAE와, 비교적 무사히 넘긴 듯했던 사우디가 다시 새 안보 위협을 맞았다고 전했어요. 뉴욕타임스에 따르면 무함마드 빈 살만 사우디 왕세자는 1일 트럼프에게 대규모 공습을 재개하지 말라고 요청했어요(이데일리).
+
+**전쟁이 얼마나 갈까 (1월 2일, 이데일리·블룸버그)**
+
+트럼프는 뉴욕타임스에 협상을 원하지 않는다며 목표로 "승리"를 꼽았어요. 이스라엘은 최고지도자 모즈타바 하메네이 제거를 시도했다며 결과를 평가 중이라고 했지만, 이란은 그의 상태를 밝히지 않았어요. 블룸버그 이코노믹스의 디나 에스판디아리(Dina Esfandiary)는 이란이 전쟁 중 의사결정을 분산해 지도부가 공격받아도 계속 움직일 수 있다고 봤고, 블룸버그와 인터뷰한 중동연구소의 알렉스 바탄카(Alex Vatanka)도 공습으로 정권이 무너질 가능성은 낮다며 이란이 에너지 가격을 올려 경제적 압박을 가하려 한다고 짚었어요.
+
+▶ 미국 의회 — 3일 의회 다수당이 되는 민주당의 척 슈머(Chuck Schumer) 차기 상원 원내대표는 전쟁을 끝내기 위해 "모든 헌법적 수단"을 쓰겠다고 했고, 로이터·입소스 조사에선 미국인 71%가 새 의회가 전쟁을 끝내길 원했어요(이데일리).
+
+**1월 3일 00시 기준 현황**
+
+해협 밖 우회 항구에 이어 이란 안의 정유·석유화학 시설까지 전선이 됐고, 양쪽 모두 에너지 시설 보복을 공언한 상태예요. 공식 원유 선물이 다시 열리는 한국 시각 4일 오전 8시와, 민주당 의회가 전쟁 권한을 두고 첫 행동에 나서는 시점이 다음 확인거리예요. 블룸버그 기사·영상(유료)은 요약·설명만 확인했고 나머지는 국내 보도 기준이에요.
