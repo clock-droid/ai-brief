@@ -1,340 +1,4 @@
 {
-"261229p23": {
-"first_seen": "2026-12-30T02:26:28.982082+00:00",
-"more": [
-{
-"name": "Security Boulevard",
-"url": "https://securityboulevard.com/2026/12/when-does-telemetry-become-spyware-ask-anthropic/"
-},
-{
-"name": "Cybernews.com",
-"url": "https://cybernews.com/security/anthropic-claude-desktop-umber-finch-tracking/"
-},
-{
-"name": "Axios",
-"url": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool"
-},
-{
-"name": "WinBuzzer",
-"url": "https://winbuzzer.com/2026/12/30/anthropic-halts-spyware-style-hidden-device-profiling-in-claude-desktop-after-discovery-xcxwbn/"
-},
-{
-"name": "AppleInsider",
-"url": "https://appleinsider.com/articles/26/12/30/update-your-claude-install-to-kill-anthropics-data-theft"
-}
-],
-"original": "https://objective-see.org/blog/blog_0x8B.html",
-"outlet": "Objective-See's Blog",
-"updated": "2026-12-30T17:26:42.065289+00:00"
-},
-"261229p24": {
-"first_seen": "2026-12-30T02:26:28.982082+00:00",
-"more": [
-{
-"name": "The Indian Express",
-"url": "https://indianexpress.com/article/technology/artificial-intelligence/anthropic-claude-data-retention-policy-update-report-11027123/"
-},
-{
-"name": "The Decoder",
-"url": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/"
-}
-],
-"original": "https://www.theinformation.com/articles/anthropics-new-data-policy-opus-model-sparks-backlash",
-"outlet": "The Information",
-"updated": "2026-12-30T23:26:34.878794+00:00"
-},
-"261229p25": {
-"first_seen": "2026-12-30T02:26:28.982082+00:00",
-"more": [
-{
-"name": "Financial Times",
-"url": "https://www.ft.com/content/57666aba-8ea5-4edf-ae60-21bf45c1bf31"
-}
-],
-"original": "https://www.theinformation.com/articles/smugglers-found-new-ways-get-nvidia-chips-china",
-"outlet": "The Information",
-"updated": "2026-12-30T14:26:43.730535+00:00"
-},
-"261229p27": {
-"first_seen": "2026-12-30T02:26:28.982082+00:00",
-"more": [
-{
-"name": "Reuters",
-"url": "https://www.reuters.com/legal/government/judge-says-paid-access-trumps-social-media-posts-likely-unconstitutional-2026-12-29/"
-},
-{
-"name": "Barron's Online",
-"url": "https://www.barrons.com/articles/paid-truth-social-feed-trump-likely-illegal-judge-b6832f33"
-},
-{
-"name": "Politico",
-"url": "https://www.politico.com/news/2026/12/29/judge-trump-constitution-truth-social-early-access-01230560"
-},
-{
-"name": "Courthouse News Service",
-"url": "https://www.courthousenews.com/judge-trump-plan-to-sell-early-truth-social-access-to-wall-street-likely-unconstitutional/"
-},
-{
-"name": "Associated Press",
-"url": "https://www.nbcnews.com/politics/donald-trump/judge-says-president-likely-violates-constitution-truth-social-posts-rcna616987"
-},
-{
-"name": "The Washington Sun",
-"url": "https://www.washingtonsun.com/whitehouse/judge-truth-social-trump-api-intercept-suit-constitution"
-},
-{
-"name": "Financial Times",
-"url": "https://www.ft.com/content/6b075cd8-0712-4931-a827-9a994b77deb9"
-},
-{
-"name": "Deadline",
-"url": "https://deadline.com/2026/12/truth-truth-social-posts-first-amendment-violation-1237259806/"
-},
-{
-"name": "The Intercept",
-"url": "https://theintercept.com/2026/12/29/trump-truth-social-lawsuit-intercept/"
-},
-{
-"name": "CNN",
-"url": "https://www.cnn.com/2026/12/29/politics/trump-truth-social-likely-unconstitutional"
-},
-{
-"name": "TheWrap",
-"url": "https://www.thewrap.com/industry-news/public-policy-legal/trump-media-technology-group-preferential-access-truth-social-posts-likely-unconstitutional-ruling/"
-},
-{
-"name": "MS NOW",
-"url": "https://www.ms.now/news/judge-denies-trumps-motion-to-dismiss-lawsuit-over-truth-social-product"
-},
-{
-"name": "TheDesk.net",
-"url": "https://thedesk.net/2026/12/judge-says-trumps-truth-api-likely-violates-law/"
-},
-{
-"name": "The Independent",
-"url": "https://www.the-independent.com/news/world/americas/us-politics/trump-truth-social-constitution-judge-b3109787.html"
-},
-{
-"name": "Mediaite",
-"url": "https://www.mediaite.com/media/news/federal-judge-deals-blow-to-trump-media-finds-sale-of-quick-access-to-presidents-posts-likely-unconstitutional/"
-},
-{
-"name": "Raw Story",
-"url": "https://www.rawstory.com/trump-truth-social-2678885927/"
-},
-{
-"name": "Gizmodo",
-"url": "https://gizmodo.com/federal-court-finds-yes-it-is-likely-illegal-for-trump-to-charge-100k-a-month-to-read-his-posts-early-2000858557"
-},
-{
-"name": "WTOP News",
-"url": "https://wtop.com/world/2026/12/asian-shares-are-mixed-after-a-pullback-in-major-tech-stocks-drags-wall-st-lower/"
-},
-{
-"name": "Washington Examiner",
-"url": "https://www.washingtonexaminer.com/news/white-house/4847486/trump-likely-violating-constitution-early-truth-social-access/"
-},
-{
-"name": "CBS News",
-"url": "https://www.cbsnews.com/news/trump-truth-social-wall-street-ruling/"
-},
-{
-"name": "The Hill",
-"url": "https://thehill.com/regulation/court-battles/6306969-judge-rules-truth-api-unconstitutional/"
-},
-{
-"name": "Seoul Economic Daily",
-"url": "https://en.sedaily.com/world/2026/12/30/us-court-flags-paid-early-access-to-trumps-truth-social"
-},
-{
-"name": "Fox News",
-"url": "https://www.foxnews.com/politics/judge-rules-charging-100k-month-early-access-trumps-truth-social-posts-likely-unconstitutional"
-},
-{
-"name": "Engadget",
-"url": "https://www.engadget.com/2359775/truth-social-federal-court-ruling-likely-violates-constitution/"
-},
-{
-"name": "Reality Tea",
-"url": "https://www.realitytea.com/2026/12/30/donald-trump-truth-social-early-access-plan-unconstitutional/"
-},
-{
-"name": "Newsweek",
-"url": "https://www.newsweek.com/times-trump-accused-violating-constitution-judge-comments-12893949"
-},
-{
-"name": "ResearchBuzz",
-"url": "https://researchbuzz.me/2026/12/30/india-union-budget-speeches-georgia-public-records-google-play-books-alternatives-more-wednesday-researchbuzz-december-30-2026/"
-},
-{
-"name": "Associated Press",
-"url": "https://www.thecanadianpressnews.ca/business/us-stocks-and-treasurys-mixed-ahead-of-the-release-of-fed-minutes/article_fa464aad-cb97-58f6-a58e-61f5cb0a5f30.html"
-},
-{
-"name": "Washington Post",
-"url": "https://www.washingtonpost.com/politics/2026/12/30/judge-rules-against-truth-social-selling-early-access-trump-posts/"
-},
-{
-"name": "Time",
-"url": "https://time.com/article/2026/12/30/paid-access-to-trump-s-truth-social-posts-likely-violates-constitution-rules-judge/"
-},
-{
-"name": "Raw Story",
-"url": "https://www.rawstory.com/natalie-harp-truth-social-2678893103/"
-},
-{
-"name": "ZeroHedge News",
-"url": "https://www.zerohedge.com/political/activist-judge-white-house-rages-after-ruling-against-paid-early-access-trumps-posts"
-},
-{
-"name": "Reality Tea",
-"url": "https://www.realitytea.com/2026/12/30/donald-trump-court-blow-wall-street-truth-social/"
-},
-{
-"name": "Reason",
-"url": "https://reason.com/volokh/2026/12/30/100k-month-truth-social-fees-for-preferential-access-to-presidents-posts-likely-unconstitutional/"
-},
-{
-"name": "Advocate",
-"url": "https://www.advocate.com/politics/national/truth-social-trump-api-unconstitutional"
-},
-{
-"name": "Common Dreams",
-"url": "https://www.commondreams.org/newswire/court-rules-trump-scheme-to-sell-early-access-to-his-truth-social-posts-unconstitutional"
-}
-],
-"original": "https://variety.com/2026/digital/news/judge-rules-trump-media-preferential-truth-social-posts-unconstitutional-1236985660/",
-"outlet": "Variety",
-"updated": "2026-12-30T20:26:39.989407+00:00"
-},
-"261229p28": {
-"first_seen": "2026-12-30T05:26:28.262177+00:00",
-"more": [
-{
-"name": "SiliconANGLE",
-"url": "https://siliconangle.com/2026/12/30/entrust-acquires-plainid-to-build-enterprise-trust-layer-for-ai-agents/"
-},
-{
-"name": "Biometric Update",
-"url": "https://www.biometricupdate.com/202612/entrust-buys-plainid-to-add-real-time-authorization-for-ai-agents"
-}
-],
-"original": "https://www.calcalistech.com/ctechnews/article/rk00igvbmxl",
-"outlet": "CTech",
-"updated": "2026-12-31T02:26:28.125168+00:00"
-},
-"261230p1": {
-"first_seen": "2026-12-30T05:26:28.262177+00:00",
-"more": [
-{
-"name": "Reuters",
-"url": "https://www.reuters.com/legal/litigation/south-korea-blocks-navers-11-billion-takeover-crypto-exchange-operator-2026-12-30/"
-},
-{
-"name": "The Korea Herald",
-"url": "https://www.koreaherald.com/article/10984177"
-},
-{
-"name": "Korea JoongAng Daily",
-"url": "https://www.koreajoongangdaily.com/business/naverupbit-deal-blocked-over-market-dominance-stablecoin-risks/13046809"
-},
-{
-"name": "NewsBTC",
-"url": "https://www.newsbtc.com/crypto-news/naver-upbit-deal-blocked/"
-},
-{
-"name": "MoneyToday",
-"url": "https://www.mt.co.kr/en/economy/2026/12/30/2026123008355254631"
-},
-{
-"name": "Seoul Economic Daily",
-"url": "https://en.sedaily.com/economy/2026/12/30/korea-blocks-naver-dunamu-merger-halting-20-trillion-won"
-},
-{
-"name": "The Korea Times",
-"url": "https://www.koreatimes.co.kr/economy/cryptocurrency/20261230/antitrust-agency-blocks-naver-financial-dunamu-merger"
-},
-{
-"name": "The Korea Herald",
-"url": "https://www.koreaherald.com/article/10984366"
-},
-{
-"name": "MoneyToday",
-"url": "https://www.mt.co.kr/en/stock/2026/12/30/2026123015061188291"
-},
-{
-"name": "Bitcoin Insider",
-"url": "https://www.bitcoininsider.org/article/south-korea-blocks-naver-financial-11-billion-dunamu-upbit-merger-competition-stablecoin-risks"
-},
-{
-"name": "The Straits Times",
-"url": "https://www.straitstimes.com/business/south-korea-blocks-navers-us11-billion-takeover-of-crypto-exchange-operator"
-},
-{
-"name": "Cointelegraph",
-"url": "https://cointelegraph.com/news/south-koreas-ftc-blocks-naver-acquisition-upbit-dunamu"
-},
-{
-"name": "crypto.news",
-"url": "https://crypto.news/south-korea-blocks-naver-upbit-dunamu-takeover/"
-},
-{
-"name": "Seoul Economic Daily",
-"url": "https://en.sedaily.com/market/2026/12/30/antitrust-regulator-blocks-naver-dunamu-merger"
-},
-{
-"name": "CoinDesk",
-"url": "https://www.coindesk.com/business/2026/12/30/south-korea-blocks-naver-s-usd11-3-billion-takeover-of-crypto-exchange-upbit-s-parent"
-},
-{
-"name": "Seoul Economic Daily",
-"url": "https://en.sedaily.com/business/2026/12/30/lee-hae-jins-big-picture-fades-as-naver-redraws-growth"
-},
-{
-"name": "MoneyToday",
-"url": "https://www.mt.co.kr/en/stock/2026/12/30/2026123014273194869"
-},
-{
-"name": "경향신 …",
-"url": "https://www.khan.co.kr/en/article/202612301335007/"
-},
-{
-"name": "Reuters",
-"url": "https://www.aljazeera.com/news/2026/12/30/south-korean-regulator-blocks-navers-11b-purchase-of-crypto-exchange"
-},
-{
-"name": "The Crypto Basic",
-"url": "https://thecryptobasic.com/2026/12/30/south-korea-blocks-navers-acquisition-of-upbit-operator-dunamu-over-monopoly-concerns/"
-},
-{
-"name": "Cryptonews",
-"url": "https://cryptonews.com/news/south-korea-ftc-blocks-naver-dunamu-upbit-takeover/"
-},
-{
-"name": "Seoul Economic Daily",
-"url": "https://en.sedaily.com/opinion/2026/12/31/blocking-naver-dunamu-deal-cuts-off-innovation-before"
-},
-{
-"name": "Bitcoin Magazine",
-"url": "https://bitcoinmagazine.com/news/south-koreas-fair-commission-naver-dunamu"
-},
-{
-"name": "CryptoPotato",
-"url": "https://cryptopotato.com/navers-big-crypto-ambition-hits-a-wall-as-south-korea-rejects-11-3-billion-dunamu-takeover/"
-},
-{
-"name": "ETNEWS",
-"url": "https://en.etnews.com/20261231200003"
-},
-{
-"name": "Seoul Economic Daily",
-"url": "https://en.sedaily.com/economy/2026/12/31/antitrust-regulator-blocks-20-trillion-won-naver-dunamu"
-}
-],
-"original": "https://www.bloomberg.com/news/articles/2026-12-30/south-korea-blocks-naver-s-takeover-of-top-crypto-exchange",
-"outlet": "Bloomberg",
-"updated": "2026-12-31T02:26:28.125168+00:00"
-},
 "261230p10": {
 "first_seen": "2026-12-30T08:26:23.645298+00:00",
 "more": [
@@ -3153,11 +2817,15 @@
 {
 "name": "Barron's Online",
 "url": "https://www.barrons.com/articles/tesla-stock-optimus-gen-3-ai-78c012ef"
+},
+{
+"name": "Unite.AI",
+"url": "https://www.unite.ai/tesla-reveals-optimus-gen-3-with-autonomous-soccer-and-object-handling/"
 }
 ],
 "original": "https://www.forbes.com/sites/johnkoetsier/2026/12/31/tesla-finally-shows-optimus-gen-3-soccer-sofas-and-sorting-groceries/",
 "outlet": "Forbes",
-"updated": "2027-01-02T02:26:25.158998+00:00"
+"updated": "2027-01-02T05:26:42.402171+00:00"
 },
 "261231p24": {
 "first_seen": "2027-01-01T02:26:26.092928+00:00",
@@ -3169,14 +2837,14 @@
 ],
 "original": "https://www.bloomberg.com/news/articles/2026-12-29/google-labs-team-tries-to-turn-gemini-into-hit-ai-products?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODYwMzkxNiwiZXhwIjoxNzk5MjA4NzE2LCJhcnRpY2xlSWQiOiJUUTk5Qk5UOTZPU0gwMCIsImJjb25uZWN0SWQiOiIwNEFGQkMxQkYyMTA0NUVEODg3MzQxQkQwQzIyNzRBMCJ9.s3AusnrytU9BcC_AMErN0dhde1NtAYwgB5TYiaJBJj0",
 "outlet": "Bloomberg",
-"updated": "2027-01-02T02:26:25.158998+00:00"
+"updated": "2027-01-02T05:26:42.402171+00:00"
 },
 "261231p25": {
 "first_seen": "2027-01-01T02:26:26.092928+00:00",
 "more": [],
 "original": "https://www.semafor.com/article/12/31/2026/ai-labs-hire-outside-safety-auditors-under-white-house-accord",
 "outlet": "Semafor",
-"updated": "2027-01-02T02:26:25.158998+00:00"
+"updated": "2027-01-02T05:26:42.402171+00:00"
 },
 "261231p26": {
 "first_seen": "2027-01-01T05:26:19.280836+00:00",
@@ -3192,11 +2860,15 @@
 {
 "name": "Cyber Security News",
 "url": "https://cybersecuritynews.com/whatsapp-chat-metadata/"
+},
+{
+"name": "MacRumors",
+"url": "https://www.macrumors.com/2026/12/31/whatsapp-make-lost-photos-and-links-easier-to-find/"
 }
 ],
 "original": "https://symbolic.software/blog/2026-12-30-whatsapp/",
 "outlet": "Symbolic Software",
-"updated": "2027-01-02T02:26:25.158998+00:00"
+"updated": "2027-01-02T05:26:42.402171+00:00"
 },
 "261231p27": {
 "first_seen": "2027-01-01T05:26:19.280836+00:00",
@@ -3256,11 +2928,19 @@
 {
 "name": "Bloomberg Law",
 "url": "https://news.bloomberglaw.com/tech-and-telecom-law/anthropic-apologizes-for-sharing-claude-chat-and-location-data"
+},
+{
+"name": "Axios",
+"url": "https://www.axios.com/2027/01/01/anthropics-data-tracking-scandal-claude"
+},
+{
+"name": "Digital Trends",
+"url": "https://www.digitaltrends.com/computing/claude-shared-user-data-with-an-outside-firm-for-years-and-you-probably-never-noticed/"
 }
 ],
 "original": "https://x.com/anthropicai/status/2138823724597948788",
 "outlet": "@anthropicai",
-"updated": "2027-01-02T02:26:25.158998+00:00"
+"updated": "2027-01-02T05:26:42.402171+00:00"
 },
 "261231p3": {
 "first_seen": "2026-12-31T08:26:27.199618+00:00",
@@ -3504,7 +3184,7 @@
 ],
 "original": "https://news.bloomberglaw.com/tech-and-telecom-law/meta-texas-reach-150-million-deal-in-cambridge-analytica-saga",
 "outlet": "Bloomberg Law",
-"updated": "2027-01-02T02:26:25.158998+00:00"
+"updated": "2027-01-02T05:26:42.402171+00:00"
 },
 "270101p10": {
 "first_seen": "2027-01-01T20:26:22.108401+00:00",
@@ -3576,11 +3256,15 @@
 {
 "name": "iClarified",
 "url": "https://www.iclarified.com/104865/anthropic-says-it-mistakenly-shared-claude-chat-titles-with-sift"
+},
+{
+"name": "Wall Street Journal",
+"url": "https://www.wsj.com/tech/ai/ai-companies-face-backlash-over-mishandling-of-user-data-e7187356"
 }
 ],
 "original": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
 "outlet": "Claude Support",
-"updated": "2027-01-02T02:26:25.158998+00:00"
+"updated": "2027-01-02T05:26:42.402171+00:00"
 },
 "270101p11": {
 "first_seen": "2027-01-01T20:26:22.108401+00:00",
@@ -3616,7 +3300,7 @@
 ],
 "original": "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/",
 "outlet": "Engadget",
-"updated": "2027-01-02T02:26:25.158998+00:00"
+"updated": "2027-01-02T05:26:42.402171+00:00"
 },
 "270101p12": {
 "first_seen": "2027-01-01T20:26:22.108401+00:00",
@@ -3668,11 +3352,15 @@
 {
 "name": "Reuters",
 "url": "https://www.reuters.com/legal/litigation/new-yorks-ai-safety-law-takes-effect-requiring-developers-report-critical-2027-01-01/"
+},
+{
+"name": "International Business Times",
+"url": "https://www.ibtimes.com/new-york-ai-safety-law-reporting-rules-3811496"
 }
 ],
 "original": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
 "outlet": "The Verge",
-"updated": "2027-01-02T02:26:25.158998+00:00"
+"updated": "2027-01-02T05:26:42.402171+00:00"
 },
 "270101p13": {
 "first_seen": "2027-01-01T23:26:34.909622+00:00",
@@ -3688,7 +3376,7 @@
 ],
 "original": "https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base",
 "outlet": "Arcee AI",
-"updated": "2027-01-02T02:26:25.158998+00:00"
+"updated": "2027-01-02T05:26:42.402171+00:00"
 },
 "270101p14": {
 "first_seen": "2027-01-01T23:26:34.909622+00:00",
@@ -3704,7 +3392,7 @@
 ],
 "original": "https://www.geekwire.com/2027/blue-origins-10b-round-drove-more-than-half-the-growth-in-u-s-venture-funding-in-q4/",
 "outlet": "GeekWire",
-"updated": "2027-01-02T02:26:25.158998+00:00"
+"updated": "2027-01-02T05:26:42.402171+00:00"
 },
 "270101p15": {
 "first_seen": "2027-01-02T02:26:25.158998+00:00",
@@ -3716,14 +3404,37 @@
 ],
 "original": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
 "outlet": "The Guardian",
-"updated": "2027-01-02T02:26:25.158998+00:00"
+"updated": "2027-01-02T05:26:42.402171+00:00"
 },
 "270101p16": {
 "first_seen": "2027-01-02T02:26:25.158998+00:00",
 "more": [],
 "original": "https://apnews.com/article/ai-scams-scam-compound-cambodia-trafficking-518b7dad9009e992d5f9df55733250d1",
 "outlet": "Associated Press",
-"updated": "2027-01-02T02:26:25.158998+00:00"
+"updated": "2027-01-02T05:26:42.402171+00:00"
+},
+"270101p17": {
+"first_seen": "2027-01-02T05:26:42.402171+00:00",
+"more": [],
+"original": "https://danwang.co/2026-letter/",
+"outlet": "Dan Wang",
+"updated": "2027-01-02T05:26:42.402171+00:00"
+},
+"270101p18": {
+"first_seen": "2027-01-02T05:26:42.402171+00:00",
+"more": [
+{
+"name": "Wall Street Journal",
+"url": "https://www.wsj.com/arts-culture/books/stewart-brand-whose-whole-earth-catalog-inspired-hippies-capitalists-and-silicon-valley-dies-at-88-c045a7b0"
+},
+{
+"name": "Los Angeles Times",
+"url": "https://www.latimes.com/california/story/2027-01-01/stewart-brand-noted-futurist-who-published-whole-earth-catalog-dies"
+}
+],
+"original": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html?unlocked_article_code=1.clE.4t1h._p5kO8VjAkkF&smid=url-share",
+"outlet": "New York Times",
+"updated": "2027-01-02T05:26:42.402171+00:00"
 },
 "270101p2": {
 "first_seen": "2027-01-01T08:26:16.311841+00:00",
@@ -3735,7 +3446,7 @@
 ],
 "original": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
 "outlet": "LessWrong",
-"updated": "2027-01-02T02:26:25.158998+00:00"
+"updated": "2027-01-02T05:26:42.402171+00:00"
 },
 "270101p3": {
 "first_seen": "2027-01-01T08:26:16.311841+00:00",
@@ -3843,11 +3554,19 @@
 {
 "name": "CarNewsChina.com",
 "url": "https://carnewschina.com/2027/01/02/china-vows-countermeasures-after-trump-signs-15-year-ban-on-chinese-cars/"
+},
+{
+"name": "Forbes Middle East",
+"url": "https://www.forbesmiddleeast.com/industry/automotive-and-ev/trump-signs-china-vehicle-ban-until-2042"
+},
+{
+"name": "Gulf News",
+"url": "https://gulfnews.com/business/trump-signs-15-year-ban-on-chinese-cars-in-us-sparks-backlash-from-beijing-1.500801762"
 }
 ],
 "original": "https://apnews.com/article/trump-chinese-car-ban-bill-c5a9fdb08871ad61013e6ed2a78d191d",
 "outlet": "Associated Press",
-"updated": "2027-01-02T02:26:25.158998+00:00"
+"updated": "2027-01-02T05:26:42.402171+00:00"
 },
 "270101p4": {
 "first_seen": "2027-01-01T08:26:16.311841+00:00",
@@ -3879,14 +3598,14 @@
 ],
 "original": "https://www.nytimes.com/2026/12/31/science/ai-new-ideas-revisited.html?unlocked_article_code=1.cFE.sxWO.6w4GGQEpfD34&smid=url-share",
 "outlet": "New York Times",
-"updated": "2027-01-02T02:26:25.158998+00:00"
+"updated": "2027-01-02T05:26:42.402171+00:00"
 },
 "270101p5": {
 "first_seen": "2027-01-01T11:26:28.895530+00:00",
 "more": [],
 "original": "https://www.ft.com/content/b6a70e80-7f39-4a6f-84c4-db2ce6c8425c",
 "outlet": "Financial Times",
-"updated": "2027-01-02T02:26:25.158998+00:00"
+"updated": "2027-01-02T05:26:42.402171+00:00"
 },
 "270101p6": {
 "first_seen": "2027-01-01T11:26:28.895530+00:00",
@@ -3930,14 +3649,19 @@
 ],
 "original": "https://apnews.com/article/china-proposal-ai-regulations-law-security-e34d158cbfe2de7c2b17d6243a0eba77",
 "outlet": "Associated Press",
-"updated": "2027-01-02T02:26:25.158998+00:00"
+"updated": "2027-01-02T05:26:42.402171+00:00"
 },
 "270101p7": {
 "first_seen": "2027-01-01T14:26:39.397124+00:00",
-"more": [],
+"more": [
+{
+"name": "Gizmodo",
+"url": "https://gizmodo.com/in-2026-the-ai-industry-bet-its-future-on-data-centers-now-its-getting-nervous-2000855153"
+}
+],
 "original": "https://www.ft.com/content/84b9f1f5-aef7-4928-aee5-cdf6ecde97e5",
 "outlet": "Financial Times",
-"updated": "2027-01-02T02:26:25.158998+00:00"
+"updated": "2027-01-02T05:26:42.402171+00:00"
 },
 "270101p8": {
 "first_seen": "2027-01-01T17:26:39.485639+00:00",
@@ -4037,11 +3761,23 @@
 {
 "name": "Breitbart",
 "url": "https://www.breitbart.com/tech/2027/01/01/virginia-becomes-fifth-state-hit-with-ai-cyberattacks-in-december/"
+},
+{
+"name": "Raw Story",
+"url": "https://www.rawstory.com/virginia-cyberattack/"
+},
+{
+"name": "Virginia Mercury",
+"url": "https://virginiamercury.com/2026/12/31/spanberger-cites-cyberattacks-at-2-more-state-agencies-declares-emergency-over-escalating-digital-threats-in-virginia/"
+},
+{
+"name": "Richmond Times-Dispatch",
+"url": "https://richmond.com/news/state-regional/article_ec4cf375-0a19-4a42-b61f-2601aa5318e4.html"
 }
 ],
 "original": "https://www.nbcnews.com/news/us-news/virginia-governor-declares-state-emergency-escalating-cyber-threats-rcna617261",
 "outlet": "NBC News",
-"updated": "2027-01-02T02:26:25.158998+00:00"
+"updated": "2027-01-02T05:26:42.402171+00:00"
 },
 "270101p9": {
 "first_seen": "2027-01-01T17:26:39.485639+00:00",
@@ -4089,6 +3825,6 @@
 ],
 "original": "https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38",
 "outlet": "Financial Times",
-"updated": "2027-01-02T02:26:25.158998+00:00"
+"updated": "2027-01-02T05:26:42.402171+00:00"
 }
 }
